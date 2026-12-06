@@ -1,0 +1,8 @@
+.env
+node_modules/
+out/
+*.log
+.auth.json
+screenshots/
+opencode/sample-repo/opencode.json
+opencode/sample-repo/.opencode/

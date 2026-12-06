@@ -1,0 +1,1 @@
+{"name":"oc","private":true,"dependencies":{"@langfuse/opencode-observability-plugin":"^0.7.0","@opencode/cli":"^2.4.5","@pdbr/opencode-plugin-langfuse":"^2026.7.0"}}

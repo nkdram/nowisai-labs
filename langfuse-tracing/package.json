@@ -1,0 +1,33 @@
+{
+  "name": "nowisai-langfuse-tracing",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "description": "Self-hosted Langfuse lab: an AI SDK crew, OpenCode and a Playwright browser agent, all traced.",
+  "engines": {
+    "node": ">=24"
+  },
+  "dependencies": {
+    "@langfuse/client": "^6.2.0",
+    "@langfuse/otel": "^6.2.0",
+    "@langfuse/tracing": "^6.2.0",
+    "@langfuse/vercel-ai-sdk": "^6.2.0",
+    "@openrouter/ai-sdk-provider": "^3.1.0",
+    "@opentelemetry/api": "^1.9.1",
+    "@opentelemetry/sdk-node": "^0.223.2",
+    "ai": "^7.1.1",
+    "playwright": "^1.65.2",
+    "tsx": "^4.23.15",
+    "zod": "^4.6.7",
+    "@ai-sdk/otel": "1.0.191"
+  },
+  "scripts": {
+    "seed": "node scripts/seed-prompts.ts",
+    "crew": "node src/run.ts",
+    "all-scenarios": "bash scripts/run-all-scenarios.sh",
+    "browser": "node browser/run.ts",
+    "parent": "node parent/parent.ts",
+    "check-secrets": "node scripts/check-no-secret-in-trace.ts"
+  }
+}
