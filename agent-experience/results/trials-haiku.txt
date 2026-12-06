@@ -1,0 +1,62 @@
+A#0 success=false {"teamAnnual":false,"refundDays":true,"ssoPlan":true} in=14242 out=709 $0.001779 8794ms fetched=/ /pricing /security /legal/terms /pricing?billing=annual 
+B#0 success=true {"teamAnnual":true,"refundDays":true,"ssoPlan":true} in=6262 out=283 $0.000768 5657ms fetched=/ /pricing /pricing.md /policies.md 
+C#0 success=true {"teamAnnual":true,"refundDays":true,"ssoPlan":true} in=4013 out=150 $0.000476 3327ms fetched=/ /pricing 
+A#1 success=false {"teamAnnual":false,"refundDays":true,"ssoPlan":true} in=14201 out=642 $0.001741 4451ms fetched=/ /pricing /legal/terms /security /pricing?billing=annual 
+B#1 success=true {"teamAnnual":true,"refundDays":true,"ssoPlan":true} in=6275 out=296 $0.000775 3170ms fetched=/ /pricing /pricing.md /policies.md 
+C#1 success=true {"teamAnnual":true,"refundDays":true,"ssoPlan":true} in=4013 out=148 $0.000475 3152ms fetched=/ /pricing 
+A#2 success=false {"teamAnnual":false,"refundDays":true,"ssoPlan":true} in=14223 out=655 $0.00175 6179ms fetched=/ /pricing /legal/terms /security /pricing?billing=annual 
+B#2 success=true {"teamAnnual":true,"refundDays":true,"ssoPlan":true} in=6411 out=369 $0.000826 6000ms fetched=/ /pricing /pricing.md /policies.md 
+C#2 success=true {"teamAnnual":true,"refundDays":true,"ssoPlan":true} in=4013 out=148 $0.000475 1896ms fetched=/pricing / 
+A#3 success=false {"teamAnnual":false,"refundDays":true,"ssoPlan":true} in=14240 out=639 $0.001743 4677ms fetched=/ /pricing /legal/terms /security /pricing?billing=annual 
+B#3 success=true {"teamAnnual":true,"refundDays":true,"ssoPlan":true} in=6298 out=319 $0.000789 2980ms fetched=/ /pricing /pricing.md /policies.md 
+C#3 success=true {"teamAnnual":true,"refundDays":true,"ssoPlan":true} in=4013 out=148 $0.000475 1986ms fetched=/ /pricing 
+A#4 success=false {"teamAnnual":false,"refundDays":true,"ssoPlan":true} in=23561 out=798 $0.002755 6628ms fetched=/ /pricing /security /legal/terms /pricing?billing=annual 
+B#4 success=true {"teamAnnual":true,"refundDays":true,"ssoPlan":true} in=6262 out=283 $0.000768 3131ms fetched=/ /pricing /pricing.md /policies.md 
+C#4 success=true {"teamAnnual":true,"refundDays":true,"ssoPlan":true} in=4013 out=148 $0.000475 2990ms fetched=/ /pricing 
+{
+  "model": "anthropic/claude-haiku-5.5",
+  "at": "2026-12-05T23:41:00.095Z",
+  "A": {
+    "variant": "A",
+    "n": 5,
+    "successRate": 0,
+    "medianInputTokens": 14240,
+    "medianMs": 6179,
+    "medianFetches": 5,
+    "totalCostUsd": 0.00977,
+    "perAnswer": {
+      "teamAnnual": 0,
+      "refundDays": 5,
+      "ssoPlan": 5
+    }
+  },
+  "B": {
+    "variant": "B",
+    "n": 5,
+    "successRate": 1,
+    "medianInputTokens": 6275,
+    "medianMs": 3170,
+    "medianFetches": 4,
+    "totalCostUsd": 0.00393,
+    "perAnswer": {
+      "teamAnnual": 5,
+      "refundDays": 5,
+      "ssoPlan": 5
+    }
+  },
+  "C": {
+    "variant": "C",
+    "n": 5,
+    "successRate": 1,
+    "medianInputTokens": 4013,
+    "medianMs": 2990,
+    "medianFetches": 2,
+    "totalCostUsd": 0.00238,
+    "perAnswer": {
+      "teamAnnual": 5,
+      "refundDays": 5,
+      "ssoPlan": 5
+    }
+  }
+}
+DONE

@@ -1,0 +1,70 @@
+A#0 success=false {"teamAnnual":false,"refundDays":false,"ssoPlan":false} in=47342 out=159 $0.005418 11518ms fetched=/ /pricing /legal/terms /pricing /security / /pricing /pricing /pricing / no structured output (tool-calls, 10 steps): 
+B#0 success=true {"teamAnnual":true,"refundDays":true,"ssoPlan":true} in=1602 out=92 $0.000539 2854ms fetched=/ /pricing.md /policies.md 
+C#0 success=true {"teamAnnual":true,"refundDays":true,"ssoPlan":true} in=2424 out=72 $0.000714 2093ms fetched=/ /pricing 
+A#1 success=false {"teamAnnual":false,"refundDays":false,"ssoPlan":false} in=46278 out=159 $0.004269 7625ms fetched=/ /pricing /legal/terms /pricing / /pricing /security /pricing / /pricing no structured output (tool-calls, 10 steps): 
+B#1 success=true {"teamAnnual":true,"refundDays":true,"ssoPlan":true} in=1602 out=92 $0.000539 3334ms fetched=/ /pricing.md /policies.md 
+C#1 success=true {"teamAnnual":true,"refundDays":true,"ssoPlan":true} in=2424 out=72 $0.000714 1784ms fetched=/ /pricing 
+A#2 success=false {"teamAnnual":false,"refundDays":false,"ssoPlan":false} in=48188 out=160 $0.005626 8936ms fetched=/ /pricing /legal/terms /security /pricing /pricing /pricing / /pricing /pricing no structured output (tool-calls, 10 steps): 
+B#2 success=true {"teamAnnual":true,"refundDays":true,"ssoPlan":true} in=1602 out=92 $0.000539 2511ms fetched=/ /pricing.md /policies.md 
+C#2 success=true {"teamAnnual":true,"refundDays":true,"ssoPlan":true} in=2424 out=72 $0.000714 2098ms fetched=/ /pricing 
+A#3 success=false {"teamAnnual":false,"refundDays":false,"ssoPlan":false} in=48188 out=160 $0.003849 8314ms fetched=/ /pricing /legal/terms /security /pricing /pricing /pricing / /pricing /pricing no structured output (tool-calls, 10 steps): 
+B#3 success=true {"teamAnnual":true,"refundDays":true,"ssoPlan":true} in=1602 out=92 $0.000539 3264ms fetched=/ /pricing.md /policies.md 
+C#3 success=true {"teamAnnual":true,"refundDays":true,"ssoPlan":true} in=2424 out=72 $0.000714 2428ms fetched=/ /pricing 
+A#4 success=false {"teamAnnual":false,"refundDays":false,"ssoPlan":false} in=47874 out=160 $0.005546 7776ms fetched=/ /pricing /legal/terms /security /pricing /pricing / /pricing /pricing /pricing no structured output (tool-calls, 10 steps): 
+B#4 success=true {"teamAnnual":true,"refundDays":true,"ssoPlan":true} in=1602 out=92 $0.000539 2908ms fetched=/ /pricing.md /policies.md 
+C#4 success=true {"teamAnnual":true,"refundDays":true,"ssoPlan":true} in=2424 out=72 $0.000714 2062ms fetched=/ /pricing 
+A#5 success=false {"teamAnnual":false,"refundDays":false,"ssoPlan":false} in=46278 out=159 $0.004269 9153ms fetched=/ /pricing /legal/terms /pricing / /pricing /security /pricing / /pricing no structured output (tool-calls, 10 steps): 
+B#5 success=true {"teamAnnual":true,"refundDays":true,"ssoPlan":true} in=1602 out=92 $0.000539 3208ms fetched=/ /pricing.md /policies.md 
+C#5 success=true {"teamAnnual":true,"refundDays":true,"ssoPlan":true} in=43570 out=172 $0.005355 7279ms fetched=/ /pricing /legal/terms /security /pricing /security /pricing /legal/terms 
+A#6 success=false {"teamAnnual":false,"refundDays":false,"ssoPlan":false} in=46592 out=159 $0.003902 7758ms fetched=/ /pricing /legal/terms /pricing / /pricing /security /pricing /pricing / no structured output (tool-calls, 10 steps): 
+B#6 success=true {"teamAnnual":true,"refundDays":true,"ssoPlan":true} in=1602 out=92 $0.000539 3272ms fetched=/ /pricing.md /policies.md 
+C#6 success=true {"teamAnnual":true,"refundDays":true,"ssoPlan":true} in=2424 out=72 $0.000714 2289ms fetched=/ /pricing 
+A#7 success=false {"teamAnnual":false,"refundDays":false,"ssoPlan":false} in=46278 out=159 $0.003826 7598ms fetched=/ /pricing /legal/terms /pricing / /pricing /security /pricing / /pricing no structured output (tool-calls, 10 steps): 
+B#7 success=true {"teamAnnual":true,"refundDays":true,"ssoPlan":true} in=1602 out=92 $0.000539 2912ms fetched=/ /pricing.md /policies.md 
+C#7 success=true {"teamAnnual":true,"refundDays":true,"ssoPlan":true} in=2424 out=72 $0.000714 2771ms fetched=/ /pricing 
+{
+  "model": "google/gemini-3.1-flash-lite",
+  "at": "2026-12-05T23:39:39.877Z",
+  "A": {
+    "variant": "A",
+    "n": 8,
+    "successRate": 0,
+    "medianInputTokens": 47342,
+    "medianMs": 8314,
+    "medianFetches": 10,
+    "totalCostUsd": 0.03671,
+    "perAnswer": {
+      "teamAnnual": 0,
+      "refundDays": 0,
+      "ssoPlan": 0
+    }
+  },
+  "B": {
+    "variant": "B",
+    "n": 8,
+    "successRate": 1,
+    "medianInputTokens": 1602,
+    "medianMs": 3208,
+    "medianFetches": 3,
+    "totalCostUsd": 0.00431,
+    "perAnswer": {
+      "teamAnnual": 8,
+      "refundDays": 8,
+      "ssoPlan": 8
+    }
+  },
+  "C": {
+    "variant": "C",
+    "n": 8,
+    "successRate": 1,
+    "medianInputTokens": 2424,
+    "medianMs": 2289,
+    "medianFetches": 2,
+    "totalCostUsd": 0.01035,
+    "perAnswer": {
+      "teamAnnual": 8,
+      "refundDays": 8,
+      "ssoPlan": 8
+    }
+  }
+}

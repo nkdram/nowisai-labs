@@ -1,0 +1,24 @@
+{
+ "traceId": "f9aa1e2e9468eaa99dd8a9e04467989b",
+ "scores": [
+  {
+   "name": "check_passed",
+   "value": 1,
+   "dataType": "BOOLEAN",
+   "source": "API"
+  },
+  {
+   "name": "review_score",
+   "value": 0.6,
+   "dataType": "NUMERIC",
+   "source": "EVAL",
+   "comment": "charAt(0) takes a UTF-16 code unit, so an emoji or other astral-plane first character in the local part becomes a lone surrogate and corrupts the output. Use Array.from or a code-point-aware first-character extraction, and add a test for it. | The local-part class `[^\\s@]+` also absorbs preceding punctuation with no whitespace separator. For example, \"to:jane@x.com\" becomes \"t***@x.com\", and \"(jane@x.com)\" becomes \"(***@x.com)\". Consider a narrower local-part character set (e.g. `[A-Za-z0-9._%+-"
+  },
+  {
+   "name": "review_verdict",
+   "value": "request_changes",
+   "dataType": "CATEGORICAL",
+   "source": "EVAL"
+  }
+ ]
+}

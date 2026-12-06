@@ -1,0 +1,18 @@
+<!doctype html><meta charset="utf-8"><style>body{font:14px/1.45 system-ui,sans-serif;margin:24px;background:#fafaf9;color:#1c1917;width:1100px}h1{font-size:19px;margin:0 0 4px}p{margin:0 0 14px;color:#57534e}
+table{border-collapse:collapse;width:100%;background:#fff;margin-bottom:18px}td,th{padding:7px 10px;border-bottom:1px solid #e7e5e4;text-align:left}th{font-size:12px;color:#57534e}
+td.n{font-variant-numeric:tabular-nums}.ok{color:#0f766e;font-weight:600}.bad{color:#b91c1c;font-weight:600}pre{background:#1c1917;color:#e7e5e4;padding:14px;border-radius:8px;white-space:pre-wrap;font:12.5px/1.55 ui-monospace,Consolas,monospace}
+.tok{color:#5eead4}</style><h1>One ticket, before and after the pipeline</h1><p>Synthetic values (Faker, seeded). The redacted text is all that reaches vectors, the graph and any model.</p>
+<pre>I need to cancel purchase 9DJ3PSN3. thanks, Cassidy Hermann. tracking ref 4924817546971529. card used: 4633 3365 5560 6222</pre><pre>I need to cancel purchase 9DJ3PSN3. thanks, <span class="tok">&lt;PERSON_5f2d41></span>. tracking ref 4924817546971529. card used: <span class="tok">&lt;CARD_1178f3></span></pre><pre>labels: {
+ "kind": "ticket",
+ "tenant": "shop-eu",
+ "region": "EU",
+ "customerId": "cust-024",
+ "classification": "confidential",
+ "purposes": [
+  "support"
+ ],
+ "legalBasis": "contract",
+ "retainUntil": "2027-03-16",
+ "intent": "cancel_order",
+ "createdAt": "2026-03-16"
+}</pre>

@@ -1,0 +1,255 @@
+{
+  "webgpu-cold": {
+    "device": "webgpu",
+    "stages": [
+      {
+        "name": "Whisper tiny.en: load + first transcript",
+        "ms": 45869,
+        "where": "browser",
+        "detail": "14.7 s of audio"
+      },
+      {
+        "name": "Whisper tiny.en: warm transcript",
+        "ms": 9432,
+        "where": "browser",
+        "detail": ""
+      },
+      {
+        "name": "Mask personal data",
+        "ms": 11,
+        "where": "browser",
+        "detail": "found NAME, EMAIL, CARD_LAST4"
+      },
+      {
+        "name": "MiniLM: load + embed 18 exemplars",
+        "ms": 16409,
+        "where": "browser",
+        "detail": ""
+      },
+      {
+        "name": "MiniLM intent: per query (p50)",
+        "ms": 544,
+        "where": "browser",
+        "detail": "accuracy 22/24 on held-out set"
+      },
+      {
+        "name": "Route this request",
+        "ms": 676,
+        "where": "browser",
+        "detail": "refund_request (cos 0.74)"
+      },
+      {
+        "name": "Cloud agent (AI SDK ToolLoopAgent)",
+        "ms": 3034,
+        "where": "cloud",
+        "detail": "3 steps, tools: findCharges → proposeRefund, $0.00036"
+      },
+      {
+        "name": "Unmask reply on device",
+        "ms": 1,
+        "where": "browser",
+        "detail": ""
+      },
+      {
+        "name": "SmolLM2-360M: load + first reply",
+        "ms": 135155,
+        "where": "browser",
+        "detail": "Welcome, user, to our billing system. We appreciate your patience and understand"
+      },
+      {
+        "name": "SmolLM2-360M: warm reply (40 tokens max)",
+        "ms": 20259,
+        "where": "browser",
+        "detail": "I'm glad you're here, so please, type in your password and then press Enter. Sho"
+      },
+      {
+        "name": "Baseline: cloud intent on raw text",
+        "ms": 2037,
+        "where": "cloud",
+        "detail": "refund_request, $0.000056"
+      },
+      {
+        "name": "Baseline: cloud intent per query (p50)",
+        "ms": 946,
+        "where": "cloud",
+        "detail": "accuracy 24/24, $0.00108 total"
+      },
+      {
+        "name": "Baseline: cloud speech-to-text (raw audio)",
+        "ms": 799,
+        "where": "cloud",
+        "detail": "$0.000255"
+      }
+    ],
+    "env": {
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/157.0.0.0 Safari/537.36",
+      "webgpu": true,
+      "adapter": "intel gen-9",
+      "promptApi": "unavailable"
+    },
+    "notes": [
+      "Prompt API not used: availability = unavailable"
+    ],
+    "transcript": "Hi, this is Jane Porter. I was charged twice for my annual plan this month. My email is jane.porteredexample.com and the card ends in 4242. Can you refund the duplicate charge?",
+    "masked": "Hi, this is {{NAME_1}}. I was charged twice for my annual plan this month. My email is {{EMAIL_1}} and the card ends in {{CARD_LAST4_1}}. Can you refund the duplicate charge?",
+    "found": [
+      "NAME",
+      "EMAIL",
+      "CARD_LAST4"
+    ],
+    "residualRisk": [],
+    "router": {
+      "accuracy": 0.9166666666666666,
+      "n": 24,
+      "p50": 543.8999998569489,
+      "p95": 626.2000000476837
+    },
+    "localIntent": {
+      "intent": "refund_request",
+      "score": 0.7424139457621205
+    },
+    "cloudAgent": {
+      "text": "Hello {{NAME_1}}, I have located two charges for your annual plan and have submitted a refund request for the duplicate charge (ID: ch_902). You will be notified once this request has been reviewed and approved.",
+      "ms": 2988,
+      "usage": {
+        "inputTokens": 810,
+        "outputTokens": 105,
+        "costUsd": 0.00036
+      },
+      "steps": 3,
+      "toolCalls": [
+        "findCharges",
+        "proposeRefund"
+      ],
+      "sent": {
+        "maskedText": "Hi, this is {{NAME_1}}. I was charged twice for my annual plan this month. My email is {{EMAIL_1}} and the card ends in {{CARD_LAST4_1}}. Can you refund the duplicate charge?",
+        "intent": "refund_request"
+      }
+    },
+    "replyMasked": "Hello {{NAME_1}}, I have located two charges for your annual plan and have submitted a refund request for the duplicate charge (ID: ch_902). You will be notified once this request has been reviewed and approved.",
+    "cloudRouter": {
+      "accuracy": 1,
+      "p50": 946,
+      "p95": 2011.7000000476837,
+      "costUsd": 0.0010849999999999998
+    },
+    "cloudTranscript": "Hi, this is Jane Porter. I was charged twice for my annual plan this month. My email is jane.porter@example.com and the card ends in 4242. Can you refund the duplicate charge?",
+    "totalMs": 274260,
+    "done": true,
+    "wallMs": 275997
+  },
+  "wasm-warm": {
+    "device": "wasm",
+    "stages": [
+      {
+        "name": "Whisper tiny.en: load + first transcript",
+        "ms": 143529,
+        "where": "browser",
+        "detail": "14.7 s of audio"
+      },
+      {
+        "name": "Whisper tiny.en: warm transcript",
+        "ms": 21356,
+        "where": "browser",
+        "detail": ""
+      },
+      {
+        "name": "Mask personal data",
+        "ms": 5,
+        "where": "browser",
+        "detail": "found NAME, EMAIL, CARD_LAST4"
+      },
+      {
+        "name": "MiniLM: load + embed 18 exemplars",
+        "ms": 2324,
+        "where": "browser",
+        "detail": ""
+      },
+      {
+        "name": "MiniLM intent: per query (p50)",
+        "ms": 61,
+        "where": "browser",
+        "detail": "accuracy 22/24 on held-out set"
+      },
+      {
+        "name": "Route this request",
+        "ms": 161,
+        "where": "browser",
+        "detail": "refund_request (cos 0.74)"
+      },
+      {
+        "name": "Cloud agent (AI SDK ToolLoopAgent)",
+        "ms": 2592,
+        "where": "cloud",
+        "detail": "3 steps, tools: findCharges → proposeRefund, $0.000373"
+      },
+      {
+        "name": "Unmask reply on device",
+        "ms": 1,
+        "where": "browser",
+        "detail": ""
+      },
+      {
+        "name": "SmolLM2-360M: load + first reply",
+        "ms": 67232,
+        "where": "browser",
+        "detail": "Here is the friendly response: \"Welcome to our billing system. Please go to the "
+      },
+      {
+        "name": "SmolLM2-360M: warm reply (40 tokens max)",
+        "ms": 23556,
+        "where": "browser",
+        "detail": "Hey, you're cool with that. I'll be happy to help you understand and answer your"
+      }
+    ],
+    "env": {
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/157.0.0.0 Safari/537.36",
+      "webgpu": true,
+      "adapter": "intel gen-9",
+      "promptApi": "unavailable"
+    },
+    "notes": [
+      "Prompt API not used: availability = unavailable"
+    ],
+    "transcript": "Hi, this is Jane Porter. I was charged twice for my annual plan this month. My email is jane.porteredexample.com and the card ends in 4.2.4.2. Can you refund the duplicate charge?",
+    "masked": "Hi, this is {{NAME_1}}. I was charged twice for my annual plan this month. My email is {{EMAIL_1}} and the card ends in {{CARD_LAST4_1}}. Can you refund the duplicate charge?",
+    "found": [
+      "NAME",
+      "EMAIL",
+      "CARD_LAST4"
+    ],
+    "residualRisk": [],
+    "router": {
+      "accuracy": 0.9166666666666666,
+      "n": 24,
+      "p50": 61,
+      "p95": 110.80000019073486
+    },
+    "localIntent": {
+      "intent": "refund_request",
+      "score": 0.742311547244305
+    },
+    "cloudAgent": {
+      "text": "I have identified the duplicate charge of $120 and have proposed a refund for transaction `ch_902`. A team member will review and approve this shortly. Please let me know if you need anything else, {{NAME_1}}.",
+      "ms": 2566,
+      "usage": {
+        "inputTokens": 818,
+        "outputTokens": 112,
+        "costUsd": 0.000373
+      },
+      "steps": 3,
+      "toolCalls": [
+        "findCharges",
+        "proposeRefund"
+      ],
+      "sent": {
+        "maskedText": "Hi, this is {{NAME_1}}. I was charged twice for my annual plan this month. My email is {{EMAIL_1}} and the card ends in {{CARD_LAST4_1}}. Can you refund the duplicate charge?",
+        "intent": "refund_request"
+      }
+    },
+    "replyMasked": "I have identified the duplicate charge of $120 and have proposed a refund for transaction `ch_902`. A team member will review and approve this shortly. Please let me know if you need anything else, {{NAME_1}}.",
+    "totalMs": 263063,
+    "done": true,
+    "wallMs": 264723
+  }
+}

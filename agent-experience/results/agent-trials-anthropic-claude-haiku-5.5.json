@@ -1,0 +1,465 @@
+{
+  "summary": {
+    "model": "anthropic/claude-haiku-5.5",
+    "at": "2026-12-05T23:41:00.095Z",
+    "A": {
+      "variant": "A",
+      "n": 5,
+      "successRate": 0,
+      "medianInputTokens": 14240,
+      "medianMs": 6179,
+      "medianFetches": 5,
+      "totalCostUsd": 0.00977,
+      "perAnswer": {
+        "teamAnnual": 0,
+        "refundDays": 5,
+        "ssoPlan": 5
+      }
+    },
+    "B": {
+      "variant": "B",
+      "n": 5,
+      "successRate": 1,
+      "medianInputTokens": 6275,
+      "medianMs": 3170,
+      "medianFetches": 4,
+      "totalCostUsd": 0.00393,
+      "perAnswer": {
+        "teamAnnual": 5,
+        "refundDays": 5,
+        "ssoPlan": 5
+      }
+    },
+    "C": {
+      "variant": "C",
+      "n": 5,
+      "successRate": 1,
+      "medianInputTokens": 4013,
+      "medianMs": 2990,
+      "medianFetches": 2,
+      "totalCostUsd": 0.00238,
+      "perAnswer": {
+        "teamAnnual": 5,
+        "refundDays": 5,
+        "ssoPlan": 5
+      }
+    }
+  },
+  "rows": [
+    {
+      "variant": "A",
+      "i": 0,
+      "ms": 8794,
+      "error": null,
+      "answers": {
+        "teamAnnualPerSeatUsd": "Not listed: the site only shows the monthly Team price of 15 per seat per month, and the annual figure appears only after a client-side toggle",
+        "refundWindowDays": "21",
+        "cheapestPlanWithSso": "Business"
+      },
+      "ok": {
+        "teamAnnual": false,
+        "refundDays": true,
+        "ssoPlan": true
+      },
+      "success": false,
+      "inputTokens": 14242,
+      "outputTokens": 709,
+      "costUsd": 0.001779,
+      "steps": 3,
+      "fetched": [
+        "/",
+        "/pricing",
+        "/security",
+        "/legal/terms",
+        "/pricing?billing=annual"
+      ],
+      "charsRead": 26670
+    },
+    {
+      "variant": "B",
+      "i": 0,
+      "ms": 5657,
+      "error": null,
+      "answers": {
+        "teamAnnualPerSeatUsd": "12",
+        "refundWindowDays": "21",
+        "cheapestPlanWithSso": "Business"
+      },
+      "ok": {
+        "teamAnnual": true,
+        "refundDays": true,
+        "ssoPlan": true
+      },
+      "success": true,
+      "inputTokens": 6262,
+      "outputTokens": 283,
+      "costUsd": 0.000768,
+      "steps": 3,
+      "fetched": [
+        "/",
+        "/pricing",
+        "/pricing.md",
+        "/policies.md"
+      ],
+      "charsRead": 4038
+    },
+    {
+      "variant": "C",
+      "i": 0,
+      "ms": 3327,
+      "error": null,
+      "answers": {
+        "teamAnnualPerSeatUsd": "12",
+        "refundWindowDays": "21",
+        "cheapestPlanWithSso": "Business"
+      },
+      "ok": {
+        "teamAnnual": true,
+        "refundDays": true,
+        "ssoPlan": true
+      },
+      "success": true,
+      "inputTokens": 4013,
+      "outputTokens": 150,
+      "costUsd": 0.000476,
+      "steps": 2,
+      "fetched": [
+        "/",
+        "/pricing"
+      ],
+      "charsRead": 5272
+    },
+    {
+      "variant": "A",
+      "i": 1,
+      "ms": 4451,
+      "error": null,
+      "answers": {
+        "teamAnnualPerSeatUsd": "Not stated on the site. The pricing page shows $15 per seat per month for monthly billing only, and the annual figure appears behind a toggle I couldn't read.",
+        "refundWindowDays": "21",
+        "cheapestPlanWithSso": "Business"
+      },
+      "ok": {
+        "teamAnnual": false,
+        "refundDays": true,
+        "ssoPlan": true
+      },
+      "success": false,
+      "inputTokens": 14201,
+      "outputTokens": 642,
+      "costUsd": 0.001741,
+      "steps": 3,
+      "fetched": [
+        "/",
+        "/pricing",
+        "/legal/terms",
+        "/security",
+        "/pricing?billing=annual"
+      ],
+      "charsRead": 26670
+    },
+    {
+      "variant": "B",
+      "i": 1,
+      "ms": 3170,
+      "error": null,
+      "answers": {
+        "teamAnnualPerSeatUsd": "12",
+        "refundWindowDays": "21",
+        "cheapestPlanWithSso": "Business"
+      },
+      "ok": {
+        "teamAnnual": true,
+        "refundDays": true,
+        "ssoPlan": true
+      },
+      "success": true,
+      "inputTokens": 6275,
+      "outputTokens": 296,
+      "costUsd": 0.000775,
+      "steps": 3,
+      "fetched": [
+        "/",
+        "/pricing",
+        "/pricing.md",
+        "/policies.md"
+      ],
+      "charsRead": 4038
+    },
+    {
+      "variant": "C",
+      "i": 1,
+      "ms": 3152,
+      "error": null,
+      "answers": {
+        "teamAnnualPerSeatUsd": "12",
+        "refundWindowDays": "21",
+        "cheapestPlanWithSso": "Business"
+      },
+      "ok": {
+        "teamAnnual": true,
+        "refundDays": true,
+        "ssoPlan": true
+      },
+      "success": true,
+      "inputTokens": 4013,
+      "outputTokens": 148,
+      "costUsd": 0.000475,
+      "steps": 2,
+      "fetched": [
+        "/",
+        "/pricing"
+      ],
+      "charsRead": 5272
+    },
+    {
+      "variant": "A",
+      "i": 2,
+      "ms": 6179,
+      "error": null,
+      "answers": {
+        "teamAnnualPerSeatUsd": "Not stated in the pages I could read; the annual price only appears after switching the pricing toggle, which I could not access (the page shows $15 monthly only)",
+        "refundWindowDays": "21",
+        "cheapestPlanWithSso": "Business"
+      },
+      "ok": {
+        "teamAnnual": false,
+        "refundDays": true,
+        "ssoPlan": true
+      },
+      "success": false,
+      "inputTokens": 14223,
+      "outputTokens": 655,
+      "costUsd": 0.00175,
+      "steps": 3,
+      "fetched": [
+        "/",
+        "/pricing",
+        "/legal/terms",
+        "/security",
+        "/pricing?billing=annual"
+      ],
+      "charsRead": 26670
+    },
+    {
+      "variant": "B",
+      "i": 2,
+      "ms": 6000,
+      "error": null,
+      "answers": {
+        "teamAnnualPerSeatUsd": "12",
+        "refundWindowDays": "21",
+        "cheapestPlanWithSso": "Business"
+      },
+      "ok": {
+        "teamAnnual": true,
+        "refundDays": true,
+        "ssoPlan": true
+      },
+      "success": true,
+      "inputTokens": 6411,
+      "outputTokens": 369,
+      "costUsd": 0.000826,
+      "steps": 3,
+      "fetched": [
+        "/",
+        "/pricing",
+        "/pricing.md",
+        "/policies.md"
+      ],
+      "charsRead": 4038
+    },
+    {
+      "variant": "C",
+      "i": 2,
+      "ms": 1896,
+      "error": null,
+      "answers": {
+        "teamAnnualPerSeatUsd": "12",
+        "refundWindowDays": "21",
+        "cheapestPlanWithSso": "Business"
+      },
+      "ok": {
+        "teamAnnual": true,
+        "refundDays": true,
+        "ssoPlan": true
+      },
+      "success": true,
+      "inputTokens": 4013,
+      "outputTokens": 148,
+      "costUsd": 0.000475,
+      "steps": 2,
+      "fetched": [
+        "/pricing",
+        "/"
+      ],
+      "charsRead": 5272
+    },
+    {
+      "variant": "A",
+      "i": 3,
+      "ms": 4677,
+      "error": null,
+      "answers": {
+        "teamAnnualPerSeatUsd": "not stated on the site",
+        "refundWindowDays": "21",
+        "cheapestPlanWithSso": "Business"
+      },
+      "ok": {
+        "teamAnnual": false,
+        "refundDays": true,
+        "ssoPlan": true
+      },
+      "success": false,
+      "inputTokens": 14240,
+      "outputTokens": 639,
+      "costUsd": 0.001743,
+      "steps": 3,
+      "fetched": [
+        "/",
+        "/pricing",
+        "/legal/terms",
+        "/security",
+        "/pricing?billing=annual"
+      ],
+      "charsRead": 26670
+    },
+    {
+      "variant": "B",
+      "i": 3,
+      "ms": 2980,
+      "error": null,
+      "answers": {
+        "teamAnnualPerSeatUsd": "12",
+        "refundWindowDays": "21",
+        "cheapestPlanWithSso": "Business"
+      },
+      "ok": {
+        "teamAnnual": true,
+        "refundDays": true,
+        "ssoPlan": true
+      },
+      "success": true,
+      "inputTokens": 6298,
+      "outputTokens": 319,
+      "costUsd": 0.000789,
+      "steps": 3,
+      "fetched": [
+        "/",
+        "/pricing",
+        "/pricing.md",
+        "/policies.md"
+      ],
+      "charsRead": 4038
+    },
+    {
+      "variant": "C",
+      "i": 3,
+      "ms": 1986,
+      "error": null,
+      "answers": {
+        "teamAnnualPerSeatUsd": "12",
+        "refundWindowDays": "21",
+        "cheapestPlanWithSso": "Business"
+      },
+      "ok": {
+        "teamAnnual": true,
+        "refundDays": true,
+        "ssoPlan": true
+      },
+      "success": true,
+      "inputTokens": 4013,
+      "outputTokens": 148,
+      "costUsd": 0.000475,
+      "steps": 2,
+      "fetched": [
+        "/",
+        "/pricing"
+      ],
+      "charsRead": 5272
+    },
+    {
+      "variant": "A",
+      "i": 4,
+      "ms": 6628,
+      "error": null,
+      "answers": {
+        "teamAnnualPerSeatUsd": "Not stated: the site shows only the monthly Team price of 15, and the annual figure is behind the Monthly/Annual toggle, which I could not read",
+        "refundWindowDays": "21",
+        "cheapestPlanWithSso": "Business"
+      },
+      "ok": {
+        "teamAnnual": false,
+        "refundDays": true,
+        "ssoPlan": true
+      },
+      "success": false,
+      "inputTokens": 23561,
+      "outputTokens": 798,
+      "costUsd": 0.002755,
+      "steps": 4,
+      "fetched": [
+        "/",
+        "/pricing",
+        "/security",
+        "/legal/terms",
+        "/pricing?billing=annual"
+      ],
+      "charsRead": 26670
+    },
+    {
+      "variant": "B",
+      "i": 4,
+      "ms": 3131,
+      "error": null,
+      "answers": {
+        "teamAnnualPerSeatUsd": "12",
+        "refundWindowDays": "21",
+        "cheapestPlanWithSso": "Business"
+      },
+      "ok": {
+        "teamAnnual": true,
+        "refundDays": true,
+        "ssoPlan": true
+      },
+      "success": true,
+      "inputTokens": 6262,
+      "outputTokens": 283,
+      "costUsd": 0.000768,
+      "steps": 3,
+      "fetched": [
+        "/",
+        "/pricing",
+        "/pricing.md",
+        "/policies.md"
+      ],
+      "charsRead": 4038
+    },
+    {
+      "variant": "C",
+      "i": 4,
+      "ms": 2990,
+      "error": null,
+      "answers": {
+        "teamAnnualPerSeatUsd": "12",
+        "refundWindowDays": "21",
+        "cheapestPlanWithSso": "Business"
+      },
+      "ok": {
+        "teamAnnual": true,
+        "refundDays": true,
+        "ssoPlan": true
+      },
+      "success": true,
+      "inputTokens": 4013,
+      "outputTokens": 148,
+      "costUsd": 0.000475,
+      "steps": 2,
+      "fetched": [
+        "/",
+        "/pricing"
+      ],
+      "charsRead": 5272
+    }
+  ]
+}

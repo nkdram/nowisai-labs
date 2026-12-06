@@ -1,0 +1,239 @@
+[
+ {
+  "harness": "pi",
+  "run": 1,
+  "model": "anthropic/claude-haiku-5.5",
+  "ok": true,
+  "answer": "244.43",
+  "ms": 11158,
+  "modelCalls": 3,
+  "okCalls": 3,
+  "firstCall": {
+   "systemChars": 87,
+   "tools": 2,
+   "reqBytes": 1251,
+   "input": 631
+  },
+  "tokens": {
+   "input": 2653,
+   "output": 320,
+   "cacheRead": 2645,
+   "reqBytes": 5783
+  },
+  "costListUsd": 0.000187,
+  "costReportedUsd": 0.00018725,
+  "toolCalls": [
+   "get_order(A-1001)",
+   "get_order(A-1002)",
+   "convert_currency(120.5,EUR,USD)",
+   "convert_currency(89.99,GBP,USD)"
+  ],
+  "reported": {
+   "input": 8,
+   "output": 320,
+   "cost": 0.00018725
+  },
+  "calls": [
+   {
+    "path": "/api/v1/messages?beta=true",
+    "status": 200,
+    "model": "anthropic/claude-haiku-5.5",
+    "stream": true,
+    "tools": 2,
+    "systemChars": 87,
+    "messages": 1,
+    "input": 631,
+    "output": 112,
+    "cacheRead": 627,
+    "cacheWrite": 0,
+    "ms": 1064
+   },
+   {
+    "path": "/api/v1/messages?beta=true",
+    "status": 200,
+    "model": "anthropic/claude-haiku-5.5",
+    "stream": true,
+    "tools": 2,
+    "systemChars": 87,
+    "messages": 3,
+    "input": 861,
+    "output": 203,
+    "cacheRead": 859,
+    "cacheWrite": 0,
+    "ms": 1425
+   },
+   {
+    "path": "/api/v1/messages?beta=true",
+    "status": 200,
+    "model": "anthropic/claude-haiku-5.5",
+    "stream": true,
+    "tools": 2,
+    "systemChars": 87,
+    "messages": 5,
+    "input": 1161,
+    "output": 5,
+    "cacheRead": 1159,
+    "cacheWrite": 0,
+    "ms": 978
+   }
+  ]
+ },
+ {
+  "harness": "pi",
+  "run": 2,
+  "model": "anthropic/claude-haiku-5.5",
+  "ok": true,
+  "answer": "244.43",
+  "ms": 3066,
+  "modelCalls": 3,
+  "okCalls": 3,
+  "firstCall": {
+   "systemChars": 87,
+   "tools": 2,
+   "reqBytes": 1251,
+   "input": 631
+  },
+  "tokens": {
+   "input": 2641,
+   "output": 308,
+   "cacheRead": 2633,
+   "reqBytes": 5722
+  },
+  "costListUsd": 0.000181,
+  "costReportedUsd": 0.00018113000000000002,
+  "toolCalls": [
+   "get_order(A-1001)",
+   "get_order(A-1002)",
+   "convert_currency(120.5,EUR,USD)",
+   "convert_currency(89.99,GBP,USD)"
+  ],
+  "reported": {
+   "input": 8,
+   "output": 308,
+   "cost": 0.00018113000000000002
+  },
+  "calls": [
+   {
+    "path": "/api/v1/messages?beta=true",
+    "status": 200,
+    "model": "anthropic/claude-haiku-5.5",
+    "stream": true,
+    "tools": 2,
+    "systemChars": 87,
+    "messages": 1,
+    "input": 631,
+    "output": 112,
+    "cacheRead": 627,
+    "cacheWrite": 0,
+    "ms": 1070
+   },
+   {
+    "path": "/api/v1/messages?beta=true",
+    "status": 200,
+    "model": "anthropic/claude-haiku-5.5",
+    "stream": true,
+    "tools": 2,
+    "systemChars": 87,
+    "messages": 3,
+    "input": 861,
+    "output": 191,
+    "cacheRead": 859,
+    "cacheWrite": 0,
+    "ms": 1184
+   },
+   {
+    "path": "/api/v1/messages?beta=true",
+    "status": 200,
+    "model": "anthropic/claude-haiku-5.5",
+    "stream": true,
+    "tools": 2,
+    "systemChars": 87,
+    "messages": 5,
+    "input": 1149,
+    "output": 5,
+    "cacheRead": 1147,
+    "cacheWrite": 0,
+    "ms": 750
+   }
+  ]
+ },
+ {
+  "harness": "pi",
+  "run": 3,
+  "model": "anthropic/claude-haiku-5.5",
+  "ok": true,
+  "answer": "Sum: 130.14 + 114.2873 = 244.4273, which rounds to 244.43.\n\n244.43",
+  "ms": 3203,
+  "modelCalls": 3,
+  "okCalls": 3,
+  "firstCall": {
+   "systemChars": 87,
+   "tools": 2,
+   "reqBytes": 1251,
+   "input": 631
+  },
+  "tokens": {
+   "input": 2664,
+   "output": 365,
+   "cacheRead": 2345,
+   "reqBytes": 5817
+  },
+  "costListUsd": 0.000238,
+  "costReportedUsd": 0.00024562499999999997,
+  "toolCalls": [
+   "get_order(A-1001)",
+   "get_order(A-1002)",
+   "convert_currency(120.5,EUR,USD)",
+   "convert_currency(89.99,GBP,USD)"
+  ],
+  "reported": {
+   "input": 8,
+   "output": 365,
+   "cost": 0.00024562499999999997
+  },
+  "calls": [
+   {
+    "path": "/api/v1/messages?beta=true",
+    "status": 200,
+    "model": "anthropic/claude-haiku-5.5",
+    "stream": true,
+    "tools": 2,
+    "systemChars": 87,
+    "messages": 1,
+    "input": 631,
+    "output": 112,
+    "cacheRead": 627,
+    "cacheWrite": 0,
+    "ms": 1044
+   },
+   {
+    "path": "/api/v1/messages?beta=true",
+    "status": 200,
+    "model": "anthropic/claude-haiku-5.5",
+    "stream": true,
+    "tools": 2,
+    "systemChars": 87,
+    "messages": 3,
+    "input": 861,
+    "output": 214,
+    "cacheRead": 859,
+    "cacheWrite": 0,
+    "ms": 1247
+   },
+   {
+    "path": "/api/v1/messages?beta=true",
+    "status": 200,
+    "model": "anthropic/claude-haiku-5.5",
+    "stream": true,
+    "tools": 2,
+    "systemChars": 87,
+    "messages": 5,
+    "input": 1172,
+    "output": 39,
+    "cacheRead": 859,
+    "cacheWrite": 311,
+    "ms": 838
+   }
+  ]
+ }
+]

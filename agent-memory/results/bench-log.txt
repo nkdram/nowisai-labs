@@ -1,0 +1,21 @@
+................................................................................
+full-context: ingest 0.0s $0.0000 | p50 524ms | 24490 tok/q
+................................................................................
+vector: ingest 28.2s $0.0000 | p50 394ms | 668 tok/q
+................................................................................
+hybrid-rerank: ingest 24.5s $0.0000 | p50 2264ms | 705 tok/q
+................................................................................
+graph: ingest 30.7s $0.0128 | p50 501ms | 717 tok/q
+................................................................................
+file-index: ingest 2.8s $0.0036 | p50 855ms | 1435 tok/q
+................................................................................
+mem0: ingest 335.9s $0.0539 | p50 758ms | 362 tok/q
+.file:///D:/RAM/nowisai-labs/agent-memory/src/bench.mjs:34
+      contextChars: r.context.length, retrievalMs, llmMs: calls.reduce((s, x) => s + x.ms, 0),
+                              ^
+
+TypeError: Cannot read properties of undefined (reading 'length')
+    at file:///D:/RAM/nowisai-labs/agent-memory/src/bench.mjs:34:31
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+
+Node.js v24.13.1

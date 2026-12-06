@@ -1,0 +1,4 @@
+#1001 Customer jane.doe@example.com called from +1 415 555 0134 about a double charge on card 4111 1111 1111 1111.
+#1002 Follow-up sent to MIKE.O'NEIL+billing@example.org; he prefers phone 212-555-0199.
+#1003 Two contacts: a@example.net, and ops.team@sub.example.co.uk (cc).
+#1004 No email in this one, just a note: retry the refund tomorrow.

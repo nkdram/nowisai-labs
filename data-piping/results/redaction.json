@@ -1,0 +1,67 @@
+{
+ "tickets": 240,
+ "presidioVersion": "2.2.366",
+ "spacyModel": "en_core_web_sm 3.8.0",
+ "report": {
+  "patterns only": {
+   "recall": 0.815,
+   "precision": 0.846,
+   "falsePositives": 66,
+   "ticketsWithALeak": 81,
+   "byType": {
+    "DOB": 1,
+    "PERSON": 0,
+    "CARD": 1,
+    "IBAN": 1,
+    "PHONE": 1,
+    "EMAIL": 1
+   },
+   "msTotal": 39.7
+  },
+  "patterns + checksums + context": {
+   "recall": 0.938,
+   "precision": 1,
+   "falsePositives": 0,
+   "ticketsWithALeak": 27,
+   "byType": {
+    "DOB": 1,
+    "PERSON": 0.77,
+    "CARD": 1,
+    "IBAN": 1,
+    "PHONE": 0.9,
+    "EMAIL": 1
+   },
+   "msTotal": 74.3
+  },
+  "Presidio (spaCy sm)": {
+   "recall": 0.934,
+   "precision": 0.758,
+   "falsePositives": 177,
+   "ticketsWithALeak": 28,
+   "byType": {
+    "DOB": 1,
+    "PERSON": 0.77,
+    "CARD": 1,
+    "IBAN": 1,
+    "PHONE": 0.87,
+    "EMAIL": 1
+   },
+   "msTotal": 42655.9
+  },
+  "checked + Presidio PERSON": {
+   "recall": 0.952,
+   "precision": 0.775,
+   "falsePositives": 144,
+   "ticketsWithALeak": 21,
+   "byType": {
+    "DOB": 1,
+    "PERSON": 0.84,
+    "CARD": 1,
+    "IBAN": 1,
+    "PHONE": 0.9,
+    "EMAIL": 1
+   },
+   "msTotal": 48.9
+  }
+ }
+}

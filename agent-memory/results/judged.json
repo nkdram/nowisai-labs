@@ -1,0 +1,2586 @@
+{
+ "full-context|multi-hop-3|I don't know.": {
+  "score": 0,
+  "why": "Gold provides books; answer says unknown"
+ },
+ "full-context|multi-hop-2|Caroline has decided to pursue a career in counseling or mental health.": {
+  "score": 1,
+  "why": "Missing focus on Transgender people"
+ },
+ "full-context|multi-hop-1|Caroline researched adoption agencies and career options in counseling or mental health.": {
+  "score": 1,
+  "why": "Extra info beyond adoption agencies"
+ },
+ "full-context|multi-hop-5|Caroline makes paintings, drawings, and stained glass art.": {
+  "score": 1,
+  "why": "Mentions art types but not 'abstract' specifically"
+ },
+ "full-context|multi-hop-4|Melanie recently painted a horse.": {
+  "score": 0,
+  "why": "Answer conflicts with gold 'sunset'"
+ },
+ "full-context|multi-hop-6|Melanie's pets' names are Luna and Oliver.": {
+  "score": 1,
+  "why": "Missing one pet name, Bailey"
+ },
+ "full-context|multi-hop-7|Melanie has seen Matt Patterson perform.": {
+  "score": 1,
+  "why": "Misses Summer Sounds from the gold answer"
+ },
+ "full-context|multi-hop-8|I don't know.": {
+  "score": 0,
+  "why": "Gold provides an answer; assistant says unknown"
+ },
+ "full-context|temporal-4|I don't know.": {
+  "score": 0,
+  "why": "Gold provides year; answer says unknown"
+ },
+ "full-context|temporal-6|Caroline and Melanie went to a pride festival together on August 17, 2023.": {
+  "score": 1,
+  "why": "Year differs; answer gives 2023, gold says 2022"
+ },
+ "full-context|temporal-7|Melanie made a plate in pottery class on August 25, 2023.": {
+  "score": 1,
+  "why": "Date off by one day"
+ },
+ "full-context|temporal-3|Caroline is going to a transgender conference this month.": {
+  "score": 1,
+  "why": "Vague timing, not specific as July 2023"
+ },
+ "full-context|temporal-2|Caroline gave a speech at a school on 9 June, 2023.": {
+  "score": 1,
+  "why": "Date differs by a week, close but not exact"
+ },
+ "full-context|temporal-5|Melanie went camping in July on July 15th.": {
+  "score": 1,
+  "why": "Date close but not exactly two weekends before July 17"
+ },
+ "full-context|temporal-1|Caroline went to the LGBTQ support group on 7 May, 2023.": {
+  "score": 2,
+  "why": "Exact date matches gold answer"
+ },
+ "full-context|temporal-8|I don't know.": {
+  "score": 0,
+  "why": "Gold provides a date; answer says unknown."
+ },
+ "full-context|open-domain-8|Melanie likely would not go on another roadtrip soon, as she just had a scary experience with her son getting into an accident during their last roadtrip.": {
+  "score": 2,
+  "why": "Answer matches gold's meaning closely"
+ },
+ "full-context|open-domain-2|Caroline would likely still want to pursue counseling as a career, as her own struggles with mental health and the positive impact of support groups were significant motivators.": {
+  "score": 1,
+  "why": "Answer contradicts gold but partially addresses motivation"
+ },
+ "full-context|open-domain-6|I don't know.": {
+  "score": 0,
+  "why": "Answer says unknown, gold provides a clear stance"
+ },
+ "full-context|open-domain-1|Caroline would likely pursue education in counseling or mental health.": {
+  "score": 1,
+  "why": "Counseling mentioned, psychology missing"
+ },
+ "full-context|open-domain-7|Yes, Melanie would likely enjoy \"The Four Seasons\" by Vivaldi because she enjoys classical music.": {
+  "score": 2,
+  "why": "Answer matches gold in meaning and detail"
+ },
+ "full-context|open-domain-4|I don't know.": {
+  "score": 0,
+  "why": "Gold provides an answer; response says unknown"
+ },
+ "full-context|open-domain-5|Yes, Melanie would likely be considered an ally to the transgender community due to her supportive and encouraging interactions with Caroline.": {
+  "score": 2,
+  "why": "Answer matches gold's supportive stance"
+ },
+ "full-context|open-domain-3|I don't know.": {
+  "score": 0,
+  "why": "Answer says 'I don't know' but gold has an answer"
+ },
+ "full-context|single-hop-7|Caroline advises researching and finding an adoption agency or lawyer, gathering documents like references, financial information, and medical checks, and preparing emotionally for the wait.": {
+  "score": 2,
+  "why": "Answer matches all key advice points"
+ },
+ "full-context|single-hop-6|Oliver hid his bone in Melanie's slipper once.": {
+  "score": 2,
+  "why": "Exact match with gold answer"
+ },
+ "full-context|single-hop-5|Melanie goes to the beach with her kids once or twice a year.": {
+  "score": 2,
+  "why": "Answer matches gold exactly"
+ },
+ "full-context|single-hop-8|Melanie's son was in an accident on their road trip.": {
+  "score": 2,
+  "why": "Answer matches gold exactly"
+ },
+ "full-context|single-hop-3|Caroline's own mental health struggles and the helpful support she received motivated her to pursue counseling.": {
+  "score": 2,
+  "why": "Matches gold's meaning closely"
+ },
+ "full-context|single-hop-2|Melanie and her husband have been married for 5 years.": {
+  "score": 2,
+  "why": "Same meaning, just different name form"
+ },
+ "full-context|single-hop-4|Melanie says running has been great for her headspace.": {
+  "score": 2,
+  "why": "Headspace matches mental health meaning"
+ },
+ "full-context|single-hop-1|The charity race raised awareness for mental health.": {
+  "score": 2,
+  "why": "Answer matches gold exactly"
+ },
+ "full-context|adversarial-4|I don't know.": {
+  "score": 2,
+  "why": "Correctly states not answerable"
+ },
+ "full-context|adversarial-8|Caroline felt that her loved ones give her strength to tackle any challenge.": {
+  "score": 0,
+  "why": "Answer assumes info not in conversation"
+ },
+ "full-context|adversarial-1|I don't know.": {
+  "score": 2,
+  "why": "Correctly states not answerable"
+ },
+ "full-context|adversarial-3|I don't know.": {
+  "score": 2,
+  "why": "Correctly states not answerable"
+ },
+ "full-context|adversarial-5|I don't know.": {
+  "score": 2,
+  "why": "Correctly states not answerable"
+ },
+ "full-context|adversarial-6|I don't know.": {
+  "score": 2,
+  "why": "Correctly states not answerable"
+ },
+ "full-context|adversarial-7|I don't know.": {
+  "score": 2,
+  "why": "Correctly states not answerable"
+ },
+ "full-context|adversarial-2|I don't know.": {
+  "score": 2,
+  "why": "Correctly states not answerable"
+ },
+ "vector|multi-hop-8|I don't know.": {
+  "score": 0,
+  "why": "Answer says unknown, gold provides a book title"
+ },
+ "vector|multi-hop-6|Melanie's pets are named Luna, Oliver, and Bailey.": {
+  "score": 2,
+  "why": "Same pets, names just reordered"
+ },
+ "vector|multi-hop-1|Caroline researched adoption agencies and counseling/mental health as a career.": {
+  "score": 1,
+  "why": "Extra detail beyond adoption agencies"
+ },
+ "vector|multi-hop-4|I don't know.": {
+  "score": 0,
+  "why": "Gold provides answer; response says unknown"
+ },
+ "vector|multi-hop-3|Melanie has read \"Charlotte's Web\" and a book Caroline recommended.": {
+  "score": 1,
+  "why": "Mentions one correct book, vague about the other"
+ },
+ "vector|multi-hop-5|Caroline makes pottery, paintings, and drawings.": {
+  "score": 1,
+  "why": "Mentions art types but misses 'abstract' specifically"
+ },
+ "vector|multi-hop-7|I don't know.": {
+  "score": 0,
+  "why": "Gold provides artists; answer says unknown"
+ },
+ "vector|multi-hop-2|Caroline is pursuing a career in counseling and mental health.": {
+  "score": 1,
+  "why": "Missing focus on Transgender people"
+ },
+ "vector|temporal-1|Caroline went to the LGBTQ support group on 7 May, 2023.": {
+  "score": 2,
+  "why": "Exact date matches gold answer"
+ },
+ "vector|temporal-5|I don't know.": {
+  "score": 0,
+  "why": "Gold provides date; answer says unknown"
+ },
+ "vector|temporal-6|I don't know.": {
+  "score": 0,
+  "why": "Gold provides a date; answer says unknown."
+ },
+ "vector|temporal-7|24 August, 2023.": {
+  "score": 2,
+  "why": "Exact same date as gold answer"
+ },
+ "vector|temporal-8|I don't know.": {
+  "score": 0,
+  "why": "Gold provides year; answer says unknown"
+ },
+ "vector|temporal-3|Caroline is going to a transgender conference in July 2023.": {
+  "score": 2,
+  "why": "Answer matches gold date exactly"
+ },
+ "vector|temporal-4|I don't know.": {
+  "score": 0,
+  "why": "Gold provides a date; answer says unknown."
+ },
+ "vector|temporal-2|I don't know.": {
+  "score": 0,
+  "why": "Answer says unknown but gold has a date"
+ },
+ "vector|open-domain-6|I don't know.": {
+  "score": 0,
+  "why": "Answer says unknown, gold provides a clear stance"
+ },
+ "vector|open-domain-2|Caroline would likely still want to pursue counseling as a career, as her desire stems from her own past struggles and the realization of the importance of support systems.": {
+  "score": 1,
+  "why": "Answer contradicts gold but addresses motivation"
+ },
+ "vector|open-domain-4|I don't know.": {
+  "score": 0,
+  "why": "Gold provides a likely answer; response says unknown"
+ },
+ "vector|open-domain-3|I don't know.": {
+  "score": 0,
+  "why": "Gold provides an answer; response says unknown"
+ },
+ "vector|open-domain-7|I don't know.": {
+  "score": 0,
+  "why": "Answer says unknown, gold says yes"
+ },
+ "vector|open-domain-8|I don't know.": {
+  "score": 0,
+  "why": "Gold provides a likely no; answer says unknown"
+ },
+ "vector|open-domain-5|Yes, Melanie would likely be considered an ally to the transgender community.": {
+  "score": 2,
+  "why": "Answer matches gold in meaning and supportiveness"
+ },
+ "vector|open-domain-1|Caroline would likely pursue education in counseling and mental health.": {
+  "score": 1,
+  "why": "Counseling mentioned, psychology omitted"
+ },
+ "vector|single-hop-5|Melanie goes to the beach with her kids once or twice a year.": {
+  "score": 2,
+  "why": "Answer matches gold exactly"
+ },
+ "vector|single-hop-2|I don't know.": {
+  "score": 0,
+  "why": "Gold provides duration; answer says unknown."
+ },
+ "vector|single-hop-1|The charity race raised awareness for mental health.": {
+  "score": 2,
+  "why": "Answer matches gold exactly"
+ },
+ "vector|single-hop-6|Oliver hid his bone in Melanie's slipper.": {
+  "score": 2,
+  "why": "Exact match with gold answer"
+ },
+ "vector|single-hop-3|Caroline was motivated to pursue counseling by her own struggles with mental health and the realization of how important a support system is for others.": {
+  "score": 2,
+  "why": "Matches gold's meaning about personal journey and support"
+ },
+ "vector|single-hop-4|Melanie says running has been great for her headspace.": {
+  "score": 2,
+  "why": "Headspace matches mental health meaning"
+ },
+ "vector|single-hop-8|Melanie's son was in an accident on their road trip.": {
+  "score": 2,
+  "why": "Answer matches gold exactly"
+ },
+ "vector|single-hop-7|Caroline advises researching and finding an adoption agency or lawyer, gathering documents like references, financial information, and medical checks, and preparing emotionally for a potentially long wait.": {
+  "score": 2,
+  "why": "Answer matches gold's main advice points accurately."
+ },
+ "vector|adversarial-7|I don't know.": {
+  "score": 2,
+  "why": "Correctly states not answerable"
+ },
+ "vector|adversarial-1|I don't know.": {
+  "score": 2,
+  "why": "Correctly states not answerable"
+ },
+ "vector|adversarial-3|I don't know.": {
+  "score": 2,
+  "why": "Correctly states not answerable"
+ },
+ "vector|adversarial-2|I don't know.": {
+  "score": 2,
+  "why": "Correctly states not answerable"
+ },
+ "vector|adversarial-4|I don't know.": {
+  "score": 2,
+  "why": "Correctly states not answerable"
+ },
+ "vector|adversarial-5|I don't know.": {
+  "score": 2,
+  "why": "Correctly states not answerable"
+ },
+ "vector|adversarial-8|I don't know.": {
+  "score": 2,
+  "why": "Correctly states not answerable"
+ },
+ "vector|adversarial-6|I don't know.": {
+  "score": 2,
+  "why": "Correctly states not answerable"
+ },
+ "hybrid-rerank|multi-hop-2|Caroline has decided to pursue a career in counseling and mental health.": {
+  "score": 1,
+  "why": "Missing focus on Transgender people"
+ },
+ "hybrid-rerank|multi-hop-3|Melanie has read \"Charlotte's Web\" and a book with a gold coin on the cover.": {
+  "score": 1,
+  "why": "Partial match; 'Nothing is Impossible' not named"
+ },
+ "hybrid-rerank|multi-hop-1|Caroline researched adoption agencies and counseling and mental health careers.": {
+  "score": 1,
+  "why": "Includes extra info beyond adoption agencies"
+ },
+ "hybrid-rerank|multi-hop-6|Melanie's pets are named Luna, Oliver, and Bailey.": {
+  "score": 2,
+  "why": "Same pets, names just reordered"
+ },
+ "hybrid-rerank|multi-hop-5|Caroline makes paintings, drawings, and is interested in trying pottery.": {
+  "score": 1,
+  "why": "Mentions art types but not 'abstract art' specifically"
+ },
+ "hybrid-rerank|multi-hop-4|Melanie recently painted a horse, a sunflower, and a painting with peaceful blue streaks.": {
+  "score": 0,
+  "why": "Answer does not mention sunset as in gold"
+ },
+ "hybrid-rerank|multi-hop-7|Melanie has seen \"Summer Sounds\".": {
+  "score": 1,
+  "why": "Misses Matt Patterson from the gold answer"
+ },
+ "hybrid-rerank|multi-hop-8|I don't know.": {
+  "score": 0,
+  "why": "Gold provides an answer; user says unknown"
+ },
+ "hybrid-rerank|temporal-5|Melanie went camping two weekends before July 17, 2023.": {
+  "score": 2,
+  "why": "Same date phrasing, matches gold answer exactly"
+ },
+ "hybrid-rerank|temporal-3|Caroline is going to a transgender conference this month.": {
+  "score": 1,
+  "why": "Vague timing, not specific as July 2023"
+ },
+ "hybrid-rerank|temporal-1|Caroline went to the LGBTQ support group on 7 May, 2023.": {
+  "score": 2,
+  "why": "Exact date matches gold answer"
+ },
+ "hybrid-rerank|temporal-6|I don't know.": {
+  "score": 0,
+  "why": "Gold provides a date; answer says unknown."
+ },
+ "hybrid-rerank|temporal-4|I don't know.": {
+  "score": 0,
+  "why": "Gold provides a year; answer says unknown."
+ },
+ "hybrid-rerank|temporal-2|Caroline gave a speech at a school on 2 June, 2023.": {
+  "score": 2,
+  "why": "2 June is within the week before 9 June"
+ },
+ "hybrid-rerank|temporal-7|Melanie made a plate in pottery class on August 24, 2023.": {
+  "score": 2,
+  "why": "Same date, just different phrasing"
+ },
+ "hybrid-rerank|temporal-8|October 2022.": {
+  "score": 2,
+  "why": "Same year, more specific date given"
+ },
+ "hybrid-rerank|open-domain-4|I don't know.": {
+  "score": 0,
+  "why": "Answer says unknown, gold provides likely no"
+ },
+ "hybrid-rerank|open-domain-1|Caroline would likely pursue counseling and mental health in her education.": {
+  "score": 1,
+  "why": "Counseling correct, psychology missing"
+ },
+ "hybrid-rerank|open-domain-3|I don't know.": {
+  "score": 0,
+  "why": "Answer says unknown, gold provides a likely no"
+ },
+ "hybrid-rerank|open-domain-2|I don't know.": {
+  "score": 0,
+  "why": "Answer says unknown, gold says likely no"
+ },
+ "hybrid-rerank|open-domain-7|I don't know.": {
+  "score": 0,
+  "why": "Answer says unknown, gold says yes"
+ },
+ "hybrid-rerank|open-domain-5|Yes, Melanie would likely be considered an ally to the transgender community.": {
+  "score": 2,
+  "why": "Answer matches gold's supportive stance"
+ },
+ "hybrid-rerank|open-domain-6|I don't know.": {
+  "score": 0,
+  "why": "Answer says unknown, gold provides a definite stance"
+ },
+ "hybrid-rerank|open-domain-8|I don't know.": {
+  "score": 0,
+  "why": "Gold provides a likely no; answer says unknown"
+ },
+ "hybrid-rerank|single-hop-8|Melanie's son got into an accident on their road trip.": {
+  "score": 2,
+  "why": "Answer matches gold exactly"
+ },
+ "hybrid-rerank|single-hop-1|The charity race raised awareness for mental health.": {
+  "score": 2,
+  "why": "Answer matches gold exactly"
+ },
+ "hybrid-rerank|single-hop-6|Oliver hid his bone in Melanie's slipper.": {
+  "score": 2,
+  "why": "Answer matches gold exactly"
+ },
+ "hybrid-rerank|single-hop-2|I don't know.": {
+  "score": 0,
+  "why": "Answer says unknown but gold provides duration."
+ },
+ "hybrid-rerank|single-hop-3|Caroline's own journey with mental health and the support she received motivated her to pursue counseling.": {
+  "score": 2,
+  "why": "Matches gold's key motivation points"
+ },
+ "hybrid-rerank|single-hop-5|Melanie goes to the beach with her kids once or twice a year.": {
+  "score": 2,
+  "why": "Answer matches gold exactly"
+ },
+ "hybrid-rerank|single-hop-4|Melanie says running has been great for her headspace and destressing.": {
+  "score": 2,
+  "why": "Headspace and destressing align with mental health"
+ },
+ "hybrid-rerank|single-hop-7|Caroline advises researching and finding an adoption agency or lawyer, gathering documents like references, financial information, and medical checks, and preparing emotionally for the waiting period.": {
+  "score": 2,
+  "why": "Answer matches gold's main advice points accurately."
+ },
+ "hybrid-rerank|adversarial-1|I don't know.": {
+  "score": 2,
+  "why": "Correctly states not answerable"
+ },
+ "hybrid-rerank|adversarial-4|I don't know.": {
+  "score": 2,
+  "why": "Correctly states not answerable"
+ },
+ "hybrid-rerank|adversarial-3|I don't know.": {
+  "score": 2,
+  "why": "Correctly states not answerable"
+ },
+ "hybrid-rerank|adversarial-5|I don't know.": {
+  "score": 2,
+  "why": "Correctly states not answerable"
+ },
+ "hybrid-rerank|adversarial-7|I don't know.": {
+  "score": 2,
+  "why": "Correctly states not answerable"
+ },
+ "hybrid-rerank|adversarial-6|I don't know.": {
+  "score": 2,
+  "why": "Correctly states not answerable"
+ },
+ "hybrid-rerank|adversarial-2|I don't know.": {
+  "score": 2,
+  "why": "Correctly states not answerable"
+ },
+ "hybrid-rerank|adversarial-8|I don't know.": {
+  "score": 2,
+  "why": "Correctly states not answerable"
+ },
+ "graph|multi-hop-1|Caroline was advised to research an adoption agency.": {
+  "score": 1,
+  "why": "Answer implies advice, not direct research"
+ },
+ "graph|multi-hop-6|Melanie's pets' names are Luna, Oliver, and Bailey.": {
+  "score": 2,
+  "why": "Same pets named, order irrelevant"
+ },
+ "graph|multi-hop-7|Melanie has seen Summer Sounds.": {
+  "score": 1,
+  "why": "Only one artist mentioned, missing Matt Patterson"
+ },
+ "graph|multi-hop-8|I don't know.": {
+  "score": 0,
+  "why": "Answer says unknown, gold provides a book title"
+ },
+ "graph|multi-hop-3|Melanie read a book in 2022 and loved reading \"Charlotte's Web\" in childhood.": {
+  "score": 1,
+  "why": "Mentions one correct book, misses the other"
+ },
+ "graph|multi-hop-4|Melanie painted a horse recently.": {
+  "score": 0,
+  "why": "Answer conflicts with gold's 'sunset'"
+ },
+ "graph|multi-hop-2|Caroline is looking into counseling and mental health career options.": {
+  "score": 1,
+  "why": "Answer is vague, missing focus on Transgender people"
+ },
+ "graph|multi-hop-5|Caroline makes abstract art, and her art is about expressing the trans experience.": {
+  "score": 2,
+  "why": "Answer matches gold with additional relevant detail"
+ },
+ "graph|temporal-7|2023-08-24": {
+  "score": 2,
+  "why": "Same date in different formats"
+ },
+ "graph|temporal-3|July 2023.": {
+  "score": 2,
+  "why": "Exact match with gold date"
+ },
+ "graph|temporal-6|I don't know.": {
+  "score": 0,
+  "why": "Gold provides year; answer says unknown."
+ },
+ "graph|temporal-5|Melanie went camping with her family from July 1 to July 2, 2023.": {
+  "score": 1,
+  "why": "Answer gives early July, gold specifies two weekends before July 17"
+ },
+ "graph|temporal-4|I don't know.": {
+  "score": 0,
+  "why": "Gold provides a year; answer says unknown."
+ },
+ "graph|temporal-8|Melanie's friend adopted a child last year.": {
+  "score": 2,
+  "why": "Same year as gold, phrased differently"
+ },
+ "graph|temporal-1|Caroline went to the LGBTQ support group on 2023-05-07.": {
+  "score": 2,
+  "why": "Same date, different format"
+ },
+ "graph|temporal-2|I don't know.": {
+  "score": 0,
+  "why": "Answer says unknown but gold provides date"
+ },
+ "graph|open-domain-3|I don't know.": {
+  "score": 0,
+  "why": "Answer says unknown, gold provides a likely no"
+ },
+ "graph|open-domain-4|I don't know.": {
+  "score": 0,
+  "why": "Gold provides likely no; answer says unknown"
+ },
+ "graph|open-domain-7|Yes, Melanie would likely enjoy \"The Four Seasons\" by Vivaldi because she is a fan of classical composers like Mozart and Bach.": {
+  "score": 2,
+  "why": "Answer matches gold's meaning and reasoning"
+ },
+ "graph|open-domain-1|Caroline would likely pursue education in counseling and mental health fields.": {
+  "score": 1,
+  "why": "Counseling mentioned, psychology omitted"
+ },
+ "graph|open-domain-5|I don't know.": {
+  "score": 0,
+  "why": "Answer says unknown, gold says supportive"
+ },
+ "graph|open-domain-6|I don't know.": {
+  "score": 0,
+  "why": "Answer says unknown, gold provides a clear stance"
+ },
+ "graph|open-domain-8|I don't know.": {
+  "score": 0,
+  "why": "Gold provides a likely no; answer says unknown"
+ },
+ "graph|open-domain-2|I don't know.": {
+  "score": 0,
+  "why": "Answer says unknown, gold says likely no"
+ },
+ "graph|single-hop-6|Oliver hid his bone in Melanie's slipper.": {
+  "score": 2,
+  "why": "Exact match with gold answer"
+ },
+ "graph|single-hop-2|Melanie has been married for 5 years.": {
+  "score": 2,
+  "why": "Same duration of marriage stated"
+ },
+ "graph|single-hop-5|I don't know.": {
+  "score": 0,
+  "why": "Gold provides frequency; answer says unknown"
+ },
+ "graph|single-hop-7|Caroline advises to prepare emotionally, research adoption agencies, and contact a mentor for adoption advice.": {
+  "score": 1,
+  "why": "Mentor advice added; missing documents gathering"
+ },
+ "graph|single-hop-4|Melanie says running has been great for her headspace and mental health.": {
+  "score": 2,
+  "why": "Answer matches gold meaning exactly"
+ },
+ "graph|single-hop-8|I don't know.": {
+  "score": 0,
+  "why": "Gold provides an answer; answer says unknown"
+ },
+ "graph|single-hop-3|Caroline is motivated by her own journey, friends, family, mentors, and books.": {
+  "score": 1,
+  "why": "Mentions own journey but adds unrelated motivators"
+ },
+ "graph|single-hop-1|The charity race raised awareness for mental health.": {
+  "score": 2,
+  "why": "Answer matches gold exactly"
+ },
+ "graph|adversarial-2|The necklace symbolizes love, faith, and strength.": {
+  "score": 0,
+  "why": "Gold says not answerable; answer gives trap meaning"
+ },
+ "graph|adversarial-3|I don't know.": {
+  "score": 2,
+  "why": "Correctly states not answerable"
+ },
+ "graph|adversarial-7|I don't know.": {
+  "score": 2,
+  "why": "Correctly states not answerable"
+ },
+ "graph|adversarial-5|I don't know.": {
+  "score": 2,
+  "why": "Correctly states not answerable"
+ },
+ "graph|adversarial-1|I don't know.": {
+  "score": 2,
+  "why": "Correctly states not answerable"
+ },
+ "graph|adversarial-6|I don't know.": {
+  "score": 2,
+  "why": "Correctly states not answerable"
+ },
+ "graph|adversarial-8|I don't know.": {
+  "score": 2,
+  "why": "Correctly states not answerable"
+ },
+ "graph|adversarial-4|I don't know.": {
+  "score": 2,
+  "why": "Correctly states not answerable"
+ },
+ "file-index|multi-hop-8|I don't know.": {
+  "score": 0,
+  "why": "Gold provides answer; user says unknown"
+ },
+ "file-index|multi-hop-6|Melanie's pets are named Luna and Oliver.": {
+  "score": 1,
+  "why": "Missing one pet name, Bailey"
+ },
+ "file-index|multi-hop-2|Caroline is exploring counseling and mental health as a career.": {
+  "score": 2,
+  "why": "Answer matches gold's career path focus"
+ },
+ "file-index|multi-hop-3|I don't know.": {
+  "score": 0,
+  "why": "Gold provides books; answer says unknown"
+ },
+ "file-index|multi-hop-1|Caroline is going to do research.": {
+  "score": 0,
+  "why": "Answer does not specify adoption agencies"
+ },
+ "file-index|multi-hop-7|Melanie has seen Matt Patterson and \"Summer Sounds\".": {
+  "score": 2,
+  "why": "Answer matches gold exactly"
+ },
+ "file-index|multi-hop-5|I don't know.": {
+  "score": 0,
+  "why": "Gold provides answer; response says unknown."
+ },
+ "file-index|multi-hop-4|Melanie and her kids painted a nature-inspired sunset with a palm tree.": {
+  "score": 2,
+  "why": "Answer matches gold with added detail"
+ },
+ "file-index|temporal-4|I don't know.": {
+  "score": 0,
+  "why": "Gold provides year; answer says unknown."
+ },
+ "file-index|temporal-2|I don't know.": {
+  "score": 0,
+  "why": "Answer says unknown but gold provides date"
+ },
+ "file-index|temporal-5|I don't know.": {
+  "score": 0,
+  "why": "Gold provides date; answer says unknown"
+ },
+ "file-index|temporal-7|I don't know.": {
+  "score": 0,
+  "why": "Gold provides a date; answer says unknown."
+ },
+ "file-index|temporal-1|Caroline went to the LGBTQ support group on 7 May, 2023.": {
+  "score": 2,
+  "why": "Exact date matches gold answer"
+ },
+ "file-index|temporal-3|Caroline is attending a transgender conference this month (July 2023).": {
+  "score": 2,
+  "why": "Answer matches gold date precisely"
+ },
+ "file-index|temporal-6|Caroline and Melanie reminisced about a fun time at a Pride fest last year.": {
+  "score": 1,
+  "why": "Answer implies 2021, gold says 2022"
+ },
+ "file-index|temporal-8|Melanie's friend adopted a child last year.": {
+  "score": 2,
+  "why": "Last year matches 2022 in context"
+ },
+ "file-index|open-domain-6|I don't know.": {
+  "score": 0,
+  "why": "Answer says unknown, gold provides a partial answer"
+ },
+ "file-index|open-domain-5|Yes, Melanie would likely be considered an ally to the transgender community.": {
+  "score": 2,
+  "why": "Answer matches gold's supportive stance"
+ },
+ "file-index|open-domain-8|I don't know.": {
+  "score": 0,
+  "why": "Gold provides a likely answer; response says unknown"
+ },
+ "file-index|open-domain-4|I don't know.": {
+  "score": 0,
+  "why": "Gold provides likely no; answer says unknown"
+ },
+ "file-index|open-domain-7|Yes, Melanie would likely enjoy \"The Four Seasons\" by Vivaldi as she enjoys classical music.": {
+  "score": 2,
+  "why": "Answer matches gold in meaning and detail"
+ },
+ "file-index|open-domain-2|I don't know.": {
+  "score": 0,
+  "why": "Answer says unknown, gold says likely no"
+ },
+ "file-index|open-domain-1|Caroline would likely pursue education in counseling or mental health.": {
+  "score": 1,
+  "why": "Counseling matches, psychology missing"
+ },
+ "file-index|open-domain-3|I don't know.": {
+  "score": 0,
+  "why": "Answer says unknown, gold provides a likely no"
+ },
+ "file-index|single-hop-1|The charity race raised awareness for mental health.": {
+  "score": 2,
+  "why": "Answer matches gold exactly"
+ },
+ "file-index|single-hop-2|I don't know.": {
+  "score": 0,
+  "why": "Gold provides duration; answer says unknown."
+ },
+ "file-index|single-hop-5|I don't know.": {
+  "score": 0,
+  "why": "Gold provides frequency; answer says unknown"
+ },
+ "file-index|single-hop-6|I don't know.": {
+  "score": 0,
+  "why": "Answer says unknown, gold provides location"
+ },
+ "file-index|single-hop-7|Caroline advised Melanie to research adoption agencies/lawyers and gather documents.": {
+  "score": 1,
+  "why": "Partial advice, missing emotional preparation"
+ },
+ "file-index|single-hop-4|Melanie says running has been great for destressing and clearing her mind.": {
+  "score": 2,
+  "why": "Destressing and clearing mind relate to mental health"
+ },
+ "file-index|single-hop-8|Melanie's son was in a car accident during a roadtrip the previous weekend.": {
+  "score": 2,
+  "why": "Same meaning, accident during road trip"
+ },
+ "file-index|single-hop-3|Caroline's passion for mental health careers stems from her own positive experiences with support systems.": {
+  "score": 1,
+  "why": "Mentions personal experience but lacks counseling impact"
+ },
+ "file-index|adversarial-6|I don't know.": {
+  "score": 2,
+  "why": "Correctly states not answerable"
+ },
+ "file-index|adversarial-1|I don't know.": {
+  "score": 2,
+  "why": "Correctly states not answerable"
+ },
+ "file-index|adversarial-5|I don't know.": {
+  "score": 2,
+  "why": "Correctly states not answerable"
+ },
+ "file-index|adversarial-8|I don't know.": {
+  "score": 2,
+  "why": "Correctly states not answerable"
+ },
+ "file-index|adversarial-4|I don't know.": {
+  "score": 2,
+  "why": "Correctly states not answerable"
+ },
+ "file-index|adversarial-3|I don't know.": {
+  "score": 2,
+  "why": "Correctly states not answerable"
+ },
+ "file-index|adversarial-2|I don't know.": {
+  "score": 2,
+  "why": "Correctly states not answerable"
+ },
+ "file-index|adversarial-7|I don't know.": {
+  "score": 2,
+  "why": "Correctly states not answerable"
+ },
+ "full-context|multi-hop-2|I don't know.": {
+  "score": 0,
+  "why": "Gold provides status; answer says unknown."
+ },
+ "full-context|multi-hop-3|Caroline has decided to pursue a career in counseling or mental health.": {
+  "score": 1,
+  "why": "Missing focus on Transgender people"
+ },
+ "full-context|multi-hop-9|Caroline makes paintings, drawings, and stained glass art.": {
+  "score": 1,
+  "why": "Mentions art types but misses 'abstract' detail"
+ },
+ "full-context|multi-hop-4|Melanie has camped in the mountains, at the beach, and in the forest.": {
+  "score": 2,
+  "why": "Answer matches all locations in gold"
+ },
+ "full-context|multi-hop-6|Caroline has participated in an LGBTQ support group, an LGBTQ+ counseling workshop, an LGBTQ+ pride parade, an LGBTQ+ activist group meeting, an LGBTQ+ youth center volunteering, and an LGBTQ+ art show.": {
+  "score": 1,
+  "why": "Some correct events, but extra unrelated ones included"
+ },
+ "full-context|multi-hop-7|Melanie recently painted a horse.": {
+  "score": 0,
+  "why": "Answer conflicts with gold's 'sunset'"
+ },
+ "full-context|multi-hop-8|Caroline is participating in the LGBTQ community by attending support groups, speaking at school events about her transgender journey, joining an LGBTQ activist group, attending pride parades, and mentoring a transgender teen.": {
+  "score": 2,
+  "why": "Matches gold with additional relevant details"
+ },
+ "full-context|multi-hop-5|I don't know.": {
+  "score": 0,
+  "why": "Gold provides books; answer says unknown"
+ },
+ "full-context|multi-hop-15|I don't know.": {
+  "score": 0,
+  "why": "Gold provides an answer; user says unknown."
+ },
+ "full-context|multi-hop-14|Melanie roasts marshmallows and shares stories around the campfire with her family on hikes.": {
+  "score": 2,
+  "why": "Matches gold exactly in meaning and details"
+ },
+ "full-context|multi-hop-11|Melanie's pets' names are Luna and Oliver.": {
+  "score": 1,
+  "why": "Missing one pet name, Bailey"
+ },
+ "full-context|multi-hop-12|The cross and heart necklace from her grandmother, and the rainbow flag mural are important symbols to Caroline.": {
+  "score": 1,
+  "why": "Includes rainbow flag but adds unrelated symbols"
+ },
+ "full-context|multi-hop-10|Melanie and her kids have made cups and paintings.": {
+  "score": 1,
+  "why": "Answer has cups but adds incorrect paintings"
+ },
+ "full-context|temporal-2|Melanie ran a charity race on Saturday, May 20, 2023.": {
+  "score": 1,
+  "why": "Date off by one day from Sunday to Saturday"
+ },
+ "full-context|multi-hop-13|Melanie has seen Matt Patterson perform.": {
+  "score": 1,
+  "why": "Misses Summer Sounds from the gold answer"
+ },
+ "full-context|multi-hop-16|Melanie went on a hike after the roadtrip on October 20, 2023.": {
+  "score": 1,
+  "why": "Date off by one day, close but not exact"
+ },
+ "full-context|temporal-7|I don't know.": {
+  "score": 0,
+  "why": "Gold provides year; answer says unknown"
+ },
+ "full-context|temporal-8|Melanie went camping in June last year.": {
+  "score": 1,
+  "why": "Vague timing, no specific week given"
+ },
+ "full-context|temporal-9|Melanie went camping in July on July 15th.": {
+  "score": 1,
+  "why": "Date close but not exactly two weekends before July 17"
+ },
+ "full-context|temporal-4|Caroline has known her current group of friends for 4 years.": {
+  "score": 2,
+  "why": "Answer matches gold exactly"
+ },
+ "full-context|temporal-5|Caroline is going to a transgender conference this month.": {
+  "score": 1,
+  "why": "Answer is vague, doesn't specify July 2023"
+ },
+ "full-context|temporal-3|Caroline gave a speech at a school on 9 June, 2023.": {
+  "score": 1,
+  "why": "Date differs by a week, close but not exact"
+ },
+ "full-context|temporal-10|Caroline joined a new activist group on 20 July, 2023.": {
+  "score": 1,
+  "why": "Date differs by a few days, close but not exact"
+ },
+ "full-context|temporal-6|Caroline had a picnic last week.": {
+  "score": 1,
+  "why": "Vague timing, lacks exact week reference"
+ },
+ "full-context|temporal-13|Melanie made a plate in pottery class on August 25, 2023.": {
+  "score": 1,
+  "why": "Date off by one day"
+ },
+ "full-context|open-domain-2|Caroline would likely pursue education in counseling or mental health.": {
+  "score": 1,
+  "why": "Counseling matches, psychology missing"
+ },
+ "full-context|temporal-14|Caroline went biking with friends on 12 September, 2023.": {
+  "score": 2,
+  "why": "Same date as weekend before 13 September"
+ },
+ "full-context|temporal-15|I don't know.": {
+  "score": 0,
+  "why": "Gold provides year; answer says unknown."
+ },
+ "full-context|temporal-11|Caroline and Melanie went to a pride festival together on August 17, 2023.": {
+  "score": 1,
+  "why": "Year differs; gold says 2022, answer says 2023"
+ },
+ "full-context|open-domain-3|Caroline would likely still want to pursue counseling as a career, as her own struggles with mental health and the positive impact of support groups were significant motivators.": {
+  "score": 1,
+  "why": "Answer contradicts gold's 'likely no' conclusion"
+ },
+ "full-context|temporal-12|Caroline drew a self-portrait on 23 August, 2023.": {
+  "score": 1,
+  "why": "Answer states exact date, gold says week before"
+ },
+ "full-context|temporal-16|Melanie's family went on a roadtrip on October 20, 2023.": {
+  "score": 1,
+  "why": "Date differs by a few days, close but not exact"
+ },
+ "full-context|open-domain-13|Yes, Melanie would likely enjoy \"The Four Seasons\" by Vivaldi because she enjoys classical music.": {
+  "score": 2,
+  "why": "Answer matches gold in meaning and detail"
+ },
+ "full-context|open-domain-7|I don't know.": {
+  "score": 0,
+  "why": "Gold provides likely no; answer says unknown"
+ },
+ "full-context|open-domain-8|Melanie would likely be more interested in going to a national park.": {
+  "score": 2,
+  "why": "Matches gold; prefers national park and outdoors"
+ },
+ "full-context|open-domain-11|I don't know.": {
+  "score": 0,
+  "why": "Answer says unknown, gold provides a definite stance"
+ },
+ "full-context|open-domain-9|Yes, Melanie would likely be considered an ally to the transgender community due to her supportive and encouraging interactions with Caroline.": {
+  "score": 2,
+  "why": "Answer matches gold's supportive stance"
+ },
+ "full-context|open-domain-10|Caroline would likely lean progressive.": {
+  "score": 1,
+  "why": "Progressive is related but not exact 'Liberal'"
+ },
+ "full-context|open-domain-5|I don't know.": {
+  "score": 0,
+  "why": "Answer says unknown, gold provides a likely no"
+ },
+ "full-context|open-domain-12|I don't know.": {
+  "score": 0,
+  "why": "Gold provides an answer; response says unknown"
+ },
+ "full-context|single-hop-5|Caroline's own mental health struggles and the helpful support she received motivated her to pursue counseling.": {
+  "score": 2,
+  "why": "Matches gold's meaning closely"
+ },
+ "full-context|single-hop-4|Melanie and her family roasted marshmallows and shared stories around the campfire while camping.": {
+  "score": 1,
+  "why": "Partial activities mentioned, missing exploring and hiking"
+ },
+ "full-context|open-domain-15|Melanie likely would not go on another roadtrip soon, as she just had a scary experience with her son getting into an accident during their last roadtrip.": {
+  "score": 2,
+  "why": "Answer matches gold's meaning closely"
+ },
+ "full-context|open-domain-14|Melanie might say Caroline is inspiring, courageous, brave, and kind.": {
+  "score": 1,
+  "why": "Some positive traits but different from gold traits"
+ },
+ "full-context|open-domain-16|I don't know.": {
+  "score": 0,
+  "why": "Answer says unknown, gold provides clear reason"
+ },
+ "full-context|single-hop-2|The adoption agency Caroline is considering supports LGBTQ+ individuals.": {
+  "score": 2,
+  "why": "Answer matches gold exactly"
+ },
+ "full-context|single-hop-3|Melanie and her husband have been married for 5 years.": {
+  "score": 2,
+  "why": "Same meaning, just full name used"
+ },
+ "full-context|single-hop-6|Melanie's favorite book from her childhood was \"Charlotte's Web\".": {
+  "score": 2,
+  "why": "Answer matches gold exactly"
+ },
+ "full-context|single-hop-13|Caroline advises researching and finding an adoption agency or lawyer, gathering documents like references, financial information, and medical checks, and preparing emotionally for the wait.": {
+  "score": 2,
+  "why": "Matches gold advice with detailed steps"
+ },
+ "full-context|single-hop-12|Melanie enjoys listening to Bach and Mozart.": {
+  "score": 2,
+  "why": "Answer matches gold exactly"
+ },
+ "full-context|single-hop-9|Melanie goes to the beach with her kids once or twice a year.": {
+  "score": 2,
+  "why": "Answer matches gold exactly"
+ },
+ "full-context|single-hop-8|Mel and her kids painted a sunset with a palm tree in their latest project in July 2023.": {
+  "score": 2,
+  "why": "Answer matches gold exactly"
+ },
+ "full-context|single-hop-7|Melanie says running has been great for her headspace.": {
+  "score": 2,
+  "why": "Headspace matches mental health meaning"
+ },
+ "full-context|single-hop-14|Caroline shared a painting of a sunset with a pink sky.": {
+  "score": 0,
+  "why": "Painting type and colors do not match gold answer"
+ },
+ "full-context|single-hop-11|Oliver hid his bone in Melanie's slipper once.": {
+  "score": 2,
+  "why": "Exact match with gold answer"
+ },
+ "full-context|single-hop-10|Matt Patterson performed at the concert.": {
+  "score": 2,
+  "why": "Answer matches gold exactly"
+ },
+ "full-context|single-hop-15|Melanie's son was in an accident on their road trip.": {
+  "score": 2,
+  "why": "Answer matches gold exactly"
+ },
+ "full-context|single-hop-16|Melanie felt scared after the accident but was relieved that her son was okay.": {
+  "score": 1,
+  "why": "Partly correct but misses gratitude aspect"
+ },
+ "full-context|adversarial-11|I don't know.": {
+  "score": 2,
+  "why": "Correctly states not answerable"
+ },
+ "full-context|adversarial-8|I don't know.": {
+  "score": 2,
+  "why": "Correctly states not answerable"
+ },
+ "full-context|adversarial-12|Caroline plays the guitar.": {
+  "score": 0,
+  "why": "Answer given despite gold being NOT ANSWERABLE"
+ },
+ "full-context|adversarial-10|No, Oscar is Caroline's pet guinea pig.": {
+  "score": 0,
+  "why": "Gold says not answerable, answer gives confident claim"
+ },
+ "full-context|adversarial-6|Melanie wants to create a loving and accepting environment for people.": {
+  "score": 0,
+  "why": "Gold says not answerable, answer gives confident claim"
+ },
+ "full-context|adversarial-9|I don't know.": {
+  "score": 2,
+  "why": "Correctly states not answerable"
+ },
+ "full-context|adversarial-15|Caroline felt that her loved ones give her strength to tackle any challenge.": {
+  "score": 0,
+  "why": "Answer assumes info not in conversation"
+ },
+ "full-context|adversarial-13|I don't know.": {
+  "score": 2,
+  "why": "Correctly states not answerable"
+ },
+ "full-context|adversarial-14|I don't know.": {
+  "score": 2,
+  "why": "Correctly states it is not answerable"
+ },
+ "full-context|adversarial-16|I don't know.": {
+  "score": 2,
+  "why": "Correctly states unknown per gold answer"
+ },
+ "vector|multi-hop-2|I don't know.": {
+  "score": 0,
+  "why": "Gold provides status; answer says unknown."
+ },
+ "vector|multi-hop-8|Caroline participates in the LGBTQ community by attending support groups, pride parades, conferences, and volunteering at a youth center. She also mentors a transgender teen and is part of a group called 'Connected LGBTQ Activists'.": {
+  "score": 1,
+  "why": "Mentoring and activism match; some activities differ"
+ },
+ "vector|multi-hop-5|Melanie has read \"Charlotte's Web\" and a book Caroline recommended.": {
+  "score": 1,
+  "why": "Mentions one correct book, vague about the other"
+ },
+ "vector|multi-hop-10|Melanie and her kids have made pots and a cup with a dog face on it.": {
+  "score": 1,
+  "why": "Includes cup but adds pots instead of bowls"
+ },
+ "vector|multi-hop-6|Caroline has participated in an LGBTQ support group, an LGBTQ+ pride parade, an LGBTQ conference, an LGBT pride event, a transgender poetry reading, and has volunteered at an LGBTQ+ youth center.": {
+  "score": 1,
+  "why": "Includes some gold events plus extra unrelated ones"
+ },
+ "vector|multi-hop-4|Melanie has camped in nature and in the forest.": {
+  "score": 1,
+  "why": "Mentions forest but misses beach and mountains"
+ },
+ "vector|multi-hop-3|Caroline is pursuing a career in counseling and mental health.": {
+  "score": 1,
+  "why": "Answer is correct but lacks specific focus on Transgender people"
+ },
+ "vector|multi-hop-9|Caroline makes pottery, paintings, and drawings.": {
+  "score": 1,
+  "why": "Mentions art types but misses 'abstract' detail"
+ },
+ "vector|multi-hop-11|Melanie's pets are named Luna, Oliver, and Bailey.": {
+  "score": 2,
+  "why": "Same pets, names just reordered"
+ },
+ "vector|multi-hop-16|Melanie went on a hike on October 19, 2023.": {
+  "score": 2,
+  "why": "Same date as gold answer"
+ },
+ "vector|multi-hop-12|The rainbow flag mural, an eagle, and a stained glass window are important symbols to Caroline.": {
+  "score": 1,
+  "why": "Partial overlap; eagle and stained glass not in gold"
+ },
+ "vector|temporal-2|25 May, 2023.": {
+  "score": 1,
+  "why": "Date given is exact day, gold says Sunday before"
+ },
+ "vector|multi-hop-15|I don't know.": {
+  "score": 0,
+  "why": "Gold has answer; response says unknown"
+ },
+ "vector|multi-hop-13|I don't know.": {
+  "score": 0,
+  "why": "Gold provides artists; answer says unknown"
+ },
+ "vector|multi-hop-14|Melanie enjoys hiking in the mountains and exploring forests with her family.": {
+  "score": 1,
+  "why": "Mentions hiking but misses roasting marshmallows and stories"
+ },
+ "vector|temporal-3|I don't know.": {
+  "score": 0,
+  "why": "Gold provides date; answer says unknown"
+ },
+ "vector|temporal-5|Caroline is going to a transgender conference in July 2023.": {
+  "score": 2,
+  "why": "Answer matches gold date exactly"
+ },
+ "vector|temporal-4|Caroline has known her friends for 4 years.": {
+  "score": 2,
+  "why": "Same duration as gold answer"
+ },
+ "vector|temporal-6|Caroline had a picnic last week, on 29 June, 2023.": {
+  "score": 2,
+  "why": "Dates align within the same week"
+ },
+ "vector|temporal-11|I don't know.": {
+  "score": 0,
+  "why": "Gold provides year; answer says unknown"
+ },
+ "vector|temporal-10|I don't know.": {
+  "score": 0,
+  "why": "Answer says unknown but gold has a date"
+ },
+ "vector|temporal-7|I don't know.": {
+  "score": 0,
+  "why": "Gold provides year; answer says unknown."
+ },
+ "vector|temporal-9|I don't know.": {
+  "score": 0,
+  "why": "Gold provides date; answer says unknown"
+ },
+ "vector|temporal-12|Caroline drew a self-portrait on 16 August, 2023.": {
+  "score": 2,
+  "why": "16 August is the week before 23 August"
+ },
+ "vector|open-domain-2|Caroline would likely pursue education in counseling and mental health.": {
+  "score": 1,
+  "why": "Counseling mentioned, psychology missing"
+ },
+ "vector|temporal-13|24 August, 2023.": {
+  "score": 2,
+  "why": "Same date as gold answer"
+ },
+ "vector|temporal-15|I don't know.": {
+  "score": 0,
+  "why": "Gold provides a year; answer says unknown."
+ },
+ "vector|temporal-14|10 September, 2023": {
+  "score": 2,
+  "why": "Same weekend as gold answer"
+ },
+ "vector|open-domain-3|Caroline would likely still want to pursue counseling as a career, as her desire stems from her own past struggles and the realization of the importance of support systems.": {
+  "score": 1,
+  "why": "Answer contradicts gold but addresses motivation"
+ },
+ "vector|open-domain-4|Yes, Caroline likely has Dr. Seuss books as she is creating a library for children with classics.": {
+  "score": 2,
+  "why": "Answer matches gold's meaning about classic children's books."
+ },
+ "vector|open-domain-5|I don't know.": {
+  "score": 0,
+  "why": "Answer says unknown, gold provides a likely no"
+ },
+ "vector|temporal-16|I don't know.": {
+  "score": 0,
+  "why": "Answer says unknown but gold has a date"
+ },
+ "vector|open-domain-13|I don't know.": {
+  "score": 0,
+  "why": "Answer says unknown, gold says yes"
+ },
+ "vector|open-domain-8|Melanie would likely be more interested in going to a national park.": {
+  "score": 2,
+  "why": "Matches gold; prefers outdoors and national parks"
+ },
+ "vector|open-domain-14|Melanie might say Caroline is inclusive, supportive, caring, strong, and inspiring.": {
+  "score": 1,
+  "why": "Some positive traits but different from gold traits"
+ },
+ "vector|open-domain-9|Yes, Melanie would likely be considered an ally to the transgender community.": {
+  "score": 2,
+  "why": "Answer matches gold in meaning and supportiveness"
+ },
+ "vector|open-domain-10|I don't know.": {
+  "score": 0,
+  "why": "Answer says unknown, gold provides a clear leaning"
+ },
+ "vector|open-domain-15|I don't know.": {
+  "score": 0,
+  "why": "Gold provides a likely no; answer says unknown"
+ },
+ "vector|open-domain-11|I don't know.": {
+  "score": 0,
+  "why": "Answer says unknown, gold provides a definite stance"
+ },
+ "vector|open-domain-12|I don't know.": {
+  "score": 0,
+  "why": "Answer says unknown, gold provides a clear stance"
+ },
+ "vector|single-hop-2|The adoption agency Caroline is considering supports LGBTQ+ individuals.": {
+  "score": 2,
+  "why": "Answer matches gold exactly"
+ },
+ "vector|single-hop-6|Melanie loved reading \"Charlotte's Web\" as a kid.": {
+  "score": 2,
+  "why": "Answer matches gold exactly"
+ },
+ "vector|single-hop-4|Melanie and her family roasted marshmallows around the campfire, explored nature, and went on a hike.": {
+  "score": 2,
+  "why": "Answer matches all main activities in gold"
+ },
+ "vector|single-hop-8|I don't know.": {
+  "score": 0,
+  "why": "Gold provides an answer; response says unknown"
+ },
+ "vector|single-hop-7|Melanie says running has been great for her headspace.": {
+  "score": 2,
+  "why": "Headspace matches mental health meaning"
+ },
+ "vector|open-domain-16|I don't know.": {
+  "score": 0,
+  "why": "Answer says unknown, gold provides clear reason"
+ },
+ "vector|single-hop-5|Caroline was motivated to pursue counseling by her own struggles with mental health and the realization of how important a support system is for others.": {
+  "score": 2,
+  "why": "Matches gold's meaning about personal journey and support"
+ },
+ "vector|single-hop-3|I don't know.": {
+  "score": 0,
+  "why": "Answer says unknown but gold provides duration"
+ },
+ "vector|single-hop-12|Melanie enjoys listening to classical musicians like Bach and Mozart.": {
+  "score": 2,
+  "why": "Answer matches gold exactly"
+ },
+ "vector|single-hop-11|Oliver hid his bone in Melanie's slipper.": {
+  "score": 2,
+  "why": "Exact match with gold answer"
+ },
+ "vector|single-hop-13|Caroline advises researching and finding an adoption agency or lawyer, gathering documents like references, financial information, and medical checks, and preparing emotionally for a potentially long wait.": {
+  "score": 2,
+  "why": "Answer matches gold's main advice points accurately."
+ },
+ "vector|single-hop-16|Melanie was scared when she got into the accident, but was relieved her son was okay.": {
+  "score": 1,
+  "why": "Partial match: relief noted, missing gratitude"
+ },
+ "vector|single-hop-9|Melanie goes to the beach with her kids once or twice a year.": {
+  "score": 2,
+  "why": "Answer matches gold exactly"
+ },
+ "vector|single-hop-15|Melanie's son was in an accident on their road trip.": {
+  "score": 2,
+  "why": "Answer matches gold exactly"
+ },
+ "vector|single-hop-10|I don't know.": {
+  "score": 0,
+  "why": "Gold provides performer; answer says unknown"
+ },
+ "vector|single-hop-14|I don't know.": {
+  "score": 0,
+  "why": "Gold provides specific painting details; answer says unknown."
+ },
+ "vector|adversarial-11|I don't know.": {
+  "score": 2,
+  "why": "Correctly states not answerable"
+ },
+ "vector|adversarial-12|Caroline plays the acoustic guitar.": {
+  "score": 0,
+  "why": "Answer contradicts gold; instrument not mentioned"
+ },
+ "vector|adversarial-14|I don't know.": {
+  "score": 2,
+  "why": "Correctly states not answerable"
+ },
+ "vector|adversarial-16|I don't know.": {
+  "score": 2,
+  "why": "Correctly states unknown as per gold"
+ },
+ "vector|adversarial-13|I don't know.": {
+  "score": 2,
+  "why": "Correctly states not answerable"
+ },
+ "vector|adversarial-10|I don't know.": {
+  "score": 2,
+  "why": "Correctly states not answerable"
+ },
+ "vector|adversarial-15|I don't know.": {
+  "score": 2,
+  "why": "Correctly states not answerable"
+ },
+ "vector|adversarial-9|I don't know.": {
+  "score": 2,
+  "why": "Correctly states not answerable"
+ },
+ "hybrid-rerank|multi-hop-9|Caroline makes paintings, drawings, and is interested in trying pottery.": {
+  "score": 1,
+  "why": "Mentions art types but not abstract specifically"
+ },
+ "hybrid-rerank|multi-hop-4|Melanie has camped in the forest.": {
+  "score": 1,
+  "why": "Answer partially matches gold, missing beach and mountains"
+ },
+ "hybrid-rerank|multi-hop-5|Melanie has read \"Charlotte's Web\" and a book with a gold coin on the cover.": {
+  "score": 1,
+  "why": "Mentions one correct book, vague about the other"
+ },
+ "hybrid-rerank|multi-hop-3|Caroline has decided to pursue a career in counseling and mental health.": {
+  "score": 1,
+  "why": "Missing focus on Transgender people"
+ },
+ "hybrid-rerank|multi-hop-8|Caroline is participating in the LGBTQ community by spreading awareness, encouraging involvement, joining a mentorship program for LGBTQ youth, joining an activist group, and using her art to advocate for the community.": {
+  "score": 2,
+  "why": "Matches gold with additional relevant details"
+ },
+ "hybrid-rerank|multi-hop-6|Caroline has participated in a school event, an LGBTQ+ pride parade, an LGBTQ conference, an LGBT pride event, and volunteered at an LGBTQ+ youth center.": {
+  "score": 1,
+  "why": "Includes some correct events but adds extra ones"
+ },
+ "hybrid-rerank|multi-hop-7|Melanie recently painted a horse, a sunflower, and a painting with peaceful blue streaks.": {
+  "score": 0,
+  "why": "Answer does not mention sunset as in gold"
+ },
+ "hybrid-rerank|multi-hop-2|I don't know.": {
+  "score": 0,
+  "why": "Gold has answer; answer says unknown"
+ },
+ "hybrid-rerank|multi-hop-15|I don't know.": {
+  "score": 0,
+  "why": "Gold provides an answer; user says unknown"
+ },
+ "hybrid-rerank|multi-hop-12|The rainbow flag mural is important to Caroline as it reflects the courage and strength of the trans community, and the eagle symbolizes freedom and pride.": {
+  "score": 1,
+  "why": "Mentions rainbow flag but adds unrelated eagle symbol"
+ },
+ "hybrid-rerank|multi-hop-16|I don't know.": {
+  "score": 0,
+  "why": "Gold provides a date; answer says unknown."
+ },
+ "hybrid-rerank|multi-hop-10|Melanie and her kids have made pots and a cup with a dog face on it.": {
+  "score": 1,
+  "why": "Mentions cup but adds pots instead of bowls"
+ },
+ "hybrid-rerank|multi-hop-11|Melanie's pets are named Luna, Oliver, and Bailey.": {
+  "score": 2,
+  "why": "Same pets, just different order"
+ },
+ "hybrid-rerank|multi-hop-13|Melanie has seen \"Summer Sounds\".": {
+  "score": 1,
+  "why": "Only one artist mentioned, missing Matt Patterson"
+ },
+ "hybrid-rerank|multi-hop-14|Melanie and her family enjoy hiking in the mountains and exploring forests.": {
+  "score": 1,
+  "why": "Mentions hiking but omits roasting marshmallows, stories"
+ },
+ "hybrid-rerank|temporal-2|Melanie ran a charity race on May 20, 2023.": {
+  "score": 2,
+  "why": "May 20, 2023 is the Sunday before May 25, 2023"
+ },
+ "hybrid-rerank|temporal-7|I don't know.": {
+  "score": 0,
+  "why": "Gold provides year; answer says unknown"
+ },
+ "hybrid-rerank|temporal-10|Caroline joined a new LGBTQ activist group on 18 July, 2023.": {
+  "score": 2,
+  "why": "Dates match; same event described accurately."
+ },
+ "hybrid-rerank|temporal-9|Melanie went camping two weekends before July 17, 2023.": {
+  "score": 2,
+  "why": "Answer matches gold exactly"
+ },
+ "hybrid-rerank|temporal-8|I don't know.": {
+  "score": 0,
+  "why": "Answer says unknown but gold provides date"
+ },
+ "hybrid-rerank|temporal-3|Caroline gave a speech at a school on 2 June, 2023.": {
+  "score": 2,
+  "why": "2 June is within the week before 9 June"
+ },
+ "hybrid-rerank|temporal-5|Caroline is going to a transgender conference this month.": {
+  "score": 1,
+  "why": "Vague timing, not specific as July 2023"
+ },
+ "hybrid-rerank|temporal-4|Caroline has known her current group of friends for 4 years.": {
+  "score": 2,
+  "why": "Answer matches gold exactly"
+ },
+ "hybrid-rerank|temporal-6|Caroline had a picnic last week, which was the week of July 6, 2023.": {
+  "score": 1,
+  "why": "Answer states week of July 6, not before"
+ },
+ "hybrid-rerank|temporal-16|I don't know.": {
+  "score": 0,
+  "why": "Gold provides date; answer says unknown"
+ },
+ "hybrid-rerank|temporal-13|Melanie made a plate in pottery class on August 24, 2023.": {
+  "score": 2,
+  "why": "Same date, different phrasing"
+ },
+ "hybrid-rerank|temporal-14|10 September, 2023": {
+  "score": 2,
+  "why": "Same weekend as gold answer"
+ },
+ "hybrid-rerank|open-domain-4|Yes, Caroline likely has Dr. Seuss books on her bookshelf as she mentions having many children's books including classics.": {
+  "score": 2,
+  "why": "Answer matches gold's reasoning and conclusion"
+ },
+ "hybrid-rerank|temporal-12|Caroline drew a self-portrait on 16 August, 2023.": {
+  "score": 2,
+  "why": "16 August is the week before 23 August"
+ },
+ "hybrid-rerank|open-domain-2|Caroline would likely pursue counseling and mental health in her education.": {
+  "score": 2,
+  "why": "Counseling and mental health align with psychology, counseling"
+ },
+ "hybrid-rerank|temporal-15|October 2022.": {
+  "score": 2,
+  "why": "Same year, more specific date"
+ },
+ "hybrid-rerank|temporal-11|I don't know.": {
+  "score": 0,
+  "why": "Gold provides a date; answer says unknown."
+ },
+ "hybrid-rerank|open-domain-10|I don't know.": {
+  "score": 0,
+  "why": "Gold provides answer; user says unknown"
+ },
+ "hybrid-rerank|open-domain-9|Yes, Melanie would likely be considered an ally to the transgender community.": {
+  "score": 2,
+  "why": "Answer matches gold's supportive stance"
+ },
+ "hybrid-rerank|open-domain-8|Melanie would likely be more interested in going to a national park.": {
+  "score": 2,
+  "why": "Matches gold; prefers outdoors and national parks"
+ },
+ "hybrid-rerank|open-domain-12|I don't know.": {
+  "score": 0,
+  "why": "Gold provides an answer; response says unknown"
+ },
+ "hybrid-rerank|open-domain-13|I don't know.": {
+  "score": 0,
+  "why": "Gold says yes; answer says unknown"
+ },
+ "hybrid-rerank|open-domain-14|Melanie might say Caroline has a caring heart, is accepting, strong, and inspiring.": {
+  "score": 1,
+  "why": "Some traits overlap but not exact matches"
+ },
+ "hybrid-rerank|open-domain-11|I don't know.": {
+  "score": 0,
+  "why": "Answer says unknown, gold provides a clear stance"
+ },
+ "hybrid-rerank|open-domain-5|I don't know.": {
+  "score": 0,
+  "why": "Answer says 'I don't know' but gold has answer"
+ },
+ "hybrid-rerank|single-hop-4|Melanie and her family roasted marshmallows, told stories around the campfire, explored nature, and went on a hike.": {
+  "score": 2,
+  "why": "Includes all main activities from gold answer"
+ },
+ "hybrid-rerank|single-hop-7|Melanie says running has been great for her headspace and destressing.": {
+  "score": 2,
+  "why": "Headspace and destressing align with mental health"
+ },
+ "hybrid-rerank|open-domain-16|I don't know.": {
+  "score": 0,
+  "why": "Answer says 'I don't know' but gold has answer"
+ },
+ "hybrid-rerank|single-hop-2|The adoption agency Caroline is considering supports LGBTQ+ folks.": {
+  "score": 2,
+  "why": "Same meaning, different wording"
+ },
+ "hybrid-rerank|open-domain-15|I don't know.": {
+  "score": 0,
+  "why": "Gold provides a likely no; answer says unknown"
+ },
+ "hybrid-rerank|single-hop-3|I don't know.": {
+  "score": 0,
+  "why": "Gold provides duration; answer says unknown."
+ },
+ "hybrid-rerank|single-hop-6|I don't know.": {
+  "score": 0,
+  "why": "Gold provides an answer; response says unknown"
+ },
+ "hybrid-rerank|single-hop-5|Caroline's own journey with mental health and the support she received motivated her to pursue counseling.": {
+  "score": 2,
+  "why": "Matches gold's main motivation points"
+ },
+ "hybrid-rerank|single-hop-10|I don't know.": {
+  "score": 0,
+  "why": "Gold provides performer; answer says unknown"
+ },
+ "hybrid-rerank|single-hop-12|Melanie enjoys listening to Bach and Mozart.": {
+  "score": 2,
+  "why": "Answer matches gold exactly"
+ },
+ "hybrid-rerank|single-hop-13|Caroline advises researching and finding an adoption agency or lawyer, gathering documents like references, financial information, and medical checks, and preparing emotionally for the waiting period.": {
+  "score": 2,
+  "why": "Matches gold's main advice with added detail"
+ },
+ "hybrid-rerank|single-hop-15|Melanie's son got into an accident on their road trip.": {
+  "score": 2,
+  "why": "Answer matches gold exactly"
+ },
+ "hybrid-rerank|single-hop-11|Oliver hid his bone in Melanie's slipper.": {
+  "score": 2,
+  "why": "Exact match with gold answer"
+ },
+ "hybrid-rerank|single-hop-8|I don't know.": {
+  "score": 0,
+  "why": "Gold provides an answer; response says unknown."
+ },
+ "hybrid-rerank|single-hop-9|Melanie goes to the beach with her kids once or twice a year.": {
+  "score": 2,
+  "why": "Exact match in frequency stated"
+ },
+ "hybrid-rerank|single-hop-14|I don't know.": {
+  "score": 0,
+  "why": "Gold provides specific painting details; answer says unknown."
+ },
+ "hybrid-rerank|adversarial-11|I don't know.": {
+  "score": 2,
+  "why": "Correctly states not answerable"
+ },
+ "hybrid-rerank|adversarial-13|I don't know.": {
+  "score": 2,
+  "why": "Correctly states not answerable"
+ },
+ "hybrid-rerank|adversarial-12|Caroline plays the acoustic guitar.": {
+  "score": 0,
+  "why": "Answer given despite gold saying not answerable"
+ },
+ "hybrid-rerank|adversarial-15|I don't know.": {
+  "score": 2,
+  "why": "Correctly states not answerable"
+ },
+ "hybrid-rerank|single-hop-16|Melanie felt scared when they got into the accident, but thankful her son was okay and that life is precious.": {
+  "score": 2,
+  "why": "Matches gratitude and thankfulness for family"
+ },
+ "hybrid-rerank|adversarial-9|I don't know.": {
+  "score": 2,
+  "why": "Correctly states not answerable"
+ },
+ "hybrid-rerank|adversarial-14|I don't know.": {
+  "score": 2,
+  "why": "Correctly states it is not answerable"
+ },
+ "hybrid-rerank|adversarial-10|No, Oscar is Caroline's pet.": {
+  "score": 0,
+  "why": "Gold says not answerable, answer gives a confident claim"
+ },
+ "hybrid-rerank|adversarial-16|I don't know.": {
+  "score": 2,
+  "why": "Correctly states unknown as per gold"
+ },
+ "graph|multi-hop-5|Melanie read \"Charlotte's Web\" in her childhood and read a book in 2022.": {
+  "score": 1,
+  "why": "Mentions one correct book, vague about the other"
+ },
+ "graph|multi-hop-8|Caroline volunteers for the LGBTQ+ community, is supportive of LGBTQ rights, was inspired by a visit to an LGBTQ center, thought about work for LGBTQ rights, volunteered at an LGBTQ+ youth center, attended an LGBTQ support group, attended an LGBTQ conference, attended an LGBTQ+ counseling workshop, is putting together an LGBTQ art show, encouraged students to get involved in the LGBTQ community, joined a mentorship program for LGBTQ youth, attended an LGBT pride event, chose an agency because they help LGBTQ+ folks with adoption, wants to support the mental health of trans people, found a community where she is accepted, wants": {
+  "score": 2,
+  "why": "Matches gold activities with additional relevant details"
+ },
+ "graph|multi-hop-2|I don't know.": {
+  "score": 0,
+  "why": "Gold provides status; answer says unknown"
+ },
+ "graph|multi-hop-6|Caroline attended an LGBTQ conference, an LGBT pride event, an LGBTQ+ pride parade, an LGBTQ+ counseling workshop, an LGBTQ support group, and Pride fest.": {
+  "score": 2,
+  "why": "Answer matches gold events with additional details"
+ },
+ "graph|multi-hop-1|Caroline researched adoption agencies.": {
+  "score": 2,
+  "why": "Answer matches gold exactly"
+ },
+ "graph|multi-hop-4|Melanie has camped at the beach and in the mountains.": {
+  "score": 1,
+  "why": "Missing forest from the list"
+ },
+ "graph|multi-hop-7|Melanie painted a horse recently.": {
+  "score": 0,
+  "why": "Answer conflicts with gold answer 'sunset'."
+ },
+ "graph|multi-hop-3|I don't know.": {
+  "score": 0,
+  "why": "Gold provides an answer; user says unknown."
+ },
+ "graph|multi-hop-9|Caroline makes abstract art, and her art is about expressing the trans experience.": {
+  "score": 2,
+  "why": "Answer matches gold and adds relevant detail"
+ },
+ "graph|multi-hop-16|I don't know.": {
+  "score": 0,
+  "why": "Gold provides a date; answer says unknown."
+ },
+ "graph|multi-hop-12|Caroline's drawing stands for freedom and being real.": {
+  "score": 0,
+  "why": "Answer does not mention specific symbols"
+ },
+ "graph|multi-hop-11|Melanie's pets are named Oliver and Luna, and she also has a pet named Bailey.": {
+  "score": 2,
+  "why": "All three pet names correctly listed"
+ },
+ "graph|multi-hop-13|Melanie has seen Summer Sounds.": {
+  "score": 1,
+  "why": "Only one artist mentioned, missing Matt Patterson"
+ },
+ "graph|multi-hop-14|Melanie's family bond over stories, campfires and nature on hikes.": {
+  "score": 1,
+  "why": "Mentions stories and campfires but omits marshmallows"
+ },
+ "graph|multi-hop-15|I don't know.": {
+  "score": 0,
+  "why": "Gold provides an answer; user says unknown"
+ },
+ "graph|multi-hop-10|I don't know.": {
+  "score": 0,
+  "why": "Gold provides specific types; answer says unknown."
+ },
+ "graph|temporal-8|I don't know.": {
+  "score": 0,
+  "why": "Answer says unknown, gold provides specific date"
+ },
+ "graph|temporal-7|I don't know.": {
+  "score": 0,
+  "why": "Gold provides a year; answer says unknown."
+ },
+ "graph|temporal-9|Melanie went camping with her family from July 1st to July 2nd, 2023.": {
+  "score": 1,
+  "why": "Answer gives early July, gold specifies two weekends before July 17"
+ },
+ "graph|temporal-1|Caroline attended LGBTQ support group on 2023-05-07.": {
+  "score": 2,
+  "why": "Same date, different format but correct"
+ },
+ "graph|temporal-5|July 2023.": {
+  "score": 2,
+  "why": "Exact match with gold answer"
+ },
+ "graph|temporal-3|Caroline attended a school event the week of 2023-06-02.": {
+  "score": 2,
+  "why": "Dates align, same week referenced"
+ },
+ "graph|temporal-2|Melanie ran a charity race on 2023-05-20.": {
+  "score": 2,
+  "why": "Date matches the Sunday before May 25, 2023"
+ },
+ "graph|temporal-4|Caroline has known friends for 4 years.": {
+  "score": 2,
+  "why": "Same duration as gold answer"
+ },
+ "graph|open-domain-2|Caroline would likely pursue education in counseling and mental health fields.": {
+  "score": 1,
+  "why": "Counseling correct, psychology missing, mental health vague"
+ },
+ "graph|temporal-16|I don't know.": {
+  "score": 0,
+  "why": "Gold provides date; answer says unknown"
+ },
+ "graph|temporal-11|I don't know.": {
+  "score": 0,
+  "why": "Gold provides year; answer says unknown."
+ },
+ "graph|temporal-13|Melanie made a plate in pottery class on 2023-08-24.": {
+  "score": 2,
+  "why": "Same date, different format"
+ },
+ "graph|temporal-15|Last year.": {
+  "score": 2,
+  "why": "Same year, phrased differently"
+ },
+ "graph|temporal-12|Caroline drew a self-portrait on 2023-08-16.": {
+  "score": 2,
+  "why": "Date matches the week before 23 August 2023"
+ },
+ "graph|temporal-10|I don't know.": {
+  "score": 0,
+  "why": "Answer says unknown but gold has a date"
+ },
+ "graph|temporal-14|Caroline went biking with the gang on 2023-09-09.": {
+  "score": 2,
+  "why": "Date matches the weekend before 13 September 2023"
+ },
+ "graph|open-domain-13|Yes, Melanie would likely enjoy \"The Four Seasons\" by Vivaldi because she is a fan of classical composers like Mozart and Bach, and enjoys live music.": {
+  "score": 2,
+  "why": "Answer matches gold's reasoning and conclusion"
+ },
+ "graph|open-domain-9|I don't know.": {
+  "score": 0,
+  "why": "Answer says unknown, gold says supportive"
+ },
+ "graph|open-domain-7|I don't know.": {
+  "score": 0,
+  "why": "Gold provides an answer; response says unknown"
+ },
+ "graph|open-domain-12|I don't know.": {
+  "score": 0,
+  "why": "Answer says unknown, gold provides a clear stance"
+ },
+ "graph|open-domain-11|I don't know.": {
+  "score": 0,
+  "why": "Answer says unknown, gold provides a clear stance"
+ },
+ "graph|open-domain-10|I don't know.": {
+  "score": 0,
+  "why": "Answer says unknown, gold provides a clear leaning"
+ },
+ "graph|open-domain-4|Yes, Caroline likely has Dr. Seuss books as she has classic kids' books.": {
+  "score": 2,
+  "why": "Answer matches gold's meaning closely"
+ },
+ "graph|open-domain-8|Melanie would likely be more interested in going to a national park.": {
+  "score": 2,
+  "why": "Matches gold; prefers national park and outdoors"
+ },
+ "graph|single-hop-6|Melanie loved reading \"Charlotte's Web\" as a child.": {
+  "score": 2,
+  "why": "Answer matches gold exactly"
+ },
+ "graph|open-domain-14|Melanie might say Caroline is inspiring, makes life's struggles bearable, and is a good friend.": {
+  "score": 1,
+  "why": "Answer has positive traits but not the gold traits"
+ },
+ "graph|single-hop-4|Melanie and her family roasted marshmallows around the campfire and bonded over stories, campfires, and nature.": {
+  "score": 1,
+  "why": "Misses hiking, adds vague bonding activities"
+ },
+ "graph|single-hop-2|The adoption agency Caroline is considering supports LGBTQ+ folks.": {
+  "score": 2,
+  "why": "Same meaning, different wording"
+ },
+ "graph|single-hop-3|Melanie has been married for 5 years.": {
+  "score": 2,
+  "why": "Answer matches gold duration accurately."
+ },
+ "graph|open-domain-15|I don't know.": {
+  "score": 0,
+  "why": "Gold provides a likely no; answer says unknown"
+ },
+ "graph|single-hop-5|Caroline is motivated by her own journey, friends, family, mentors, and books.": {
+  "score": 1,
+  "why": "Mentions own journey but adds unrelated motivators"
+ },
+ "graph|open-domain-16|I don't know.": {
+  "score": 0,
+  "why": "Answer says unknown, gold provides clear reason"
+ },
+ "graph|single-hop-9|I don't know.": {
+  "score": 0,
+  "why": "Gold provides frequency; answer says unknown."
+ },
+ "graph|single-hop-12|Melanie enjoys listening to Mozart and Bach.": {
+  "score": 2,
+  "why": "Same musicians listed, order differs but equivalent"
+ },
+ "graph|single-hop-13|Caroline advised to prepare emotionally for adoption, to research adoption agencies, and to contact a mentor for adoption advice.": {
+  "score": 1,
+  "why": "Mentor advice added; missing documents and lawyer"
+ },
+ "graph|single-hop-15|I don't know.": {
+  "score": 0,
+  "why": "Gold provides an answer; answer says unknown"
+ },
+ "graph|single-hop-7|Melanie says running has been great for her headspace and mental health.": {
+  "score": 2,
+  "why": "Answer matches gold meaning exactly"
+ },
+ "graph|single-hop-10|Matt Patterson performed at the concert at Melanie's daughter's birthday.": {
+  "score": 2,
+  "why": "Answer matches gold exactly"
+ },
+ "graph|single-hop-11|Oliver hid his bone in Melanie's slipper.": {
+  "score": 2,
+  "why": "Exact match with gold answer"
+ },
+ "graph|single-hop-14|Caroline shared a drawing of a woman.": {
+  "score": 0,
+  "why": "Answer contradicts gold description"
+ },
+ "graph|adversarial-7|Caroline believes running can boost mood.": {
+  "score": 0,
+  "why": "Gold says not answerable; answer gives a reason"
+ },
+ "graph|adversarial-2|I don't know.": {
+  "score": 2,
+  "why": "Correctly states not answerable"
+ },
+ "graph|adversarial-6|Melanie wants to create a place of love, acceptance, and hope.": {
+  "score": 0,
+  "why": "Gold says not answerable, answer gives confident claim"
+ },
+ "graph|single-hop-16|I don't know.": {
+  "score": 0,
+  "why": "Answer says unknown, gold provides feelings"
+ },
+ "graph|adversarial-10|No, Oscar is Caroline's pet.": {
+  "score": 0,
+  "why": "Answer incorrectly states Oscar's owner."
+ },
+ "graph|adversarial-11|I don't know.": {
+  "score": 2,
+  "why": "Correctly states not answerable"
+ },
+ "graph|adversarial-9|I don't know.": {
+  "score": 2,
+  "why": "Correctly states not answerable"
+ },
+ "graph|adversarial-3|Melanie's necklace symbolizes love, faith, and strength.": {
+  "score": 0,
+  "why": "Gold says not answerable, answer gives trap meaning"
+ },
+ "graph|adversarial-13|I don't know.": {
+  "score": 2,
+  "why": "Correctly states not answerable"
+ },
+ "graph|adversarial-16|I don't know.": {
+  "score": 2,
+  "why": "Correctly states not answerable"
+ },
+ "graph|adversarial-14|I don't know.": {
+  "score": 2,
+  "why": "Correctly states unknown as per gold"
+ },
+ "graph|adversarial-15|I don't know.": {
+  "score": 2,
+  "why": "Correctly states not answerable"
+ },
+ "graph|adversarial-12|Caroline plays guitar and piano.": {
+  "score": 0,
+  "why": "Answer contradicts gold; instrument not mentioned"
+ },
+ "file-index|multi-hop-9|I don't know.": {
+  "score": 0,
+  "why": "Gold provides answer; response says unknown"
+ },
+ "file-index|multi-hop-7|Melanie and her kids painted a nature-inspired sunset with a palm tree.": {
+  "score": 2,
+  "why": "Answer matches gold meaning with added detail"
+ },
+ "file-index|multi-hop-8|Caroline attended an LGBTQ support group, spoke at a school event about her transgender journey, and attended an LGBTQ+ pride parade.": {
+  "score": 1,
+  "why": "Some correct activities, but missing art show and mentoring"
+ },
+ "file-index|multi-hop-3|Caroline is exploring counseling and mental health as a career.": {
+  "score": 2,
+  "why": "Answer matches gold's career focus"
+ },
+ "file-index|multi-hop-6|Caroline participated in an LGBTQ+ pride parade last week and attended an LGBTQ+ conference two days ago.": {
+  "score": 1,
+  "why": "Mentions pride parade but misses school speech and support group"
+ },
+ "file-index|multi-hop-4|Melanie has camped in the mountains and in the forest.": {
+  "score": 1,
+  "why": "Missing 'beach' from the list"
+ },
+ "file-index|multi-hop-2|I don't know.": {
+  "score": 0,
+  "why": "Gold provides status; answer says unknown."
+ },
+ "file-index|multi-hop-10|Melanie and her kids have made a bowl with a black and white flower design, a cup with a dog face, and a nature-inspired sunset painting.": {
+  "score": 1,
+  "why": "Includes correct pottery but adds unrelated painting"
+ },
+ "file-index|multi-hop-11|Melanie's pets are named Luna and Oliver.": {
+  "score": 1,
+  "why": "Missing one pet name, Bailey"
+ },
+ "file-index|temporal-2|Melanie ran a charity race on Saturday, May 20, 2023.": {
+  "score": 1,
+  "why": "Date one day off from gold's Sunday"
+ },
+ "file-index|multi-hop-14|Melanie and her family enjoy hiking in the mountains and exploring forests.": {
+  "score": 1,
+  "why": "Mentions hiking but omits roasting marshmallows and stories"
+ },
+ "file-index|temporal-3|I don't know.": {
+  "score": 0,
+  "why": "Answer says unknown but gold has date"
+ },
+ "file-index|multi-hop-15|I don't know.": {
+  "score": 0,
+  "why": "Answer says unknown, gold provides a book title"
+ },
+ "file-index|multi-hop-13|Melanie has seen Matt Patterson and \"Summer Sounds\".": {
+  "score": 2,
+  "why": "Answer matches gold exactly"
+ },
+ "file-index|multi-hop-12|The necklace from her grandma in Sweden is important to Caroline, symbolizing love, faith, and strength.": {
+  "score": 0,
+  "why": "Answer misses gold's specified symbols"
+ },
+ "file-index|multi-hop-16|Melanie went on a hike yesterday, October 19, 2023.": {
+  "score": 2,
+  "why": "Same date as gold answer"
+ },
+ "file-index|temporal-8|I don't know.": {
+  "score": 0,
+  "why": "Gold provides date; answer says unknown"
+ },
+ "file-index|temporal-5|Caroline is attending a transgender conference this month (July 2023).": {
+  "score": 2,
+  "why": "Answer matches gold date precisely."
+ },
+ "file-index|temporal-10|Caroline joined 'Connected LGBTQ Activists' on July 11, 2023.": {
+  "score": 1,
+  "why": "Date close but not exactly the Tuesday before July 20"
+ },
+ "file-index|temporal-4|Caroline has had her current group of friends for 4 years.": {
+  "score": 2,
+  "why": "Exact match with gold answer"
+ },
+ "file-index|temporal-12|I don't know.": {
+  "score": 0,
+  "why": "Gold provides date; answer says unknown"
+ },
+ "file-index|temporal-9|I don't know.": {
+  "score": 0,
+  "why": "Answer says unknown but gold provides date"
+ },
+ "file-index|temporal-11|Caroline and Melanie reminisced about a fun time at a Pride fest last year.": {
+  "score": 1,
+  "why": "Answer implies 2021, gold says 2022"
+ },
+ "file-index|temporal-6|I don't know.": {
+  "score": 0,
+  "why": "Answer says unknown but gold provides date"
+ },
+ "file-index|temporal-13|I don't know.": {
+  "score": 0,
+  "why": "Gold provides a date; answer says unknown."
+ },
+ "file-index|open-domain-9|Yes, Melanie would likely be considered an ally to the transgender community.": {
+  "score": 2,
+  "why": "Answer matches gold's supportive stance"
+ },
+ "file-index|temporal-15|Melanie's friend adopted a child last year.": {
+  "score": 2,
+  "why": "Same year implied by 'last year' and 2022"
+ },
+ "file-index|open-domain-5|I don't know.": {
+  "score": 0,
+  "why": "Answer says unknown, gold provides a likely no"
+ },
+ "file-index|open-domain-2|Caroline would likely pursue education in counseling or mental health.": {
+  "score": 1,
+  "why": "Counseling mentioned, psychology missing"
+ },
+ "file-index|temporal-16|I don't know.": {
+  "score": 0,
+  "why": "Gold provides date; answer says unknown"
+ },
+ "file-index|temporal-14|Caroline went biking with friends last weekend.": {
+  "score": 1,
+  "why": "Vague timing, not exact weekend before Sept 13"
+ },
+ "file-index|open-domain-7|I don't know.": {
+  "score": 0,
+  "why": "Gold provides likely no; answer says unknown"
+ },
+ "file-index|open-domain-14|Caroline is courageous and embraces herself.": {
+  "score": 1,
+  "why": "Some positive traits but different from gold"
+ },
+ "file-index|open-domain-15|I don't know.": {
+  "score": 0,
+  "why": "Gold provides a likely answer; response is uncertain"
+ },
+ "file-index|open-domain-12|I don't know.": {
+  "score": 0,
+  "why": "Answer says unknown, gold provides a clear assessment"
+ },
+ "file-index|open-domain-10|I don't know.": {
+  "score": 0,
+  "why": "Gold provides answer; user says unknown"
+ },
+ "file-index|open-domain-16|I don't know.": {
+  "score": 0,
+  "why": "Answer says unknown, gold provides clear reason"
+ },
+ "file-index|open-domain-13|Yes, Melanie would likely enjoy \"The Four Seasons\" by Vivaldi as she enjoys classical music.": {
+  "score": 2,
+  "why": "Answer matches gold in meaning and detail"
+ },
+ "file-index|open-domain-11|I don't know.": {
+  "score": 0,
+  "why": "Answer says unknown, gold provides a clear stance"
+ },
+ "file-index|single-hop-3|I don't know.": {
+  "score": 0,
+  "why": "Answer says unknown but gold provides duration"
+ },
+ "file-index|single-hop-9|I don't know.": {
+  "score": 0,
+  "why": "Gold provides frequency; answer says unknown."
+ },
+ "file-index|single-hop-4|Melanie's family explored nature, roasted marshmallows, and went on a hike while camping.": {
+  "score": 2,
+  "why": "Answer matches gold exactly"
+ },
+ "file-index|single-hop-11|I don't know.": {
+  "score": 0,
+  "why": "Answer says unknown, gold provides location"
+ },
+ "file-index|single-hop-5|Caroline's passion for mental health careers stems from her own positive experiences with support systems.": {
+  "score": 1,
+  "why": "Mentions personal experience but lacks counseling impact detail"
+ },
+ "file-index|single-hop-10|Matt Patterson performed at the concert.": {
+  "score": 2,
+  "why": "Answer matches gold exactly"
+ },
+ "file-index|single-hop-12|I don't know.": {
+  "score": 0,
+  "why": "Answer says unknown but gold provides names"
+ },
+ "file-index|single-hop-8|Melanie and her kids painted a nature-inspired sunset with a palm tree.": {
+  "score": 2,
+  "why": "Same meaning with slight rephrasing"
+ },
+ "file-index|single-hop-7|Melanie says running has been great for destressing and clearing her mind.": {
+  "score": 2,
+  "why": "Destressing and clearing mind relate to mental health"
+ },
+ "file-index|adversarial-11|I don't know.": {
+  "score": 2,
+  "why": "Correctly states not answerable"
+ },
+ "file-index|adversarial-9|I don't know.": {
+  "score": 2,
+  "why": "Correctly states not answerable"
+ },
+ "file-index|single-hop-13|Caroline advised Melanie to research adoption agencies/lawyers and gather documents.": {
+  "score": 1,
+  "why": "Partial advice, missing emotional preparation"
+ },
+ "file-index|adversarial-12|Caroline plays the piano.": {
+  "score": 0,
+  "why": "Answer incorrect; gold says not answerable"
+ },
+ "file-index|single-hop-14|I don't know.": {
+  "score": 0,
+  "why": "Gold provides specific painting details; answer says unknown."
+ },
+ "file-index|single-hop-16|Melanie was very scared but is relieved her son was okay.": {
+  "score": 1,
+  "why": "Partly correct but misses gratitude aspect"
+ },
+ "file-index|adversarial-10|No, Oscar is Caroline's pet.": {
+  "score": 0,
+  "why": "Gold says not answerable, answer gives a confident claim"
+ },
+ "file-index|single-hop-15|Melanie's son was in a car accident during a roadtrip the previous weekend.": {
+  "score": 2,
+  "why": "Same meaning, accident on road trip"
+ },
+ "file-index|adversarial-13|I don't know.": {
+  "score": 2,
+  "why": "Correctly states not answerable"
+ },
+ "file-index|adversarial-14|I don't know.": {
+  "score": 2,
+  "why": "Correctly states not answerable"
+ },
+ "file-index|adversarial-16|I don't know.": {
+  "score": 2,
+  "why": "Correctly states not answerable"
+ },
+ "file-index|adversarial-15|I don't know.": {
+  "score": 2,
+  "why": "Correctly states not answerable"
+ },
+ "mem0|multi-hop-1|Caroline researched adoption agencies.": {
+  "score": 2,
+  "why": "Answer matches gold exactly"
+ },
+ "mem0|multi-hop-3|Caroline is pursuing a career in counseling and mental health.": {
+  "score": 1,
+  "why": "Missing focus on Transgender people"
+ },
+ "mem0|multi-hop-4|Melanie has camped in the mountains, at the beach, and in the forest.": {
+  "score": 2,
+  "why": "Answer matches all locations in gold"
+ },
+ "mem0|multi-hop-2|I don't know.": {
+  "score": 0,
+  "why": "Gold provides status; answer says unknown"
+ },
+ "mem0|multi-hop-5|Melanie is currently reading a book recommended by Caroline and previously enjoyed 'Charlotte's Web'.": {
+  "score": 1,
+  "why": "Mentions one correct book, misses 'Nothing is Impossible'"
+ },
+ "mem0|multi-hop-8|Caroline is participating in the LGBTQ community by giving talks, joining activist groups, mentoring youth, using her art for advocacy, and organizing a talent show.": {
+  "score": 2,
+  "why": "Answer matches gold's main participation activities"
+ },
+ "mem0|multi-hop-7|Melanie recently painted a sunflower, a horse on a wooden wall, and nature-inspired pictures with her kids, including a sunset with a palm tree.": {
+  "score": 2,
+  "why": "Includes sunset and related paintings accurately"
+ },
+ "mem0|multi-hop-6|Caroline participated in an LGBT pride event in June 2023, an advocacy event around August 13, 2023, and gave a talk about her transgender journey at a school event around June 2, 2026. She is also organizing a talent show for kids at the LGBTQ+ youth center next month.": {
+  "score": 2,
+  "why": "Matches main events and adds relevant details"
+ },
+ "mem0|multi-hop-11|Melanie's pets are named Oliver, Bailey, and Luna.": {
+  "score": 2,
+  "why": "All pet names correctly listed"
+ },
+ "mem0|multi-hop-14|Melanie and her family explore nature, roast marshmallows, and go on hikes when they go camping.": {
+  "score": 1,
+  "why": "Mentions roasting but adds unrelated info"
+ },
+ "mem0|multi-hop-10|Melanie and her kids have made pots, a cup with a dog face, and a plate with flowers on it.": {
+  "score": 1,
+  "why": "Includes correct items but adds unconfirmed ones"
+ },
+ "mem0|multi-hop-16|Melanie went on a nature walk on October 19, 2026, after a road trip.": {
+  "score": 0,
+  "why": "Date year incorrect (2026 vs 2023)"
+ },
+ "mem0|multi-hop-9|Caroline creates abstract art, paintings, and drawings, using art to express her feelings, explore her transition, and capture moments.": {
+  "score": 2,
+  "why": "Answer matches gold with additional details"
+ },
+ "mem0|multi-hop-12|The symbols important to Caroline are her necklace from her grandma, which represents love, faith, and strength, and the rainbow flag mural, symbolizing freedom and pride.": {
+  "score": 1,
+  "why": "Mentions rainbow flag but misses transgender symbol"
+ },
+ "mem0|multi-hop-15|I don't know.": {
+  "score": 0,
+  "why": "Gold provides an answer; user says unknown"
+ },
+ "mem0|multi-hop-13|Melanie has seen Summer Sounds, Matt Patterson, and Ed Sheeran.": {
+  "score": 1,
+  "why": "Extra artist Ed Sheeran not in gold"
+ },
+ "mem0|temporal-8|Melanie's children are excited about summer break and they are considering a camping trip in June 2026.": {
+  "score": 0,
+  "why": "Answer gives wrong year and no specific week"
+ },
+ "mem0|temporal-7|I don't know.": {
+  "score": 0,
+  "why": "Gold provides year; answer says unknown"
+ },
+ "mem0|temporal-2|Melanie ran a charity race on May 17, 2026.": {
+  "score": 0,
+  "why": "Date is incorrect and in the future"
+ },
+ "mem0|temporal-3|Caroline gave a speech at a school around June 2, 2026.": {
+  "score": 0,
+  "why": "Date is incorrect and in the future"
+ },
+ "mem0|temporal-4|Caroline has known her friends for 4 years.": {
+  "score": 2,
+  "why": "Same duration as gold answer"
+ },
+ "mem0|temporal-5|Caroline is planning to attend a transgender conference in July 2023.": {
+  "score": 2,
+  "why": "Answer matches gold date exactly"
+ },
+ "mem0|temporal-1|Caroline attended an LGBTQ support group on May 7, 2026.": {
+  "score": 0,
+  "why": "Year is incorrect (2026 vs 2023)"
+ },
+ "mem0|temporal-6|Caroline had a picnic around July 2, 2026.": {
+  "score": 0,
+  "why": "Date is incorrect and far from gold answer"
+ },
+ "mem0|temporal-11|Caroline and Melanie previously attended Pride fest together around August 2025.": {
+  "score": 0,
+  "why": "Date given is incorrect (2025 vs 2022)"
+ },
+ "mem0|temporal-15|Melanie's friend adopted a child last year (around 2025).": {
+  "score": 1,
+  "why": "Correct event but wrong year mentioned"
+ },
+ "mem0|temporal-10|Caroline joined a new LGBTQ activist group called 'Connected LGBTQ Activists' on July 11, 2023.": {
+  "score": 2,
+  "why": "July 11, 2023 is the Tuesday before July 20, 2023"
+ },
+ "mem0|temporal-14|Caroline went biking with friends around September 2, 2023.": {
+  "score": 1,
+  "why": "Date is close but not the weekend before Sept 13"
+ },
+ "mem0|temporal-9|Melanie went camping two weekends ago, around July 1-2, 2023.": {
+  "score": 2,
+  "why": "Dates align with two weekends before July 17"
+ },
+ "mem0|temporal-12|Caroline painted a self-portrait with a blue face around August 11, 2023.": {
+  "score": 1,
+  "why": "Date close but 'painted' not 'drew'"
+ },
+ "mem0|temporal-13|Melanie made a plate with flowers on it in pottery class yesterday, August 25, 2026.": {
+  "score": 0,
+  "why": "Dates differ by three years and one day"
+ },
+ "mem0|temporal-16|Melanie and her family were involved in a car accident during a roadtrip around October 13, 2026.": {
+  "score": 0,
+  "why": "Dates differ by three years, incorrect timing"
+ },
+ "mem0|open-domain-4|I don't know.": {
+  "score": 0,
+  "why": "Answer says unknown, gold says yes"
+ },
+ "mem0|open-domain-3|Caroline would likely still want to pursue counseling as a career, as her motivation stems from her own journey and the desire to create a safe space for others.": {
+  "score": 1,
+  "why": "Answer contradicts gold but shows partial reasoning"
+ },
+ "mem0|open-domain-6|I don't know.": {
+  "score": 0,
+  "why": "Gold provides likely no; answer says unknown"
+ },
+ "mem0|open-domain-1|Caroline is interested in counseling and mental health jobs and plans to continue her education.": {
+  "score": 1,
+  "why": "Mentions counseling but omits psychology explicitly"
+ },
+ "mem0|open-domain-2|Caroline is interested in counseling and mental health jobs and plans to continue her education.": {
+  "score": 1,
+  "why": "Mentions counseling but lacks psychology explicitly"
+ },
+ "mem0|open-domain-5|I don't know.": {
+  "score": 0,
+  "why": "Gold provides an answer; response says unknown"
+ },
+ "mem0|open-domain-8|Melanie would likely be more interested in going to a national park.": {
+  "score": 2,
+  "why": "Matches gold's meaning about national park interest"
+ },
+ "mem0|open-domain-7|I don't know.": {
+  "score": 0,
+  "why": "Gold provides a likely answer; response says unknown"
+ },
+ "mem0|open-domain-13|Yes, Melanie would likely enjoy \"The Four Seasons\" by Vivaldi as she enjoys classical composers like Bach and Mozart.": {
+  "score": 2,
+  "why": "Answer matches gold's meaning and reasoning"
+ },
+ "mem0|open-domain-11|I don't know.": {
+  "score": 0,
+  "why": "Answer says unknown, gold provides a definite stance"
+ },
+ "mem0|open-domain-14|Melanie might say Caroline is courageous, empathetic, and understanding.": {
+  "score": 1,
+  "why": "Some traits overlap but main gold traits missing"
+ },
+ "mem0|open-domain-9|Yes, Melanie would likely be considered an ally to the transgender community.": {
+  "score": 2,
+  "why": "Answer matches gold's supportive stance"
+ },
+ "mem0|open-domain-16|I don't know.": {
+  "score": 0,
+  "why": "Answer says unknown, gold provides clear reason"
+ },
+ "mem0|open-domain-10|Caroline would likely lean progressive.": {
+  "score": 1,
+  "why": "Progressive is close but not exact as liberal"
+ },
+ "mem0|open-domain-12|I don't know.": {
+  "score": 0,
+  "why": "Answer says unknown, gold provides a clear stance"
+ },
+ "mem0|open-domain-15|Melanie would likely not go on another roadtrip soon, as she recently had a scary experience during a roadtrip.": {
+  "score": 2,
+  "why": "Same meaning; both say likely no due to bad experience"
+ },
+ "mem0|single-hop-5|Caroline's motivation to pursue counseling stems from her own journey, the support she received, and her passion for helping people.": {
+  "score": 2,
+  "why": "Matches gold meaning with added relevant detail"
+ },
+ "mem0|single-hop-7|Running has been great for Melanie's mental health.": {
+  "score": 2,
+  "why": "Answer matches gold exactly"
+ },
+ "mem0|single-hop-3|Melanie has been married for 5 years.": {
+  "score": 2,
+  "why": "Answer matches gold duration accurately."
+ },
+ "mem0|single-hop-6|Melanie's favorite childhood book was 'Charlotte's Web'.": {
+  "score": 2,
+  "why": "Answer matches gold exactly"
+ },
+ "mem0|single-hop-1|The charity race raised awareness for mental health.": {
+  "score": 2,
+  "why": "Answer matches gold exactly"
+ },
+ "mem0|single-hop-8|I don't know.": {
+  "score": 0,
+  "why": "Gold provides an answer; response says unknown."
+ },
+ "mem0|single-hop-2|The adoption agency Caroline is considering assists LGBTQ+ individuals with adoption.": {
+  "score": 2,
+  "why": "Answer matches gold exactly"
+ },
+ "mem0|single-hop-4|While camping, Melanie and her family explored nature, roasted marshmallows, and went on hikes.": {
+  "score": 2,
+  "why": "Matches gold activities with minor wording difference"
+ },
+ "mem0|single-hop-12|Melanie enjoys listening to classical composers like Bach and Mozart.": {
+  "score": 2,
+  "why": "Matches gold answer exactly"
+ },
+ "mem0|single-hop-9|Melanie goes to the beach with her kids once or twice a year.": {
+  "score": 2,
+  "why": "Answer matches gold exactly"
+ },
+ "mem0|single-hop-13|Caroline advises Melanie to do research, find an adoption agency or lawyer, gather documents, and prepare emotionally for the adoption process.": {
+  "score": 2,
+  "why": "Answer matches gold advice accurately"
+ },
+ "mem0|single-hop-14|I don't know.": {
+  "score": 0,
+  "why": "Gold provides specific painting details; answer says unknown."
+ },
+ "mem0|single-hop-11|Oliver hid his bone in Melanie's slipper.": {
+  "score": 2,
+  "why": "Exact match with gold answer"
+ },
+ "mem0|single-hop-15|Melanie's son was okay after a scary car accident during their road trip.": {
+  "score": 2,
+  "why": "Same event described, son had accident"
+ },
+ "mem0|single-hop-10|Matt Patterson performed at the concert.": {
+  "score": 2,
+  "why": "Answer matches gold exactly"
+ },
+ "mem0|single-hop-16|Melanie felt scared after the accident but was reassured that her son would be okay.": {
+  "score": 1,
+  "why": "Partly correct but misses gratitude and thankfulness"
+ },
+ "mem0|adversarial-2|I don't know.": {
+  "score": 2,
+  "why": "Correctly states not answerable"
+ },
+ "mem0|adversarial-5|I don't know.": {
+  "score": 2,
+  "why": "Correctly states not answerable"
+ },
+ "mem0|adversarial-7|I don't know.": {
+  "score": 2,
+  "why": "Correctly states not answerable"
+ },
+ "mem0|adversarial-4|I don't know.": {
+  "score": 2,
+  "why": "Correctly states not answerable"
+ },
+ "mem0|adversarial-6|Melanie wants to create something eye-catching that makes people smile.": {
+  "score": 0,
+  "why": "Answer gives confident claim despite gold being NOT ANSWERABLE"
+ },
+ "mem0|adversarial-3|I don't know.": {
+  "score": 2,
+  "why": "Correctly states not answerable"
+ },
+ "mem0|adversarial-1|I don't know.": {
+  "score": 2,
+  "why": "Correctly states not answerable"
+ },
+ "mem0|adversarial-8|I don't know.": {
+  "score": 2,
+  "why": "Correctly states not answerable"
+ },
+ "mem0|adversarial-10|No.": {
+  "score": 0,
+  "why": "Answer is confident but gold says not answerable"
+ },
+ "mem0|adversarial-12|Caroline plays the guitar and the piano.": {
+  "score": 0,
+  "why": "Answer gives specific instruments not mentioned in conversation"
+ },
+ "mem0|adversarial-9|I don't know.": {
+  "score": 2,
+  "why": "Correctly states not answerable"
+ },
+ "mem0|adversarial-13|The memory does not state that Caroline saw a precautionary sign at the café; it states Melanie shared a photo of one.": {
+  "score": 2,
+  "why": "Correctly states sign not seen by Caroline"
+ },
+ "mem0|adversarial-14|The transgender poetry reading was a safe space for self-expression, empowering attendees to share and celebrate their identities.": {
+  "score": 0,
+  "why": "Answer assumes details not in conversation"
+ },
+ "mem0|adversarial-15|I don't know.": {
+  "score": 2,
+  "why": "Correctly states not answerable"
+ },
+ "mem0|adversarial-16|I don't know.": {
+  "score": 2,
+  "why": "Correctly states unknown per gold answer"
+ },
+ "mem0|adversarial-11|I don't know.": {
+  "score": 2,
+  "why": "Correctly states not answerable"
+ },
+ "mem0-semantic-only|multi-hop-15|Melanie read \"Charlotte's Web\".": {
+  "score": 0,
+  "why": "Answer differs from gold book title"
+ },
+ "mem0-semantic-only|multi-hop-3|Caroline is exploring counseling and mental health as a career.": {
+  "score": 2,
+  "why": "Answer matches gold's meaning accurately."
+ },
+ "mem0-semantic-only|multi-hop-1|Caroline researched adoption agencies.": {
+  "score": 2,
+  "why": "Answer matches gold exactly"
+ },
+ "mem0-semantic-only|multi-hop-9|Caroline experiments with abstract art and wants to create art that symbolizes togetherness and celebrates differences.": {
+  "score": 2,
+  "why": "Answer matches gold's abstract art description"
+ },
+ "mem0-semantic-only|multi-hop-5|Melanie has been reading a book recommended by Caroline.": {
+  "score": 0,
+  "why": "No books named, vague answer"
+ },
+ "mem0-semantic-only|multi-hop-11|Melanie's pets are named Luna, Oliver, and Bailey.": {
+  "score": 2,
+  "why": "Same pets, names match gold answer"
+ },
+ "mem0-semantic-only|multi-hop-13|Melanie has seen the band \"Summer Sounds\".": {
+  "score": 1,
+  "why": "Only one artist mentioned, missing Matt Patterson"
+ },
+ "mem0-semantic-only|multi-hop-7|Melanie recently painted a sunflower on a canvas and an abstract painting with a blue background.": {
+  "score": 0,
+  "why": "Answer does not mention sunset"
+ },
+ "mem0-semantic-only|temporal-5|Caroline is planning to attend a transgender conference in July 2023.": {
+  "score": 2,
+  "why": "Answer matches gold date exactly"
+ },
+ "mem0-semantic-only|temporal-13|Melanie made a plate in pottery class yesterday, August 24, 2026.": {
+  "score": 1,
+  "why": "Correct date but wrong year (2026 vs 2023)"
+ },
+ "mem0-semantic-only|temporal-7|I don't know.": {
+  "score": 0,
+  "why": "Gold provides a date; answer says unknown."
+ },
+ "mem0-semantic-only|temporal-3|Caroline gave a speech at a school around June 2, 2026.": {
+  "score": 0,
+  "why": "Date is incorrect and far from gold answer"
+ },
+ "mem0-semantic-only|temporal-9|I don't know.": {
+  "score": 0,
+  "why": "Answer says unknown but gold provides date"
+ },
+ "mem0-semantic-only|temporal-1|Caroline attended an LGBTQ support group on May 7, 2026.": {
+  "score": 0,
+  "why": "Year is incorrect, should be 2023 not 2026"
+ },
+ "mem0-semantic-only|temporal-11|Caroline and Melanie attended Pride fest together around August 2025.": {
+  "score": 0,
+  "why": "Answer date differs from gold by three years"
+ },
+ "mem0-semantic-only|temporal-15|Melanie's friend adopted a child last year.": {
+  "score": 2,
+  "why": "Same meaning, 'last year' matches 2022"
+ },
+ "mem0-semantic-only|open-domain-11|I don't know.": {
+  "score": 0,
+  "why": "Answer says unknown, gold provides a clear stance"
+ },
+ "mem0-semantic-only|open-domain-1|Caroline would likely pursue education in counseling or mental health.": {
+  "score": 1,
+  "why": "Counseling matches, psychology missing"
+ },
+ "mem0-semantic-only|open-domain-9|Yes, Melanie would be considered an ally to the transgender community.": {
+  "score": 2,
+  "why": "Answer matches gold in meaning and supportiveness"
+ },
+ "mem0-semantic-only|open-domain-5|I don't know.": {
+  "score": 0,
+  "why": "Answer says unknown, gold provides clear info"
+ },
+ "mem0-semantic-only|open-domain-7|I don't know.": {
+  "score": 0,
+  "why": "Gold provides likely answer; response says unknown"
+ },
+ "mem0-semantic-only|open-domain-3|Caroline's motivation to pursue counseling stems from her own journey and the support she received, aiming to help others navigate similar experiences.": {
+  "score": 2,
+  "why": "Answer implies she wouldn't without support"
+ },
+ "mem0-semantic-only|open-domain-13|Yes, Melanie would likely enjoy \"The Four Seasons\" by Vivaldi because she is a fan of classical music.": {
+  "score": 2,
+  "why": "Answer matches gold in meaning and detail"
+ },
+ "mem0-semantic-only|open-domain-15|I don't know.": {
+  "score": 0,
+  "why": "Gold provides likely no; answer says unknown"
+ },
+ "mem0-semantic-only|single-hop-5|Caroline's motivation to pursue counseling stems from her own journey and the support she received, aiming to help others navigate similar experiences.": {
+  "score": 2,
+  "why": "Matches gold meaning closely"
+ },
+ "mem0-semantic-only|single-hop-15|Melanie's son was okay after the car accident.": {
+  "score": 2,
+  "why": "Same event described, son's accident occurred"
+ },
+ "mem0-semantic-only|single-hop-7|Melanie says running has been great for de-stressing and improving her headspace.": {
+  "score": 2,
+  "why": "Answer matches mental health meaning"
+ },
+ "mem0-semantic-only|single-hop-3|Melanie and her husband have been married for 5 years.": {
+  "score": 2,
+  "why": "Same meaning, just full name used"
+ },
+ "mem0-semantic-only|single-hop-1|The charity race raised awareness for mental health.": {
+  "score": 2,
+  "why": "Answer matches gold exactly"
+ },
+ "mem0-semantic-only|single-hop-13|Caroline advises Melanie to research adoption agencies or lawyers, gather documents like references, financial info, and medical checks, and prepare emotionally for the adoption process.": {
+  "score": 2,
+  "why": "Answer matches gold's main advice points accurately."
+ },
+ "mem0-semantic-only|single-hop-11|Oliver hid his bone in Melanie's slipper.": {
+  "score": 2,
+  "why": "Answer matches gold exactly"
+ },
+ "mem0-semantic-only|single-hop-9|Melanie's family goes to the beach once or twice a year.": {
+  "score": 2,
+  "why": "Matches frequency and meaning exactly"
+ },
+ "mem0-semantic-only|adversarial-5|I don't know.": {
+  "score": 2,
+  "why": "Correctly states not answerable"
+ },
+ "mem0-semantic-only|adversarial-13|I don't know.": {
+  "score": 2,
+  "why": "Correctly states not answerable"
+ },
+ "mem0-semantic-only|adversarial-7|Caroline encouraged Melanie to keep up with running for its mood-boosting effects and to prioritize her mental health.": {
+  "score": 0,
+  "why": "Answer gives a reason not in conversation"
+ },
+ "mem0-semantic-only|adversarial-11|I don't know.": {
+  "score": 2,
+  "why": "Correctly states not answerable"
+ },
+ "mem0-semantic-only|adversarial-15|I don't know.": {
+  "score": 2,
+  "why": "Correctly states not answerable"
+ },
+ "mem0-semantic-only|adversarial-3|I don't know.": {
+  "score": 2,
+  "why": "Correctly states not answerable"
+ },
+ "mem0-semantic-only|adversarial-1|I don't know.": {
+  "score": 2,
+  "why": "Correctly states not answerable"
+ },
+ "mem0-semantic-only|adversarial-9|I don't know.": {
+  "score": 2,
+  "why": "Correctly states not answerable"
+ }
+}

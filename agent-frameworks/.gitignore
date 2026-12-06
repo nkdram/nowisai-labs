@@ -1,0 +1,9 @@
+vendor/
+runs/*/work/
+runs/*/home/
+.deer-flow/
+*.db
+.oc-pass
+runs/*/conv/
+runs/openhands-run1-artifacts/
+runs/ui/

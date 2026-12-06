@@ -1,0 +1,18 @@
+[
+  {
+    "segment": "human-from-chat",
+    "A": "5/58",
+    "B": "8/65",
+    "pBbetter": "0.74",
+    "nextWeightB": "0.74",
+    "medianPersonaliseMsB": 139
+  },
+  {
+    "segment": "human-direct",
+    "A": "0/15",
+    "B": "4/22",
+    "pBbetter": "0.94",
+    "nextWeightB": "0.90",
+    "medianPersonaliseMsB": 113
+  }
+]

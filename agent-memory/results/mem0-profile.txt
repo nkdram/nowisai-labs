@@ -1,0 +1,50 @@
+Loading weights:   0%|          | 0/103 [00:00<?, ?it/s]Loading weights:   3%|▎         | 3/103 [00:00<00:07, 13.05it/s]Loading weights: 100%|██████████| 103/103 [00:00<00:00, 392.48it/s]
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+D:\RAM\nowisai-labs\agent-memory\py\.venv\Lib\site-packages\mem0\embeddings\huggingface.py:29: FutureWarning: The `get_sentence_embedding_dimension` method has been renamed to `get_embedding_dimension`.
+  self.config.embedding_dims = self.config.embedding_dims or self.model.get_sentence_embedding_dimension()
+Failed to load spaCy lemma model: spaCy is not installed. Install it with: pip install mem0ai[nlp]
+Failed to load spaCy full model: spaCy is not installed. Install it with: pip install mem0ai[nlp]
+fastembed not installed - BM25 keyword search disabled. Install it with: pip install "mem0ai[extras]"
+         113287 function calls (100529 primitive calls) in 31.337 seconds
+
+   Ordered by: cumulative time
+   List reduced from 492 to 25 due to restriction <25>
+
+   ncalls  tottime  percall  cumtime  percall filename:lineno(function)
+        3    0.000    0.000   30.916   10.305 D:\RAM\nowisai-labs\agent-memory\py\.venv\Lib\site-packages\sentence_transformers\sentence_transformer\model.py:767(encode)
+        3    0.000    0.000   30.914   10.305 D:\RAM\nowisai-labs\agent-memory\py\.venv\Lib\site-packages\torch\utils\_contextlib.py:154(inference_mode)
+        3    0.001    0.000   30.599   10.200 D:\RAM\nowisai-labs\agent-memory\py\.venv\Lib\site-packages\sentence_transformers\sentence_transformer\model.py:934(_inference)
+    348/3    0.047    0.000   30.546   10.182 D:\RAM\nowisai-labs\agent-memory\py\.venv\Lib\site-packages\torch\nn\modules\module.py:1783(_wrapped_call_impl)
+    348/3    0.014    0.000   30.546   10.182 D:\RAM\nowisai-labs\agent-memory\py\.venv\Lib\site-packages\torch\nn\modules\module.py:1791(_call_impl)
+        3    0.000    0.000   30.545   10.182 D:\RAM\nowisai-labs\agent-memory\py\.venv\Lib\site-packages\sentence_transformers\base\model.py:627(forward)
+        3    0.000    0.000   30.542   10.181 D:\RAM\nowisai-labs\agent-memory\py\.venv\Lib\site-packages\sentence_transformers\base\modules\transformer.py:1636(forward)
+        3    0.000    0.000   30.541   10.180 D:\RAM\nowisai-labs\agent-memory\py\.venv\Lib\site-packages\transformers\utils\generic.py:1157(wrapper)
+        3    0.000    0.000   30.540   10.180 D:\RAM\nowisai-labs\agent-memory\py\.venv\Lib\site-packages\transformers\utils\output_capturing.py:326(wrapper)
+     63/3    0.004    0.000   30.539   10.180 D:\RAM\nowisai-labs\agent-memory\py\.venv\Lib\site-packages\transformers\utils\deprecation.py:126(wrapped_func)
+        3    0.001    0.000   30.536   10.179 D:\RAM\nowisai-labs\agent-memory\py\.venv\Lib\site-packages\transformers\models\bert\modeling_bert.py:623(forward)
+       18    0.001    0.000   29.587    1.644 D:\RAM\nowisai-labs\agent-memory\py\.venv\Lib\site-packages\transformers\modeling_layers.py:89(forward_with_checkpointing)
+       18    0.001    0.000   29.555    1.642 D:\RAM\nowisai-labs\agent-memory\py\.venv\Lib\site-packages\transformers\models\bert\modeling_bert.py:376(forward)
+      7/5    0.001    0.000   28.963    5.793 D:\RAM\nowisai-labs\agent-memory\py\.venv\Lib\site-packages\torch\autograd\grad_mode.py:294(__exit__)
+        3    0.001    0.000   23.265    7.755 D:\RAM\nowisai-labs\agent-memory\py\.venv\Lib\site-packages\transformers\models\bert\modeling_bert.py:428(forward)
+      111    0.004    0.000   18.206    0.164 D:\RAM\nowisai-labs\agent-memory\py\.venv\Lib\site-packages\torch\nn\modules\linear.py:130(forward)
+      111   18.201    0.164   18.201    0.164 {built-in method torch._C._nn.linear}
+       18    0.001    0.000   16.912    0.940 D:\RAM\nowisai-labs\agent-memory\py\.venv\Lib\site-packages\transformers\models\bert\modeling_bert.py:305(forward)
+       18    0.002    0.000   12.669    0.704 D:\RAM\nowisai-labs\agent-memory\py\.venv\Lib\site-packages\transformers\pytorch_utils.py:124(apply_chunking_to_forward)
+       18    0.001    0.000   12.657    0.703 D:\RAM\nowisai-labs\agent-memory\py\.venv\Lib\site-packages\transformers\models\bert\modeling_bert.py:416(feed_forward_chunk)
+       18    0.009    0.001   11.223    0.623 D:\RAM\nowisai-labs\agent-memory\py\.venv\Lib\site-packages\transformers\models\bert\modeling_bert.py:165(forward)
+        1    0.000    0.000   10.444   10.444 D:\RAM\nowisai-labs\agent-memory\py\.venv\Lib\site-packages\sentence_transformers\util\decorators.py:34(wrapper)
+       18    0.004    0.000    7.274    0.404 D:\RAM\nowisai-labs\agent-memory\py\.venv\Lib\site-packages\transformers\models\bert\modeling_bert.py:349(forward)
+       39    0.001    0.000    6.200    0.159 D:\RAM\nowisai-labs\agent-memory\py\.venv\Lib\site-packages\torch\nn\modules\normalization.py:227(forward)
+       39    0.002    0.000    6.199    0.159 D:\RAM\nowisai-labs\agent-memory\py\.venv\Lib\site-packages\torch\nn\functional.py:2972(layer_norm)
+
+
+
+Exception ignored in: <function QdrantClient.__del__ at 0x000001BA9E051760>
+Traceback (most recent call last):
+  File "D:\RAM\nowisai-labs\agent-memory\py\.venv\Lib\site-packages\qdrant_client\qdrant_client.py", line 172, in __del__
+  File "D:\RAM\nowisai-labs\agent-memory\py\.venv\Lib\site-packages\qdrant_client\qdrant_client.py", line 181, in close
+  File "D:\RAM\nowisai-labs\agent-memory\py\.venv\Lib\site-packages\qdrant_client\local\qdrant_local.py", line 116, in close
+  File "D:\RAM\nowisai-labs\agent-memory\py\.venv\Lib\site-packages\portalocker\portalocker.py", line 844, in unlock
+  File "D:\RAM\nowisai-labs\agent-memory\py\.venv\Lib\site-packages\portalocker\portalocker.py", line 717, in unlock
+  File "D:\RAM\nowisai-labs\agent-memory\py\.venv\Lib\site-packages\portalocker\portalocker.py", line 326, in _prepare_windows_file
+ModuleNotFoundError: import of typing halted; None in sys.modules

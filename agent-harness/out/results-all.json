@@ -1,0 +1,1479 @@
+[
+ {
+  "harness": "raw-loop",
+  "run": 1,
+  "model": "anthropic/claude-haiku-5.5",
+  "ok": true,
+  "answer": "244.43 USD",
+  "ms": 4027,
+  "modelCalls": 3,
+  "okCalls": 3,
+  "firstCall": {
+   "systemChars": 87,
+   "tools": 2,
+   "reqBytes": 1085,
+   "input": 632
+  },
+  "tokens": {
+   "input": 2622,
+   "output": 414,
+   "cacheRead": 0,
+   "reqBytes": 5262
+  },
+  "costListUsd": 0.000469,
+  "costReportedUsd": 0.0004692,
+  "toolCalls": [
+   "get_order(A-1001)",
+   "get_order(A-1002)",
+   "convert_currency(120.5,EUR,USD)",
+   "convert_currency(89.99,GBP,USD)"
+  ],
+  "reported": null,
+  "calls": [
+   {
+    "path": "/api/v1/chat/completions",
+    "status": 200,
+    "model": "anthropic/claude-haiku-5.5",
+    "stream": false,
+    "tools": 2,
+    "systemChars": 87,
+    "messages": 2,
+    "input": 632,
+    "output": 101,
+    "cacheRead": 0,
+    "cacheWrite": 0,
+    "ms": 1473
+   },
+   {
+    "path": "/api/v1/chat/completions",
+    "status": 200,
+    "model": "anthropic/claude-haiku-5.5",
+    "stream": false,
+    "tools": 2,
+    "systemChars": 87,
+    "messages": 5,
+    "input": 851,
+    "output": 191,
+    "cacheRead": 0,
+    "cacheWrite": 0,
+    "ms": 1197
+   },
+   {
+    "path": "/api/v1/chat/completions",
+    "status": 200,
+    "model": "anthropic/claude-haiku-5.5",
+    "stream": false,
+    "tools": 2,
+    "systemChars": 87,
+    "messages": 8,
+    "input": 1139,
+    "output": 122,
+    "cacheRead": 0,
+    "cacheWrite": 0,
+    "ms": 1125
+   }
+  ]
+ },
+ {
+  "harness": "raw-loop",
+  "run": 2,
+  "model": "anthropic/claude-haiku-5.5",
+  "ok": true,
+  "answer": "244.43",
+  "ms": 3486,
+  "modelCalls": 3,
+  "okCalls": 3,
+  "firstCall": {
+   "systemChars": 87,
+   "tools": 2,
+   "reqBytes": 1085,
+   "input": 632
+  },
+  "tokens": {
+   "input": 2622,
+   "output": 340,
+   "cacheRead": 0,
+   "reqBytes": 5262
+  },
+  "costListUsd": 0.000432,
+  "costReportedUsd": 0.0004322,
+  "toolCalls": [
+   "get_order(A-1001)",
+   "get_order(A-1002)",
+   "convert_currency(120.5,EUR,USD)",
+   "convert_currency(89.99,GBP,USD)"
+  ],
+  "reported": null,
+  "calls": [
+   {
+    "path": "/api/v1/chat/completions",
+    "status": 200,
+    "model": "anthropic/claude-haiku-5.5",
+    "stream": false,
+    "tools": 2,
+    "systemChars": 87,
+    "messages": 2,
+    "input": 632,
+    "output": 101,
+    "cacheRead": 0,
+    "cacheWrite": 0,
+    "ms": 1064
+   },
+   {
+    "path": "/api/v1/chat/completions",
+    "status": 200,
+    "model": "anthropic/claude-haiku-5.5",
+    "stream": false,
+    "tools": 2,
+    "systemChars": 87,
+    "messages": 5,
+    "input": 851,
+    "output": 191,
+    "cacheRead": 0,
+    "cacheWrite": 0,
+    "ms": 1151
+   },
+   {
+    "path": "/api/v1/chat/completions",
+    "status": 200,
+    "model": "anthropic/claude-haiku-5.5",
+    "stream": false,
+    "tools": 2,
+    "systemChars": 87,
+    "messages": 8,
+    "input": 1139,
+    "output": 48,
+    "cacheRead": 0,
+    "cacheWrite": 0,
+    "ms": 1241
+   }
+  ]
+ },
+ {
+  "harness": "raw-loop",
+  "run": 3,
+  "model": "anthropic/claude-haiku-5.5",
+  "ok": true,
+  "answer": "244.43 USD",
+  "ms": 3514,
+  "modelCalls": 3,
+  "okCalls": 3,
+  "firstCall": {
+   "systemChars": 87,
+   "tools": 2,
+   "reqBytes": 1085,
+   "input": 632
+  },
+  "tokens": {
+   "input": 2622,
+   "output": 418,
+   "cacheRead": 0,
+   "reqBytes": 5262
+  },
+  "costListUsd": 0.000471,
+  "costReportedUsd": 0.00047119999999999996,
+  "toolCalls": [
+   "get_order(A-1001)",
+   "get_order(A-1002)",
+   "convert_currency(120.5,EUR,USD)",
+   "convert_currency(89.99,GBP,USD)"
+  ],
+  "reported": null,
+  "calls": [
+   {
+    "path": "/api/v1/chat/completions",
+    "status": 200,
+    "model": "anthropic/claude-haiku-5.5",
+    "stream": false,
+    "tools": 2,
+    "systemChars": 87,
+    "messages": 2,
+    "input": 632,
+    "output": 101,
+    "cacheRead": 0,
+    "cacheWrite": 0,
+    "ms": 1113
+   },
+   {
+    "path": "/api/v1/chat/completions",
+    "status": 200,
+    "model": "anthropic/claude-haiku-5.5",
+    "stream": false,
+    "tools": 2,
+    "systemChars": 87,
+    "messages": 5,
+    "input": 851,
+    "output": 191,
+    "cacheRead": 0,
+    "cacheWrite": 0,
+    "ms": 1274
+   },
+   {
+    "path": "/api/v1/chat/completions",
+    "status": 200,
+    "model": "anthropic/claude-haiku-5.5",
+    "stream": false,
+    "tools": 2,
+    "systemChars": 87,
+    "messages": 8,
+    "input": 1139,
+    "output": 126,
+    "cacheRead": 0,
+    "cacheWrite": 0,
+    "ms": 1067
+   }
+  ]
+ },
+ {
+  "harness": "ai-sdk",
+  "run": 1,
+  "model": "anthropic/claude-haiku-5.5",
+  "ok": true,
+  "answer": "244.43",
+  "ms": 5548,
+  "modelCalls": 3,
+  "okCalls": 3,
+  "firstCall": {
+   "systemChars": 114,
+   "tools": 2,
+   "reqBytes": 1235,
+   "input": 680
+  },
+  "tokens": {
+   "input": 2766,
+   "output": 387,
+   "cacheRead": 0,
+   "reqBytes": 5670
+  },
+  "costListUsd": 0.00047,
+  "costReportedUsd": 0.0004701,
+  "toolCalls": [
+   "get_order(A-1001)",
+   "get_order(A-1002)",
+   "convert_currency(120.5,EUR,USD)",
+   "convert_currency(89.99,GBP,USD)"
+  ],
+  "reported": {
+   "steps": 3,
+   "input": 2766,
+   "output": 387
+  },
+  "calls": [
+   {
+    "path": "/api/v1/chat/completions",
+    "status": 200,
+    "model": "anthropic/claude-haiku-5.5",
+    "stream": false,
+    "tools": 2,
+    "systemChars": 114,
+    "messages": 2,
+    "input": 680,
+    "output": 101,
+    "cacheRead": 0,
+    "cacheWrite": 0,
+    "ms": 890
+   },
+   {
+    "path": "/api/v1/chat/completions",
+    "status": 200,
+    "model": "anthropic/claude-haiku-5.5",
+    "stream": false,
+    "tools": 2,
+    "systemChars": 114,
+    "messages": 5,
+    "input": 899,
+    "output": 191,
+    "cacheRead": 0,
+    "cacheWrite": 0,
+    "ms": 1108
+   },
+   {
+    "path": "/api/v1/chat/completions",
+    "status": 200,
+    "model": "anthropic/claude-haiku-5.5",
+    "stream": false,
+    "tools": 2,
+    "systemChars": 114,
+    "messages": 8,
+    "input": 1187,
+    "output": 95,
+    "cacheRead": 0,
+    "cacheWrite": 0,
+    "ms": 990
+   }
+  ]
+ },
+ {
+  "harness": "ai-sdk",
+  "run": 2,
+  "model": "anthropic/claude-haiku-5.5",
+  "ok": true,
+  "answer": "244.43",
+  "ms": 3254,
+  "modelCalls": 3,
+  "okCalls": 3,
+  "firstCall": {
+   "systemChars": 114,
+   "tools": 2,
+   "reqBytes": 1235,
+   "input": 680
+  },
+  "tokens": {
+   "input": 2766,
+   "output": 378,
+   "cacheRead": 0,
+   "reqBytes": 5670
+  },
+  "costListUsd": 0.000466,
+  "costReportedUsd": 0.00046560000000000004,
+  "toolCalls": [
+   "get_order(A-1001)",
+   "get_order(A-1002)",
+   "convert_currency(120.5,EUR,USD)",
+   "convert_currency(89.99,GBP,USD)"
+  ],
+  "reported": {
+   "steps": 3,
+   "input": 2766,
+   "output": 378
+  },
+  "calls": [
+   {
+    "path": "/api/v1/chat/completions",
+    "status": 200,
+    "model": "anthropic/claude-haiku-5.5",
+    "stream": false,
+    "tools": 2,
+    "systemChars": 114,
+    "messages": 2,
+    "input": 680,
+    "output": 101,
+    "cacheRead": 0,
+    "cacheWrite": 0,
+    "ms": 801
+   },
+   {
+    "path": "/api/v1/chat/completions",
+    "status": 200,
+    "model": "anthropic/claude-haiku-5.5",
+    "stream": false,
+    "tools": 2,
+    "systemChars": 114,
+    "messages": 5,
+    "input": 899,
+    "output": 191,
+    "cacheRead": 0,
+    "cacheWrite": 0,
+    "ms": 1187
+   },
+   {
+    "path": "/api/v1/chat/completions",
+    "status": 200,
+    "model": "anthropic/claude-haiku-5.5",
+    "stream": false,
+    "tools": 2,
+    "systemChars": 114,
+    "messages": 8,
+    "input": 1187,
+    "output": 86,
+    "cacheRead": 0,
+    "cacheWrite": 0,
+    "ms": 1204
+   }
+  ]
+ },
+ {
+  "harness": "ai-sdk",
+  "run": 3,
+  "model": "anthropic/claude-haiku-5.5",
+  "ok": true,
+  "answer": "244.43",
+  "ms": 3325,
+  "modelCalls": 3,
+  "okCalls": 3,
+  "firstCall": {
+   "systemChars": 114,
+   "tools": 2,
+   "reqBytes": 1235,
+   "input": 680
+  },
+  "tokens": {
+   "input": 2766,
+   "output": 387,
+   "cacheRead": 0,
+   "reqBytes": 5670
+  },
+  "costListUsd": 0.00047,
+  "costReportedUsd": 0.0004701,
+  "toolCalls": [
+   "get_order(A-1001)",
+   "get_order(A-1002)",
+   "convert_currency(120.5,EUR,USD)",
+   "convert_currency(89.99,GBP,USD)"
+  ],
+  "reported": {
+   "steps": 3,
+   "input": 2766,
+   "output": 387
+  },
+  "calls": [
+   {
+    "path": "/api/v1/chat/completions",
+    "status": 200,
+    "model": "anthropic/claude-haiku-5.5",
+    "stream": false,
+    "tools": 2,
+    "systemChars": 114,
+    "messages": 2,
+    "input": 680,
+    "output": 101,
+    "cacheRead": 0,
+    "cacheWrite": 0,
+    "ms": 933
+   },
+   {
+    "path": "/api/v1/chat/completions",
+    "status": 200,
+    "model": "anthropic/claude-haiku-5.5",
+    "stream": false,
+    "tools": 2,
+    "systemChars": 114,
+    "messages": 5,
+    "input": 899,
+    "output": 191,
+    "cacheRead": 0,
+    "cacheWrite": 0,
+    "ms": 1164
+   },
+   {
+    "path": "/api/v1/chat/completions",
+    "status": 200,
+    "model": "anthropic/claude-haiku-5.5",
+    "stream": false,
+    "tools": 2,
+    "systemChars": 114,
+    "messages": 8,
+    "input": 1187,
+    "output": 95,
+    "cacheRead": 0,
+    "cacheWrite": 0,
+    "ms": 1153
+   }
+  ]
+ },
+ {
+  "harness": "openai-agents",
+  "run": 1,
+  "model": "anthropic/claude-haiku-5.5",
+  "ok": true,
+  "answer": "244.43 USD",
+  "ms": 3978,
+  "modelCalls": 3,
+  "okCalls": 3,
+  "firstCall": {
+   "systemChars": 87,
+   "tools": 2,
+   "reqBytes": 1192,
+   "input": 666
+  },
+  "tokens": {
+   "input": 2724,
+   "output": 379,
+   "cacheRead": 0,
+   "reqBytes": 5517
+  },
+  "costListUsd": 0.000462,
+  "costReportedUsd": 0.0004619,
+  "toolCalls": [
+   "get_order(A-1001)",
+   "get_order(A-1002)",
+   "convert_currency(120.5,EUR,USD)",
+   "convert_currency(89.99,GBP,USD)"
+  ],
+  "reported": {
+   "input": 2724,
+   "output": 379
+  },
+  "calls": [
+   {
+    "path": "/api/v1/chat/completions",
+    "status": 200,
+    "model": "anthropic/claude-haiku-5.5",
+    "stream": false,
+    "tools": 2,
+    "systemChars": 87,
+    "messages": 2,
+    "input": 666,
+    "output": 101,
+    "cacheRead": 0,
+    "cacheWrite": 0,
+    "ms": 887
+   },
+   {
+    "path": "/api/v1/chat/completions",
+    "status": 200,
+    "model": "anthropic/claude-haiku-5.5",
+    "stream": false,
+    "tools": 2,
+    "systemChars": 87,
+    "messages": 5,
+    "input": 885,
+    "output": 191,
+    "cacheRead": 0,
+    "cacheWrite": 0,
+    "ms": 1106
+   },
+   {
+    "path": "/api/v1/chat/completions",
+    "status": 200,
+    "model": "anthropic/claude-haiku-5.5",
+    "stream": false,
+    "tools": 2,
+    "systemChars": 87,
+    "messages": 8,
+    "input": 1173,
+    "output": 87,
+    "cacheRead": 0,
+    "cacheWrite": 0,
+    "ms": 948
+   }
+  ]
+ },
+ {
+  "harness": "openai-agents",
+  "run": 2,
+  "model": "anthropic/claude-haiku-5.5",
+  "ok": true,
+  "answer": "244.43 USD",
+  "ms": 3784,
+  "modelCalls": 3,
+  "okCalls": 3,
+  "firstCall": {
+   "systemChars": 87,
+   "tools": 2,
+   "reqBytes": 1192,
+   "input": 666
+  },
+  "tokens": {
+   "input": 2724,
+   "output": 428,
+   "cacheRead": 0,
+   "reqBytes": 5517
+  },
+  "costListUsd": 0.000486,
+  "costReportedUsd": 0.0004864,
+  "toolCalls": [
+   "get_order(A-1001)",
+   "get_order(A-1002)",
+   "convert_currency(120.5,EUR,USD)",
+   "convert_currency(89.99,GBP,USD)"
+  ],
+  "reported": {
+   "input": 2724,
+   "output": 428
+  },
+  "calls": [
+   {
+    "path": "/api/v1/chat/completions",
+    "status": 200,
+    "model": "anthropic/claude-haiku-5.5",
+    "stream": false,
+    "tools": 2,
+    "systemChars": 87,
+    "messages": 2,
+    "input": 666,
+    "output": 101,
+    "cacheRead": 0,
+    "cacheWrite": 0,
+    "ms": 1035
+   },
+   {
+    "path": "/api/v1/chat/completions",
+    "status": 200,
+    "model": "anthropic/claude-haiku-5.5",
+    "stream": false,
+    "tools": 2,
+    "systemChars": 87,
+    "messages": 5,
+    "input": 885,
+    "output": 191,
+    "cacheRead": 0,
+    "cacheWrite": 0,
+    "ms": 1194
+   },
+   {
+    "path": "/api/v1/chat/completions",
+    "status": 200,
+    "model": "anthropic/claude-haiku-5.5",
+    "stream": false,
+    "tools": 2,
+    "systemChars": 87,
+    "messages": 8,
+    "input": 1173,
+    "output": 136,
+    "cacheRead": 0,
+    "cacheWrite": 0,
+    "ms": 1457
+   }
+  ]
+ },
+ {
+  "harness": "openai-agents",
+  "run": 3,
+  "model": "anthropic/claude-haiku-5.5",
+  "ok": true,
+  "answer": "244.43",
+  "ms": 3078,
+  "modelCalls": 3,
+  "okCalls": 3,
+  "firstCall": {
+   "systemChars": 87,
+   "tools": 2,
+   "reqBytes": 1192,
+   "input": 666
+  },
+  "tokens": {
+   "input": 2724,
+   "output": 334,
+   "cacheRead": 0,
+   "reqBytes": 5517
+  },
+  "costListUsd": 0.000439,
+  "costReportedUsd": 0.0004394,
+  "toolCalls": [
+   "get_order(A-1001)",
+   "get_order(A-1002)",
+   "convert_currency(120.5,EUR,USD)",
+   "convert_currency(89.99,GBP,USD)"
+  ],
+  "reported": {
+   "input": 2724,
+   "output": 334
+  },
+  "calls": [
+   {
+    "path": "/api/v1/chat/completions",
+    "status": 200,
+    "model": "anthropic/claude-haiku-5.5",
+    "stream": false,
+    "tools": 2,
+    "systemChars": 87,
+    "messages": 2,
+    "input": 666,
+    "output": 101,
+    "cacheRead": 0,
+    "cacheWrite": 0,
+    "ms": 1004
+   },
+   {
+    "path": "/api/v1/chat/completions",
+    "status": 200,
+    "model": "anthropic/claude-haiku-5.5",
+    "stream": false,
+    "tools": 2,
+    "systemChars": 87,
+    "messages": 5,
+    "input": 885,
+    "output": 191,
+    "cacheRead": 0,
+    "cacheWrite": 0,
+    "ms": 1115
+   },
+   {
+    "path": "/api/v1/chat/completions",
+    "status": 200,
+    "model": "anthropic/claude-haiku-5.5",
+    "stream": false,
+    "tools": 2,
+    "systemChars": 87,
+    "messages": 8,
+    "input": 1173,
+    "output": 42,
+    "cacheRead": 0,
+    "cacheWrite": 0,
+    "ms": 855
+   }
+  ]
+ },
+ {
+  "harness": "pi",
+  "run": 1,
+  "model": "anthropic/claude-haiku-5.5",
+  "ok": false,
+  "answer": "",
+  "error": "pi: Connection error.: read ECONNRESET",
+  "ms": 9562,
+  "modelCalls": 0,
+  "okCalls": 0,
+  "firstCall": null,
+  "tokens": {
+   "input": 0,
+   "output": 0,
+   "cacheRead": 0,
+   "reqBytes": 0
+  },
+  "costListUsd": 0,
+  "costReportedUsd": 0,
+  "toolCalls": [],
+  "reported": null,
+  "calls": []
+ },
+ {
+  "harness": "pi",
+  "run": 2,
+  "model": "anthropic/claude-haiku-5.5",
+  "ok": true,
+  "answer": "Sum: 130.14 + 114.2873 = 244.4273, which rounds to 244.43.\n\n244.43",
+  "ms": 3413,
+  "modelCalls": 3,
+  "okCalls": 3,
+  "firstCall": {
+   "systemChars": 87,
+   "tools": 2,
+   "reqBytes": 1251,
+   "input": 631
+  },
+  "tokens": {
+   "input": 2653,
+   "output": 354,
+   "cacheRead": 2645,
+   "reqBytes": 5783
+  },
+  "costListUsd": 0.000204,
+  "costReportedUsd": 0.00020425,
+  "toolCalls": [
+   "get_order(A-1001)",
+   "get_order(A-1002)",
+   "convert_currency(120.5,EUR,USD)",
+   "convert_currency(89.99,GBP,USD)"
+  ],
+  "reported": {
+   "input": 8,
+   "output": 354,
+   "cost": 0.00020425
+  },
+  "calls": [
+   {
+    "path": "/api/v1/messages?beta=true",
+    "status": 200,
+    "model": "anthropic/claude-haiku-5.5",
+    "stream": true,
+    "tools": 2,
+    "systemChars": 87,
+    "messages": 1,
+    "input": 631,
+    "output": 112,
+    "cacheRead": 627,
+    "cacheWrite": 0,
+    "ms": 1181
+   },
+   {
+    "path": "/api/v1/messages?beta=true",
+    "status": 200,
+    "model": "anthropic/claude-haiku-5.5",
+    "stream": true,
+    "tools": 2,
+    "systemChars": 87,
+    "messages": 3,
+    "input": 861,
+    "output": 203,
+    "cacheRead": 859,
+    "cacheWrite": 0,
+    "ms": 1395
+   },
+   {
+    "path": "/api/v1/messages?beta=true",
+    "status": 200,
+    "model": "anthropic/claude-haiku-5.5",
+    "stream": true,
+    "tools": 2,
+    "systemChars": 87,
+    "messages": 5,
+    "input": 1161,
+    "output": 39,
+    "cacheRead": 1159,
+    "cacheWrite": 0,
+    "ms": 700
+   }
+  ]
+ },
+ {
+  "harness": "pi",
+  "run": 3,
+  "model": "anthropic/claude-haiku-5.5",
+  "ok": true,
+  "answer": "Sum: 130.14 + 114.2873 = 244.4273, which rounds to **244.43**",
+  "ms": 2930,
+  "modelCalls": 3,
+  "okCalls": 3,
+  "firstCall": {
+   "systemChars": 87,
+   "tools": 2,
+   "reqBytes": 1251,
+   "input": 631
+  },
+  "tokens": {
+   "input": 2641,
+   "output": 338,
+   "cacheRead": 2345,
+   "reqBytes": 5722
+  },
+  "costListUsd": 0.000222,
+  "costReportedUsd": 0.00022925000000000002,
+  "toolCalls": [
+   "get_order(A-1001)",
+   "get_order(A-1002)",
+   "convert_currency(120.5,EUR,USD)",
+   "convert_currency(89.99,GBP,USD)"
+  ],
+  "reported": {
+   "input": 8,
+   "output": 338,
+   "cost": 0.00022925000000000002
+  },
+  "calls": [
+   {
+    "path": "/api/v1/messages?beta=true",
+    "status": 200,
+    "model": "anthropic/claude-haiku-5.5",
+    "stream": true,
+    "tools": 2,
+    "systemChars": 87,
+    "messages": 1,
+    "input": 631,
+    "output": 112,
+    "cacheRead": 627,
+    "cacheWrite": 0,
+    "ms": 908
+   },
+   {
+    "path": "/api/v1/messages?beta=true",
+    "status": 200,
+    "model": "anthropic/claude-haiku-5.5",
+    "stream": true,
+    "tools": 2,
+    "systemChars": 87,
+    "messages": 3,
+    "input": 861,
+    "output": 191,
+    "cacheRead": 859,
+    "cacheWrite": 0,
+    "ms": 1150
+   },
+   {
+    "path": "/api/v1/messages?beta=true",
+    "status": 200,
+    "model": "anthropic/claude-haiku-5.5",
+    "stream": true,
+    "tools": 2,
+    "systemChars": 87,
+    "messages": 5,
+    "input": 1149,
+    "output": 35,
+    "cacheRead": 859,
+    "cacheWrite": 288,
+    "ms": 819
+   }
+  ]
+ },
+ {
+  "harness": "claude-agent-sdk",
+  "run": 1,
+  "model": "anthropic/claude-haiku-5.5",
+  "ok": true,
+  "answer": "USD 244.43",
+  "ms": 16286,
+  "modelCalls": 3,
+  "okCalls": 3,
+  "firstCall": {
+   "systemChars": 230,
+   "tools": 3,
+   "reqBytes": 3785,
+   "input": 1339
+  },
+  "tokens": {
+   "input": 4899,
+   "output": 447,
+   "cacheRead": 4893,
+   "reqBytes": 13564
+  },
+  "costListUsd": 0.000273,
+  "costReportedUsd": 0.00027302999999999995,
+  "toolCalls": [
+   "get_order(A-1001)",
+   "get_order(A-1002)",
+   "convert_currency(120.5,EUR,USD)",
+   "convert_currency(89.99,GBP,USD)"
+  ],
+  "reported": {
+   "turns": 5,
+   "cost": 0.00027302999999999995,
+   "usage": {
+    "input_tokens": 6,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 4893,
+    "output_tokens": 447,
+    "output_tokens_details": {
+     "thinking_tokens": 119
+    },
+    "server_tool_use": {
+     "web_search_requests": 0,
+     "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+     "ephemeral_1h_input_tokens": 0,
+     "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [],
+    "speed": "standard",
+    "fallback_credit": null
+   }
+  },
+  "calls": [
+   {
+    "path": "/api/v1/messages?beta=true",
+    "status": 200,
+    "model": "anthropic/claude-haiku-5.5",
+    "stream": true,
+    "tools": 3,
+    "systemChars": 230,
+    "messages": 2,
+    "input": 1339,
+    "output": 115,
+    "cacheRead": 1337,
+    "cacheWrite": 0,
+    "ms": 1146
+   },
+   {
+    "path": "/api/v1/messages?beta=true",
+    "status": 200,
+    "model": "anthropic/claude-haiku-5.5",
+    "stream": true,
+    "tools": 3,
+    "systemChars": 230,
+    "messages": 5,
+    "input": 1610,
+    "output": 205,
+    "cacheRead": 1608,
+    "cacheWrite": 0,
+    "ms": 1121
+   },
+   {
+    "path": "/api/v1/messages?beta=true",
+    "status": 200,
+    "model": "anthropic/claude-haiku-5.5",
+    "stream": true,
+    "tools": 3,
+    "systemChars": 230,
+    "messages": 8,
+    "input": 1950,
+    "output": 127,
+    "cacheRead": 1948,
+    "cacheWrite": 0,
+    "ms": 1280
+   }
+  ]
+ },
+ {
+  "harness": "claude-agent-sdk",
+  "run": 2,
+  "model": "anthropic/claude-haiku-5.5",
+  "ok": true,
+  "answer": "244.43",
+  "ms": 18914,
+  "modelCalls": 3,
+  "okCalls": 3,
+  "firstCall": {
+   "systemChars": 230,
+   "tools": 3,
+   "reqBytes": 3785,
+   "input": 1339
+  },
+  "tokens": {
+   "input": 4899,
+   "output": 409,
+   "cacheRead": 4893,
+   "reqBytes": 13564
+  },
+  "costListUsd": 0.000254,
+  "costReportedUsd": 0.00025403,
+  "toolCalls": [
+   "get_order(A-1001)",
+   "get_order(A-1002)",
+   "convert_currency(120.5,EUR,USD)",
+   "convert_currency(89.99,GBP,USD)"
+  ],
+  "reported": {
+   "turns": 5,
+   "cost": 0.00025403,
+   "usage": {
+    "input_tokens": 6,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 4893,
+    "output_tokens": 409,
+    "output_tokens_details": {
+     "thinking_tokens": 84
+    },
+    "server_tool_use": {
+     "web_search_requests": 0,
+     "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+     "ephemeral_1h_input_tokens": 0,
+     "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [],
+    "speed": "standard",
+    "fallback_credit": null
+   }
+  },
+  "calls": [
+   {
+    "path": "/api/v1/messages?beta=true",
+    "status": 200,
+    "model": "anthropic/claude-haiku-5.5",
+    "stream": true,
+    "tools": 3,
+    "systemChars": 230,
+    "messages": 2,
+    "input": 1339,
+    "output": 115,
+    "cacheRead": 1337,
+    "cacheWrite": 0,
+    "ms": 933
+   },
+   {
+    "path": "/api/v1/messages?beta=true",
+    "status": 200,
+    "model": "anthropic/claude-haiku-5.5",
+    "stream": true,
+    "tools": 3,
+    "systemChars": 230,
+    "messages": 5,
+    "input": 1610,
+    "output": 205,
+    "cacheRead": 1608,
+    "cacheWrite": 0,
+    "ms": 1058
+   },
+   {
+    "path": "/api/v1/messages?beta=true",
+    "status": 200,
+    "model": "anthropic/claude-haiku-5.5",
+    "stream": true,
+    "tools": 3,
+    "systemChars": 230,
+    "messages": 8,
+    "input": 1950,
+    "output": 89,
+    "cacheRead": 1948,
+    "cacheWrite": 0,
+    "ms": 874
+   }
+  ]
+ },
+ {
+  "harness": "claude-agent-sdk",
+  "run": 3,
+  "model": "anthropic/claude-haiku-5.5",
+  "ok": true,
+  "answer": "244.43",
+  "ms": 33384,
+  "modelCalls": 3,
+  "okCalls": 3,
+  "firstCall": {
+   "systemChars": 230,
+   "tools": 3,
+   "reqBytes": 3785,
+   "input": 1339
+  },
+  "tokens": {
+   "input": 4899,
+   "output": 427,
+   "cacheRead": 4893,
+   "reqBytes": 13564
+  },
+  "costListUsd": 0.000263,
+  "costReportedUsd": 0.00026303,
+  "toolCalls": [
+   "get_order(A-1001)",
+   "get_order(A-1002)",
+   "convert_currency(120.5,EUR,USD)",
+   "convert_currency(89.99,GBP,USD)"
+  ],
+  "reported": {
+   "turns": 5,
+   "cost": 0.00026303,
+   "usage": {
+    "input_tokens": 6,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 4893,
+    "output_tokens": 427,
+    "output_tokens_details": {
+     "thinking_tokens": 102
+    },
+    "server_tool_use": {
+     "web_search_requests": 0,
+     "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+     "ephemeral_1h_input_tokens": 0,
+     "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [],
+    "speed": "standard",
+    "fallback_credit": null
+   }
+  },
+  "calls": [
+   {
+    "path": "/api/v1/messages?beta=true",
+    "status": 200,
+    "model": "anthropic/claude-haiku-5.5",
+    "stream": true,
+    "tools": 3,
+    "systemChars": 230,
+    "messages": 2,
+    "input": 1339,
+    "output": 115,
+    "cacheRead": 1337,
+    "cacheWrite": 0,
+    "ms": 972
+   },
+   {
+    "path": "/api/v1/messages?beta=true",
+    "status": 200,
+    "model": "anthropic/claude-haiku-5.5",
+    "stream": true,
+    "tools": 3,
+    "systemChars": 230,
+    "messages": 5,
+    "input": 1610,
+    "output": 205,
+    "cacheRead": 1608,
+    "cacheWrite": 0,
+    "ms": 1090
+   },
+   {
+    "path": "/api/v1/messages?beta=true",
+    "status": 200,
+    "model": "anthropic/claude-haiku-5.5",
+    "stream": true,
+    "tools": 3,
+    "systemChars": 230,
+    "messages": 8,
+    "input": 1950,
+    "output": 107,
+    "cacheRead": 1948,
+    "cacheWrite": 0,
+    "ms": 994
+   }
+  ]
+ },
+ {
+  "harness": "claude-agent-sdk+preset",
+  "run": 1,
+  "model": "anthropic/claude-haiku-5.5",
+  "ok": true,
+  "answer": "**244.43 USD**",
+  "ms": 14194,
+  "modelCalls": 3,
+  "okCalls": 3,
+  "firstCall": {
+   "systemChars": 9700,
+   "tools": 3,
+   "reqBytes": 13876,
+   "input": 4472
+  },
+  "tokens": {
+   "input": 14298,
+   "output": 367,
+   "cacheRead": 9211,
+   "reqBytes": 43837
+  },
+  "costListUsd": 0.000784,
+  "costReportedUsd": 0.000911335,
+  "toolCalls": [
+   "get_order(A-1001)",
+   "get_order(A-1002)",
+   "convert_currency(120.5,EUR,USD)",
+   "convert_currency(89.99,GBP,USD)"
+  ],
+  "reported": {
+   "turns": 5,
+   "cost": 0.000911335,
+   "usage": {
+    "input_tokens": 6,
+    "cache_creation_input_tokens": 5081,
+    "cache_read_input_tokens": 9211,
+    "output_tokens": 367,
+    "output_tokens_details": {
+     "thinking_tokens": 37
+    },
+    "server_tool_use": {
+     "web_search_requests": 0,
+     "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+     "ephemeral_1h_input_tokens": 0,
+     "ephemeral_5m_input_tokens": 5081
+    },
+    "inference_geo": "global",
+    "iterations": [],
+    "speed": "standard",
+    "fallback_credit": null
+   }
+  },
+  "calls": [
+   {
+    "path": "/api/v1/messages?beta=true",
+    "status": 200,
+    "model": "anthropic/claude-haiku-5.5",
+    "stream": true,
+    "tools": 3,
+    "systemChars": 9700,
+    "messages": 2,
+    "input": 4472,
+    "output": 115,
+    "cacheRead": 0,
+    "cacheWrite": 4470,
+    "ms": 1158
+   },
+   {
+    "path": "/api/v1/messages?beta=true",
+    "status": 200,
+    "model": "anthropic/claude-haiku-5.5",
+    "stream": true,
+    "tools": 3,
+    "systemChars": 9700,
+    "messages": 5,
+    "input": 4743,
+    "output": 205,
+    "cacheRead": 4470,
+    "cacheWrite": 271,
+    "ms": 1096
+   },
+   {
+    "path": "/api/v1/messages?beta=true",
+    "status": 200,
+    "model": "anthropic/claude-haiku-5.5",
+    "stream": true,
+    "tools": 3,
+    "systemChars": 9700,
+    "messages": 8,
+    "input": 5083,
+    "output": 47,
+    "cacheRead": 4741,
+    "cacheWrite": 340,
+    "ms": 707
+   }
+  ]
+ },
+ {
+  "harness": "claude-agent-sdk+preset",
+  "run": 2,
+  "model": "anthropic/claude-haiku-5.5",
+  "ok": true,
+  "answer": "244.43 USD",
+  "ms": 16173,
+  "modelCalls": 3,
+  "okCalls": 3,
+  "firstCall": {
+   "systemChars": 9700,
+   "tools": 3,
+   "reqBytes": 13876,
+   "input": 4472
+  },
+  "tokens": {
+   "input": 14298,
+   "output": 403,
+   "cacheRead": 14292,
+   "reqBytes": 43837
+  },
+  "costListUsd": 0.000345,
+  "costReportedUsd": 0.00034502000000000003,
+  "toolCalls": [
+   "get_order(A-1001)",
+   "get_order(A-1002)",
+   "convert_currency(120.5,EUR,USD)",
+   "convert_currency(89.99,GBP,USD)"
+  ],
+  "reported": {
+   "turns": 5,
+   "cost": 0.00034502000000000003,
+   "usage": {
+    "input_tokens": 6,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 14292,
+    "output_tokens": 403,
+    "output_tokens_details": {
+     "thinking_tokens": 75
+    },
+    "server_tool_use": {
+     "web_search_requests": 0,
+     "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+     "ephemeral_1h_input_tokens": 0,
+     "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [],
+    "speed": "standard",
+    "fallback_credit": null
+   }
+  },
+  "calls": [
+   {
+    "path": "/api/v1/messages?beta=true",
+    "status": 200,
+    "model": "anthropic/claude-haiku-5.5",
+    "stream": true,
+    "tools": 3,
+    "systemChars": 9700,
+    "messages": 2,
+    "input": 4472,
+    "output": 115,
+    "cacheRead": 4470,
+    "cacheWrite": 0,
+    "ms": 938
+   },
+   {
+    "path": "/api/v1/messages?beta=true",
+    "status": 200,
+    "model": "anthropic/claude-haiku-5.5",
+    "stream": true,
+    "tools": 3,
+    "systemChars": 9700,
+    "messages": 5,
+    "input": 4743,
+    "output": 205,
+    "cacheRead": 4741,
+    "cacheWrite": 0,
+    "ms": 1096
+   },
+   {
+    "path": "/api/v1/messages?beta=true",
+    "status": 200,
+    "model": "anthropic/claude-haiku-5.5",
+    "stream": true,
+    "tools": 3,
+    "systemChars": 9700,
+    "messages": 8,
+    "input": 5083,
+    "output": 83,
+    "cacheRead": 5081,
+    "cacheWrite": 0,
+    "ms": 1071
+   }
+  ]
+ },
+ {
+  "harness": "claude-agent-sdk+preset",
+  "run": 3,
+  "model": "anthropic/claude-haiku-5.5",
+  "ok": true,
+  "answer": "244.43",
+  "ms": 14996,
+  "modelCalls": 3,
+  "okCalls": 3,
+  "firstCall": {
+   "systemChars": 9700,
+   "tools": 3,
+   "reqBytes": 13876,
+   "input": 4472
+  },
+  "tokens": {
+   "input": 14298,
+   "output": 362,
+   "cacheRead": 14292,
+   "reqBytes": 43837
+  },
+  "costListUsd": 0.000325,
+  "costReportedUsd": 0.00032452,
+  "toolCalls": [
+   "get_order(A-1001)",
+   "get_order(A-1002)",
+   "convert_currency(120.5,EUR,USD)",
+   "convert_currency(89.99,GBP,USD)"
+  ],
+  "reported": {
+   "turns": 5,
+   "cost": 0.00032452,
+   "usage": {
+    "input_tokens": 6,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 14292,
+    "output_tokens": 362,
+    "output_tokens_details": {
+     "thinking_tokens": 37
+    },
+    "server_tool_use": {
+     "web_search_requests": 0,
+     "web_fetch_requests": 0
+    },
+    "service_tier": "standard",
+    "cache_creation": {
+     "ephemeral_1h_input_tokens": 0,
+     "ephemeral_5m_input_tokens": 0
+    },
+    "inference_geo": "global",
+    "iterations": [],
+    "speed": "standard",
+    "fallback_credit": null
+   }
+  },
+  "calls": [
+   {
+    "path": "/api/v1/messages?beta=true",
+    "status": 200,
+    "model": "anthropic/claude-haiku-5.5",
+    "stream": true,
+    "tools": 3,
+    "systemChars": 9700,
+    "messages": 2,
+    "input": 4472,
+    "output": 115,
+    "cacheRead": 4470,
+    "cacheWrite": 0,
+    "ms": 958
+   },
+   {
+    "path": "/api/v1/messages?beta=true",
+    "status": 200,
+    "model": "anthropic/claude-haiku-5.5",
+    "stream": true,
+    "tools": 3,
+    "systemChars": 9700,
+    "messages": 5,
+    "input": 4743,
+    "output": 205,
+    "cacheRead": 4741,
+    "cacheWrite": 0,
+    "ms": 1162
+   },
+   {
+    "path": "/api/v1/messages?beta=true",
+    "status": 200,
+    "model": "anthropic/claude-haiku-5.5",
+    "stream": true,
+    "tools": 3,
+    "systemChars": 9700,
+    "messages": 8,
+    "input": 5083,
+    "output": 42,
+    "cacheRead": 5081,
+    "cacheWrite": 0,
+    "ms": 762
+   }
+  ]
+ }
+]

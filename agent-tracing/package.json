@@ -1,0 +1,29 @@
+{
+  "name": "nowisai-agent-tracing",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "description": "Planner -> builder (tools) -> reviewer demo traced with OpenTelemetry GenAI conventions and the Langfuse SDK.",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "start": "node src/run.ts",
+    "viewer": "node viewer/build.ts",
+    "shots": "node scripts/screenshots.mjs"
+  },
+  "dependencies": {
+    "@langfuse/client": "^6.2.0",
+    "@langfuse/core": "^6.2.0",
+    "@langfuse/otel": "^6.2.0",
+    "@langfuse/tracing": "^6.2.0",
+    "@opentelemetry/api": "^1.9.0",
+    "@opentelemetry/core": "^2.12.1",
+    "@opentelemetry/exporter-trace-otlp-proto": "^0.223.2",
+    "@opentelemetry/otlp-transformer": "^0.223.2",
+    "@opentelemetry/resources": "^2.12.1",
+    "@opentelemetry/sdk-trace-base": "^2.12.1",
+    "@opentelemetry/sdk-trace-node": "^2.12.1"
+  }
+}

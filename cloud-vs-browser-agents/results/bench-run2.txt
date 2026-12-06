@@ -1,0 +1,30 @@
+cloud-vs-browser-agents on http://localhost:5181 (cloud model google/gemini-3.1-flash-lite)
+[webgpu-cold] console: Failed to load resource: the server responded with a status of 404 (Not Found)
+
+== webgpu-cold (275997 ms wall) 
+  45869 ms  browser Whisper tiny.en: load + first transcript  14.7 s of audio
+   9432 ms  browser Whisper tiny.en: warm transcript  
+     11 ms  browser Mask personal data  found NAME, EMAIL, CARD_LAST4
+  16409 ms  browser MiniLM: load + embed 18 exemplars  
+    544 ms  browser MiniLM intent: per query (p50)  accuracy 22/24 on held-out set
+    676 ms  browser Route this request  refund_request (cos 0.74)
+   3034 ms  cloud   Cloud agent (AI SDK ToolLoopAgent)  3 steps, tools: findCharges → proposeRefund, $0.00036
+      1 ms  browser Unmask reply on device  
+ 135155 ms  browser SmolLM2-360M: load + first reply  Welcome, user, to our billing system. We appreciate your patience and understand
+  20259 ms  browser SmolLM2-360M: warm reply (40 tokens max)  I'm glad you're here, so please, type in your password and then press Enter. Sho
+   2037 ms  cloud   Baseline: cloud intent on raw text  refund_request, $0.000056
+    946 ms  cloud   Baseline: cloud intent per query (p50)  accuracy 24/24, $0.00108 total
+    799 ms  cloud   Baseline: cloud speech-to-text (raw audio)  $0.000255
+
+== wasm-warm (264723 ms wall) 
+ 143529 ms  browser Whisper tiny.en: load + first transcript  14.7 s of audio
+  21356 ms  browser Whisper tiny.en: warm transcript  
+      5 ms  browser Mask personal data  found NAME, EMAIL, CARD_LAST4
+   2324 ms  browser MiniLM: load + embed 18 exemplars  
+     61 ms  browser MiniLM intent: per query (p50)  accuracy 22/24 on held-out set
+    161 ms  browser Route this request  refund_request (cos 0.74)
+   2592 ms  cloud   Cloud agent (AI SDK ToolLoopAgent)  3 steps, tools: findCharges → proposeRefund, $0.000373
+      1 ms  browser Unmask reply on device  
+  67232 ms  browser SmolLM2-360M: load + first reply  Here is the friendly response: "Welcome to our billing system. Please go to the 
+  23556 ms  browser SmolLM2-360M: warm reply (40 tokens max)  Hey, you're cool with that. I'll be happy to help you understand and answer your
+EXIT 0

@@ -1,0 +1,42 @@
+cloud-vs-browser-agents on http://localhost:5181 (cloud model google/gemini-3.1-flash-lite)
+[webgpu-cold] console: Failed to load resource: the server responded with a status of 404 (Not Found)
+
+== webgpu-cold (309676 ms wall) 
+  39895 ms  browser Whisper tiny.en: load + first transcript  14.7 s of audio
+  10644 ms  browser Whisper tiny.en: warm transcript  
+     13 ms  browser Mask personal data  found NAME, CARD_LAST4
+  18640 ms  browser MiniLM: load + embed 18 exemplars  
+    582 ms  browser MiniLM intent: per query (p50)  accuracy 22/24 on held-out set
+    816 ms  browser Route this request  refund_request (cos 0.73)
+   8371 ms  cloud   Cloud agent (AI SDK ToolLoopAgent)  2 steps, tools: findCharges, $0.000233
+      1 ms  browser Unmask reply on device  
+ 157644 ms  browser SmolLM2-360M: load + first reply  I've checked the email and confirmed that you've requested our billing service. 
+  25929 ms  browser SmolLM2-360M: warm reply (40 tokens max)  "Good morning, I'm happy to help with that! You just entered a password that req
+   1446 ms  cloud   Baseline: cloud intent on raw text  refund_request, $0.000056
+   1084 ms  cloud   Baseline: cloud intent per query (p50)  accuracy 24/24, $0.00109 total
+   1957 ms  cloud   Baseline: cloud speech-to-text (raw audio)  $0.000255
+
+== webgpu-warm (172205 ms wall) 
+  40187 ms  browser Whisper tiny.en: load + first transcript  14.7 s of audio
+  13305 ms  browser Whisper tiny.en: warm transcript  
+     17 ms  browser Mask personal data  found NAME, CARD_LAST4
+  16125 ms  browser MiniLM: load + embed 18 exemplars  
+    592 ms  browser MiniLM intent: per query (p50)  accuracy 22/24 on held-out set
+    843 ms  browser Route this request  refund_request (cos 0.73)
+   3445 ms  cloud   Cloud agent (AI SDK ToolLoopAgent)  2 steps, tools: findCharges, $0.000232
+      2 ms  browser Unmask reply on device  
+  64614 ms  browser SmolLM2-360M: load + first reply  Ah, yes! We've received the right message regarding your billing question. Pleas
+  14417 ms  browser SmolLM2-360M: warm reply (40 tokens max)  I've just confirmed that you've received a login question, and we'll be able to 
+
+== wasm-warm (302093 ms wall) 
+ 154013 ms  browser Whisper tiny.en: load + first transcript  14.7 s of audio
+  23132 ms  browser Whisper tiny.en: warm transcript  
+      4 ms  browser Mask personal data  found NAME
+   3258 ms  browser MiniLM: load + embed 18 exemplars  
+     67 ms  browser MiniLM intent: per query (p50)  accuracy 22/24 on held-out set
+    242 ms  browser Route this request  refund_request (cos 0.71)
+   2375 ms  cloud   Cloud agent (AI SDK ToolLoopAgent)  2 steps, tools: findCharges, $0.000215
+      0 ms  browser Unmask reply on device  
+  73469 ms  browser SmolLM2-360M: load + first reply  Oh, I'm glad you asked. We have a few questions in from a customer today. Would 
+  39272 ms  browser SmolLM2-360M: warm reply (40 tokens max)  I would say, "I'm here to assist! Please go ahead and ask your question, and we'
+EXIT 0

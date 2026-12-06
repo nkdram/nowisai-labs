@@ -1,0 +1,21 @@
+0 human-direct/A intent=null path=undefined kwMs=undefined from=null score=undefined ms=1 embed=undefined fragmentVisible=false promptApi=null webmcp=false title="Shared notebooks for small teams"
+1 human-from-chat/A intent=null path=undefined kwMs=undefined from=null score=undefined ms=2 embed=undefined fragmentVisible=undefined promptApi=null webmcp=false title="Shared notebooks for small teams"
+2 human-from-chat/B intent=null path=undefined kwMs=undefined from=null score=undefined ms=150 embed=undefined fragmentVisible=false promptApi=unavailable webmcp=false title="Shared notebooks for small teams"
+3 human-from-chat/B intent=null path=minilm kwMs=1.9 from=null score=undefined ms=9700 embed=9643 fragmentVisible=undefined promptApi=unavailable webmcp=false title="Shared notebooks for small teams"
+4 human-from-chat/B intent=pricing path=keywords kwMs=1.7 from=topic score=1 ms=130 embed=undefined fragmentVisible=undefined promptApi=unavailable webmcp=false title="Free for 3, then per seat"
+5 human-direct/B intent=null path=undefined kwMs=undefined from=null score=undefined ms=117 embed=undefined fragmentVisible=false promptApi=unavailable webmcp=false title="Shared notebooks for small teams"
+6 human-from-chat/B intent=security path=keywords kwMs=0.6 from=q score=1 ms=126 embed=undefined fragmentVisible=undefined promptApi=unavailable webmcp=false title="SSO, SCIM and audit logs, ready for IT review"
+7 human-direct/B intent=null path=undefined kwMs=undefined from=null score=undefined ms=94 embed=undefined fragmentVisible=false promptApi=unavailable webmcp=false title="Shared notebooks for small teams"
+10 human-from-chat/B intent=pricing path=keywords kwMs=1.5 from=topic score=1 ms=125 embed=undefined fragmentVisible=undefined promptApi=unavailable webmcp=false title="Free for 3, then per seat"
+20 human-from-chat/B intent=security path=keywords kwMs=1.7 from=q score=1 ms=145 embed=undefined fragmentVisible=undefined promptApi=unavailable webmcp=false title="SSO, SCIM and audit logs, ready for IT review"
+30 human-from-chat/B intent=null path=undefined kwMs=undefined from=null score=undefined ms=96 embed=undefined fragmentVisible=false promptApi=unavailable webmcp=false title="Shared notebooks for small teams"
+40 human-direct/B intent=null path=undefined kwMs=undefined from=null score=undefined ms=95 embed=undefined fragmentVisible=false promptApi=unavailable webmcp=false title="Shared notebooks for small teams"
+50 human-from-chat/A intent=null path=undefined kwMs=undefined from=null score=undefined ms=2 embed=undefined fragmentVisible=false promptApi=null webmcp=false title="Shared notebooks for small teams"
+60 human-direct/B intent=null path=undefined kwMs=undefined from=null score=undefined ms=109 embed=undefined fragmentVisible=false promptApi=unavailable webmcp=false title="Shared notebooks for small teams"
+70 human-from-chat/B intent=null path=minilm kwMs=1.5 from=null score=undefined ms=6253 embed=6211 fragmentVisible=undefined promptApi=unavailable webmcp=false title="Shared notebooks for small teams"
+round 2 allocation {
+  'human-direct/A': 4,
+  'human-from-chat/A': 24,
+  'human-from-chat/B': 37,
+  'human-direct/B': 15
+}

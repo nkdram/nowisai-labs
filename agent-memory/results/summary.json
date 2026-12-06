@@ -1,0 +1,179 @@
+[
+ {
+  "approach": "full-context",
+  "label": "Full context (no memory)",
+  "quality": 61,
+  "answerableQuality": 57,
+  "byCategory": {
+   "multi-hop": 47,
+   "temporal": 53,
+   "open-domain": 41,
+   "single-hop": 88,
+   "adversarial": 75
+  },
+  "retrievalMsP50": 0.026799999999639113,
+  "retrievalMsP95": 0.1754000000000815,
+  "totalMsP50": 523.5248999999967,
+  "totalMsP95": 1057.1261999999988,
+  "promptTokensAvg": 24490.4,
+  "costPerQueryUsd": 0.0003621675,
+  "ingestSec": 0.0012546000000002095,
+  "ingestCostUsd": 0,
+  "ingestCalls": 0,
+  "ingestTokens": 0,
+  "notes": {}
+ },
+ {
+  "approach": "vector",
+  "label": "Vector RAG (top-10)",
+  "quality": 58,
+  "answerableQuality": 48,
+  "byCategory": {
+   "multi-hop": 44,
+   "temporal": 47,
+   "open-domain": 31,
+   "single-hop": 72,
+   "adversarial": 94
+  },
+  "retrievalMsP50": 20.051800000001094,
+  "retrievalMsP95": 73.13399999999092,
+  "totalMsP50": 394.43709999999555,
+  "totalMsP95": 684.9084999999905,
+  "promptTokensAvg": 668.1125,
+  "costPerQueryUsd": 0.00007132125000000001,
+  "ingestSec": 28.218329100000002,
+  "ingestCostUsd": 0,
+  "ingestCalls": 0,
+  "ingestTokens": 0,
+  "notes": {}
+ },
+ {
+  "approach": "hybrid-rerank",
+  "label": "Hybrid BM25+vector, reranked (top-10)",
+  "quality": 60,
+  "answerableQuality": 53,
+  "byCategory": {
+   "multi-hop": 44,
+   "temporal": 69,
+   "open-domain": 31,
+   "single-hop": 69,
+   "adversarial": 88
+  },
+  "retrievalMsP50": 1859.3053000000073,
+  "retrievalMsP95": 3470.8846000000194,
+  "totalMsP50": 2264.0089000000153,
+  "totalMsP95": 4074.7554999999993,
+  "promptTokensAvg": 704.6125,
+  "costPerQueryUsd": 0.00007513124999999999,
+  "ingestSec": 24.4519121,
+  "ingestCostUsd": 0,
+  "ingestCalls": 0,
+  "ingestTokens": 0,
+  "notes": {}
+ },
+ {
+  "approach": "graph",
+  "label": "Graph of facts (1-2 hop)",
+  "quality": 52,
+  "answerableQuality": 48,
+  "byCategory": {
+   "multi-hop": 44,
+   "temporal": 59,
+   "open-domain": 28,
+   "single-hop": 59,
+   "adversarial": 69
+  },
+  "retrievalMsP50": 90.59369999996852,
+  "retrievalMsP95": 281.2790999999852,
+  "totalMsP50": 500.65769999998156,
+  "totalMsP95": 675.4171000000206,
+  "promptTokensAvg": 716.5875,
+  "costPerQueryUsd": 0.00007650875,
+  "ingestSec": 30.72176880000002,
+  "ingestCostUsd": 0.0127777,
+  "ingestCalls": 19,
+  "ingestTokens": 48136,
+  "notes": {
+   "facts": 494,
+   "entities": 433
+  }
+ },
+ {
+  "approach": "file-index",
+  "label": "File notes + MEMORY.md index",
+  "quality": 48,
+  "answerableQuality": 38,
+  "byCategory": {
+   "multi-hop": 44,
+   "temporal": 38,
+   "open-domain": 22,
+   "single-hop": 47,
+   "adversarial": 88
+  },
+  "retrievalMsP50": 21.586300000024494,
+  "retrievalMsP95": 45.382700000016484,
+  "totalMsP50": 854.5287999999709,
+  "totalMsP95": 992.1865000000689,
+  "promptTokensAvg": 1435.1625,
+  "costPerQueryUsd": 0.00015563624999999996,
+  "ingestSec": 2.776128000000026,
+  "ingestCostUsd": 0.0035772999999999994,
+  "ingestCalls": 19,
+  "ingestTokens": 23107,
+  "notes": {}
+ },
+ {
+  "approach": "mem0",
+  "label": "mem0 OSS (top-10 memories)",
+  "quality": 59,
+  "answerableQuality": 55,
+  "byCategory": {
+   "multi-hop": 63,
+   "temporal": 34,
+   "open-domain": 41,
+   "single-hop": 84,
+   "adversarial": 75
+  },
+  "retrievalMsP50": 369.1277001053095,
+  "retrievalMsP95": 858.195599867031,
+  "totalMsP50": 758.4956000565435,
+  "totalMsP95": 1231.0016001415788,
+  "promptTokensAvg": 362.05,
+  "costPerQueryUsd": 0.000042245,
+  "ingestSec": 335.89705760008655,
+  "ingestCostUsd": 0.0539175,
+  "ingestCalls": 49,
+  "ingestTokens": 489075,
+  "notes": {
+   "memories": 340,
+   "mem0Version": "2.2.1"
+  }
+ },
+ {
+  "approach": "mem0-semantic-only",
+  "label": "mem0 OSS without nlp/extras (semantic only)",
+  "quality": 64,
+  "answerableQuality": 58,
+  "byCategory": {
+   "multi-hop": 56,
+   "temporal": 31,
+   "open-domain": 44,
+   "single-hop": 100,
+   "adversarial": 88
+  },
+  "retrievalMsP50": 2501.3564000837505,
+  "retrievalMsP95": 4647.411399986595,
+  "totalMsP50": 2915.9302999942847,
+  "totalMsP95": 5113.453799911831,
+  "promptTokensAvg": 343.075,
+  "costPerQueryUsd": 0.000039337499999999994,
+  "ingestSec": 412.3328377001453,
+  "ingestCostUsd": 0.0536763,
+  "ingestCalls": 49,
+  "ingestTokens": 487953,
+  "notes": {
+   "memories": 325,
+   "mem0Version": "2.2.1"
+  }
+ }
+]

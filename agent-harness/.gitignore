@@ -1,0 +1,4 @@
+node_modules/
+.env*
+opencode/node_modules/
+out/claude-cwd/

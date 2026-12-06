@@ -1,0 +1,15 @@
+{
+  "name": "nowisai-labs-agent-memory",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "scripts": {
+    "fetch-data": "node src/fetch-data.mjs",
+    "bench": "node src/bench.mjs",
+    "report": "node src/report.mjs"
+  },
+  "dependencies": {
+    "@huggingface/transformers": "^3.8.1"
+  }
+}

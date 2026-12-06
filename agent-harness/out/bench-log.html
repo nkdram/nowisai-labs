@@ -1,0 +1,20 @@
+<!doctype html><meta charset="utf-8"><body style="margin:0;background:#16161a;color:#e6e6ea;font:13px/1.6 Consolas,monospace;padding:22px"><div style="color:#8b8b95">$ N=3 node src/bench.ts</div><pre style="margin:0;white-space:pre-wrap">raw-loop #1 <span style="color:#6ee7a8">ok=true</span> 4027ms calls=3 in=2622 out=414 cache=0 $0.000469 tools=4  244.43 USD
+raw-loop #2 <span style="color:#6ee7a8">ok=true</span> 3486ms calls=3 in=2622 out=340 cache=0 $0.000432 tools=4  244.43
+raw-loop #3 <span style="color:#6ee7a8">ok=true</span> 3514ms calls=3 in=2622 out=418 cache=0 $0.000471 tools=4  244.43 USD
+ai-sdk #1 <span style="color:#6ee7a8">ok=true</span> 5548ms calls=3 in=2766 out=387 cache=0 $0.00047 tools=4  244.43
+ai-sdk #2 <span style="color:#6ee7a8">ok=true</span> 3254ms calls=3 in=2766 out=378 cache=0 $0.000466 tools=4  244.43
+ai-sdk #3 <span style="color:#6ee7a8">ok=true</span> 3325ms calls=3 in=2766 out=387 cache=0 $0.00047 tools=4  244.43
+openai-agents #1 <span style="color:#6ee7a8">ok=true</span> 3978ms calls=3 in=2724 out=379 cache=0 $0.000462 tools=4  244.43 USD
+openai-agents #2 <span style="color:#6ee7a8">ok=true</span> 3784ms calls=3 in=2724 out=428 cache=0 $0.000486 tools=4  244.43 USD
+openai-agents #3 <span style="color:#6ee7a8">ok=true</span> 3078ms calls=3 in=2724 out=334 cache=0 $0.000439 tools=4  244.43
+pi #1 <span style="color:#f87171">ok=false</span> 9562ms calls=0 in=0 out=0 cache=0 $0 tools=0 pi: Connection error.: read ECONNRESET 
+pi #2 <span style="color:#6ee7a8">ok=true</span> 3413ms calls=3 in=2653 out=354 cache=2645 $0.000204 tools=4  Sum: 130.14 + 114.2873 = 244.4273, which rounds to 244.43.  
+pi #3 <span style="color:#6ee7a8">ok=true</span> 2930ms calls=3 in=2641 out=338 cache=2345 $0.000222 tools=4  Sum: 130.14 + 114.2873 = 244.4273, which rounds to **244.43*
+claude-agent-sdk #1 <span style="color:#6ee7a8">ok=true</span> 16286ms calls=3 in=4899 out=447 cache=4893 $0.000273 tools=4  USD 244.43
+claude-agent-sdk #2 <span style="color:#6ee7a8">ok=true</span> 18914ms calls=3 in=4899 out=409 cache=4893 $0.000254 tools=4  244.43
+claude-agent-sdk #3 <span style="color:#6ee7a8">ok=true</span> 33384ms calls=3 in=4899 out=427 cache=4893 $0.000263 tools=4  244.43
+claude-agent-sdk+preset #1 <span style="color:#6ee7a8">ok=true</span> 14194ms calls=3 in=14298 out=367 cache=9211 $0.000784 tools=4  **244.43 USD**
+claude-agent-sdk+preset #2 <span style="color:#6ee7a8">ok=true</span> 16173ms calls=3 in=14298 out=403 cache=14292 $0.000345 tools=4  244.43 USD
+claude-agent-sdk+preset #3 <span style="color:#6ee7a8">ok=true</span> 14996ms calls=3 in=14298 out=362 cache=14292 $0.000325 tools=4  244.43
+wrote out/results-all.json
+</pre></body>

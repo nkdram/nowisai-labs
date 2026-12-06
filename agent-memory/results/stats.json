@@ -1,0 +1,119 @@
+{
+ "full-context": {
+  "n": 80,
+  "quality": 61,
+  "ci95": [
+   52,
+   68
+  ],
+  "vsFullContext": null
+ },
+ "vector": {
+  "n": 80,
+  "quality": 58,
+  "ci95": [
+   49,
+   67
+  ],
+  "vsFullContext": {
+   "n": 80,
+   "diff": -3,
+   "ci95": [
+    -11,
+    7
+   ]
+  }
+ },
+ "hybrid-rerank": {
+  "n": 80,
+  "quality": 60,
+  "ci95": [
+   51,
+   69
+  ],
+  "vsFullContext": {
+   "n": 80,
+   "diff": -1,
+   "ci95": [
+    -10,
+    10
+   ]
+  }
+ },
+ "graph": {
+  "n": 80,
+  "quality": 52,
+  "ci95": [
+   41,
+   61
+  ],
+  "vsFullContext": {
+   "n": 80,
+   "diff": -9,
+   "ci95": [
+    -19,
+    1
+   ]
+  }
+ },
+ "file-index": {
+  "n": 80,
+  "quality": 48,
+  "ci95": [
+   39,
+   57
+  ],
+  "vsFullContext": {
+   "n": 80,
+   "diff": -13,
+   "ci95": [
+    -21,
+    -4
+   ]
+  }
+ },
+ "mem0": {
+  "n": 80,
+  "quality": 59,
+  "ci95": [
+   48,
+   68
+  ],
+  "vsFullContext": {
+   "n": 80,
+   "diff": -1,
+   "ci95": [
+    -10,
+    5
+   ]
+  }
+ },
+ "mem0-semantic-only": {
+  "n": 40,
+  "quality": 64,
+  "ci95": [
+   49,
+   79
+  ],
+  "vsFullContext": {
+   "n": 40,
+   "diff": 1,
+   "ci95": [
+    -14,
+    15
+   ]
+  }
+ },
+ "mem0OnSameSubset": {
+  "full": 70,
+  "semanticOnly": 64,
+  "paired": {
+   "n": 40,
+   "diff": 6,
+   "ci95": [
+    -5,
+    18
+   ]
+  }
+ }
+}

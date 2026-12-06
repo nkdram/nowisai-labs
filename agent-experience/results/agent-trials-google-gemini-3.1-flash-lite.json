@@ -1,0 +1,720 @@
+{
+  "summary": {
+    "model": "google/gemini-3.1-flash-lite",
+    "at": "2026-12-05T23:39:39.877Z",
+    "A": {
+      "variant": "A",
+      "n": 8,
+      "successRate": 0,
+      "medianInputTokens": 47342,
+      "medianMs": 8314,
+      "medianFetches": 10,
+      "totalCostUsd": 0.03671,
+      "perAnswer": {
+        "teamAnnual": 0,
+        "refundDays": 0,
+        "ssoPlan": 0
+      }
+    },
+    "B": {
+      "variant": "B",
+      "n": 8,
+      "successRate": 1,
+      "medianInputTokens": 1602,
+      "medianMs": 3208,
+      "medianFetches": 3,
+      "totalCostUsd": 0.00431,
+      "perAnswer": {
+        "teamAnnual": 8,
+        "refundDays": 8,
+        "ssoPlan": 8
+      }
+    },
+    "C": {
+      "variant": "C",
+      "n": 8,
+      "successRate": 1,
+      "medianInputTokens": 2424,
+      "medianMs": 2289,
+      "medianFetches": 2,
+      "totalCostUsd": 0.01035,
+      "perAnswer": {
+        "teamAnnual": 8,
+        "refundDays": 8,
+        "ssoPlan": 8
+      }
+    }
+  },
+  "rows": [
+    {
+      "variant": "A",
+      "i": 0,
+      "ms": 11518,
+      "error": "no structured output (tool-calls, 10 steps): ",
+      "answers": {},
+      "ok": {
+        "teamAnnual": false,
+        "refundDays": false,
+        "ssoPlan": false
+      },
+      "success": false,
+      "inputTokens": 47342,
+      "outputTokens": 159,
+      "costUsd": 0.005418,
+      "steps": 10,
+      "fetched": [
+        "/",
+        "/pricing",
+        "/legal/terms",
+        "/pricing",
+        "/security",
+        "/",
+        "/pricing",
+        "/pricing",
+        "/pricing",
+        "/"
+      ],
+      "charsRead": 40065
+    },
+    {
+      "variant": "B",
+      "i": 0,
+      "ms": 2854,
+      "error": null,
+      "answers": {
+        "teamAnnualPerSeatUsd": "12",
+        "refundWindowDays": "21",
+        "cheapestPlanWithSso": "Business"
+      },
+      "ok": {
+        "teamAnnual": true,
+        "refundDays": true,
+        "ssoPlan": true
+      },
+      "success": true,
+      "inputTokens": 1602,
+      "outputTokens": 92,
+      "costUsd": 0.000539,
+      "steps": 4,
+      "fetched": [
+        "/",
+        "/pricing.md",
+        "/policies.md"
+      ],
+      "charsRead": 669
+    },
+    {
+      "variant": "C",
+      "i": 0,
+      "ms": 2093,
+      "error": null,
+      "answers": {
+        "teamAnnualPerSeatUsd": "12",
+        "refundWindowDays": "21",
+        "cheapestPlanWithSso": "Business"
+      },
+      "ok": {
+        "teamAnnual": true,
+        "refundDays": true,
+        "ssoPlan": true
+      },
+      "success": true,
+      "inputTokens": 2424,
+      "outputTokens": 72,
+      "costUsd": 0.000714,
+      "steps": 3,
+      "fetched": [
+        "/",
+        "/pricing"
+      ],
+      "charsRead": 5272
+    },
+    {
+      "variant": "A",
+      "i": 1,
+      "ms": 7625,
+      "error": "no structured output (tool-calls, 10 steps): ",
+      "answers": {},
+      "ok": {
+        "teamAnnual": false,
+        "refundDays": false,
+        "ssoPlan": false
+      },
+      "success": false,
+      "inputTokens": 46278,
+      "outputTokens": 159,
+      "costUsd": 0.004269,
+      "steps": 10,
+      "fetched": [
+        "/",
+        "/pricing",
+        "/legal/terms",
+        "/pricing",
+        "/",
+        "/pricing",
+        "/security",
+        "/pricing",
+        "/",
+        "/pricing"
+      ],
+      "charsRead": 40065
+    },
+    {
+      "variant": "B",
+      "i": 1,
+      "ms": 3334,
+      "error": null,
+      "answers": {
+        "teamAnnualPerSeatUsd": "12",
+        "refundWindowDays": "21",
+        "cheapestPlanWithSso": "Business"
+      },
+      "ok": {
+        "teamAnnual": true,
+        "refundDays": true,
+        "ssoPlan": true
+      },
+      "success": true,
+      "inputTokens": 1602,
+      "outputTokens": 92,
+      "costUsd": 0.000539,
+      "steps": 4,
+      "fetched": [
+        "/",
+        "/pricing.md",
+        "/policies.md"
+      ],
+      "charsRead": 669
+    },
+    {
+      "variant": "C",
+      "i": 1,
+      "ms": 1784,
+      "error": null,
+      "answers": {
+        "teamAnnualPerSeatUsd": "12",
+        "refundWindowDays": "21",
+        "cheapestPlanWithSso": "Business"
+      },
+      "ok": {
+        "teamAnnual": true,
+        "refundDays": true,
+        "ssoPlan": true
+      },
+      "success": true,
+      "inputTokens": 2424,
+      "outputTokens": 72,
+      "costUsd": 0.000714,
+      "steps": 3,
+      "fetched": [
+        "/",
+        "/pricing"
+      ],
+      "charsRead": 5272
+    },
+    {
+      "variant": "A",
+      "i": 2,
+      "ms": 8936,
+      "error": "no structured output (tool-calls, 10 steps): ",
+      "answers": {},
+      "ok": {
+        "teamAnnual": false,
+        "refundDays": false,
+        "ssoPlan": false
+      },
+      "success": false,
+      "inputTokens": 48188,
+      "outputTokens": 160,
+      "costUsd": 0.005626,
+      "steps": 10,
+      "fetched": [
+        "/",
+        "/pricing",
+        "/legal/terms",
+        "/security",
+        "/pricing",
+        "/pricing",
+        "/pricing",
+        "/",
+        "/pricing",
+        "/pricing"
+      ],
+      "charsRead": 41790
+    },
+    {
+      "variant": "B",
+      "i": 2,
+      "ms": 2511,
+      "error": null,
+      "answers": {
+        "teamAnnualPerSeatUsd": "12",
+        "refundWindowDays": "21",
+        "cheapestPlanWithSso": "Business"
+      },
+      "ok": {
+        "teamAnnual": true,
+        "refundDays": true,
+        "ssoPlan": true
+      },
+      "success": true,
+      "inputTokens": 1602,
+      "outputTokens": 92,
+      "costUsd": 0.000539,
+      "steps": 4,
+      "fetched": [
+        "/",
+        "/pricing.md",
+        "/policies.md"
+      ],
+      "charsRead": 669
+    },
+    {
+      "variant": "C",
+      "i": 2,
+      "ms": 2098,
+      "error": null,
+      "answers": {
+        "teamAnnualPerSeatUsd": "12",
+        "refundWindowDays": "21",
+        "cheapestPlanWithSso": "Business"
+      },
+      "ok": {
+        "teamAnnual": true,
+        "refundDays": true,
+        "ssoPlan": true
+      },
+      "success": true,
+      "inputTokens": 2424,
+      "outputTokens": 72,
+      "costUsd": 0.000714,
+      "steps": 3,
+      "fetched": [
+        "/",
+        "/pricing"
+      ],
+      "charsRead": 5272
+    },
+    {
+      "variant": "A",
+      "i": 3,
+      "ms": 8314,
+      "error": "no structured output (tool-calls, 10 steps): ",
+      "answers": {},
+      "ok": {
+        "teamAnnual": false,
+        "refundDays": false,
+        "ssoPlan": false
+      },
+      "success": false,
+      "inputTokens": 48188,
+      "outputTokens": 160,
+      "costUsd": 0.003849,
+      "steps": 10,
+      "fetched": [
+        "/",
+        "/pricing",
+        "/legal/terms",
+        "/security",
+        "/pricing",
+        "/pricing",
+        "/pricing",
+        "/",
+        "/pricing",
+        "/pricing"
+      ],
+      "charsRead": 41790
+    },
+    {
+      "variant": "B",
+      "i": 3,
+      "ms": 3264,
+      "error": null,
+      "answers": {
+        "teamAnnualPerSeatUsd": "12",
+        "refundWindowDays": "21",
+        "cheapestPlanWithSso": "Business"
+      },
+      "ok": {
+        "teamAnnual": true,
+        "refundDays": true,
+        "ssoPlan": true
+      },
+      "success": true,
+      "inputTokens": 1602,
+      "outputTokens": 92,
+      "costUsd": 0.000539,
+      "steps": 4,
+      "fetched": [
+        "/",
+        "/pricing.md",
+        "/policies.md"
+      ],
+      "charsRead": 669
+    },
+    {
+      "variant": "C",
+      "i": 3,
+      "ms": 2428,
+      "error": null,
+      "answers": {
+        "teamAnnualPerSeatUsd": "12",
+        "refundWindowDays": "21",
+        "cheapestPlanWithSso": "Business"
+      },
+      "ok": {
+        "teamAnnual": true,
+        "refundDays": true,
+        "ssoPlan": true
+      },
+      "success": true,
+      "inputTokens": 2424,
+      "outputTokens": 72,
+      "costUsd": 0.000714,
+      "steps": 3,
+      "fetched": [
+        "/",
+        "/pricing"
+      ],
+      "charsRead": 5272
+    },
+    {
+      "variant": "A",
+      "i": 4,
+      "ms": 7776,
+      "error": "no structured output (tool-calls, 10 steps): ",
+      "answers": {},
+      "ok": {
+        "teamAnnual": false,
+        "refundDays": false,
+        "ssoPlan": false
+      },
+      "success": false,
+      "inputTokens": 47874,
+      "outputTokens": 160,
+      "costUsd": 0.005546,
+      "steps": 10,
+      "fetched": [
+        "/",
+        "/pricing",
+        "/legal/terms",
+        "/security",
+        "/pricing",
+        "/pricing",
+        "/",
+        "/pricing",
+        "/pricing",
+        "/pricing"
+      ],
+      "charsRead": 41790
+    },
+    {
+      "variant": "B",
+      "i": 4,
+      "ms": 2908,
+      "error": null,
+      "answers": {
+        "teamAnnualPerSeatUsd": "12",
+        "refundWindowDays": "21",
+        "cheapestPlanWithSso": "Business"
+      },
+      "ok": {
+        "teamAnnual": true,
+        "refundDays": true,
+        "ssoPlan": true
+      },
+      "success": true,
+      "inputTokens": 1602,
+      "outputTokens": 92,
+      "costUsd": 0.000539,
+      "steps": 4,
+      "fetched": [
+        "/",
+        "/pricing.md",
+        "/policies.md"
+      ],
+      "charsRead": 669
+    },
+    {
+      "variant": "C",
+      "i": 4,
+      "ms": 2062,
+      "error": null,
+      "answers": {
+        "teamAnnualPerSeatUsd": "12",
+        "refundWindowDays": "21",
+        "cheapestPlanWithSso": "Business"
+      },
+      "ok": {
+        "teamAnnual": true,
+        "refundDays": true,
+        "ssoPlan": true
+      },
+      "success": true,
+      "inputTokens": 2424,
+      "outputTokens": 72,
+      "costUsd": 0.000714,
+      "steps": 3,
+      "fetched": [
+        "/",
+        "/pricing"
+      ],
+      "charsRead": 5272
+    },
+    {
+      "variant": "A",
+      "i": 5,
+      "ms": 9153,
+      "error": "no structured output (tool-calls, 10 steps): ",
+      "answers": {},
+      "ok": {
+        "teamAnnual": false,
+        "refundDays": false,
+        "ssoPlan": false
+      },
+      "success": false,
+      "inputTokens": 46278,
+      "outputTokens": 159,
+      "costUsd": 0.004269,
+      "steps": 10,
+      "fetched": [
+        "/",
+        "/pricing",
+        "/legal/terms",
+        "/pricing",
+        "/",
+        "/pricing",
+        "/security",
+        "/pricing",
+        "/",
+        "/pricing"
+      ],
+      "charsRead": 40065
+    },
+    {
+      "variant": "B",
+      "i": 5,
+      "ms": 3208,
+      "error": null,
+      "answers": {
+        "teamAnnualPerSeatUsd": "12",
+        "refundWindowDays": "21",
+        "cheapestPlanWithSso": "Business"
+      },
+      "ok": {
+        "teamAnnual": true,
+        "refundDays": true,
+        "ssoPlan": true
+      },
+      "success": true,
+      "inputTokens": 1602,
+      "outputTokens": 92,
+      "costUsd": 0.000539,
+      "steps": 4,
+      "fetched": [
+        "/",
+        "/pricing.md",
+        "/policies.md"
+      ],
+      "charsRead": 669
+    },
+    {
+      "variant": "C",
+      "i": 5,
+      "ms": 7279,
+      "error": null,
+      "answers": {
+        "teamAnnualPerSeatUsd": "12",
+        "refundWindowDays": "21",
+        "cheapestPlanWithSso": "Business"
+      },
+      "ok": {
+        "teamAnnual": true,
+        "refundDays": true,
+        "ssoPlan": true
+      },
+      "success": true,
+      "inputTokens": 43570,
+      "outputTokens": 172,
+      "costUsd": 0.005355,
+      "steps": 9,
+      "fetched": [
+        "/",
+        "/pricing",
+        "/legal/terms",
+        "/security",
+        "/pricing",
+        "/security",
+        "/pricing",
+        "/legal/terms"
+      ],
+      "charsRead": 49104
+    },
+    {
+      "variant": "A",
+      "i": 6,
+      "ms": 7758,
+      "error": "no structured output (tool-calls, 10 steps): ",
+      "answers": {},
+      "ok": {
+        "teamAnnual": false,
+        "refundDays": false,
+        "ssoPlan": false
+      },
+      "success": false,
+      "inputTokens": 46592,
+      "outputTokens": 159,
+      "costUsd": 0.003902,
+      "steps": 10,
+      "fetched": [
+        "/",
+        "/pricing",
+        "/legal/terms",
+        "/pricing",
+        "/",
+        "/pricing",
+        "/security",
+        "/pricing",
+        "/pricing",
+        "/"
+      ],
+      "charsRead": 40065
+    },
+    {
+      "variant": "B",
+      "i": 6,
+      "ms": 3272,
+      "error": null,
+      "answers": {
+        "teamAnnualPerSeatUsd": "12",
+        "refundWindowDays": "21",
+        "cheapestPlanWithSso": "Business"
+      },
+      "ok": {
+        "teamAnnual": true,
+        "refundDays": true,
+        "ssoPlan": true
+      },
+      "success": true,
+      "inputTokens": 1602,
+      "outputTokens": 92,
+      "costUsd": 0.000539,
+      "steps": 4,
+      "fetched": [
+        "/",
+        "/pricing.md",
+        "/policies.md"
+      ],
+      "charsRead": 669
+    },
+    {
+      "variant": "C",
+      "i": 6,
+      "ms": 2289,
+      "error": null,
+      "answers": {
+        "teamAnnualPerSeatUsd": "12",
+        "refundWindowDays": "21",
+        "cheapestPlanWithSso": "Business"
+      },
+      "ok": {
+        "teamAnnual": true,
+        "refundDays": true,
+        "ssoPlan": true
+      },
+      "success": true,
+      "inputTokens": 2424,
+      "outputTokens": 72,
+      "costUsd": 0.000714,
+      "steps": 3,
+      "fetched": [
+        "/",
+        "/pricing"
+      ],
+      "charsRead": 5272
+    },
+    {
+      "variant": "A",
+      "i": 7,
+      "ms": 7598,
+      "error": "no structured output (tool-calls, 10 steps): ",
+      "answers": {},
+      "ok": {
+        "teamAnnual": false,
+        "refundDays": false,
+        "ssoPlan": false
+      },
+      "success": false,
+      "inputTokens": 46278,
+      "outputTokens": 159,
+      "costUsd": 0.003826,
+      "steps": 10,
+      "fetched": [
+        "/",
+        "/pricing",
+        "/legal/terms",
+        "/pricing",
+        "/",
+        "/pricing",
+        "/security",
+        "/pricing",
+        "/",
+        "/pricing"
+      ],
+      "charsRead": 40065
+    },
+    {
+      "variant": "B",
+      "i": 7,
+      "ms": 2912,
+      "error": null,
+      "answers": {
+        "teamAnnualPerSeatUsd": "12",
+        "refundWindowDays": "21",
+        "cheapestPlanWithSso": "Business"
+      },
+      "ok": {
+        "teamAnnual": true,
+        "refundDays": true,
+        "ssoPlan": true
+      },
+      "success": true,
+      "inputTokens": 1602,
+      "outputTokens": 92,
+      "costUsd": 0.000539,
+      "steps": 4,
+      "fetched": [
+        "/",
+        "/pricing.md",
+        "/policies.md"
+      ],
+      "charsRead": 669
+    },
+    {
+      "variant": "C",
+      "i": 7,
+      "ms": 2771,
+      "error": null,
+      "answers": {
+        "teamAnnualPerSeatUsd": "12",
+        "refundWindowDays": "21",
+        "cheapestPlanWithSso": "Business"
+      },
+      "ok": {
+        "teamAnnual": true,
+        "refundDays": true,
+        "ssoPlan": true
+      },
+      "success": true,
+      "inputTokens": 2424,
+      "outputTokens": 72,
+      "costUsd": 0.000714,
+      "steps": 3,
+      "fetched": [
+        "/",
+        "/pricing"
+      ],
+      "charsRead": 5272
+    }
+  ]
+}

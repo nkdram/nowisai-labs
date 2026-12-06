@@ -1,0 +1,24 @@
+{
+  "headless": {
+    "version": "157.0.0.0",
+    "LanguageModel": "unavailable",
+    "Summarizer": "unavailable",
+    "Translator": "downloadable",
+    "LanguageDetector": "unavailable",
+    "Writer": "not defined",
+    "Rewriter": "not defined",
+    "Proofreader": "not defined",
+    "webmcp": false
+  },
+  "headed": {
+    "version": "157.0.0.0",
+    "LanguageModel": "unavailable",
+    "Summarizer": "unavailable",
+    "Translator": "downloadable",
+    "LanguageDetector": "unavailable",
+    "Writer": "not defined",
+    "Rewriter": "not defined",
+    "Proofreader": "not defined",
+    "webmcp": false
+  }
+}

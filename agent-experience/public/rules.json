@@ -1,0 +1,40 @@
+[
+  {
+    "id": "chat-security",
+    "when": { "segment": "human-from-chat", "intent": "security" },
+    "then": {
+      "banner": "Coming from an AI assistant? Here is the security answer first.",
+      "title": "SSO, SCIM and audit logs, ready for IT review",
+      "sub": "SAML single sign-on and SCIM are on the Business plan. EU or US data residency.",
+      "cta": "Try Business free",
+      "order": ["security", "pricing", "migration", "collaboration"]
+    }
+  },
+  {
+    "id": "chat-pricing",
+    "when": { "segment": "human-from-chat", "intent": "pricing" },
+    "then": {
+      "banner": "Coming from an AI assistant? Prices first, no form.",
+      "title": "Free for 3, then per seat",
+      "sub": "Free, Team and Business plans. Annual billing saves up to 20%.",
+      "cta": "Start free",
+      "order": ["pricing", "faq", "collaboration"]
+    }
+  },
+  {
+    "id": "chat-migration",
+    "when": { "segment": "human-from-chat", "intent": "migration" },
+    "then": {
+      "banner": "Coming from an AI assistant? Here is how moving in works.",
+      "title": "Bring your wiki over in an afternoon",
+      "sub": "Import docs, wikis and Markdown folders. Links and images come along.",
+      "cta": "Start an import",
+      "order": ["migration", "pricing", "collaboration"]
+    }
+  },
+  {
+    "id": "any-intent",
+    "when": { "intent": "*" },
+    "then": { "order": ["collaboration", "security", "migration", "pricing"] }
+  }
+]

@@ -1,0 +1,6 @@
+The agent reads the task. The agent plans, then the agent calls a tool.
+The tool returns a result, and the tool result goes back to the model.
+The model checks the task. If the task is open, the agent loops again.
+Every loop costs tokens, so the agent should finish the task fast.
+The agent stops when the task is done, and the model writes the answer.
+One cheap model keeps the bill small.

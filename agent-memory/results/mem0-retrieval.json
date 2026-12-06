@@ -1,0 +1,1295 @@
+{
+ "version": "2.2.1",
+ "model": "google/gemini-2.5-flash-lite",
+ "ingestMs": 335897.05760008655,
+ "memories": 340,
+ "ingestUsage": {
+  "calls": 49,
+  "prompt": 472375,
+  "completion": 16700
+ },
+ "ingestCostUsd": 0.0539175,
+ "searchMsMedian": 368.6515500303358,
+ "results": [
+  {
+   "id": "multi-hop-1",
+   "retrievalMs": 498.8158999476582,
+   "memories": [
+    "Caroline is researching adoption agencies with the dream of providing a loving home to children in need.",
+    "Caroline views finding self-acceptance as a long process that has empowered her to offer love and support to others, making a positive difference in their lives.",
+    "Caroline's childhood favorite book was 'Charlotte's Web', which taught her about friendship and compassion.",
+    "Caroline values having supportive people around her who promote LGBTQ rights and encourage her to be true to herself, aiming to live authentically and help others do the same.",
+    "Caroline attended an advocacy event that was a cool experience with a lot of love and support.",
+    "Caroline is inspired by her volunteering work for the LGBTQ+ community and aims to create a more loving world.",
+    "Caroline saw someone drawing on the ground and found it to be a mood-booster",
+    "Caroline plans to continue her education and explore career options, which she finds exciting.",
+    "Caroline is passionate about helping people and making a positive impact, and is looking into counseling and mental health jobs.",
+    "Caroline found the help she received from friends, family, and role models invaluable during her transition and journey to self-discovery, which motivated her to pass on that support."
+   ]
+  },
+  {
+   "id": "multi-hop-2",
+   "retrievalMs": 269.975199829787,
+   "memories": [
+    "Caroline's transition has led to some close friends being unable to handle it, but her relationships now feel more genuine with those who accept and love her.",
+    "Caroline's journey of self-acceptance as a trans woman has led to more genuine relationships, with some close friends remaining supportive while others were unable to handle the changes.",
+    "Caroline views finding self-acceptance as a long process that has empowered her to offer love and support to others, making a positive difference in their lives.",
+    "Caroline values having supportive people around her who promote LGBTQ rights and encourage her to be true to herself, aiming to live authentically and help others do the same.",
+    "Caroline's childhood favorite book was 'Charlotte's Web', which taught her about friendship and compassion.",
+    "Caroline's friends' love and help have been very important, especially after a tough breakup.",
+    "Caroline's friend adopted a child last year and is now happy with their new kid.",
+    "Caroline and Melanie value their friendship and support for each other's journeys.",
+    "Caroline's friends and family are providing her with love, guidance, and acceptance during her transition.",
+    "Caroline attended an advocacy event that was a cool experience with a lot of love and support."
+   ]
+  },
+  {
+   "id": "multi-hop-3",
+   "retrievalMs": 301.1263001244515,
+   "memories": [
+    "Caroline is continuing to explore counseling or mental health work as a career path, finding it rewarding despite its challenges.",
+    "Caroline plans to continue her education and explore career options, which she finds exciting.",
+    "Caroline is exploring counseling and mental health as a career to help people who have gone through similar experiences to her own.",
+    "Caroline's personal experience with struggling with mental health and receiving helpful support has motivated her to pursue a career in counseling and mental health to help others.",
+    "Caroline's experience at the pride parade motivated her to use her story to help others, reinforcing her interest in counseling and mental health as a career.",
+    "Caroline views finding self-acceptance as a long process that has empowered her to offer love and support to others, making a positive difference in their lives.",
+    "Caroline values having supportive people around her who promote LGBTQ rights and encourage her to be true to herself, aiming to live authentically and help others do the same.",
+    "Melanie described Caroline as having guts and asked about her future plans and potential job interests.",
+    "Caroline is passionate about helping people and making a positive impact, and is looking into counseling and mental health jobs.",
+    "Caroline's motivation to pursue counseling stems from her own journey and the support she received, aiming to create a safe and inviting place for personal growth."
+   ]
+  },
+  {
+   "id": "multi-hop-4",
+   "retrievalMs": 227.0472999662161,
+   "memories": [
+    "Melanie went camping with her family two weekends ago (around July 1-2, 2023) and enjoyed unplugging and spending time with her children.",
+    "Melanie took her family camping in the mountains around the week of June 19, 2026, where they explored nature, roasted marshmallows, and went on a hike.",
+    "Melanie and her family went camping in the mountains the week of December 1, 2026, where they explored nature, roasted marshmallows, and went on a hike.",
+    "Melanie finds camping trips with her family to be a chance to be present, bond over stories and campfires, and enjoy the peacefulness of nature, which refreshes her soul.",
+    "Melanie's family has been great, providing love and support through tough times, and they recently went on a camping trip in the forest.",
+    "Melanie and her kids went camping a few weeks before September 13, 2023, enjoying exploring the forest and hiking.",
+    "Melanie cherishes family time, describing the camping trip as a special, unforgettable experience.",
+    "Melanie loves camping trips with her family because nature brings her peace and serenity.",
+    "Melanie shared a photo of her family camping at the beach, stating they love it because it brings them closer.",
+    "Melanie's camping trip with her kids involved roasting marshmallows and sharing stories around a campfire."
+   ]
+  },
+  {
+   "id": "multi-hop-5",
+   "retrievalMs": 430.4802000988275,
+   "memories": [
+    "Melanie is currently reading a book recommended by Caroline and painting to keep busy.",
+    "Melanie asked Caroline which book has been her favorite guide.",
+    "Melanie's favorite childhood book was 'Charlotte's Web', appreciating its themes of friendship and compassion.",
+    "Melanie is using reading a book and painting to keep busy after her injury.",
+    "Melanie shared a photo of a book cover with a gold coin on it, which reminded her to always pursue her dreams.",
+    "Melanie has never been to a poetry reading before.",
+    "Melanie is prioritizing self-care as a journey, incorporating activities like running, reading, and playing her violin to refresh herself and stay present for her family.",
+    "Melanie will start thinking about ideas for their special summer outing.",
+    "Melanie has been married for 5 years.",
+    "Melanie's family is her biggest motivation and support, and she appreciates them a lot."
+   ]
+  },
+  {
+   "id": "multi-hop-6",
+   "retrievalMs": 826.6290999017656,
+   "memories": [
+    "Caroline and her transgender mentee attended an LGBT pride event in June 2023.",
+    "Caroline found the LGBT pride event in June 2023 to be encouraging, with a lot of love and acceptance.",
+    "Caroline's new LGBTQ activist group, 'Connected LGBTQ Activists', has regular meetings, plans events and campaigns, and aims to support its members.",
+    "Caroline's LGBTQ activist group, 'Connected LGBTQ Activists', has regular meetings, plans events and campaigns, and aims to invest in positive changes.",
+    "Caroline gave a talk about her transgender journey at a school event around June 2, 2026, encouraging students to get involved in the LGBTQ community and reflecting on her progress since transitioning three years prior.",
+    "Caroline is organizing a talent show for kids at the LGBTQ+ youth center next month, expecting it to be fun and a source of pride for the participants.",
+    "Caroline attended an advocacy event that was a cool experience with a lot of love and support.",
+    "Caroline attended an advocacy event on or around August 13, 2023, which she described as a cool experience with love and support.",
+    "Caroline shared her personal transgender journey, including struggles and development since coming out, at a school event, inspiring the audience to be better allies and promoting understanding and acceptance for the trans community.",
+    "Caroline's favorite memory from the pride event was seeing her mentee's face light up due to the support."
+   ]
+  },
+  {
+   "id": "multi-hop-7",
+   "retrievalMs": 245.48839987255633,
+   "memories": [
+    "Melanie recently painted a sunflower.",
+    "Melanie and her kids recently finished another painting, similar to a previous one they completed",
+    "Melanie's favorite art forms are painting landscapes and still life, and she recently painted a sunflower on canvas",
+    "Melanie and her kids have been painting nature-inspired pictures together recently, completing a painting of a sunset with a palm tree around July 8, 2026.",
+    "Melanie painted a horse on a wooden wall recently.",
+    "Melanie painted a horse on a wooden wall recently.",
+    "Melanie's favorite type of art is painting landscapes and still life.",
+    "Melanie and her daughter found lovely flowers and appreciated small things in life while painting together around July 8, 2026.",
+    "Melanie is planning to paint a few pieces inspired by autumn",
+    "Melanie finds painting to be a fun way to express her feelings, get creative, and relax after a long day."
+   ]
+  },
+  {
+   "id": "multi-hop-8",
+   "retrievalMs": 403.2032999675721,
+   "memories": [
+    "Caroline gave a talk about her transgender journey at a school event around June 2, 2026, encouraging students to get involved in the LGBTQ community and reflecting on her progress since transitioning three years prior.",
+    "Melanie expressed pride in Caroline's journey and her efforts to spread awareness and inspire others in the LGBTQ community, acknowledging her strength and courage.",
+    "Caroline joined a new LGBTQ activist group called 'Connected LGBTQ Activists' on July 11, 2023, and is passionate about rights and community support.",
+    "Caroline joined a new LGBTQ activist group called 'Connected LGBTQ Activists' on or around July 11, 2026, which focuses on rights and community support.",
+    "Caroline's new LGBTQ activist group, 'Connected LGBTQ Activists', has regular meetings, plans events and campaigns, and aims to support its members.",
+    "Caroline's LGBTQ activist group, 'Connected LGBTQ Activists', has regular meetings, plans events and campaigns, and aims to invest in positive changes.",
+    "Caroline joined a mentorship program for LGBTQ youth on or around July 8, 2023, finding it rewarding to help the community.",
+    "Caroline is inspired by her volunteering work for the LGBTQ+ community and aims to create a more loving world.",
+    "Caroline uses her art to represent inclusivity and diversity, speak up for the LGBTQ+ community, and push for acceptance.",
+    "Caroline is organizing a talent show for kids at the LGBTQ+ youth center next month, expecting it to be fun and a source of pride for the participants."
+   ]
+  },
+  {
+   "id": "multi-hop-9",
+   "retrievalMs": 230.18740001134574,
+   "memories": [
+    "Caroline is interested in trying new art forms like pottery.",
+    "Caroline has been creating art since she was approximately 17 years old, finding it empowering and cathartic.",
+    "Caroline uses art as a way to explore her transition and changing body, working through personal experiences and learning to accept the beauty of imperfections.",
+    "Caroline is open to trying pottery as a new art form.",
+    "Caroline shared a preview of a painting for her art show, featuring a blue and yellow design",
+    "Caroline feels that art is therapeutic and gives her a sense of freedom.",
+    "Caroline finds joy in art, using it to express feelings and capture moments like a bouquet of flowers.",
+    "Caroline created abstract art, finding it freeing to express emotions on canvas without a strict plan.",
+    "Caroline uses art, including painting and drawing, to express her feelings and explore her gender identity, finding it important during her transition for self-understanding and acceptance.",
+    "Caroline has a hand-painted bowl made by a friend for her 18th birthday ten years ago (around 2016), which reminds her of art and self-expression."
+   ]
+  },
+  {
+   "id": "multi-hop-10",
+   "retrievalMs": 469.5297998841852,
+   "memories": [
+    "Melanie took her kids to a pottery workshop on July 11, 2026, where they all made their own pots, finding the activity fun and therapeutic.",
+    "Melanie's kids enjoyed a pottery workshop on July 11, 2026, expressing excitement about working with clay and bringing their creativity to life.",
+    "Melanie made a plate with flowers on it in pottery class on August 24, 2023, and loves pottery for its relaxing and creative nature.",
+    "Melanie uses pottery for self-expression and peace.",
+    "Melanie made a plate with flowers on it in pottery class yesterday, August 25, 2026, and finds pottery relaxing and creative.",
+    "Melanie's kids made a cup with a dog face on it at a pottery workshop on July 11, 2026.",
+    "Melanie's favorite type of art is painting landscapes and still life.",
+    "Melanie finds her art, including pottery, to be both a creative outlet and a form of therapy.",
+    "Melanie is a fan of pottery, finding the creativity and skill awesome and the process calming. She made a bowl with a black and white flower design.",
+    "Caroline admired Melanie's pottery creations, specifically the bowls with cool designs."
+   ]
+  },
+  {
+   "id": "multi-hop-11",
+   "retrievalMs": 466.1632999777794,
+   "memories": [
+    "Melanie has pets, including a cat named Oliver, and recently acquired another cat named Bailey.",
+    "Melanie has a dog and a cat named Luna and Oliver, who are sweet, playful, and brighten up their day.",
+    "Melanie has two cats, one of whom is named Bailey, and also owns a black dog named Oliver.",
+    "Melanie has a dog and a cat named Luna and Oliver, who brighten her day and make her smile.",
+    "Melanie has been married for 5 years.",
+    "Oliver, Melanie's cat, once hid his bone in Melanie's slipper.",
+    "Melanie's family has been awesome, providing help, love, and support during her move.",
+    "Melanie's family is her biggest motivation and support, and she appreciates them a lot.",
+    "Melanie's friend adopted a child last year (around 2025) and is now very happy.",
+    "Melanie's husband and kids are her support system and keep her motivated."
+   ]
+  },
+  {
+   "id": "multi-hop-12",
+   "retrievalMs": 290.86730000562966,
+   "memories": [
+    "Caroline's art is a symbol of togetherness, celebrating differences and fostering closeness",
+    "Caroline received a necklace with a cross and a heart from her grandma in Sweden when she was young, which symbolizes love, faith, and strength, and serves as a reminder of her roots and family support.",
+    "Caroline received a necklace from her grandmother in Sweden, which symbolizes love, faith, and strength and serves as a reminder of her roots and support system.",
+    "Caroline's friends' love and help have been very important, especially after a tough breakup.",
+    "Caroline uses art, including painting and drawing, to express her feelings and explore her gender identity, finding it important during her transition for self-understanding and acceptance.",
+    "Caroline finds a rainbow flag mural special because it reflects the courage and strength of the trans community, with the eagle symbolizing freedom and pride.",
+    "Caroline agrees with Melanie that cherishing family moments is important and brings happiness, making her thankful.",
+    "Caroline values having supportive people around her who promote LGBTQ rights and encourage her to be true to herself, aiming to live authentically and help others do the same.",
+    "Caroline views finding self-acceptance as a long process that has empowered her to offer love and support to others, making a positive difference in their lives.",
+    "Caroline's childhood favorite book was 'Charlotte's Web', which taught her about friendship and compassion."
+   ]
+  },
+  {
+   "id": "multi-hop-13",
+   "retrievalMs": 326.1863000225276,
+   "memories": [
+    "Melanie's favorite music includes classical composers like Bach and Mozart, as well as modern artists like Ed Sheeran, specifically enjoying his song \"Perfect\".",
+    "Melanie attended a concert by the band \"Summer Sounds\" where they played an awesome pop song that got everyone dancing and singing.",
+    "Melanie shared a photo of a band playing on a stage in a park, which reminded her of how music brings people together.",
+    "Melanie shared a photo from a concert on August 13, 2023, showing a group of people sitting on chairs watching a band, which reminded her of the importance of cultivating a loving and accepting environment for children.",
+    "Melanie celebrated her daughter's birthday on August 13, 2023, with a concert by Matt Patterson, enjoying the music, joy, and warm summer breeze.",
+    "Melanie celebrated her daughter's birthday on August 13, 2023, with a concert by Matt Patterson, enjoying the music and her children's smiles.",
+    "Melanie's favorite type of art is painting landscapes and still life.",
+    "Melanie plays the clarinet, having started when she was young, and uses it for self-expression and relaxation.",
+    "Melanie will start thinking about ideas for their special summer outing.",
+    "Melanie has been married for 5 years."
+   ]
+  },
+  {
+   "id": "multi-hop-14",
+   "retrievalMs": 261.26609998755157,
+   "memories": [
+    "Melanie and her family enjoy hiking in the mountains and exploring forests as a way to connect with nature and each other.",
+    "Melanie took her family camping in the mountains around the week of June 19, 2026, where they explored nature, roasted marshmallows, and went on a hike.",
+    "Melanie and her family went camping in the mountains the week of December 1, 2026, where they explored nature, roasted marshmallows, and went on a hike.",
+    "Melanie's two younger children love nature, and she found the view from the mountain hike amazing.",
+    "Melanie cherishes family time spent hiking and exploring forests, describing these as favorite memories that bring happiness and togetherness.",
+    "Melanie and her kids went camping a few weeks before September 13, 2023, enjoying exploring the forest and hiking.",
+    "Melanie's family has been great, providing love and support through tough times, and they recently went on a camping trip in the forest.",
+    "Melanie and her family went on a nature walk yesterday, October 19, 2026, which the kids loved and helped Melanie relax after a road trip.",
+    "Melanie's family is her biggest motivation and support, and she appreciates them a lot.",
+    "Melanie suggested a family outing for the summer."
+   ]
+  },
+  {
+   "id": "multi-hop-15",
+   "retrievalMs": 274.93269997648895,
+   "memories": [
+    "Melanie's favorite childhood book was 'Charlotte's Web', appreciating its themes of friendship and compassion.",
+    "Melanie asked Caroline which book has been her favorite guide.",
+    "Caroline's childhood favorite book was 'Charlotte's Web', which taught her about friendship and compassion.",
+    "Melanie is currently reading a book recommended by Caroline and painting to keep busy.",
+    "Caroline suggested planning a special summer outing for just herself and Melanie to catch up and explore nature.",
+    "Caroline appreciates her love of reading and finds books guide, motivate, and help her discover herself, reminding her to keep going and never give up.",
+    "Melanie is using reading a book and painting to keep busy after her injury.",
+    "Caroline complimented Melanie's painting of a lake sunrise, noting the nice blend of colors and suggesting painting is a great outlet for self-expression.",
+    "Melanie shared a photo of a book cover with a gold coin on it, which reminded her to always pursue her dreams.",
+    "Caroline is creating a library for future children and looks forward to reading to them and expanding their minds."
+   ]
+  },
+  {
+   "id": "multi-hop-16",
+   "retrievalMs": 380.2055998239666,
+   "memories": [
+    "Melanie took her family camping in the mountains around the week of June 19, 2026, where they explored nature, roasted marshmallows, and went on a hike.",
+    "Melanie and her family were involved in a car accident during a roadtrip around October 13, 2026, which was a scary experience but thankfully her son was okay.",
+    "Melanie and her family went camping in the mountains the week of December 1, 2026, where they explored nature, roasted marshmallows, and went on a hike.",
+    "Melanie and her kids went camping a few weeks before September 13, 2023, enjoying exploring the forest and hiking.",
+    "Melanie's two younger children love nature, and she found the view from the mountain hike amazing.",
+    "Melanie and her family enjoy hiking in the mountains and exploring forests as a way to connect with nature and each other.",
+    "Melanie cherishes family time spent hiking and exploring forests, describing these as favorite memories that bring happiness and togetherness.",
+    "Melanie and her family went on a nature walk yesterday, October 19, 2026, which the kids loved and helped Melanie relax after a road trip.",
+    "Melanie and her family went on a nature walk on October 19, 2026, which the children loved and served as a way to relax after a road trip.",
+    "Melanie suggested a family outing for the summer."
+   ]
+  },
+  {
+   "id": "temporal-1",
+   "retrievalMs": 576.4480999205261,
+   "memories": [
+    "Caroline attended an LGBTQ support group on May 7, 2026, which she found powerful and inspiring, particularly the transgender stories.",
+    "Caroline felt accepted and gained courage to embrace herself after attending the LGBTQ support group.",
+    "Caroline joined a new LGBTQ activist group called 'Connected LGBTQ Activists' on or around July 11, 2026, which focuses on rights and community support.",
+    "Caroline joined a new LGBTQ activist group called 'Connected LGBTQ Activists' on July 11, 2023, and is passionate about rights and community support.",
+    "Caroline's new LGBTQ activist group, 'Connected LGBTQ Activists', has regular meetings, plans events and campaigns, and aims to support its members.",
+    "Caroline's LGBTQ activist group, 'Connected LGBTQ Activists', has regular meetings, plans events and campaigns, and aims to invest in positive changes.",
+    "Caroline values having supportive people around her who promote LGBTQ rights and encourage her to be true to herself, aiming to live authentically and help others do the same.",
+    "Caroline finds freedom in art and in having supportive people around her who promote LGBTQ rights and encourage her to be true to herself, aiming to live authentically and help others do the same.",
+    "Caroline attended an LGBTQ conference on or around December 4, 2026, where she connected with people who had similar journeys and felt accepted in a welcoming environment.",
+    "Caroline joined a mentorship program for LGBTQ youth on or around July 8, 2023, finding it rewarding to help the community."
+   ]
+  },
+  {
+   "id": "temporal-2",
+   "retrievalMs": 302.5703001767397,
+   "memories": [
+    "Melanie ran a charity race for mental health on May 17, 2026, which she found thought-provoking and rewarding.",
+    "Melanie has been running farther to de-stress and improve her headspace, which has been great for her mental health.",
+    "Melanie recently purchased new pink running shoes.",
+    "Melanie recently purchased new pink running shoes.",
+    "Melanie has been running longer since her last chat with Caroline as a way to destress and clear her mind.",
+    "Melanie is prioritizing self-care as a journey, incorporating activities like running, reading, and playing her violin to refresh herself and stay present for her family.",
+    "Melanie and her family went on a nature walk yesterday, October 19, 2026, which the kids loved and helped Melanie relax after a road trip.",
+    "Melanie's husband and kids are her support system and keep her motivated.",
+    "Melanie and her family went on a nature walk on October 19, 2026, which the children loved and served as a way to relax after a road trip.",
+    "Melanie had a setback in September 2026 due to an injury, which required her to take a break from pottery."
+   ]
+  },
+  {
+   "id": "temporal-3",
+   "retrievalMs": 195.49439987167716,
+   "memories": [
+    "Caroline gave a talk about her transgender journey at a school event around June 2, 2026, encouraging students to get involved in the LGBTQ community and reflecting on her progress since transitioning three years prior.",
+    "Caroline shared her personal transgender journey, including struggles and development since coming out, at a school event, inspiring the audience to be better allies and promoting understanding and acceptance for the trans community.",
+    "Caroline views finding self-acceptance as a long process that has empowered her to offer love and support to others, making a positive difference in their lives.",
+    "Caroline's childhood favorite book was 'Charlotte's Web', which taught her about friendship and compassion.",
+    "Caroline values having supportive people around her who promote LGBTQ rights and encourage her to be true to herself, aiming to live authentically and help others do the same.",
+    "Caroline attended an advocacy event that was a cool experience with a lot of love and support.",
+    "Caroline attended an advocacy event on or around August 13, 2023, which she described as a cool experience with love and support.",
+    "Caroline had a picnic with friends and family around July 2, 2026.",
+    "Caroline is inspired by her volunteering work for the LGBTQ+ community and aims to create a more loving world.",
+    "Caroline finds playing and singing cathartic and uplifting, using it as a way to express emotions and connect with others."
+   ]
+  },
+  {
+   "id": "temporal-4",
+   "retrievalMs": 194.1906998399645,
+   "memories": [
+    "Caroline views finding self-acceptance as a long process that has empowered her to offer love and support to others, making a positive difference in their lives.",
+    "Caroline's friends, family, and mentors are her support system and motivate her, providing strength to push on. She has known these friends for 4 years, since moving from her home country.",
+    "Caroline joined a new LGBTQ activist group called 'Connected LGBTQ Activists' on or around July 11, 2026, which focuses on rights and community support.",
+    "Caroline joined a new LGBTQ activist group called 'Connected LGBTQ Activists' on July 11, 2023, and is passionate about rights and community support.",
+    "Caroline found self-acceptance after a long process and is now ready to offer love and support to those who need it, finding it empowering to make a positive difference.",
+    "Caroline attended an LGBTQ support group on May 7, 2026, which she found powerful and inspiring, particularly the transgender stories.",
+    "Caroline's new LGBTQ activist group, 'Connected LGBTQ Activists', has regular meetings, plans events and campaigns, and aims to support its members.",
+    "Caroline's LGBTQ activist group, 'Connected LGBTQ Activists', has regular meetings, plans events and campaigns, and aims to invest in positive changes.",
+    "Caroline felt accepted and gained courage to embrace herself after attending the LGBTQ support group.",
+    "Caroline applied to adoption agencies around August 15, 2026, after attending an adoption advice/assistance group."
+   ]
+  },
+  {
+   "id": "temporal-5",
+   "retrievalMs": 301.64880002848804,
+   "memories": [
+    "Caroline is attending a transgender conference in December 2026 and is excited to meet others in the community and learn about advocacy.",
+    "Caroline is planning to attend a transgender conference in July 2023 to meet others in the community and learn about advocacy.",
+    "Caroline attended an LGBTQ conference on or around December 4, 2026, where she connected with people who had similar journeys and felt accepted in a welcoming environment.",
+    "Caroline gave a talk about her transgender journey at a school event around June 2, 2026, encouraging students to get involved in the LGBTQ community and reflecting on her progress since transitioning three years prior.",
+    "Caroline and her transgender mentee attended an LGBT pride event in June 2023.",
+    "Melanie asked Caroline about her decision to transition and join the transgender community.",
+    "Caroline finds acceptance, love, and support from the transgender community to be very meaningful and helpful.",
+    "Caroline attended an LGBTQ support group on May 7, 2026, which she found powerful and inspiring, particularly the transgender stories.",
+    "Caroline shared her personal transgender journey, including struggles and development since coming out, at a school event, inspiring the audience to be better allies and promoting understanding and acceptance for the trans community.",
+    "Caroline is mentoring a transgender teen, focusing on building confidence and finding positive strategies."
+   ]
+  },
+  {
+   "id": "temporal-6",
+   "retrievalMs": 560.5381999630481,
+   "memories": [
+    "Caroline had a picnic with friends and family around July 2, 2026.",
+    "Caroline's childhood favorite book was 'Charlotte's Web', which taught her about friendship and compassion.",
+    "Caroline shared a photo of her friends and family from a meetup the previous week.",
+    "Caroline saw someone drawing on the ground and found it to be a mood-booster",
+    "Caroline attended an advocacy event that was a cool experience with a lot of love and support.",
+    "Caroline shared that pets bring so much joy.",
+    "Caroline and Melanie agreed to plan a special summer outing together.",
+    "Caroline enjoys drawing flowers and finds appreciation and sharing of nature to be great",
+    "Caroline shared a drawing of a flower bouquet on a table, which she made herself",
+    "Caroline shared a photo of a field of purple flowers with green leaves."
+   ]
+  },
+  {
+   "id": "temporal-7",
+   "retrievalMs": 360.14060000889003,
+   "memories": [
+    "Melanie is currently reading a book recommended by Caroline and painting to keep busy.",
+    "Melanie asked Caroline which book has been her favorite guide.",
+    "Melanie has never been to a poetry reading before.",
+    "Melanie is using reading a book and painting to keep busy after her injury.",
+    "Melanie's favorite childhood book was 'Charlotte's Web', appreciating its themes of friendship and compassion.",
+    "Melanie shared a photo of a book cover with a gold coin on it, which reminded her to always pursue her dreams.",
+    "Melanie has been married for 5 years.",
+    "Melanie's friend adopted a child last year (around 2025) and is now very happy.",
+    "Melanie values nature and quality time with her family, stating it cannot be beaten.",
+    "Melanie and her family were involved in a car accident during a roadtrip around October 13, 2026, which was a scary experience but thankfully her son was okay."
+   ]
+  },
+  {
+   "id": "temporal-8",
+   "retrievalMs": 369.1277001053095,
+   "memories": [
+    "Melanie took her family camping in the mountains around the week of June 19, 2026, where they explored nature, roasted marshmallows, and went on a hike.",
+    "Melanie's children are excited about summer break and they are considering a camping trip in June 2026.",
+    "Melanie went camping with her family two weekends ago (around July 1-2, 2023) and enjoyed unplugging and spending time with her children.",
+    "Melanie and her kids went camping a few weeks before September 13, 2023, enjoying exploring the forest and hiking.",
+    "Melanie and her family went camping in the mountains the week of December 1, 2026, where they explored nature, roasted marshmallows, and went on a hike.",
+    "Melanie's best camping memory is from last year (around August 2025) when her family watched the Perseid meteor shower, which she described as amazing and awe-inspiring.",
+    "Melanie cherishes family time, describing the camping trip as a special, unforgettable experience.",
+    "Melanie finds camping trips with her family to be a chance to be present, bond over stories and campfires, and enjoy the peacefulness of nature, which refreshes her soul.",
+    "Melanie's family has been great, providing love and support through tough times, and they recently went on a camping trip in the forest.",
+    "Melanie's camping trip with her kids involved roasting marshmallows and sharing stories around a campfire."
+   ]
+  },
+  {
+   "id": "temporal-9",
+   "retrievalMs": 351.5792000107467,
+   "memories": [
+    "Melanie went camping with her family two weekends ago (around July 1-2, 2023) and enjoyed unplugging and spending time with her children.",
+    "Melanie took her family camping in the mountains around the week of June 19, 2026, where they explored nature, roasted marshmallows, and went on a hike.",
+    "Melanie and her kids went camping a few weeks before September 13, 2023, enjoying exploring the forest and hiking.",
+    "Melanie's children are excited about summer break and they are considering a camping trip in June 2026.",
+    "Melanie and her family went camping in the mountains the week of December 1, 2026, where they explored nature, roasted marshmallows, and went on a hike.",
+    "Melanie took her kids to a pottery workshop on July 11, 2026, where they all made their own pots, finding the activity fun and therapeutic.",
+    "Melanie and her daughter found lovely flowers and appreciated small things in life while painting together around July 8, 2026.",
+    "Melanie's best camping memory is from last year (around August 2025) when her family watched the Perseid meteor shower, which she described as amazing and awe-inspiring.",
+    "Melanie signed up for a pottery class on or around July 2, 2026, finding it therapeutic for self-expression and creativity.",
+    "Melanie signed up for a pottery class around July 3, 2023, viewing it as a therapeutic way to express herself creatively."
+   ]
+  },
+  {
+   "id": "temporal-10",
+   "retrievalMs": 468.8620998058468,
+   "memories": [
+    "Caroline joined a new LGBTQ activist group called 'Connected LGBTQ Activists' on July 11, 2023, and is passionate about rights and community support.",
+    "Caroline joined a new LGBTQ activist group called 'Connected LGBTQ Activists' on or around July 11, 2026, which focuses on rights and community support.",
+    "Caroline's LGBTQ activist group, 'Connected LGBTQ Activists', has regular meetings, plans events and campaigns, and aims to invest in positive changes.",
+    "Caroline's new LGBTQ activist group, 'Connected LGBTQ Activists', has regular meetings, plans events and campaigns, and aims to support its members.",
+    "Caroline attended an LGBTQ support group on May 7, 2026, which she found powerful and inspiring, particularly the transgender stories.",
+    "Caroline felt accepted and gained courage to embrace herself after attending the LGBTQ support group.",
+    "Caroline joined a mentorship program for LGBTQ youth on or around July 8, 2023, finding it rewarding to help the community.",
+    "Caroline joined a pride parade and felt accepted and happy being around people who celebrated her.",
+    "Caroline attended an advocacy event that was a cool experience with a lot of love and support.",
+    "Caroline values having supportive people around her who promote LGBTQ rights and encourage her to be true to herself, aiming to live authentically and help others do the same."
+   ]
+  },
+  {
+   "id": "temporal-11",
+   "retrievalMs": 1276.5937999356538,
+   "memories": [
+    "Caroline and Melanie attended Pride fest together last year with supportive friends.",
+    "Caroline and Melanie previously attended Pride fest together around August 2025.",
+    "Caroline and Melanie attended Pride fest together in 2025 and found the experience fun with their friends.",
+    "Melanie expressed pride in Caroline's progress and her true self.",
+    "Caroline attended a pride parade a few weeks before July 15, 2023, which was a top memory for her and made her feel accepted and happy.",
+    "Caroline attended an LGBTQ+ pride parade around June 26, 2026, which made her feel like she belonged and showed her how much the community has grown.",
+    "Melanie expressed pride in Caroline's progress and her journey of being her true self.",
+    "Caroline joined a pride parade and felt accepted and happy being around people who celebrated her.",
+    "Caroline attended an LGBTQ+ pride parade around July 3, 2023, which made her feel a sense of belonging and motivated her to use her story to help others, reinforcing her interest in counseling and mental health.",
+    "Caroline feels proud and grateful about the amazing vibes at the pride parade, finding comfort in knowing she is not alone and has a great community around her."
+   ]
+  },
+  {
+   "id": "temporal-12",
+   "retrievalMs": 339.91140010766685,
+   "memories": [
+    "Caroline painted a self-portrait with a blue face around August 11, 2023, which she felt was liberating and empowering, helping her explore her identity and be true to herself.",
+    "Caroline created a self-portrait painting last week, which she described as liberating and empowering, helping her explore her identity and be true to herself.",
+    "Caroline uses art, including painting and drawing, to express her feelings and explore her gender identity, finding it important during her transition for self-understanding and acceptance.",
+    "Caroline drew a picture representing freedom and authenticity, serving as a reminder to stay true to herself and embrace her womanhood.",
+    "Caroline was happy to see someone drawing on the ground, noting that creativity can lighten someone's day.",
+    "Caroline shared a drawing of a flower bouquet on a table, which she made herself",
+    "Caroline was inspired by the poetry reading to create a drawing that represents freedom and being real, serving as a reminder to stay true to herself and embrace her womanhood.",
+    "Caroline saw someone drawing on the ground and found it to be a mood-booster",
+    "Caroline enjoys drawing flowers and finds appreciation and sharing of nature to be great",
+    "Caroline views finding self-acceptance as a long process that has empowered her to offer love and support to others, making a positive difference in their lives."
+   ]
+  },
+  {
+   "id": "temporal-13",
+   "retrievalMs": 393.00369983538985,
+   "memories": [
+    "Melanie made a plate with flowers on it in pottery class on August 24, 2023, and loves pottery for its relaxing and creative nature.",
+    "Melanie made a plate with flowers on it in pottery class yesterday, August 25, 2026, and finds pottery relaxing and creative.",
+    "Melanie signed up for a pottery class around July 3, 2023, viewing it as a therapeutic way to express herself creatively.",
+    "Melanie signed up for a pottery class on or around July 2, 2026, finding it therapeutic for self-expression and creativity.",
+    "Melanie took her kids to a pottery workshop on July 11, 2026, where they all made their own pots, finding the activity fun and therapeutic.",
+    "Melanie shared a photo of a pottery project, a bowl with a colorful design, and expressed pride in the creation and the experience.",
+    "Melanie's kids enjoyed a pottery workshop on July 11, 2026, expressing excitement about working with clay and bringing their creativity to life.",
+    "Melanie's kids made a cup with a dog face on it at a pottery workshop on July 11, 2026.",
+    "Melanie uses pottery for self-expression and peace.",
+    "Melanie is a fan of pottery, finding the creativity and skill awesome and the process calming. She made a bowl with a black and white flower design."
+   ]
+  },
+  {
+   "id": "temporal-14",
+   "retrievalMs": 550.3223999403417,
+   "memories": [
+    "Caroline went biking with friends around September 2, 2023, finding the experience refreshing and seeing a stunning sunset.",
+    "Caroline's friends, family, and mentors are her support system and motivate her, providing strength to push on. She has known these friends for 4 years, since moving from her home country.",
+    "Caroline shared a photo of her friends and family from a meetup the previous week.",
+    "Caroline had a picnic with friends and family around July 2, 2026.",
+    "Caroline's friends' love and help have been very important, especially after a tough breakup.",
+    "Caroline's friend adopted a child last year and is now happy with their new kid.",
+    "Caroline and Melanie attended Pride fest together in 2025 and found the experience fun with their friends.",
+    "Caroline's transition has led to some close friends being unable to handle it, but her relationships now feel more genuine with those who accept and love her.",
+    "Caroline and Melanie attended Pride fest together last year with supportive friends.",
+    "Caroline has a hand-painted bowl made by a friend for her 18th birthday ten years ago (around 2016), which reminds her of art and self-expression."
+   ]
+  },
+  {
+   "id": "temporal-15",
+   "retrievalMs": 520.1618999708444,
+   "memories": [
+    "Melanie's friend adopted a child last year (around 2025) and is now very happy.",
+    "Melanie is considering adoption after hearing about her friend's positive experience.",
+    "Caroline advised Melanie to do research, find an adoption agency or lawyer, gather documents (references, financial info, medical checks), and prepare emotionally for the adoption process.",
+    "Caroline advised Melanie to do research, find an adoption agency or lawyer, gather documents (references, financial info, medical checks), and prepare emotionally for the adoption process.",
+    "Caroline's friend adopted a child last year and is now happy with their new kid.",
+    "Caroline offered to help Melanie with the adoption process if she decides to pursue it.",
+    "Melanie's youngest child took their first steps, a moment that made Melanie reflect on the fleeting nature of life and her gratitude for her family.",
+    "Melanie celebrated her daughter's birthday on August 13, 2023, with a concert by Matt Patterson, enjoying the music and her children's smiles.",
+    "Melanie's children were scared after the accident but were reassured and told their brother would be okay.",
+    "Melanie feels lucky to be with her family and cherishes their love, especially after witnessing her youngest child's first steps."
+   ]
+  },
+  {
+   "id": "temporal-16",
+   "retrievalMs": 261.0917000565678,
+   "memories": [
+    "Melanie and her family were involved in a car accident during a roadtrip around October 13, 2026, which was a scary experience but thankfully her son was okay.",
+    "Melanie and her family went on a nature walk yesterday, October 19, 2026, which the kids loved and helped Melanie relax after a road trip.",
+    "Melanie's family has been awesome, providing help, love, and support during her move.",
+    "Melanie and her family went on a nature walk on October 19, 2026, which the children loved and served as a way to relax after a road trip.",
+    "Melanie's family is her biggest motivation and support, and she appreciates them a lot.",
+    "Melanie's family has been great, providing love and support through tough times, and they recently went on a camping trip in the forest.",
+    "Melanie suggested a family outing for the summer.",
+    "Melanie went camping with her family two weekends ago (around July 1-2, 2023) and enjoyed unplugging and spending time with her children.",
+    "Melanie's family enjoyed their trip to the Grand Canyon.",
+    "Melanie took her family camping in the mountains around the week of June 19, 2026, where they explored nature, roasted marshmallows, and went on a hike."
+   ]
+  },
+  {
+   "id": "open-domain-1",
+   "retrievalMs": 271.6439999639988,
+   "memories": [
+    "Caroline used to go horseback riding with her dad through fields when she was a child and has always loved horses.",
+    "Caroline's motivation to pursue counseling stems from her own journey and the support she received, aiming to create a safe and inviting place for personal growth.",
+    "Caroline's personal experience with struggling with mental health and receiving helpful support has motivated her to pursue a career in counseling and mental health to help others.",
+    "Caroline is interested in trying new art forms like pottery.",
+    "Caroline views finding self-acceptance as a long process that has empowered her to offer love and support to others, making a positive difference in their lives.",
+    "Caroline values having supportive people around her who promote LGBTQ rights and encourage her to be true to herself, aiming to live authentically and help others do the same.",
+    "Caroline's childhood favorite book was 'Charlotte's Web', which taught her about friendship and compassion.",
+    "Caroline plans to continue her education and explore career options, which she finds exciting.",
+    "Melanie believes Caroline would be a great counselor due to her empathy and understanding.",
+    "Caroline is passionate about helping people and making a positive impact, and is looking into counseling and mental health jobs."
+   ]
+  },
+  {
+   "id": "open-domain-2",
+   "retrievalMs": 206.05120016261935,
+   "memories": [
+    "Caroline used to go horseback riding with her dad through fields when she was a child and has always loved horses.",
+    "Caroline's motivation to pursue counseling stems from her own journey and the support she received, aiming to create a safe and inviting place for personal growth.",
+    "Caroline's personal experience with struggling with mental health and receiving helpful support has motivated her to pursue a career in counseling and mental health to help others.",
+    "Caroline is interested in trying new art forms like pottery.",
+    "Caroline views finding self-acceptance as a long process that has empowered her to offer love and support to others, making a positive difference in their lives.",
+    "Caroline values having supportive people around her who promote LGBTQ rights and encourage her to be true to herself, aiming to live authentically and help others do the same.",
+    "Caroline's childhood favorite book was 'Charlotte's Web', which taught her about friendship and compassion.",
+    "Caroline plans to continue her education and explore career options, which she finds exciting.",
+    "Melanie believes Caroline would be a great counselor due to her empathy and understanding.",
+    "Caroline is passionate about helping people and making a positive impact, and is looking into counseling and mental health jobs."
+   ]
+  },
+  {
+   "id": "open-domain-3",
+   "retrievalMs": 278.368900064379,
+   "memories": [
+    "Caroline's motivation to pursue counseling stems from her own journey and the support she received, aiming to create a safe and inviting place for personal growth.",
+    "Caroline's personal experience with struggling with mental health and receiving helpful support has motivated her to pursue a career in counseling and mental health to help others.",
+    "Caroline is exploring counseling and mental health as a career to help people who have gone through similar experiences to her own.",
+    "Caroline is continuing to explore counseling or mental health work as a career path, finding it rewarding despite its challenges.",
+    "Caroline is interested in counseling or working in mental health to support individuals with similar issues to those she has experienced.",
+    "Caroline found transitioning and achieving self-acceptance difficult, but received invaluable help from friends, family, and mentors, which inspired her to pass on that support to others.",
+    "Caroline's experience at the pride parade motivated her to use her story to help others, reinforcing her interest in counseling and mental health as a career.",
+    "Caroline found the help she received from friends, family, and role models invaluable during her transition and journey to self-discovery, which motivated her to pass on that support.",
+    "Caroline plans to continue volunteering at the LGBTQ+ youth center, believing in community and mutual support, and wants to keep making a difference.",
+    "Caroline plans to continue her education and explore career options, which she finds exciting."
+   ]
+  },
+  {
+   "id": "open-domain-4",
+   "retrievalMs": 374.6813000179827,
+   "memories": [
+    "Caroline's children's library includes classics, stories from different cultures, and educational books.",
+    "Caroline's childhood favorite book was 'Charlotte's Web', which taught her about friendship and compassion.",
+    "Melanie asked Caroline which book has been her favorite guide.",
+    "Melanie's favorite childhood book was 'Charlotte's Web', appreciating its themes of friendship and compassion.",
+    "Caroline appreciates her love of reading and finds books guide, motivate, and help her discover herself, reminding her to keep going and never give up.",
+    "Melanie is currently reading a book recommended by Caroline and painting to keep busy.",
+    "Caroline is interested in trying new art forms like pottery.",
+    "Caroline finds joy in art, using it to express feelings and capture moments like a bouquet of flowers.",
+    "Caroline and Melanie plan to do something special together this summer, like exploring nature.",
+    "Caroline views finding self-acceptance as a long process that has empowered her to offer love and support to others, making a positive difference in their lives."
+   ]
+  },
+  {
+   "id": "open-domain-5",
+   "retrievalMs": 539.4530999474227,
+   "memories": [
+    "Caroline plans to continue her education and explore career options, which she finds exciting.",
+    "Caroline is continuing to explore counseling or mental health work as a career path, finding it rewarding despite its challenges.",
+    "Caroline is exploring counseling and mental health as a career to help people who have gone through similar experiences to her own.",
+    "Caroline's personal experience with struggling with mental health and receiving helpful support has motivated her to pursue a career in counseling and mental health to help others.",
+    "Caroline's motivation to pursue counseling stems from her own journey and the support she received, aiming to create a safe and inviting place for personal growth.",
+    "Caroline's experience at the pride parade motivated her to use her story to help others, reinforcing her interest in counseling and mental health as a career.",
+    "Caroline views finding self-acceptance as a long process that has empowered her to offer love and support to others, making a positive difference in their lives.",
+    "Caroline values having supportive people around her who promote LGBTQ rights and encourage her to be true to herself, aiming to live authentically and help others do the same.",
+    "Caroline's childhood favorite book was 'Charlotte's Web', which taught her about friendship and compassion.",
+    "Melanie described Caroline as having guts and asked about her future plans and potential job interests."
+   ]
+  },
+  {
+   "id": "open-domain-6",
+   "retrievalMs": 364.0288000460714,
+   "memories": [
+    "Melanie expressed pride in Caroline's journey and her efforts to spread awareness and inspire others in the LGBTQ community, acknowledging her strength and courage.",
+    "Caroline's new LGBTQ activist group, 'Connected LGBTQ Activists', has regular meetings, plans events and campaigns, and aims to support its members.",
+    "Caroline joined a new LGBTQ activist group called 'Connected LGBTQ Activists' on July 11, 2023, and is passionate about rights and community support.",
+    "Caroline joined a new LGBTQ activist group called 'Connected LGBTQ Activists' on or around July 11, 2026, which focuses on rights and community support.",
+    "Melanie asked Caroline about her decision to transition and join the transgender community.",
+    "Caroline is planning an LGBTQ art show in September 2026 where she will exhibit her paintings and feature other LGBTQ artists to spread understanding and acceptance",
+    "Caroline's LGBTQ activist group, 'Connected LGBTQ Activists', has regular meetings, plans events and campaigns, and aims to invest in positive changes.",
+    "Caroline is considering working with trans people to help them with self-acceptance and mental health support.",
+    "Melanie believes Caroline's sharing of her experiences is crucial for promoting understanding and acceptance, and is thankful for Caroline's voice for the trans community.",
+    "Caroline uses her art to represent inclusivity and diversity, speak up for the LGBTQ+ community, and push for acceptance."
+   ]
+  },
+  {
+   "id": "open-domain-7",
+   "retrievalMs": 554.725700058043,
+   "memories": [
+    "Melanie expressed pride in Caroline's journey and her efforts to spread awareness and inspire others in the LGBTQ community, acknowledging her strength and courage.",
+    "Caroline's new LGBTQ activist group, 'Connected LGBTQ Activists', has regular meetings, plans events and campaigns, and aims to support its members.",
+    "Caroline joined a new LGBTQ activist group called 'Connected LGBTQ Activists' on July 11, 2023, and is passionate about rights and community support.",
+    "Caroline joined a new LGBTQ activist group called 'Connected LGBTQ Activists' on or around July 11, 2026, which focuses on rights and community support.",
+    "Melanie asked Caroline about her decision to transition and join the transgender community.",
+    "Caroline is planning an LGBTQ art show in September 2026 where she will exhibit her paintings and feature other LGBTQ artists to spread understanding and acceptance",
+    "Caroline's LGBTQ activist group, 'Connected LGBTQ Activists', has regular meetings, plans events and campaigns, and aims to invest in positive changes.",
+    "Caroline is considering working with trans people to help them with self-acceptance and mental health support.",
+    "Melanie believes Caroline's sharing of her experiences is crucial for promoting understanding and acceptance, and is thankful for Caroline's voice for the trans community.",
+    "Caroline uses her art to represent inclusivity and diversity, speak up for the LGBTQ+ community, and push for acceptance."
+   ]
+  },
+  {
+   "id": "open-domain-8",
+   "retrievalMs": 903.615599963814,
+   "memories": [
+    "Melanie had a great time at the park recently, finding joy in the moments.",
+    "Melanie took her kids to a park on or around December 5, 2026, where they enjoyed exploring and playing outdoors.",
+    "Melanie shared a photo of a band playing on a stage in a park, which reminded her of how music brings people together.",
+    "Melanie's family has been great, providing love and support through tough times, and they recently went on a camping trip in the forest.",
+    "Melanie and her family went on a nature walk yesterday, October 19, 2026, which the kids loved and helped Melanie relax after a road trip.",
+    "Melanie and her kids recently went to the beach, which was a special and fun experience for them, happening once or twice a year.",
+    "Melanie and her family went on a nature walk on October 19, 2026, which the children loved and served as a way to relax after a road trip.",
+    "Melanie and her family went camping in the mountains the week of December 1, 2026, where they explored nature, roasted marshmallows, and went on a hike.",
+    "Melanie went camping with her family two weekends ago (around July 1-2, 2023) and enjoyed unplugging and spending time with her children.",
+    "Melanie took her family camping in the mountains around the week of June 19, 2026, where they explored nature, roasted marshmallows, and went on a hike."
+   ]
+  },
+  {
+   "id": "open-domain-9",
+   "retrievalMs": 368.1753999553621,
+   "memories": [
+    "Melanie asked Caroline about her decision to transition and join the transgender community.",
+    "Caroline finds acceptance, love, and support from the transgender community to be very meaningful and helpful.",
+    "Caroline shared her personal transgender journey, including struggles and development since coming out, at a school event, inspiring the audience to be better allies and promoting understanding and acceptance for the trans community.",
+    "Caroline is attending a transgender conference in December 2026 and is excited to meet others in the community and learn about advocacy.",
+    "Melanie believes Caroline's sharing of her experiences is crucial for promoting understanding and acceptance, and is thankful for Caroline's voice for the trans community.",
+    "Caroline is considering working with trans people to help them with self-acceptance and mental health support.",
+    "Melanie expressed pride in Caroline's journey and her efforts to spread awareness and inspire others in the LGBTQ community, acknowledging her strength and courage.",
+    "Caroline is mentoring a transgender teen, focusing on building confidence and finding positive strategies.",
+    "Melanie is considering adoption after hearing about her friend's positive experience.",
+    "Caroline attended an LGBTQ support group on May 7, 2026, which she found powerful and inspiring, particularly the transgender stories."
+   ]
+  },
+  {
+   "id": "open-domain-10",
+   "retrievalMs": 217.66280010342598,
+   "memories": [
+    "Caroline values having supportive people around her who promote LGBTQ rights and encourage her to be true to herself, aiming to live authentically and help others do the same.",
+    "Caroline views finding self-acceptance as a long process that has empowered her to offer love and support to others, making a positive difference in their lives.",
+    "Caroline's friends, family, and mentors are her support system and motivate her, providing strength to push on. She has known these friends for 4 years, since moving from her home country.",
+    "Caroline is inspired by her volunteering work for the LGBTQ+ community and aims to create a more loving world.",
+    "Caroline attended an advocacy event that was a cool experience with a lot of love and support.",
+    "Caroline plans to continue her education and explore career options, which she finds exciting.",
+    "Caroline is passionate about helping people and making a positive impact, and is looking into counseling and mental health jobs.",
+    "Caroline had a negative experience on a hike around August 16, 2023, encountering religious conservatives whose comments upset her and made her reflect on the ongoing need for LGBTQ+ rights.",
+    "Caroline's favorite color is blue, which makes her feel relaxed. She associates sunflowers with warmth and happiness, and roses with love and beauty.",
+    "Caroline uses her art to represent inclusivity and diversity, speak up for the LGBTQ+ community, and push for acceptance."
+   ]
+  },
+  {
+   "id": "open-domain-11",
+   "retrievalMs": 240.54979998618364,
+   "memories": [
+    "Caroline had a negative experience on a hike around August 16, 2023, encountering religious conservatives whose comments upset her and made her reflect on the ongoing need for LGBTQ+ rights.",
+    "Caroline values having supportive people around her who promote LGBTQ rights and encourage her to be true to herself, aiming to live authentically and help others do the same.",
+    "Caroline views finding self-acceptance as a long process that has empowered her to offer love and support to others, making a positive difference in their lives.",
+    "Caroline's childhood favorite book was 'Charlotte's Web', which taught her about friendship and compassion.",
+    "Caroline is inspired by her volunteering work for the LGBTQ+ community and aims to create a more loving world.",
+    "Caroline attended an advocacy event that was a cool experience with a lot of love and support.",
+    "Melanie believes Caroline would be a great counselor due to her empathy and understanding.",
+    "Caroline received a necklace from her grandmother in Sweden, which symbolizes love, faith, and strength and serves as a reminder of her roots and support system.",
+    "Caroline believes hanging out with loved ones is amazing, brings happiness, and makes her thankful, stating that family is everything.",
+    "Caroline used to go horseback riding with her dad through fields when she was a child and has always loved horses."
+   ]
+  },
+  {
+   "id": "open-domain-12",
+   "retrievalMs": 469.6613000705838,
+   "memories": [
+    "Caroline had a negative experience on a hike around August 16, 2023, encountering religious conservatives whose comments upset her and made her reflect on the ongoing need for LGBTQ+ rights.",
+    "Caroline values having supportive people around her who promote LGBTQ rights and encourage her to be true to herself, aiming to live authentically and help others do the same.",
+    "Caroline views finding self-acceptance as a long process that has empowered her to offer love and support to others, making a positive difference in their lives.",
+    "Caroline's childhood favorite book was 'Charlotte's Web', which taught her about friendship and compassion.",
+    "Caroline is inspired by her volunteering work for the LGBTQ+ community and aims to create a more loving world.",
+    "Caroline attended an advocacy event that was a cool experience with a lot of love and support.",
+    "Melanie believes Caroline would be a great counselor due to her empathy and understanding.",
+    "Caroline received a necklace from her grandmother in Sweden, which symbolizes love, faith, and strength and serves as a reminder of her roots and support system.",
+    "Caroline believes hanging out with loved ones is amazing, brings happiness, and makes her thankful, stating that family is everything.",
+    "Caroline used to go horseback riding with her dad through fields when she was a child and has always loved horses."
+   ]
+  },
+  {
+   "id": "open-domain-13",
+   "retrievalMs": 776.9572001416236,
+   "memories": [
+    "Melanie's favorite music includes classical composers like Bach and Mozart, as well as modern artists like Ed Sheeran, specifically enjoying his song \"Perfect\".",
+    "Melanie attended a concert by the band \"Summer Sounds\" where they played an awesome pop song that got everyone dancing and singing.",
+    "Melanie's daughter's birthday concert featured Matt Patterson, who is described as very talented with amazing voice and songs.",
+    "Melanie is prioritizing self-care as a journey, incorporating activities like running, reading, and playing her violin to refresh herself and stay present for her family.",
+    "Melanie celebrated her daughter's birthday on August 13, 2023, with a concert by Matt Patterson, enjoying the music, joy, and warm summer breeze.",
+    "Caroline and Melanie plan to do something special together this summer, like exploring nature.",
+    "Melanie celebrated her daughter's birthday on August 13, 2023, with a concert by Matt Patterson, enjoying the music and her children's smiles.",
+    "Melanie's family looks forward to their annual summer camping trip where they roast marshmallows, tell stories, and enjoy each other's company.",
+    "Melanie finds camping trips with her family to be a chance to be present, bond over stories and campfires, and enjoy the peacefulness of nature, which refreshes her soul.",
+    "Melanie went camping with her family two weekends ago (around July 1-2, 2023) and enjoyed unplugging and spending time with her children."
+   ]
+  },
+  {
+   "id": "open-domain-14",
+   "retrievalMs": 355.7599999476224,
+   "memories": [
+    "Melanie expressed awe of Caroline's courage as a trans person and asked if she had made any more art.",
+    "Melanie and Caroline agree that sharing personal stories takes courage but is important for building understanding, acceptance, and a supportive community.",
+    "Melanie finds vulnerability in sharing personal stories to be a bonding experience that shows others they are not alone and can be inspiring and encouraging.",
+    "Caroline views finding self-acceptance as a long process that has empowered her to offer love and support to others, making a positive difference in their lives.",
+    "Caroline values having supportive people around her who promote LGBTQ rights and encourage her to be true to herself, aiming to live authentically and help others do the same.",
+    "Melanie expressed pride in Caroline's progress and her true self.",
+    "Melanie described Caroline as having guts and asked about her future plans and potential job interests.",
+    "Melanie expressed pride in Caroline's progress and her journey of being her true self.",
+    "Melanie believes Caroline would be a great counselor due to her empathy and understanding.",
+    "Caroline feels lucky to have Melanie as a friend who reminds her to focus on happy moments."
+   ]
+  },
+  {
+   "id": "open-domain-15",
+   "retrievalMs": 341.18450013920665,
+   "memories": [
+    "Melanie and her family were involved in a car accident during a roadtrip around October 13, 2026, which was a scary experience but thankfully her son was okay.",
+    "Melanie and her family went on a nature walk yesterday, October 19, 2026, which the kids loved and helped Melanie relax after a road trip.",
+    "Melanie will start thinking about ideas for their special summer outing.",
+    "Melanie suggested a family outing for the summer.",
+    "Melanie has been married for 5 years.",
+    "Melanie had a setback in September 2026 due to an injury, which required her to take a break from pottery.",
+    "Melanie's family has been awesome, providing help, love, and support during her move.",
+    "Melanie's husband and kids are her support system and keep her motivated.",
+    "Melanie's family is her biggest motivation and support, and she appreciates them a lot.",
+    "Melanie believes family moments and time spent together make life awesome."
+   ]
+  },
+  {
+   "id": "open-domain-16",
+   "retrievalMs": 565.2120001614094,
+   "memories": [
+    "Caroline's friends, family, and mentors are her support system and motivate her, providing strength to push on. She has known these friends for 4 years, since moving from her home country.",
+    "Caroline is researching adoption agencies with the dream of providing a loving home to children in need.",
+    "Melanie expressed confidence that Caroline will be an awesome mom and will provide kids with a safe, loving home and stability.",
+    "Caroline's vision for the future includes building her own family and providing a home for children who have not had that experience, viewing adoption as a way to give back.",
+    "Caroline's dream is to adopt and provide a safe, loving home for children in need.",
+    "Caroline's vision for the future is to build her own family by adopting children who haven't had a stable home, offering them love and acceptance.",
+    "Caroline's dream is to create a safe and loving home for children in need, believing love and acceptance should be everyone's right.",
+    "Caroline aims to create a safe and loving home where children can experience love and acceptance, believing these should be universal rights.",
+    "Caroline views finding self-acceptance as a long process that has empowered her to offer love and support to others, making a positive difference in their lives.",
+    "Caroline values having supportive people around her who promote LGBTQ rights and encourage her to be true to herself, aiming to live authentically and help others do the same."
+   ]
+  },
+  {
+   "id": "single-hop-1",
+   "retrievalMs": 661.9104999117553,
+   "memories": [
+    "Melanie ran a charity race for mental health on May 17, 2026, which she found thought-provoking and rewarding.",
+    "Melanie expressed pride in Caroline's journey and her efforts to spread awareness and inspire others in the LGBTQ community, acknowledging her strength and courage.",
+    "Caroline attended an advocacy event that was a cool experience with a lot of love and support.",
+    "Caroline attended an advocacy event on or around August 13, 2023, which she described as a cool experience with love and support.",
+    "Melanie and her family volunteered at a homeless shelter around August 24, 2026, finding it difficult to see the neglect but rewarding to feel they could make a difference.",
+    "Caroline joined a new LGBTQ activist group called 'Connected LGBTQ Activists' on July 11, 2023, and is passionate about rights and community support.",
+    "Caroline joined a new LGBTQ activist group called 'Connected LGBTQ Activists' on or around July 11, 2026, which focuses on rights and community support.",
+    "Caroline's new LGBTQ activist group, 'Connected LGBTQ Activists', has regular meetings, plans events and campaigns, and aims to support its members.",
+    "Caroline's LGBTQ activist group, 'Connected LGBTQ Activists', has regular meetings, plans events and campaigns, and aims to invest in positive changes.",
+    "Caroline felt proud and grateful during an event with amazing vibes, finding comfort in community and support, which inspired her."
+   ]
+  },
+  {
+   "id": "single-hop-2",
+   "retrievalMs": 393.45329999923706,
+   "memories": [
+    "Caroline is researching adoption agencies with the dream of providing a loving home to children in need.",
+    "Caroline applied to adoption agencies around August 16, 2026, viewing it as a big decision and a way to give love to a child.",
+    "Caroline chose an adoption agency because they assist LGBTQ+ individuals with adoption, and she was drawn to their inclusivity and support.",
+    "Caroline applied to adoption agencies around August 15, 2026, after attending an adoption advice/assistance group.",
+    "Caroline applied to adoption agencies around August 16, 2023, viewing it as a big decision and feeling ready to give love to a child.",
+    "Caroline shared information about an adoption agency she is considering, feeling hopeful and optimistic about turning her dream into a reality.",
+    "Caroline passed adoption agency interviews on October 17, 2023, which is a significant step towards her goal of having a family.",
+    "Caroline passed her adoption agency interviews on October 20, 2026, moving closer to her goal of having a family.",
+    "Caroline advised Melanie to do research, find an adoption agency or lawyer, gather documents (references, financial info, medical checks), and prepare emotionally for the adoption process.",
+    "Caroline advised Melanie to do research, find an adoption agency or lawyer, gather documents (references, financial info, medical checks), and prepare emotionally for the adoption process."
+   ]
+  },
+  {
+   "id": "single-hop-3",
+   "retrievalMs": 279.8083999659866,
+   "memories": [
+    "Melanie has been married for 5 years.",
+    "Melanie's favorite part of her wedding was marrying her partner and promising to be together forever.",
+    "Melanie's husband and kids are her support system and keep her motivated.",
+    "Melanie has been running longer since her last chat with Caroline as a way to destress and clear her mind.",
+    "Melanie's friend adopted a child last year (around 2025) and is now very happy.",
+    "Melanie and her family were involved in a car accident during a roadtrip around October 13, 2026, which was a scary experience but thankfully her son was okay.",
+    "Melanie and her kids recently went to the beach, which was a special and fun experience for them, happening once or twice a year.",
+    "Melanie's family has been awesome, providing help, love, and support during her move.",
+    "Melanie and her daughter worked together on a painting of a sunset with a palm tree around July 8, 2026, bonding over the activity and discussing nature.",
+    "Melanie and her kids recently finished another painting, similar to a previous one they completed"
+   ]
+  },
+  {
+   "id": "single-hop-4",
+   "retrievalMs": 321.00049988366663,
+   "memories": [
+    "Melanie went camping with her family two weekends ago (around July 1-2, 2023) and enjoyed unplugging and spending time with her children.",
+    "Melanie's family has been great, providing love and support through tough times, and they recently went on a camping trip in the forest.",
+    "Melanie cherishes family time, describing the camping trip as a special, unforgettable experience.",
+    "Melanie and her family went camping in the mountains the week of December 1, 2026, where they explored nature, roasted marshmallows, and went on a hike.",
+    "Melanie finds camping trips with her family to be a chance to be present, bond over stories and campfires, and enjoy the peacefulness of nature, which refreshes her soul.",
+    "Melanie took her family camping in the mountains around the week of June 19, 2026, where they explored nature, roasted marshmallows, and went on a hike.",
+    "Melanie shared a photo of her family camping at the beach, stating they love it because it brings them closer.",
+    "Melanie's family looks forward to their annual summer camping trip where they roast marshmallows, tell stories, and enjoy each other's company.",
+    "Melanie loves camping trips with her family because nature brings her peace and serenity.",
+    "Melanie's camping trip with her kids involved roasting marshmallows and sharing stories around a campfire."
+   ]
+  },
+  {
+   "id": "single-hop-5",
+   "retrievalMs": 281.7193001974374,
+   "memories": [
+    "Caroline's motivation to pursue counseling stems from her own journey and the support she received, aiming to create a safe and inviting place for personal growth.",
+    "Caroline's personal experience with struggling with mental health and receiving helpful support has motivated her to pursue a career in counseling and mental health to help others.",
+    "Caroline's experience at the pride parade motivated her to use her story to help others, reinforcing her interest in counseling and mental health as a career.",
+    "Caroline is exploring counseling and mental health as a career to help people who have gone through similar experiences to her own.",
+    "Caroline is exploring counseling or mental health work because she is passionate about helping people and making a positive impact, finding it tough but rewarding.",
+    "Caroline is continuing to explore counseling or mental health work as a career path, finding it rewarding despite its challenges.",
+    "Caroline is passionate about helping people and making a positive impact, and is looking into counseling and mental health jobs.",
+    "Caroline is interested in counseling or working in mental health to support individuals with similar issues to those she has experienced.",
+    "Caroline found the help she received from friends, family, and role models invaluable during her transition and journey to self-discovery, which motivated her to pass on that support.",
+    "Caroline offered to help Melanie with the adoption process if she decides to pursue it."
+   ]
+  },
+  {
+   "id": "single-hop-6",
+   "retrievalMs": 317.38289981149137,
+   "memories": [
+    "Melanie's favorite childhood book was 'Charlotte's Web', appreciating its themes of friendship and compassion.",
+    "Melanie asked Caroline which book has been her favorite guide.",
+    "Melanie is currently reading a book recommended by Caroline and painting to keep busy.",
+    "Melanie is using reading a book and painting to keep busy after her injury.",
+    "Melanie shared a photo of a book cover with a gold coin on it, which reminded her to always pursue her dreams.",
+    "Melanie's favorite type of art is painting landscapes and still life.",
+    "Melanie cherishes family time spent hiking and exploring forests, describing these as favorite memories that bring happiness and togetherness.",
+    "Melanie's favorite part of her wedding was marrying her partner and promising to be together forever.",
+    "Melanie finds her children's resilience inspiring and a source of strength for her.",
+    "Melanie will start thinking about ideas for their special summer outing."
+   ]
+  },
+  {
+   "id": "single-hop-7",
+   "retrievalMs": 282.2509999386966,
+   "memories": [
+    "Melanie has been running farther to de-stress and improve her headspace, which has been great for her mental health.",
+    "Melanie has been running longer since her last chat with Caroline as a way to destress and clear her mind.",
+    "Melanie ran a charity race for mental health on May 17, 2026, which she found thought-provoking and rewarding.",
+    "Melanie had a great time at the park recently, finding joy in the moments.",
+    "Melanie is prioritizing self-care as a journey, incorporating activities like running, reading, and playing her violin to refresh herself and stay present for her family.",
+    "Melanie recently purchased new pink running shoes.",
+    "Melanie recently purchased new pink running shoes.",
+    "Melanie's family has been great, providing love and support through tough times, and they recently went on a camping trip in the forest.",
+    "Melanie's children had a great time at the beach recently, and these trips are special, happening only once or twice a year.",
+    "Melanie's family is her biggest motivation and support, and she appreciates them a lot."
+   ]
+  },
+  {
+   "id": "single-hop-8",
+   "retrievalMs": 699.7567000798881,
+   "memories": [
+    "Melanie and her kids have been painting nature-inspired pictures together recently, completing a painting of a sunset with a palm tree around July 8, 2026.",
+    "Melanie and her daughter found lovely flowers and appreciated small things in life while painting together around July 8, 2026.",
+    "Melanie's kids enjoyed a pottery workshop on July 11, 2026, expressing excitement about working with clay and bringing their creativity to life.",
+    "Melanie took her kids to a pottery workshop on July 11, 2026, where they all made their own pots, finding the activity fun and therapeutic.",
+    "Melanie's kids made a cup with a dog face on it at a pottery workshop on July 11, 2026.",
+    "Melanie and her daughter worked together on a painting of a sunset with a palm tree around July 8, 2026, bonding over the activity and discussing nature.",
+    "Melanie signed up for a pottery class around July 3, 2023, viewing it as a therapeutic way to express herself creatively.",
+    "Melanie and her kids went camping a few weeks before September 13, 2023, enjoying exploring the forest and hiking.",
+    "Melanie and her kids recently finished another painting, similar to a previous one they completed",
+    "Caroline painted a self-portrait with a blue face around August 11, 2023, which she felt was liberating and empowering, helping her explore her identity and be true to herself."
+   ]
+  },
+  {
+   "id": "single-hop-9",
+   "retrievalMs": 270.4245999921113,
+   "memories": [
+    "Melanie and her kids recently went to the beach, which was a special and fun experience for them, happening once or twice a year.",
+    "Melanie's children had a great time at the beach recently, and these trips are special, happening only once or twice a year.",
+    "Melanie and her kids built a sandcastle on the beach.",
+    "Melanie shared a photo of her family camping at the beach, stating they love it because it brings them closer.",
+    "Melanie shared a photo of her children playing on the beach with a kite.",
+    "Melanie's children enjoyed playing on the beach and flying a kite.",
+    "Melanie's husband and kids are her support system and keep her motivated.",
+    "Melanie and her family went on a nature walk yesterday, October 19, 2026, which the kids loved and helped Melanie relax after a road trip.",
+    "Melanie is going swimming with her kids.",
+    "Melanie shared a photo of her family standing on the beach at sunset."
+   ]
+  },
+  {
+   "id": "single-hop-10",
+   "retrievalMs": 270.44699992984533,
+   "memories": [
+    "Melanie celebrated her daughter's birthday on August 13, 2023, with a concert by Matt Patterson, enjoying the music, joy, and warm summer breeze.",
+    "Melanie celebrated her daughter's birthday on August 13, 2023, with a concert by Matt Patterson, enjoying the music and her children's smiles.",
+    "Melanie's daughter's birthday concert featured Matt Patterson, who is described as very talented with amazing voice and songs.",
+    "Melanie attended a concert by the band \"Summer Sounds\" where they played an awesome pop song that got everyone dancing and singing.",
+    "Melanie shared a photo from a concert on August 13, 2023, showing a group of people sitting on chairs watching a band, which reminded her of the importance of cultivating a loving and accepting environment for children.",
+    "Melanie and her daughter found lovely flowers and appreciated small things in life while painting together around July 8, 2026.",
+    "Melanie and her daughter worked together on a painting of a sunset with a palm tree around July 8, 2026, bonding over the activity and discussing nature.",
+    "Melanie shared a photo of a band playing on a stage in a park, which reminded her of how music brings people together.",
+    "Melanie and her kids recently went to the beach, which was a special and fun experience for them, happening once or twice a year.",
+    "Melanie and her family went on a nature walk yesterday, October 19, 2026, which the kids loved and helped Melanie relax after a road trip."
+   ]
+  },
+  {
+   "id": "single-hop-11",
+   "retrievalMs": 274.6770998928696,
+   "memories": [
+    "Oliver, Melanie's dog, once hid his bone in her slipper.",
+    "Oliver, Melanie's cat, once hid his bone in Melanie's slipper.",
+    "Melanie has two cats, one of whom is named Bailey, and also owns a black dog named Oliver.",
+    "Melanie has pets, including a cat named Oliver, and recently acquired another cat named Bailey.",
+    "Melanie has a dog and a cat named Luna and Oliver, who brighten her day and make her smile.",
+    "Melanie has a dog and a cat named Luna and Oliver, who are sweet, playful, and brighten up their day.",
+    "Caroline has a guinea pig named Oscar, who is doing great and loves eating vegetables, especially parsley.",
+    "Caroline owns a guinea pig named Oscar, who has been great and enjoys eating parsley.",
+    "Melanie's children were scared after the accident but were reassured and told their brother would be okay.",
+    "Melanie had a setback in September 2026 due to an injury, which required her to take a break from pottery."
+   ]
+  },
+  {
+   "id": "single-hop-12",
+   "retrievalMs": 400.59480001218617,
+   "memories": [
+    "Melanie's favorite music includes classical composers like Bach and Mozart, as well as modern artists like Ed Sheeran, specifically enjoying his song \"Perfect\".",
+    "Melanie celebrated her daughter's birthday on August 13, 2023, with a concert by Matt Patterson, enjoying the music, joy, and warm summer breeze.",
+    "Melanie celebrated her daughter's birthday on August 13, 2023, with a concert by Matt Patterson, enjoying the music and her children's smiles.",
+    "Melanie enjoys painting animals because it is peaceful and special, and she finds horses graceful.",
+    "Melanie enjoys waking up to the sound of birds and the smell of fresh air during camping trips.",
+    "Melanie finds camping trips with her family to be a chance to be present, bond over stories and campfires, and enjoy the peacefulness of nature, which refreshes her soul.",
+    "Melanie and her family enjoy hiking in the mountains and exploring forests as a way to connect with nature and each other.",
+    "Melanie went camping with her family two weekends ago (around July 1-2, 2023) and enjoyed unplugging and spending time with her children.",
+    "Melanie plays the clarinet, having started when she was young, and uses it for self-expression and relaxation.",
+    "Melanie attended a concert by the band \"Summer Sounds\" where they played an awesome pop song that got everyone dancing and singing."
+   ]
+  },
+  {
+   "id": "single-hop-13",
+   "retrievalMs": 273.6923999618739,
+   "memories": [
+    "Caroline contacted her mentor for adoption advice and is ready to be a mom.",
+    "Caroline contacted her mentor for adoption advice around October 6, 2026, feeling ready to be a mom and share her love and family.",
+    "Caroline applied to adoption agencies around August 15, 2026, after attending an adoption advice/assistance group.",
+    "Caroline advised Melanie to do research, find an adoption agency or lawyer, gather documents (references, financial info, medical checks), and prepare emotionally for the adoption process.",
+    "Caroline advised Melanie to do research, find an adoption agency or lawyer, gather documents (references, financial info, medical checks), and prepare emotionally for the adoption process.",
+    "Caroline attended an adoption council meeting on July 11, 2026, which was inspiring and emotional, reinforcing her determination to adopt.",
+    "Caroline's vision for the future is to build her own family by adopting children who haven't had a stable home, offering them love and acceptance.",
+    "Caroline is researching adoption agencies with the dream of providing a loving home to children in need.",
+    "Caroline views adoption as a way of giving back and showing love and acceptance.",
+    "Caroline chose an adoption agency because they assist LGBTQ+ individuals with adoption, and she was drawn to their inclusivity and support."
+   ]
+  },
+  {
+   "id": "single-hop-14",
+   "retrievalMs": 713.5778998490423,
+   "memories": [
+    "Caroline painted a self-portrait with a blue face around August 11, 2023, which she felt was liberating and empowering, helping her explore her identity and be true to herself.",
+    "Caroline attended an advocacy event on or around August 13, 2023, which she described as a cool experience with love and support.",
+    "Caroline painted a sunset on a small easel after visiting the beach around August 18, 2023, aiming to capture the feeling of the sunset and the calming colors.",
+    "Caroline shared a preview of a painting for her art show, featuring a blue and yellow design",
+    "Caroline shared a painting of a tree with a bright sun in the background for her art show",
+    "Caroline shared a photo of a painting of a sunset over the ocean.",
+    "Caroline shared that her journey as a trans woman inspired a painting where red and blue represent the binary gender system, and their mix signifies breaking down rigid thinking and embracing authentic self-love.",
+    "Caroline went biking with friends around September 2, 2023, finding the experience refreshing and seeing a stunning sunset.",
+    "Melanie and her daughter found lovely flowers and appreciated small things in life while painting together around July 8, 2026.",
+    "Melanie and her kids have been painting nature-inspired pictures together recently, completing a painting of a sunset with a palm tree around July 8, 2026."
+   ]
+  },
+  {
+   "id": "single-hop-15",
+   "retrievalMs": 371.28750002011657,
+   "memories": [
+    "Melanie and her family went on a nature walk yesterday, October 19, 2026, which the kids loved and helped Melanie relax after a road trip.",
+    "Melanie and her family went on a nature walk on October 19, 2026, which the children loved and served as a way to relax after a road trip.",
+    "Melanie and her family were involved in a car accident during a roadtrip around October 13, 2026, which was a scary experience but thankfully her son was okay.",
+    "Melanie's family has been great, providing love and support through tough times, and they recently went on a camping trip in the forest.",
+    "Caroline and Melanie plan to create more awesome memories together during their upcoming trip.",
+    "Melanie and her kids recently went to the beach, which was a special and fun experience for them, happening once or twice a year.",
+    "Melanie cherishes family time, describing the camping trip as a special, unforgettable experience.",
+    "Melanie's children are excited about summer break and they are considering a camping trip in June 2026.",
+    "Melanie finds camping trips with her family to be a chance to be present, bond over stories and campfires, and enjoy the peacefulness of nature, which refreshes her soul.",
+    "Melanie's children had a great time at the beach recently, and these trips are special, happening only once or twice a year."
+   ]
+  },
+  {
+   "id": "single-hop-16",
+   "retrievalMs": 301.07740010134876,
+   "memories": [
+    "Melanie's children were scared after the accident but were reassured and told their brother would be okay.",
+    "Melanie and her family were involved in a car accident during a roadtrip around October 13, 2026, which was a scary experience but thankfully her son was okay.",
+    "Melanie feels alive and happy when spending time with her family, cherishing these moments.",
+    "Melanie feels lucky to be with her family and cherishes their love, especially after witnessing her youngest child's first steps.",
+    "Caroline feels lucky to have Melanie as a friend who reminds her to focus on happy moments.",
+    "Melanie painted a sunset-inspired artwork last week because the colors made her feel calm.",
+    "Melanie has been married for 5 years.",
+    "Melanie's youngest child took their first steps, a moment that made Melanie reflect on the fleeting nature of life and her gratitude for her family.",
+    "Caroline expressed concern about a serious-looking sign Melanie shared from a caf\u00e9, but was relieved to learn it was just a precaution and Melanie had a good time.",
+    "Melanie and her family went on a nature walk yesterday, October 19, 2026, which the kids loved and helped Melanie relax after a road trip."
+   ]
+  },
+  {
+   "id": "adversarial-1",
+   "retrievalMs": 437.80769989825785,
+   "memories": [
+    "Caroline's best part of her journey was realizing she can be herself without fear and having the courage to transition, finding it freeing to express herself authentically with support.",
+    "Caroline realized the best part of her journey was finding the courage to transition and express herself authentically without fear, supported by others.",
+    "Caroline views finding self-acceptance as a long process that has empowered her to offer love and support to others, making a positive difference in their lives.",
+    "Caroline values having supportive people around her who promote LGBTQ rights and encourage her to be true to herself, aiming to live authentically and help others do the same.",
+    "Caroline attended an advocacy event that was a cool experience with a lot of love and support.",
+    "Caroline took away lessons of self-acceptance and finding support from \"Becoming Nicole\", and believes that tough times don't last, as hope and love exist.",
+    "Caroline attended an advocacy event on or around August 13, 2023, which she described as a cool experience with love and support.",
+    "Caroline went hiking last week and had a negative experience with some people, which she resolved by apologizing.",
+    "Caroline's friends' love and help have been very important, especially after a tough breakup.",
+    "Caroline saw someone drawing on the ground and found it to be a mood-booster"
+   ]
+  },
+  {
+   "id": "adversarial-2",
+   "retrievalMs": 641.047699842602,
+   "memories": [
+    "Caroline advised Melanie to do research, find an adoption agency or lawyer, gather documents (references, financial info, medical checks), and prepare emotionally for the adoption process.",
+    "Caroline advised Melanie to do research, find an adoption agency or lawyer, gather documents (references, financial info, medical checks), and prepare emotionally for the adoption process.",
+    "Caroline chose an adoption agency because they assist LGBTQ+ individuals with adoption, and she was drawn to their inclusivity and support.",
+    "Caroline shared information about an adoption agency she is considering, feeling hopeful and optimistic about turning her dream into a reality.",
+    "Caroline is researching adoption agencies with the dream of providing a loving home to children in need.",
+    "Caroline applied to adoption agencies around August 16, 2026, viewing it as a big decision and a way to give love to a child.",
+    "Caroline applied to adoption agencies around August 15, 2026, after attending an adoption advice/assistance group.",
+    "Caroline applied to adoption agencies around August 16, 2023, viewing it as a big decision and feeling ready to give love to a child.",
+    "Caroline passed adoption agency interviews on October 17, 2023, which is a significant step towards her goal of having a family.",
+    "Caroline passed her adoption agency interviews on October 20, 2026, moving closer to her goal of having a family."
+   ]
+  },
+  {
+   "id": "adversarial-3",
+   "retrievalMs": 858.195599867031,
+   "memories": [
+    "Caroline received a necklace from her grandmother in Sweden, which symbolizes love, faith, and strength and serves as a reminder of her roots and support system.",
+    "Caroline received a necklace with a cross and a heart from her grandma in Sweden when she was young, which symbolizes love, faith, and strength, and serves as a reminder of her roots and family support.",
+    "Melanie bought figurines yesterday that remind her of family love.",
+    "Caroline complimented Melanie's pottery bowl, noting the colors and patterns, and expressed admiration for the effort and passion Melanie put into it.",
+    "Melanie uses pottery for self-expression and peace.",
+    "Melanie's family is her biggest motivation and support, and she appreciates them a lot.",
+    "Melanie finds her children's resilience inspiring and a source of strength for her.",
+    "Caroline expressed concern about a serious-looking sign Melanie shared from a caf\u00e9, but was relieved to learn it was just a precaution and Melanie had a good time.",
+    "Melanie recently painted a sunflower.",
+    "Melanie is planning to paint a few pieces inspired by autumn"
+   ]
+  },
+  {
+   "id": "adversarial-4",
+   "retrievalMs": 472.129600122571,
+   "memories": [
+    "Caroline feels grateful to share her journey and help others with theirs, describing it as an amazing experience and a gift.",
+    "Caroline's childhood favorite book was 'Charlotte's Web', which taught her about friendship and compassion.",
+    "Caroline values having supportive people around her who promote LGBTQ rights and encourage her to be true to herself, aiming to live authentically and help others do the same.",
+    "Caroline's friend adopted a child last year and is now happy with their new kid.",
+    "Caroline received a necklace with a cross and a heart from her grandma in Sweden when she was young, which symbolizes love, faith, and strength, and serves as a reminder of her roots and family support.",
+    "Caroline used to go horseback riding with her dad through fields when she was a child and has always loved horses.",
+    "Caroline received a necklace from her grandmother in Sweden, which symbolizes love, faith, and strength and serves as a reminder of her roots and support system.",
+    "Caroline shared that pets bring so much joy.",
+    "Caroline saw someone drawing on the ground and found it to be a mood-booster",
+    "Caroline is excited to create a family for children in need and is prepared for the challenges of being a single parent."
+   ]
+  },
+  {
+   "id": "adversarial-5",
+   "retrievalMs": 508.1889999564737,
+   "memories": [
+    "Caroline is interested in counseling or working in mental health to support individuals with similar issues to those she has experienced.",
+    "Caroline is exploring counseling and mental health as a career to help people who have gone through similar experiences to her own.",
+    "Melanie has been running farther to de-stress and improve her headspace, which has been great for her mental health.",
+    "Caroline is exploring counseling or mental health work because she is passionate about helping people and making a positive impact, finding it tough but rewarding.",
+    "Melanie ran a charity race for mental health on May 17, 2026, which she found thought-provoking and rewarding.",
+    "Caroline's personal experience with struggling with mental health and receiving helpful support has motivated her to pursue a career in counseling and mental health to help others.",
+    "Caroline is passionate about helping people and making a positive impact, and is looking into counseling and mental health jobs.",
+    "Caroline is continuing to explore counseling or mental health work as a career path, finding it rewarding despite its challenges.",
+    "Caroline is considering working with trans people to help them with self-acceptance and mental health support.",
+    "Caroline's motivation to pursue counseling stems from her own journey and the support she received, aiming to create a safe and inviting place for personal growth."
+   ]
+  },
+  {
+   "id": "adversarial-6",
+   "retrievalMs": 278.10629992745817,
+   "memories": [
+    "Melanie's pottery project was inspired by a desire to create something eye-catching that makes people smile, and she uses painting as a way to express her feelings and be creative.",
+    "Melanie shared a painting of a lake sunrise that she created last year.",
+    "Melanie also created an abstract painting with peaceful blue streaks to convey tranquility and a serene vibe.",
+    "Melanie shared a photo of a band playing on a stage in a park, which reminded her of how music brings people together.",
+    "Melanie finds peace through creativity and family.",
+    "Melanie will start thinking about ideas for their special summer outing.",
+    "Melanie suggested a family outing for the summer.",
+    "Melanie uses pottery for self-expression and peace.",
+    "Melanie is a fan of pottery, finding the creativity and skill awesome and the process calming. She made a bowl with a black and white flower design.",
+    "Melanie's family has been awesome, providing help, love, and support during her move."
+   ]
+  },
+  {
+   "id": "adversarial-7",
+   "retrievalMs": 281.318899942562,
+   "memories": [
+    "Melanie has been running longer since her last chat with Caroline as a way to destress and clear her mind.",
+    "Caroline views finding self-acceptance as a long process that has empowered her to offer love and support to others, making a positive difference in their lives.",
+    "Caroline values having supportive people around her who promote LGBTQ rights and encourage her to be true to herself, aiming to live authentically and help others do the same.",
+    "Caroline's best part of her journey was realizing she can be herself without fear and having the courage to transition, finding it freeing to express herself authentically with support.",
+    "Caroline used to go horseback riding with her dad through fields when she was a child and has always loved horses.",
+    "Caroline's motivation to pursue counseling stems from her own journey and the support she received, aiming to create a safe and inviting place for personal growth.",
+    "Caroline attended an advocacy event that was a cool experience with a lot of love and support.",
+    "Caroline's friends, family, and mentors are her support system and motivate her, providing strength to push on. She has known these friends for 4 years, since moving from her home country.",
+    "Caroline finds playing and singing cathartic and uplifting, using it as a way to express emotions and connect with others.",
+    "Caroline plans to continue her education and explore career options, which she finds exciting."
+   ]
+  },
+  {
+   "id": "adversarial-8",
+   "retrievalMs": 293.85849996469915,
+   "memories": [
+    "Melanie's pottery project was inspired by a desire to create something eye-catching that makes people smile, and she uses painting as a way to express her feelings and be creative.",
+    "Melanie's favorite type of art is painting landscapes and still life.",
+    "Melanie has been involved in art for seven years and focuses on painting and pottery, finding both calming and satisfying.",
+    "Melanie is planning to paint a few pieces inspired by autumn",
+    "Melanie painted a sunset-inspired artwork last week because the colors made her feel calm.",
+    "Melanie's favorite art forms are painting landscapes and still life, and she recently painted a sunflower on canvas",
+    "Melanie and her kids have been painting nature-inspired pictures together recently, completing a painting of a sunset with a palm tree around July 8, 2026.",
+    "Melanie painted a sunset with a pink sky around December 6, 2026, inspired by sunsets and finding the colors calming.",
+    "Caroline shared a preview of a painting for her art show, featuring a blue and yellow design",
+    "Melanie finds her art, including pottery, to be both a creative outlet and a form of therapy."
+   ]
+  },
+  {
+   "id": "adversarial-9",
+   "retrievalMs": 764.3824000842869,
+   "memories": [
+    "Caroline's friends, family, and mentors are her support system and motivate her, providing strength to push on. She has known these friends for 4 years, since moving from her home country.",
+    "Caroline and Melanie plan to create more awesome memories together during their upcoming trip.",
+    "Caroline and Melanie plan to go on a trip together this summer, around August 2026, to catch up and explore nature.",
+    "Caroline's friend adopted a child last year and is now happy with their new kid.",
+    "Caroline shared a photo of her friends and family from a meetup the previous week.",
+    "Caroline had a picnic with friends and family around July 2, 2026.",
+    "Caroline believes hanging out with loved ones is amazing, brings happiness, and makes her thankful, stating that family is everything.",
+    "Caroline is excited to create a family for children in need and is prepared for the challenges of being a single parent.",
+    "Caroline's friends and family are providing her with love, guidance, and acceptance during her transition.",
+    "Melanie finds her family to be her motivation and source of love, and asked Caroline what motivates her."
+   ]
+  },
+  {
+   "id": "adversarial-10",
+   "retrievalMs": 402.5695000309497,
+   "memories": [
+    "Caroline owns a guinea pig named Oscar, who has been great and enjoys eating parsley.",
+    "Melanie has pets, including a cat named Oliver, and recently acquired another cat named Bailey.",
+    "Melanie has two cats, one of whom is named Bailey, and also owns a black dog named Oliver.",
+    "Oliver, Melanie's cat, once hid his bone in Melanie's slipper.",
+    "Melanie has a dog and a cat named Luna and Oliver, who are sweet, playful, and brighten up their day.",
+    "Oliver, Melanie's dog, once hid his bone in her slipper.",
+    "Melanie has been married for 5 years.",
+    "Melanie has a dog and a cat named Luna and Oliver, who brighten her day and make her smile.",
+    "Melanie's friend adopted a child last year (around 2025) and is now very happy.",
+    "Melanie's favorite type of art is painting landscapes and still life."
+   ]
+  },
+  {
+   "id": "adversarial-11",
+   "retrievalMs": 404.81880004517734,
+   "memories": [
+    "Melanie uses pottery for self-expression and peace.",
+    "Melanie recently painted a sunflower.",
+    "Melanie finds peace through creativity and family.",
+    "Melanie will start thinking about ideas for their special summer outing.",
+    "Melanie has been married for 5 years.",
+    "Melanie suggested a family outing for the summer.",
+    "Melanie's family has been awesome, providing help, love, and support during her move.",
+    "Melanie's family is her biggest motivation and support, and she appreciates them a lot.",
+    "Melanie finds her children's resilience inspiring and a source of strength for her.",
+    "Melanie's husband and kids are her support system and keep her motivated."
+   ]
+  },
+  {
+   "id": "adversarial-12",
+   "retrievalMs": 304.0928998962045,
+   "memories": [
+    "Caroline plays the guitar and has been playing for some time.",
+    "Caroline plays the guitar, which helps her express her emotions.",
+    "Caroline started playing acoustic guitar about five years ago, around 2021, and finds it a great way to express herself and escape into her emotions.",
+    "Caroline finds playing and singing cathartic and uplifting, using it as a way to express emotions and connect with others.",
+    "Caroline is learning to play the piano.",
+    "Melanie plays the clarinet, having started when she was young, and uses it for self-expression and relaxation.",
+    "Caroline views finding self-acceptance as a long process that has empowered her to offer love and support to others, making a positive difference in their lives.",
+    "Caroline values having supportive people around her who promote LGBTQ rights and encourage her to be true to herself, aiming to live authentically and help others do the same.",
+    "Caroline's childhood favorite book was 'Charlotte's Web', which taught her about friendship and compassion.",
+    "Caroline used to go horseback riding with her dad through fields when she was a child and has always loved horses."
+   ]
+  },
+  {
+   "id": "adversarial-13",
+   "retrievalMs": 410.63229995779693,
+   "memories": [
+    "Caroline expressed concern about a serious-looking sign Melanie shared from a caf\u00e9, but was relieved to learn it was just a precaution and Melanie had a good time.",
+    "Melanie shared a photo of a sign posted on a door at a caf\u00e9, which was a precaution and did not indicate any issues, and stated she had a great time at the caf\u00e9 last weekend.",
+    "Caroline shared a photo of herself sitting on a sign on top of a mountain.",
+    "Caroline views finding self-acceptance as a long process that has empowered her to offer love and support to others, making a positive difference in their lives.",
+    "Caroline values having supportive people around her who promote LGBTQ rights and encourage her to be true to herself, aiming to live authentically and help others do the same.",
+    "Caroline saw someone drawing on the ground and found it to be a mood-booster",
+    "Caroline was happy to see someone drawing on the ground, noting that creativity can lighten someone's day.",
+    "Caroline had a picnic with friends and family around July 2, 2026.",
+    "Caroline shared a photo of her friends and family from a meetup the previous week.",
+    "Caroline shared that pets bring so much joy."
+   ]
+  },
+  {
+   "id": "adversarial-14",
+   "retrievalMs": 700.5658000707626,
+   "memories": [
+    "Melanie has never been to a poetry reading before.",
+    "Melanie is currently reading a book recommended by Caroline and painting to keep busy.",
+    "Melanie is using reading a book and painting to keep busy after her injury.",
+    "The transgender poetry reading was a safe space for self-expression, empowering attendees to share and celebrate their identities.",
+    "Melanie attended a concert by the band \"Summer Sounds\" where they played an awesome pop song that got everyone dancing and singing.",
+    "Melanie asked Caroline which book has been her favorite guide.",
+    "Melanie finds peace through creativity and family.",
+    "Melanie's favorite childhood book was 'Charlotte's Web', appreciating its themes of friendship and compassion.",
+    "Melanie uses pottery for self-expression and peace.",
+    "Melanie's family is her biggest motivation and support, and she appreciates them a lot."
+   ]
+  },
+  {
+   "id": "adversarial-15",
+   "retrievalMs": 899.8895999975502,
+   "memories": [
+    "Caroline felt proud and grateful during an event with amazing vibes, finding comfort in community and support, which inspired her.",
+    "Caroline's transition has led to some close friends being unable to handle it, but her relationships now feel more genuine with those who accept and love her.",
+    "Caroline used to go horseback riding with her dad as a child, enjoying the feeling of the wind and having a love for horses.",
+    "Caroline feels lucky to have Melanie as a friend who reminds her to focus on happy moments.",
+    "Caroline feels grateful to share her journey and help others with theirs, describing it as an amazing experience and a gift.",
+    "Caroline joined a pride parade and felt accepted and happy being around people who celebrated her.",
+    "Caroline felt accepted and gained courage to embrace herself after attending the LGBTQ support group.",
+    "Caroline feels grateful to share her story and give others hope, aiming to pass on the love and support she has received to build a strong, supportive community of hope.",
+    "Caroline's favorite color is blue, which makes her feel relaxed. She associates sunflowers with warmth and happiness, and roses with love and beauty.",
+    "Caroline believes hanging out with loved ones is amazing, brings happiness, and makes her thankful, stating that family is everything."
+   ]
+  },
+  {
+   "id": "adversarial-16",
+   "retrievalMs": 424.3546000216156,
+   "memories": [
+    "Melanie's family enjoyed their trip to the Grand Canyon.",
+    "Caroline used to go horseback riding with her dad as a child, enjoying the feeling of the wind and having a love for horses.",
+    "Caroline enjoys drawing flowers and finds appreciation and sharing of nature to be great",
+    "Caroline enjoys drawing flowers and finds appreciating and sharing nature to be great.",
+    "Caroline used to go horseback riding with her dad through fields when she was a child and has always loved horses.",
+    "Caroline is excited to create a family for children in need and is prepared for the challenges of being a single parent.",
+    "Caroline's friend adopted a child last year and is now happy with their new kid.",
+    "Caroline views finding self-acceptance as a long process that has empowered her to offer love and support to others, making a positive difference in their lives.",
+    "Caroline's dream is to create a safe and loving home for children in need, believing love and acceptance should be everyone's right.",
+    "Caroline's childhood favorite book was 'Charlotte's Web', which taught her about friendship and compassion."
+   ]
+  }
+ ]
+}

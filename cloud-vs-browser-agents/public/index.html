@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Browser agent + cloud agent</title>
+  <script type="importmap">
+    { "imports": { "@huggingface/transformers": "https://cdn.jsdelivr.net/npm/@huggingface/transformers@4.3.2/dist/transformers.web.js", "onnxruntime-web/webgpu": "https://cdn.jsdelivr.net/npm/onnxruntime-web@1.31.0-dev.20260914-8d85527a0/dist/ort.webgpu.bundle.min.mjs", "onnxruntime-common": "https://cdn.jsdelivr.net/npm/onnxruntime-web@1.31.0-dev.20260914-8d85527a0/dist/ort.webgpu.bundle.min.mjs" } }
+  </script>
+  <style>
+    :root { --bg: #fbfaf7; --fg: #1d1d1f; --mute: #6b6b70; --line: #e4e2dc; --card: #fff; --b: #2f6f4f; --c: #8a4b12; }
+    * { box-sizing: border-box; }
+    body { margin: 0; font: 15px/1.5 system-ui, sans-serif; background: var(--bg); color: var(--fg); }
+    main { max-width: 1100px; margin: 0 auto; padding: 24px 16px 48px; }
+    h1 { font-size: 22px; margin: 0 0 4px; }
+    p.sub { color: var(--mute); margin: 0 0 16px; }
+    .grid { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+    .card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 12px 14px; }
+    .card h2 { font-size: 13px; text-transform: uppercase; letter-spacing: .04em; color: var(--mute); margin: 0 0 6px; }
+    pre { margin: 0; white-space: pre-wrap; word-break: break-word; font: 13px/1.5 ui-monospace, monospace; }
+    table { width: 100%; border-collapse: collapse; font-size: 14px; }
+    td, th { text-align: left; padding: 6px 8px; border-bottom: 1px solid var(--line); vertical-align: top; }
+    td.num { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
+    td.browser { color: var(--b); font-weight: 600; } td.cloud { color: var(--c); font-weight: 600; }
+    button { font: inherit; padding: 8px 14px; border-radius: 999px; border: 0; background: var(--fg); color: var(--bg); cursor: pointer; }
+    .row { display: flex; gap: 12px; align-items: center; margin-bottom: 16px; }
+    .trust { border-color: var(--b); } .out { border-color: var(--c); }
+    @media (max-width: 760px) { .grid { grid-template-columns: 1fr; } }
+  </style>
+</head>
+<body>
+<main>
+  <h1>Browser agent hands masked intent to a cloud agent</h1>
+  <p class="sub">Speech to text, masking and intent run on this device. Only the masked text and the intent label go to the cloud agent.</p>
+  <div class="row"><button id="go">Run the demo</button><span id="status">idle</span></div>
+  <div class="grid">
+    <div class="card trust"><h2>On device: transcript</h2><pre id="transcript">–</pre></div>
+    <div class="card trust"><h2>On device: masked</h2><pre id="masked">–</pre></div>
+    <div class="card out"><h2>What left the device</h2><pre id="sent">–</pre></div>
+    <div class="card trust"><h2>Cloud reply, unmasked on device</h2><pre id="reply">–</pre></div>
+  </div>
+  <div class="card" style="margin-top:12px">
+    <h2>Timeline</h2>
+    <table id="timeline"><thead><tr><th>Stage</th><th>Where</th><th>Time</th><th>Detail</th></tr></thead><tbody></tbody></table>
+  </div>
+  <div class="card" style="margin-top:12px"><h2>Environment</h2><pre id="env">–</pre></div>
+</main>
+<script type="module" src="/app.js"></script>
+</body>
+</html>

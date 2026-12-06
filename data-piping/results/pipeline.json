@@ -1,0 +1,24 @@
+{
+ "sweep": true,
+ "sweptExtraSpans": 87,
+ "residualTruthValues": 1,
+ "residualExamples": [
+  "Eu*************"
+ ],
+ "chunks": 246,
+ "piiTokens": 335,
+ "facts": 494,
+ "timings": {
+  "redactMs": 6115.3,
+  "embedMs": 90846.3,
+  "graphMs": 8517.8
+ },
+ "extractModel": "google/gemini-2.5-flash-lite",
+ "graphUsage": {
+  "calls": 13,
+  "prompt": 14370,
+  "completion": 22002,
+  "cost": 0.010237800000000002
+ },
+ "openrouterCostUsd": 0.01024
+}

@@ -1,0 +1,58 @@
++++ b/src/mask.js
++/**
++ * Mask email addresses by replacing the local part with its first character
++ * followed by "***" while preserving the domain.
++ *
++ * @example maskEmail("write to jane.doe@example.com") // "write to j***@example.com"
++ */
++export function maskEmail(text) {
++  if (typeof text !== "string") throw new TypeError("text must be a string");
++
++  // Matches a simple email shape: local@domain
++  // Local: one or more non-"@" characters
++  // Domain: one or more characters that contain at least one dot
++  return text.replace(/([^\s@]+)@([^\s@]+\.[^\s@]+)/g, (match, local, domain) => {
++    const firstChar = local.charAt(0);
++    return `${firstChar}***@${domain}`;
++  });
++}
++
++++ b/src/mask.test.js
++import test from "node:test";
++import assert from "node:assert/strict";
++
++import { maskEmail } from "./mask.js";
++
++test("masks the local part of a single email address", () => {
++  assert.equal(
++    maskEmail("write to jane.doe@example.com"),
++    "write to j***@example.com",
++  );
++});
++
++test("masks every email in a string, keeping varied casing and punctuation", () => {
++  const input =
++    "MIKE.O'NEIL+billing@example.org and ops.team@sub.example.co.uk";
++  assert.equal(
++    maskEmail(input),
++    "M***@example.org and o***@sub.example.co.uk",
++  );
++});
++
++test("returns an empty string unchanged for empty input", () => {
++  assert.equal(maskEmail(""), "");
++});
++
++test("keeps unicode first characters and repeated separators intact", () => {
++  assert.equal(
++    maskEmail("Hi... Üser.Name+tag@sub.example.co.uk!!"),
++    "Hi... Ü***@sub.example.co.uk!!",
++  );
++});
++
++test("throws a TypeError when the input is not a string", () => {
++  assert.throws(() => maskEmail(undefined), TypeError);
++  assert.throws(() => maskEmail(42), TypeError);
++  assert.throws(() => maskEmail(null), TypeError);
++});
++

@@ -1,0 +1,21 @@
+0 human-from-chat/A intent=null path=undefined kwMs=undefined from=null score=undefined ms=1 embed=undefined fragmentVisible=undefined promptApi=null webmcp=false title="Shared notebooks for small teams"
+1 human-from-chat/B intent=security path=keywords kwMs=0.8 from=q score=1 ms=239 embed=undefined fragmentVisible=undefined promptApi=unavailable webmcp=false title="SSO, SCIM and audit logs, ready for IT review"
+2 human-from-chat/B intent=migration path=keywords kwMs=1 from=q score=1 ms=339 embed=undefined fragmentVisible=undefined promptApi=unavailable webmcp=false title="Bring your wiki over in an afternoon"
+3 human-from-chat/A intent=null path=undefined kwMs=undefined from=null score=undefined ms=1 embed=undefined fragmentVisible=false promptApi=null webmcp=false title="Shared notebooks for small teams"
+4 human-from-chat/A intent=null path=undefined kwMs=undefined from=null score=undefined ms=1 embed=undefined fragmentVisible=undefined promptApi=null webmcp=false title="Shared notebooks for small teams"
+5 human-direct/B intent=null path=undefined kwMs=undefined from=null score=undefined ms=253 embed=undefined fragmentVisible=false promptApi=unavailable webmcp=false title="Shared notebooks for small teams"
+6 human-from-chat/A intent=null path=undefined kwMs=undefined from=null score=undefined ms=2 embed=undefined fragmentVisible=undefined promptApi=null webmcp=false title="Shared notebooks for small teams"
+7 human-from-chat/B intent=migration path=keywords kwMs=0.7 from=q score=1 ms=144 embed=undefined fragmentVisible=undefined promptApi=unavailable webmcp=false title="Bring your wiki over in an afternoon"
+10 human-direct/A intent=null path=undefined kwMs=undefined from=null score=undefined ms=2 embed=undefined fragmentVisible=false promptApi=null webmcp=false title="Shared notebooks for small teams"
+20 human-from-chat/B intent=security path=keywords kwMs=0.8 from=q score=1 ms=358 embed=undefined fragmentVisible=undefined promptApi=unavailable webmcp=false title="SSO, SCIM and audit logs, ready for IT review"
+30 human-from-chat/A intent=null path=undefined kwMs=undefined from=null score=undefined ms=1 embed=undefined fragmentVisible=undefined promptApi=null webmcp=false title="Shared notebooks for small teams"
+40 human-from-chat/A intent=null path=undefined kwMs=undefined from=null score=undefined ms=1 embed=undefined fragmentVisible=undefined promptApi=null webmcp=false title="Shared notebooks for small teams"
+50 human-direct/A intent=null path=undefined kwMs=undefined from=null score=undefined ms=2 embed=undefined fragmentVisible=false promptApi=null webmcp=false title="Shared notebooks for small teams"
+60 human-from-chat/B intent=security path=keywords kwMs=0.7 from=q score=1 ms=710 embed=undefined fragmentVisible=undefined promptApi=unavailable webmcp=false title="SSO, SCIM and audit logs, ready for IT review"
+70 human-from-chat/B intent=migration path=keywords kwMs=1.6 from=q score=1 ms=265 embed=undefined fragmentVisible=undefined promptApi=unavailable webmcp=false title="Bring your wiki over in an afternoon"
+round 1 allocation {
+  'human-from-chat/A': 34,
+  'human-from-chat/B': 28,
+  'human-direct/B': 7,
+  'human-direct/A': 11
+}

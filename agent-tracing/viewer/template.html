@@ -1,0 +1,208 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Agent Trace Viewer</title>
+<style>
+:root{--bg:#f7f7f5;--card:#fff;--fg:#1d1d1f;--muted:#6b6b70;--line:#e4e4e0;--soft:#f0f0ec;--accent:#4f46e5;
+  --agent:#7c3aed;--gen:#0e7490;--tool:#b45309;--guard:#15803d;--eval:#be185d;--span:#6b7280;--warn:#b45309;--mono:ui-monospace,SFMono-Regular,Consolas,monospace}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#121214;--card:#1b1b1f;--fg:#ececf0;--muted:#9a9aa3;--line:#2c2c33;--soft:#232329;--accent:#8b85ff}}
+:root[data-theme=dark]{--bg:#121214;--card:#1b1b1f;--fg:#ececf0;--muted:#9a9aa3;--line:#2c2c33;--soft:#232329;--accent:#8b85ff}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--fg);font:14px/1.45 system-ui,-apple-system,Segoe UI,Roboto,sans-serif}
+header{background:var(--card);border-bottom:1px solid var(--line);padding:14px 20px}
+h1{font-size:18px;margin:0 0 8px;display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+.id{font:12px var(--mono);color:var(--muted);background:var(--soft);padding:2px 8px;border-radius:6px}
+.chips{display:flex;gap:6px;flex-wrap:wrap}
+.chip{border:1px solid var(--line);border-radius:999px;padding:2px 10px;font-size:12px;background:var(--card);white-space:nowrap}
+.chip b{font-weight:600}.chip.tag{background:var(--soft)}
+.tabs{display:flex;gap:2px;border-bottom:1px solid var(--line);margin-top:12px}
+.tabs button,.seg button,.ptabs button{all:unset;cursor:pointer;padding:6px 12px;font-size:13px;color:var(--muted);border-bottom:2px solid transparent}
+.tabs button[aria-selected=true],.ptabs button[aria-selected=true]{color:var(--fg);border-color:var(--fg);font-weight:600}
+main{display:grid;grid-template-columns:minmax(0,1fr) 440px;min-height:calc(100vh - 120px)}
+.left{padding:14px 16px;min-width:0;overflow:auto}
+.seg{display:inline-flex;border:1px solid var(--line);border-radius:8px;overflow:hidden;margin-bottom:12px;background:var(--card)}
+.seg button{padding:5px 14px;border:0}.seg button[aria-pressed=true]{background:var(--fg);color:var(--bg)}
+aside{border-left:1px solid var(--line);background:var(--card);padding:16px;overflow:auto;min-width:0}
+.type{display:inline-block;font:600 10px/1 var(--mono);text-transform:uppercase;letter-spacing:.04em;padding:4px 6px;border-radius:4px;color:#fff}
+.t-agent{background:var(--agent)}.t-generation{background:var(--gen)}.t-tool{background:var(--tool)}.t-guardrail{background:var(--guard)}.t-evaluator{background:var(--eval)}.t-span,.t-chain{background:var(--span)}
+.row{display:grid;grid-template-columns:minmax(0,1fr) 70px 80px 90px;gap:8px;align-items:center;padding:4px 6px;border-radius:6px;cursor:pointer;font-size:13px}
+.row:hover{background:var(--soft)}.row.sel{background:color-mix(in oklab,var(--accent) 12%,transparent)}
+.row .n{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.row .m{font:12px var(--mono);color:var(--muted);text-align:right}
+.warn{color:var(--warn);font-weight:600}
+.tl{position:relative;height:18px;background:var(--soft);border-radius:4px}.tl i{position:absolute;top:3px;height:12px;border-radius:3px}
+svg text{font-family:system-ui,Segoe UI,sans-serif}
+.gnode rect.b{fill:var(--card);stroke:var(--line);stroke-width:1.2}.gnode{cursor:pointer}.gnode.sel rect.b{stroke:var(--accent);stroke-width:2.4}
+.gnode text.l{font-size:12.5px;font-weight:600;fill:var(--fg)}.gnode text.s{font-size:11px;fill:var(--muted)}
+.gedge{fill:none;stroke:var(--muted);stroke-width:1.3;opacity:.55}
+.term rect{fill:var(--fg)}.term text{fill:var(--bg);font-size:12px;font-weight:700}
+h2{font-size:16px;margin:0 0 8px;word-break:break-all}
+.kv{display:grid;grid-template-columns:150px minmax(0,1fr);gap:4px 10px;font-size:12.5px}
+.kv div:nth-child(odd){color:var(--muted);font-family:var(--mono);font-size:11.5px;word-break:break-all}
+.kv div:nth-child(even){font-family:var(--mono);font-size:12px;word-break:break-word}
+.badges{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0 12px}
+.badge{font-size:12px;background:var(--soft);border-radius:6px;padding:3px 8px}.badge.prompt{background:color-mix(in oklab,var(--accent) 14%,transparent);color:var(--accent);font-weight:600}
+pre{background:var(--soft);border-radius:8px;padding:10px;font:12px/1.5 var(--mono);white-space:pre-wrap;word-break:break-word;max-height:360px;overflow:auto;margin:6px 0 12px}
+.lbl{font-size:11px;font-weight:700;color:var(--muted);text-transform:uppercase;letter-spacing:.05em;margin-top:8px}
+.inst{display:flex;flex-wrap:wrap;gap:4px;margin:4px 0 10px}.inst button{all:unset;cursor:pointer;font:11px var(--mono);border:1px solid var(--line);border-radius:5px;padding:1px 6px}.inst button[aria-pressed=true]{background:var(--fg);color:var(--bg)}
+.msg{border:1px solid var(--line);border-radius:8px;padding:8px 10px;margin:6px 0;background:var(--card)}.msg .r{font:600 11px var(--mono);color:var(--muted);text-transform:uppercase}
+.score{display:flex;justify-content:space-between;border:1px solid var(--line);border-radius:8px;padding:8px 10px;margin:6px 0}
+.legend{display:flex;gap:12px;flex-wrap:wrap;font-size:12px;color:var(--muted);margin:6px 0 0}
+.legend span{display:inline-flex;gap:5px;align-items:center}.legend i{width:10px;height:10px;border-radius:3px;display:inline-block}
+@media (max-width:900px){main{grid-template-columns:1fr}aside{border-left:0;border-top:1px solid var(--line)}}
+</style>
+</head>
+<body>
+<header>
+  <h1><span id="tname"></span><span class="id" id="tid"></span></h1>
+  <div class="chips" id="totals"></div>
+  <div class="tabs" role="tablist"><button role="tab" aria-selected="true" data-tab="trace">Trace</button><button role="tab" aria-selected="false" data-tab="messages">Messages</button></div>
+</header>
+<main>
+  <section class="left">
+    <div id="traceTab">
+      <div class="seg" role="group" aria-label="View"><button data-v="tree" aria-pressed="false">Tree</button><button data-v="timeline" aria-pressed="false">Timeline</button><button data-v="graph" aria-pressed="true">Graph</button></div>
+      <div id="view"></div>
+    </div>
+    <div id="messagesTab" hidden></div>
+  </section>
+  <aside id="panel"></aside>
+</main>
+<script>
+const DATA = /*__DATA__*/null;
+const S = DATA.spans, byId = Object.fromEntries(S.map(s => [s.id, s]));
+const kids = {}; S.forEach(s => { if (s.parent && byId[s.parent]) (kids[s.parent] ??= []).push(s); });
+const root = S.find(s => !s.parent || !byId[s.parent]);
+const typeOf = s => s.attrs['langfuse.observation.type'] || 'span';
+const dur = s => s.end - s.start;
+const meta = s => { try { return JSON.parse(s.attrs.metadata || '{}'); } catch { return {}; } };
+const cost = s => s.attrs['gen_ai.usage.cost'] ?? (typeOf(s) === 'generation' ? 0 : null);
+const fmtMs = ms => ms >= 60000 ? (ms / 60000).toFixed(1) + 'm' : ms >= 1000 ? (ms / 1000).toFixed(2) + 's' : Math.round(ms) + 'ms';
+const fmtUsd = v => v == null ? '' : '$' + (v < 0.01 ? v.toFixed(5) : v.toFixed(3));
+const fmtK = n => n >= 1e6 ? (n / 1e6).toFixed(2) + 'M' : n >= 1000 ? (n / 1000).toFixed(1) + 'k' : String(n);
+const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+const gens = S.filter(s => typeOf(s) === 'generation');
+const tot = gens.reduce((a, g) => { a.in += g.attrs['gen_ai.usage.input_tokens'] || 0; a.out += g.attrs['gen_ai.usage.output_tokens'] || 0; a.cache += g.attrs['gen_ai.usage.cache_read.input_tokens'] || 0; a.cost += g.attrs['gen_ai.usage.cost'] || 0; return a; }, { in: 0, out: 0, cache: 0, cost: 0 });
+const tags = root.attrs['langfuse.trace.tags'] || [];
+
+document.getElementById('tname').textContent = root.attrs['langfuse.trace.name'] || root.name;
+document.getElementById('tid').textContent = 'trace ' + root.traceId.slice(0, 12) + '…';
+document.getElementById('totals').innerHTML = [
+  `<span class="chip">⏱ <b>${fmtMs(dur(root))}</b></span>`,
+  `<span class="chip">$ <b>${tot.cost.toFixed(4)}</b></span>`,
+  `<span class="chip">tokens <b>${fmtK(tot.in + tot.out)}</b> (${fmtK(tot.in)} in · ${fmtK(tot.out)} out · ${fmtK(tot.cache)} cache read)</span>`,
+  `<span class="chip">${S.length} observations · ${gens.length} model calls</span>`,
+  `<span class="chip">env <b>${esc(root.attrs['langfuse.environment'] || DATA.resource['deployment.environment.name'] || '')}</b></span>`,
+  ...tags.map(t => `<span class="chip tag">${esc(t)}</span>`),
+].join('');
+
+let sel = root, view = 'graph';
+function depth(s) { let d = 0; while (s.parent && byId[s.parent]) { s = byId[s.parent]; d++; } return d; }
+
+function renderTree() {
+  const out = []; const walk = s => { out.push(s); (kids[s.id] || []).sort((a, b) => a.start - b.start).forEach(walk); }; walk(root);
+  return out.map(s => { const w = s.attrs['langfuse.observation.level'] === 'WARNING';
+    return `<div class="row ${s === sel ? 'sel' : ''}" data-id="${s.id}"><div class="n" style="padding-left:${depth(s) * 18}px"><span class="type t-${typeOf(s)}">${typeOf(s).slice(0, 4)}</span> ${esc(s.name)} ${w ? '<span class="warn">⚠</span>' : ''}</div><div class="m">${fmtMs(dur(s))}</div><div class="m">${fmtUsd(cost(s))}</div><div class="m">${s.attrs['gen_ai.usage.input_tokens'] != null ? fmtK(s.attrs['gen_ai.usage.input_tokens']) + '→' + fmtK(s.attrs['gen_ai.usage.output_tokens'] || 0) : ''}</div></div>`; }).join('');
+}
+function renderTimeline() {
+  const out = []; const walk = s => { out.push(s); (kids[s.id] || []).sort((a, b) => a.start - b.start).forEach(walk); }; walk(root);
+  const T0 = root.start, T = dur(root);
+  return out.map(s => `<div class="row ${s === sel ? 'sel' : ''}" data-id="${s.id}" style="grid-template-columns:minmax(0,260px) minmax(0,1fr) 70px"><div class="n" style="padding-left:${depth(s) * 12}px"><span class="type t-${typeOf(s)}">${typeOf(s).slice(0, 4)}</span> ${esc(s.name)}</div><div class="tl"><i style="left:${(s.start - T0) / T * 100}%;width:${Math.max(.4, dur(s) / T * 100)}%;background:var(--${{ agent: 'agent', generation: 'gen', tool: 'tool', guardrail: 'guard', evaluator: 'eval' }[typeOf(s)] || 'span'})"></i></div><div class="m">${fmtMs(dur(s))}</div></div>`).join('');
+}
+
+// Aggregated graph: one node per span name (count shown as n/n), stages run top to bottom,
+// each agent fans out to the model calls and tools it used, sub-agents nest one level deeper.
+let graphNodes = new Map();
+function renderGraph() {
+  const nodes = graphNodes = new Map(), edges = new Set(), rank = new Map();
+  const node = (key, s) => { if (!nodes.has(key)) nodes.set(key, { key, spans: [], type: s ? typeOf(s) : 'term' }); if (s) nodes.get(key).spans.push(s); return nodes.get(key); };
+  node('start'); rank.set('start', 0);
+  let prev = 'start', r = 1;
+  // Key = parent key + name, so the same tool used by two agents shows as two nodes (like "build/engineer/tool").
+  const place = (s, rk, key) => { node(key, s); rank.set(key, Math.max(rank.get(key) ?? 0, rk)); let max = rk;
+    (kids[s.id] || []).sort((a, b) => a.start - b.start).forEach(c => { const ck = key + '›' + c.name; edges.add(key + '→' + ck); max = Math.max(max, place(c, rk + 1, ck)); }); return max; };
+  for (const st of (kids[root.id] || []).sort((a, b) => a.start - b.start)) {
+    edges.add(prev + '→' + st.name + (prev === 'start' ? '' : '|seq'));
+    const max = place(st, r, st.name); prev = st.name; r = max + 1;
+  }
+  node('end'); rank.set('end', r); edges.add(prev + '→end|seq');
+  const rows = {}; for (const [k, rk] of rank) (rows[rk] ??= []).push(k);
+  const W = 205, H = 50, GX = 18, GY = 34, M = 70;
+  const maxRow = Math.max(...Object.values(rows).map(a => a.length));
+  const width = Math.max(720, maxRow * (W + GX) + M * 2), pos = {};
+  Object.entries(rows).forEach(([rk, ks]) => { const rowW = ks.length * W + (ks.length - 1) * GX; ks.forEach((k, i) => pos[k] = { x: (width - rowW) / 2 + i * (W + GX), y: 20 + rk * (H + GY) }); });
+  const height = 20 + (r + 1) * (H + GY);
+  let svg = `<svg viewBox="0 0 ${width} ${height}" width="100%" style="max-width:${width}px"><defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="currentColor" opacity=".6"/></marker></defs>`;
+  for (const e of edges) { const [ab, kind] = e.split('|'); const [a, b] = ab.split('→'); const p = pos[a], q = pos[b]; if (!p || !q) continue;
+    const ax = p.x + W / 2, ay = p.y + H, bx = q.x + W / 2, by = q.y;
+    if (kind === 'seq' && rank.get(b) - rank.get(a) > 1) { const lx = 24; svg += `<path class="gedge" style="color:var(--muted)" marker-end="url(#ar)" d="M${p.x} ${p.y + H / 2} C ${lx} ${p.y + H / 2}, ${lx} ${p.y + H / 2}, ${lx} ${p.y + H} L ${lx} ${q.y} C ${lx} ${q.y + H / 2}, ${lx} ${q.y + H / 2}, ${q.x - 2} ${q.y + H / 2}"/>`; }
+    else svg += `<path class="gedge" style="color:var(--muted)" marker-end="url(#ar)" d="M${ax} ${ay} C ${ax} ${ay + GY / 2}, ${bx} ${by - GY / 2}, ${bx} ${by - 2}"/>`; }
+  const colors = { agent: 'var(--agent)', generation: 'var(--gen)', tool: 'var(--tool)', guardrail: 'var(--guard)', evaluator: 'var(--eval)', span: 'var(--span)', chain: 'var(--span)' };
+  for (const [k, n] of nodes) { const p = pos[k];
+    if (n.type === 'term') { svg += `<g class="term" transform="translate(${p.x + W / 2 - 40} ${p.y + 8})"><rect width="80" height="${H - 16}" rx="${(H - 16) / 2}"/><text x="40" y="${(H - 16) / 2 + 4}" text-anchor="middle">${k}</text></g>`; continue; }
+    const c = n.spans.length, warn = n.spans.some(s => s.attrs['langfuse.observation.level'] === 'WARNING'), on = n.spans.includes(sel);
+    const avg = n.spans.reduce((a, s) => a + dur(s), 0) / c, cs = n.spans.reduce((a, s) => a + (cost(s) || 0), 0);
+    const nm = n.spans[0].name, label = nm.length > 27 ? nm.slice(0, 26) + '…' : nm;
+    const owner = k.includes('›') ? k.split('›').slice(-2, -1)[0].replace(/^(invoke_agent|execute_tool) /, '') : '';
+    svg += `<g class="gnode ${on ? 'sel' : ''}" data-key="${esc(k)}" transform="translate(${p.x} ${p.y})"><title>${esc(k.replace(/›/g, ' › '))}</title><rect class="b" width="${W}" height="${H}" rx="10"/><rect width="5" height="${H}" rx="2" fill="${colors[n.type] || colors.span}"/>
+      <text class="l" x="14" y="20">${esc(label)} (${c}/${c})${warn ? ' ⚠' : ''}</text><text class="s" x="14" y="38">${owner ? owner + ' › ' : ''}${n.type} · avg ${fmtMs(avg)}${cs ? ' · ' + fmtUsd(cs) : ''}</text></g>`; }
+  svg += '</svg>';
+  return svg + `<div class="legend">${Object.entries({ agent: 'agent', generation: 'gen', tool: 'tool', guardrail: 'guard', evaluator: 'eval' }).map(([t, v]) => `<span><i style="background:var(--${v})"></i>${t}</span>`).join('')}<span>(n/n) = calls merged into one node · ⚠ = warning level · left rail = next stage</span></div>`;
+}
+
+function renderView() {
+  const el = document.getElementById('view');
+  el.innerHTML = view === 'tree' ? renderTree() : view === 'timeline' ? renderTimeline() : renderGraph();
+  el.querySelectorAll('[data-id]').forEach(r => r.onclick = () => select(byId[r.dataset.id]));
+  el.querySelectorAll('[data-key]').forEach(g => g.onclick = () => select(graphNodes.get(g.dataset.key).spans[0]));
+}
+
+let ptab = 'preview';
+function renderPanel() {
+  const s = sel, a = s.attrs, m = meta(s), t = typeOf(s);
+  const same = S.filter(x => x.name === s.name);
+  const pn = a['langfuse.observation.prompt.name'], pv = a['langfuse.observation.prompt.version'];
+  const b = [];
+  if (a['gen_ai.request.model']) b.push(`model <b>${esc(a['gen_ai.response.model'] || a['gen_ai.request.model'])}</b>`);
+  b.push(`env <b>${esc(a['langfuse.environment'] || DATA.resource['deployment.environment.name'] || '')}</b>`);
+  b.push(`latency <b>${fmtMs(dur(s))}</b>`);
+  if (cost(s) != null) b.push(`cost <b>${fmtUsd(cost(s))}</b>`); else if (m.cost_usd != null) b.push(`cost (rollup) <b>${fmtUsd(m.cost_usd)}</b>`);
+  if (a['gen_ai.usage.input_tokens'] != null) b.push(`tokens <b>${fmtK(a['gen_ai.usage.input_tokens'])} → ${fmtK(a['gen_ai.usage.output_tokens'] || 0)}</b> (cache ${fmtK(a['gen_ai.usage.cache_read.input_tokens'] || 0)})`);
+  let body = '';
+  if (ptab === 'preview') {
+    const parse = v => { try { return JSON.stringify(JSON.parse(v), null, 1); } catch { return v; } };
+    body = `<div class="lbl">Input</div><pre>${esc(parse(a['input.value'] ?? a['langfuse.observation.input'] ?? '—'))}</pre><div class="lbl">Output</div><pre>${esc(parse(a['output.value'] ?? a['langfuse.observation.output'] ?? '—'))}</pre>`;
+  } else if (ptab === 'metadata') {
+    body = `<div class="kv">${Object.entries(m).map(([k, v]) => `<div>${esc(k)}</div><div>${esc(Array.isArray(v) ? v.join('\n') : typeof v === 'object' ? JSON.stringify(v) : v)}</div>`).join('')}</div>`;
+  } else if (ptab === 'scores') {
+    body = s === root ? (DATA.scores.map(x => `<div class="score"><span>${esc(x.name)} <span class="id">${esc(x.source)}</span></span><b>${esc(x.value)}</b></div>${x.comment ? `<pre>${esc(x.comment)}</pre>` : ''}`).join('') || 'No scores') : 'Scores in this run are attached to the trace. Select the root observation.';
+  } else {
+    body = `<pre>${esc(JSON.stringify(a, null, 1))}</pre>`;
+  }
+  document.getElementById('panel').innerHTML = `<div><span class="type t-${t}">${t}</span></div><h2>${esc(s.name)}</h2>
+    ${same.length > 1 ? `<div class="lbl">${same.length} observations with this name</div><div class="inst">${same.map((x, i) => `<button data-id="${x.id}" aria-pressed="${x === s}">#${i + 1} ${fmtMs(dur(x))}</button>`).join('')}</div>` : ''}
+    <div class="badges">${b.map(x => `<span class="badge">${x}</span>`).join('')}${pn ? `<span class="badge prompt">prompt ${esc(pn)} · v${esc(pv)}</span>` : ''}</div>
+    <div class="ptabs tabs" style="margin:0 0 10px">${['preview', 'metadata', 'scores', 'log view'].map(k => `<button data-p="${k}" aria-selected="${ptab === k}">${k[0].toUpperCase() + k.slice(1)}</button>`).join('')}</div>${body}`;
+  document.querySelectorAll('#panel [data-p]').forEach(x => x.onclick = () => { ptab = x.dataset.p; renderPanel(); });
+  document.querySelectorAll('#panel .inst [data-id]').forEach(x => x.onclick = () => select(byId[x.dataset.id]));
+}
+function select(s) { sel = s; renderView(); renderPanel(); }
+
+function renderMessages() {
+  document.getElementById('messagesTab').innerHTML = gens.map(g => { let msgs = []; try { msgs = JSON.parse(g.attrs['gen_ai.input.messages'] || '[]'); } catch {}
+    let out = {}; try { out = JSON.parse(g.attrs['output.value'] || '{}'); } catch {}
+    const last = msgs.slice(-2);
+    return `<div class="msg"><div class="r">${esc(g.attrs['gen_ai.agent.name'])} · ${esc(g.name)} · ${fmtMs(dur(g))}</div>${last.map(x => `<div><span class="r">${esc(x.role)}</span> ${esc(String(x.content ?? '').slice(0, 400))}</div>`).join('')}<div><span class="r">assistant</span> ${esc(String(out.content ?? '').slice(0, 400))} ${(out.tool_calls || []).map(t => `<span class="badge">${esc(t.name)}()</span>`).join(' ')}</div></div>`; }).join('');
+}
+document.querySelectorAll('.seg button').forEach(b => b.onclick = () => { view = b.dataset.v; document.querySelectorAll('.seg button').forEach(x => x.setAttribute('aria-pressed', x === b)); renderView(); });
+document.querySelectorAll('header .tabs button').forEach(b => b.onclick = () => { document.querySelectorAll('header .tabs button').forEach(x => x.setAttribute('aria-selected', x === b)); const m = b.dataset.tab === 'messages'; document.getElementById('traceTab').hidden = m; document.getElementById('messagesTab').hidden = !m; });
+const q = new URLSearchParams(location.search);
+if (q.get('view')) { view = q.get('view'); document.querySelectorAll('.seg button').forEach(x => x.setAttribute('aria-pressed', x.dataset.v === view)); }
+if (q.get('tab')) ptab = q.get('tab');
+if (q.get('select')) sel = S.find(s => s.name === q.get('select')) || root;
+if (q.get('theme')) document.documentElement.dataset.theme = q.get('theme');
+renderMessages(); renderView(); renderPanel();
+if (q.get('messages')) document.querySelector('[data-tab=messages]').click();
+</script>
+</body>
+</html>

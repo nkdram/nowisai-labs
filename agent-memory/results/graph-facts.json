@@ -1,0 +1,4449 @@
+[
+ {
+  "s": "Melanie",
+  "p": "celebrated birthday of",
+  "o": "daughter",
+  "when": "13 August, 2023",
+  "src": "D11:1",
+  "session": 11,
+  "date": "2:24 pm on 14 August, 2023"
+ },
+ {
+  "s": "Melanie",
+  "p": "attended concert",
+  "o": "Matt Patterson concert",
+  "when": "13 August, 2023",
+  "src": "D11:1",
+  "session": 11,
+  "date": "2:24 pm on 14 August, 2023"
+ },
+ {
+  "s": "Caroline",
+  "p": "attended advocacy event",
+  "o": "advocacy event",
+  "when": "13 August, 2023",
+  "src": "D11:2",
+  "session": 11,
+  "date": "2:24 pm on 14 August, 2023"
+ },
+ {
+  "s": "Caroline",
+  "p": "attended pride parade",
+  "o": "pride parade",
+  "when": "11 August, 2023",
+  "src": "D11:4",
+  "session": 11,
+  "date": "2:24 pm on 14 August, 2023"
+ },
+ {
+  "s": "Caroline",
+  "p": "is an artist",
+  "o": "artist",
+  "when": null,
+  "src": "D11:8",
+  "session": 11,
+  "date": "2:24 pm on 14 August, 2023"
+ },
+ {
+  "s": "Caroline",
+  "p": "art is about",
+  "o": "expressing trans experience",
+  "when": null,
+  "src": "D11:10",
+  "session": 11,
+  "date": "2:24 pm on 14 August, 2023"
+ },
+ {
+  "s": "Caroline",
+  "p": "painting is titled",
+  "o": "Embracing Identity",
+  "when": null,
+  "src": "D11:12",
+  "session": 11,
+  "date": "2:24 pm on 14 August, 2023"
+ },
+ {
+  "s": "Caroline",
+  "p": "art helped with",
+  "o": "exploring transition and body",
+  "when": null,
+  "src": "D11:14",
+  "session": 11,
+  "date": "2:24 pm on 14 August, 2023"
+ },
+ {
+  "s": "Caroline",
+  "p": "attended",
+  "o": "LGBTQ support group",
+  "when": "2023-05-07",
+  "src": "D1:3",
+  "session": 1,
+  "date": "1:56 pm on 8 May, 2023"
+ },
+ {
+  "s": "Caroline",
+  "p": "felt",
+  "o": "powerful",
+  "when": "2023-05-07",
+  "src": "D1:3",
+  "session": 1,
+  "date": "1:56 pm on 8 May, 2023"
+ },
+ {
+  "s": "Caroline",
+  "p": "shared",
+  "o": "photo of a dog",
+  "when": "2023-05-08",
+  "src": "D1:5",
+  "session": 1,
+  "date": "1:56 pm on 8 May, 2023"
+ },
+ {
+  "s": "Caroline",
+  "p": "felt",
+  "o": "accepted",
+  "when": "2023-05-08",
+  "src": "D1:7",
+  "session": 1,
+  "date": "1:56 pm on 8 May, 2023"
+ },
+ {
+  "s": "Caroline",
+  "p": "gained",
+  "o": "courage to embrace herself",
+  "when": "2023-05-08",
+  "src": "D1:7",
+  "session": 1,
+  "date": "1:56 pm on 8 May, 2023"
+ },
+ {
+  "s": "Caroline",
+  "p": "plans to",
+  "o": "continue education",
+  "when": "2023-05-08",
+  "src": "D1:9",
+  "session": 1,
+  "date": "1:56 pm on 8 May, 2023"
+ },
+ {
+  "s": "Caroline",
+  "p": "plans to",
+  "o": "check out career options",
+  "when": "2023-05-08",
+  "src": "D1:9",
+  "session": 1,
+  "date": "1:56 pm on 8 May, 2023"
+ },
+ {
+  "s": "Caroline",
+  "p": "is interested in",
+  "o": "counseling",
+  "when": "2023-05-08",
+  "src": "D1:11",
+  "session": 1,
+  "date": "1:56 pm on 8 May, 2023"
+ },
+ {
+  "s": "Caroline",
+  "p": "is interested in",
+  "o": "working in mental health",
+  "when": "2023-05-08",
+  "src": "D1:11",
+  "session": 1,
+  "date": "1:56 pm on 8 May, 2023"
+ },
+ {
+  "s": "Melanie",
+  "p": "shared",
+  "o": "photo of a painting",
+  "when": "2023-05-08",
+  "src": "D1:12",
+  "session": 1,
+  "date": "1:56 pm on 8 May, 2023"
+ },
+ {
+  "s": "Melanie",
+  "p": "painted",
+  "o": "lake sunrise painting",
+  "when": "2023",
+  "src": "D1:14",
+  "session": 1,
+  "date": "1:56 pm on 8 May, 2023"
+ },
+ {
+  "s": "Melanie",
+  "p": "enjoys",
+  "o": "painting",
+  "when": "2023-05-08",
+  "src": "D1:16",
+  "session": 1,
+  "date": "1:56 pm on 8 May, 2023"
+ },
+ {
+  "s": "Melanie",
+  "p": "uses painting to",
+  "o": "express feelings",
+  "when": "2023-05-08",
+  "src": "D1:16",
+  "session": 1,
+  "date": "1:56 pm on 8 May, 2023"
+ },
+ {
+  "s": "Melanie",
+  "p": "uses painting to",
+  "o": "get creative",
+  "when": "2023-05-08",
+  "src": "D1:16",
+  "session": 1,
+  "date": "1:56 pm on 8 May, 2023"
+ },
+ {
+  "s": "Melanie",
+  "p": "plans to go",
+  "o": "swimming with kids",
+  "when": "2023-05-08",
+  "src": "D1:18",
+  "session": 1,
+  "date": "1:56 pm on 8 May, 2023"
+ },
+ {
+  "s": "Melanie",
+  "p": "went camping",
+  "o": "with her family",
+  "when": "2023-07-01 to 2023-07-02",
+  "src": "D9:1",
+  "session": 9,
+  "date": "2:31 pm on 17 July, 2023"
+ },
+ {
+  "s": "Melanie",
+  "p": "has",
+  "o": "children",
+  "when": null,
+  "src": "D9:1",
+  "session": 9,
+  "date": "2:31 pm on 17 July, 2023"
+ },
+ {
+  "s": "Caroline",
+  "p": "joined",
+  "o": "a mentorship program for LGBTQ youth",
+  "when": "2023-07-08 to 2023-07-09",
+  "src": "D9:2",
+  "session": 9,
+  "date": "2:31 pm on 17 July, 2023"
+ },
+ {
+  "s": "Caroline",
+  "p": "is mentoring",
+  "o": "a transgender teen",
+  "when": null,
+  "src": "D9:6",
+  "session": 9,
+  "date": "2:31 pm on 17 July, 2023"
+ },
+ {
+  "s": "Caroline",
+  "p": "attended",
+  "o": "LGBT pride event",
+  "when": "2023-06-17",
+  "src": "D9:6",
+  "session": 9,
+  "date": "2:31 pm on 17 July, 2023"
+ },
+ {
+  "s": "Caroline",
+  "p": "shared",
+  "o": "a photo of a woman holding a rainbow umbrella",
+  "when": null,
+  "src": "D9:8",
+  "session": 9,
+  "date": "2:31 pm on 17 July, 2023"
+ },
+ {
+  "s": "Caroline",
+  "p": "is having",
+  "o": "an LGBTQ art show",
+  "when": "2023-08-01 to 2023-08-31",
+  "src": "D9:12",
+  "session": 9,
+  "date": "2:31 pm on 17 July, 2023"
+ },
+ {
+  "s": "Caroline",
+  "p": "shared",
+  "o": "a photo of a painting with a blue and yellow design",
+  "when": null,
+  "src": "D9:13",
+  "session": 9,
+  "date": "2:31 pm on 17 July, 2023"
+ },
+ {
+  "s": "Caroline",
+  "p": "shared",
+  "o": "a photography of a painting of a tree",
+  "when": null,
+  "src": "D9:14",
+  "session": 9,
+  "date": "2:31 pm on 17 July, 2023"
+ },
+ {
+  "s": "Caroline",
+  "p": "painted",
+  "o": "a tree with a bright sun",
+  "when": null,
+  "src": "D9:14",
+  "session": 9,
+  "date": "2:31 pm on 17 July, 2023"
+ },
+ {
+  "s": "Caroline",
+  "p": "was inspired by",
+  "o": "a LGBTQ center visit",
+  "when": null,
+  "src": "D9:16",
+  "session": 9,
+  "date": "2:31 pm on 17 July, 2023"
+ },
+ {
+  "s": "Caroline",
+  "p": "wanted to capture",
+  "o": "unity and strength",
+  "when": null,
+  "src": "D9:16",
+  "session": 9,
+  "date": "2:31 pm on 17 July, 2023"
+ },
+ {
+  "s": "Melanie",
+  "p": "finished",
+  "o": "another painting",
+  "when": "2023-07-15 to 2023-07-16",
+  "src": "D9:17",
+  "session": 9,
+  "date": "2:31 pm on 17 July, 2023"
+ },
+ {
+  "s": "Melanie",
+  "p": "has",
+  "o": "children",
+  "when": null,
+  "src": "D9:17",
+  "session": 9,
+  "date": "2:31 pm on 17 July, 2023"
+ },
+ {
+  "s": "Caroline",
+  "p": "attended",
+  "o": "LGBTQ+ pride parade",
+  "when": "week of 2023-06-26",
+  "src": "D5:1",
+  "session": 5,
+  "date": "1:36 pm on 3 July, 2023"
+ },
+ {
+  "s": "Caroline",
+  "p": "felt",
+  "o": "belonging",
+  "when": "week of 2023-06-26",
+  "src": "D5:1",
+  "session": 5,
+  "date": "1:36 pm on 3 July, 2023"
+ },
+ {
+  "s": "Caroline",
+  "p": "is interested in",
+  "o": "counseling",
+  "when": null,
+  "src": "D5:3",
+  "session": 5,
+  "date": "1:36 pm on 3 July, 2023"
+ },
+ {
+  "s": "Caroline",
+  "p": "is interested in",
+  "o": "mental health",
+  "when": null,
+  "src": "D5:3",
+  "session": 5,
+  "date": "1:36 pm on 3 July, 2023"
+ },
+ {
+  "s": "Melanie",
+  "p": "signed up for",
+  "o": "pottery class",
+  "when": "2023-07-02",
+  "src": "D5:4",
+  "session": 5,
+  "date": "1:36 pm on 3 July, 2023"
+ },
+ {
+  "s": "Melanie",
+  "p": "uses pottery for",
+  "o": "therapy",
+  "when": null,
+  "src": "D5:4",
+  "session": 5,
+  "date": "1:36 pm on 3 July, 2023"
+ },
+ {
+  "s": "Melanie",
+  "p": "uses pottery for",
+  "o": "self-expression",
+  "when": null,
+  "src": "D5:4",
+  "session": 5,
+  "date": "1:36 pm on 3 July, 2023"
+ },
+ {
+  "s": "Melanie",
+  "p": "uses pottery for",
+  "o": "creativity",
+  "when": null,
+  "src": "D5:4",
+  "session": 5,
+  "date": "1:36 pm on 3 July, 2023"
+ },
+ {
+  "s": "Caroline",
+  "p": "is learning",
+  "o": "piano",
+  "when": null,
+  "src": "D5:5",
+  "session": 5,
+  "date": "1:36 pm on 3 July, 2023"
+ },
+ {
+  "s": "Melanie",
+  "p": "likes",
+  "o": "pottery",
+  "when": null,
+  "src": "D5:6",
+  "session": 5,
+  "date": "1:36 pm on 3 July, 2023"
+ },
+ {
+  "s": "Melanie",
+  "p": "finds pottery",
+  "o": "calming",
+  "when": null,
+  "src": "D5:6",
+  "session": 5,
+  "date": "1:36 pm on 3 July, 2023"
+ },
+ {
+  "s": "Melanie",
+  "p": "made",
+  "o": "a bowl",
+  "when": null,
+  "src": "D5:8",
+  "session": 5,
+  "date": "1:36 pm on 3 July, 2023"
+ },
+ {
+  "s": "Melanie",
+  "p": "is proud of",
+  "o": "the bowl",
+  "when": null,
+  "src": "D5:8",
+  "session": 5,
+  "date": "1:36 pm on 3 July, 2023"
+ },
+ {
+  "s": "Melanie",
+  "p": "considers pottery",
+  "o": "part of life",
+  "when": null,
+  "src": "D5:10",
+  "session": 5,
+  "date": "1:36 pm on 3 July, 2023"
+ },
+ {
+  "s": "Melanie",
+  "p": "uses pottery for",
+  "o": "expressing emotions",
+  "when": null,
+  "src": "D5:10",
+  "session": 5,
+  "date": "1:36 pm on 3 July, 2023"
+ },
+ {
+  "s": "Melanie",
+  "p": "gets",
+  "o": "joy from clay",
+  "when": null,
+  "src": "D5:10",
+  "session": 5,
+  "date": "1:36 pm on 3 July, 2023"
+ },
+ {
+  "s": "Caroline",
+  "p": "is going to",
+  "o": "transgender conference",
+  "when": "July 2023",
+  "src": "D5:13",
+  "session": 5,
+  "date": "1:36 pm on 3 July, 2023"
+ },
+ {
+  "s": "Caroline",
+  "p": "wants to meet",
+  "o": "people in the community",
+  "when": "July 2023",
+  "src": "D5:13",
+  "session": 5,
+  "date": "1:36 pm on 3 July, 2023"
+ },
+ {
+  "s": "Caroline",
+  "p": "wants to learn",
+  "o": "advocacy",
+  "when": "July 2023",
+  "src": "D5:13",
+  "session": 5,
+  "date": "1:36 pm on 3 July, 2023"
+ },
+ {
+  "s": "Melanie",
+  "p": "ran",
+  "o": "a charity race for mental health",
+  "when": "2023-05-20",
+  "src": "D2:1",
+  "session": 2,
+  "date": "1:14 pm on 25 May, 2023"
+ },
+ {
+  "s": "Melanie",
+  "p": "thinks about",
+  "o": "taking care of our minds",
+  "when": "2023-05-20",
+  "src": "D2:1",
+  "session": 2,
+  "date": "1:14 pm on 25 May, 2023"
+ },
+ {
+  "s": "Melanie",
+  "p": "realizes",
+  "o": "self-care is important",
+  "when": "2023-05-25",
+  "src": "D2:3",
+  "session": 2,
+  "date": "1:14 pm on 25 May, 2023"
+ },
+ {
+  "s": "Melanie",
+  "p": "looks after",
+  "o": "her family",
+  "when": "2023-05-25",
+  "src": "D2:3",
+  "session": 2,
+  "date": "1:14 pm on 25 May, 2023"
+ },
+ {
+  "s": "Melanie",
+  "p": "carves out me-time",
+  "o": "running, reading, or playing violin",
+  "when": "2023-05-25",
+  "src": "D2:5",
+  "session": 2,
+  "date": "1:14 pm on 25 May, 2023"
+ },
+ {
+  "s": "Melanie",
+  "p": "is doing her best",
+  "o": "work in progress",
+  "when": "2023-05-25",
+  "src": "D2:7",
+  "session": 2,
+  "date": "1:14 pm on 25 May, 2023"
+ },
+ {
+  "s": "Melanie's kids",
+  "p": "are excited about",
+  "o": "summer break",
+  "when": "2023-05-25",
+  "src": "D2:7",
+  "session": 2,
+  "date": "1:14 pm on 25 May, 2023"
+ },
+ {
+  "s": "Melanie",
+  "p": "is thinking about going",
+  "o": "camping next month",
+  "when": "2023-06-01",
+  "src": "D2:7",
+  "session": 2,
+  "date": "1:14 pm on 25 May, 2023"
+ },
+ {
+  "s": "Caroline",
+  "p": "is researching",
+  "o": "adoption agencies",
+  "when": "2023-05-25",
+  "src": "D2:8",
+  "session": 2,
+  "date": "1:14 pm on 25 May, 2023"
+ },
+ {
+  "s": "Caroline",
+  "p": "dreams of",
+  "o": "having a family",
+  "when": "2023-05-25",
+  "src": "D2:8",
+  "session": 2,
+  "date": "1:14 pm on 25 May, 2023"
+ },
+ {
+  "s": "Caroline",
+  "p": "dreams of",
+  "o": "giving a loving home to kids",
+  "when": "2023-05-25",
+  "src": "D2:8",
+  "session": 2,
+  "date": "1:14 pm on 25 May, 2023"
+ },
+ {
+  "s": "Caroline",
+  "p": "wants to give",
+  "o": "kids a loving home",
+  "when": "2023-05-25",
+  "src": "D2:10",
+  "session": 2,
+  "date": "1:14 pm on 25 May, 2023"
+ },
+ {
+  "s": "Caroline",
+  "p": "is grateful for",
+  "o": "support from friends and mentors",
+  "when": "2023-05-25",
+  "src": "D2:10",
+  "session": 2,
+  "date": "1:14 pm on 25 May, 2023"
+ },
+ {
+  "s": "Caroline",
+  "p": "is feeling",
+  "o": "hopeful and optimistic",
+  "when": "2023-05-25",
+  "src": "D2:10",
+  "session": 2,
+  "date": "1:14 pm on 25 May, 2023"
+ },
+ {
+  "s": "Caroline",
+  "p": "is looking into",
+  "o": "a new arrival adoption agency",
+  "when": "2023-05-25",
+  "src": "D2:10",
+  "session": 2,
+  "date": "1:14 pm on 25 May, 2023"
+ },
+ {
+  "s": "Caroline",
+  "p": "chose the agency because",
+  "o": "they help LGBTQ+ folks with adoption",
+  "when": "2023-05-25",
+  "src": "D2:12",
+  "session": 2,
+  "date": "1:14 pm on 25 May, 2023"
+ },
+ {
+  "s": "Caroline",
+  "p": "is thrilled to make",
+  "o": "a family for kids who need one",
+  "when": "2023-05-25",
+  "src": "D2:14",
+  "session": 2,
+  "date": "1:14 pm on 25 May, 2023"
+ },
+ {
+  "s": "Caroline",
+  "p": "will be",
+  "o": "a single parent",
+  "when": "2023-05-25",
+  "src": "D2:14",
+  "session": 2,
+  "date": "1:14 pm on 25 May, 2023"
+ },
+ {
+  "s": "Caroline",
+  "p": "is up for",
+  "o": "the challenge",
+  "when": "2023-05-25",
+  "src": "D2:14",
+  "session": 2,
+  "date": "1:14 pm on 25 May, 2023"
+ },
+ {
+  "s": "Caroline",
+  "p": "will make sure",
+  "o": "kids have a safe and loving home",
+  "when": "2023-05-25",
+  "src": "D2:16",
+  "session": 2,
+  "date": "1:14 pm on 25 May, 2023"
+ },
+ {
+  "s": "Melanie",
+  "p": "has a",
+  "o": "caring heart",
+  "when": "2023-05-25",
+  "src": "D2:17",
+  "session": 2,
+  "date": "1:14 pm on 25 May, 2023"
+ },
+ {
+  "s": "Melanie",
+  "p": "took kids to park",
+  "o": "a park",
+  "when": "2023-08-27",
+  "src": "D15:2",
+  "session": 15,
+  "date": "3:19 pm on 28 August, 2023"
+ },
+ {
+  "s": "Caroline",
+  "p": "volunteered at",
+  "o": "LGBTQ+ youth center",
+  "when": null,
+  "src": "D15:3",
+  "session": 15,
+  "date": "3:19 pm on 28 August, 2023"
+ },
+ {
+  "s": "Caroline",
+  "p": "felt",
+  "o": "gratified",
+  "when": null,
+  "src": "D15:3",
+  "session": 15,
+  "date": "3:19 pm on 28 August, 2023"
+ },
+ {
+  "s": "Caroline",
+  "p": "felt",
+  "o": "fulfilled",
+  "when": null,
+  "src": "D15:5",
+  "session": 15,
+  "date": "3:19 pm on 28 August, 2023"
+ },
+ {
+  "s": "Caroline",
+  "p": "shared her story with",
+  "o": "young people",
+  "when": null,
+  "src": "D15:5",
+  "session": 15,
+  "date": "3:19 pm on 28 August, 2023"
+ },
+ {
+  "s": "Caroline",
+  "p": "plans to continue volunteering at",
+  "o": "youth center",
+  "when": null,
+  "src": "D15:9",
+  "session": 15,
+  "date": "3:19 pm on 28 August, 2023"
+ },
+ {
+  "s": "Caroline",
+  "p": "is organizing",
+  "o": "a talent show",
+  "when": "next month",
+  "src": "D15:11",
+  "session": 15,
+  "date": "3:19 pm on 28 August, 2023"
+ },
+ {
+  "s": "Melanie",
+  "p": "likes",
+  "o": "live music",
+  "when": null,
+  "src": "D15:12",
+  "session": 15,
+  "date": "3:19 pm on 28 August, 2023"
+ },
+ {
+  "s": "Melanie",
+  "p": "went to a show by",
+  "o": "Summer Sounds",
+  "when": null,
+  "src": "D15:14",
+  "session": 15,
+  "date": "3:19 pm on 28 August, 2023"
+ },
+ {
+  "s": "Summer Sounds",
+  "p": "plays",
+  "o": "pop music",
+  "when": null,
+  "src": "D15:16",
+  "session": 15,
+  "date": "3:19 pm on 28 August, 2023"
+ },
+ {
+  "s": "Caroline",
+  "p": "plays",
+  "o": "guitar",
+  "when": null,
+  "src": "D15:17",
+  "session": 15,
+  "date": "3:19 pm on 28 August, 2023"
+ },
+ {
+  "s": "Caroline",
+  "p": "started playing acoustic guitar",
+  "o": "five years ago",
+  "when": null,
+  "src": "D15:21",
+  "session": 15,
+  "date": "3:19 pm on 28 August, 2023"
+ },
+ {
+  "s": "Caroline",
+  "p": "finds playing guitar",
+  "o": "cathartic and uplifting",
+  "when": null,
+  "src": "D15:17",
+  "session": 15,
+  "date": "3:19 pm on 28 August, 2023"
+ },
+ {
+  "s": "Caroline",
+  "p": "finds playing guitar",
+  "o": "a way to express herself",
+  "when": null,
+  "src": "D15:19",
+  "session": 15,
+  "date": "3:19 pm on 28 August, 2023"
+ },
+ {
+  "s": "Caroline",
+  "p": "finds playing guitar",
+  "o": "a way to escape into emotions",
+  "when": null,
+  "src": "D15:21",
+  "session": 15,
+  "date": "3:19 pm on 28 August, 2023"
+ },
+ {
+  "s": "Caroline",
+  "p": "finds listening to Brave",
+  "o": "inspiring and uplifting",
+  "when": null,
+  "src": "D15:24",
+  "session": 15,
+  "date": "3:19 pm on 28 August, 2023"
+ },
+ {
+  "s": "Caroline",
+  "p": "considers",
+  "o": "Brave by Sara Bareilles",
+  "when": null,
+  "src": "D15:23",
+  "session": 15,
+  "date": "3:19 pm on 28 August, 2023"
+ },
+ {
+  "s": "Melanie",
+  "p": "plays",
+  "o": "clarinet",
+  "when": null,
+  "src": "D15:26",
+  "session": 15,
+  "date": "3:19 pm on 28 August, 2023"
+ },
+ {
+  "s": "Melanie",
+  "p": "finds playing clarinet",
+  "o": "a way to relax",
+  "when": null,
+  "src": "D15:26",
+  "session": 15,
+  "date": "3:19 pm on 28 August, 2023"
+ },
+ {
+  "s": "Melanie",
+  "p": "is a fan of",
+  "o": "Bach",
+  "when": null,
+  "src": "D15:28",
+  "session": 15,
+  "date": "3:19 pm on 28 August, 2023"
+ },
+ {
+  "s": "Melanie",
+  "p": "is a fan of",
+  "o": "Mozart",
+  "when": null,
+  "src": "D15:28",
+  "session": 15,
+  "date": "3:19 pm on 28 August, 2023"
+ },
+ {
+  "s": "Melanie",
+  "p": "is a fan of",
+  "o": "Ed Sheeran's Perfect",
+  "when": null,
+  "src": "D15:28",
+  "session": 15,
+  "date": "3:19 pm on 28 August, 2023"
+ },
+ {
+  "s": "Caroline",
+  "p": "received",
+  "o": "necklace",
+  "when": "childhood",
+  "src": "D4:3",
+  "session": 4,
+  "date": "10:37 am on 27 June, 2023"
+ },
+ {
+  "s": "Caroline",
+  "p": "owns",
+  "o": "necklace",
+  "when": null,
+  "src": "D4:2",
+  "session": 4,
+  "date": "10:37 am on 27 June, 2023"
+ },
+ {
+  "s": "necklace",
+  "p": "given by",
+  "o": "Caroline's grandma",
+  "when": null,
+  "src": "D4:3",
+  "session": 4,
+  "date": "10:37 am on 27 June, 2023"
+ },
+ {
+  "s": "necklace",
+  "p": "from",
+  "o": "Sweden",
+  "when": null,
+  "src": "D4:3",
+  "session": 4,
+  "date": "10:37 am on 27 June, 2023"
+ },
+ {
+  "s": "necklace",
+  "p": "symbolizes",
+  "o": "love, faith and strength",
+  "when": null,
+  "src": "D4:3",
+  "session": 4,
+  "date": "10:37 am on 27 June, 2023"
+ },
+ {
+  "s": "Caroline",
+  "p": "owns",
+  "o": "hand-painted bowl",
+  "when": null,
+  "src": "D4:5",
+  "session": 4,
+  "date": "10:37 am on 27 June, 2023"
+ },
+ {
+  "s": "hand-painted bowl",
+  "p": "made by",
+  "o": "a friend",
+  "when": "10 years ago",
+  "src": "D4:5",
+  "session": 4,
+  "date": "10:37 am on 27 June, 2023"
+ },
+ {
+  "s": "hand-painted bowl",
+  "p": "gift for",
+  "o": "Caroline's 18th birthday",
+  "when": "10 years ago",
+  "src": "D4:5",
+  "session": 4,
+  "date": "10:37 am on 27 June, 2023"
+ },
+ {
+  "s": "hand-painted bowl",
+  "p": "reminds of",
+  "o": "art and self-expression",
+  "when": null,
+  "src": "D4:5",
+  "session": 4,
+  "date": "10:37 am on 27 June, 2023"
+ },
+ {
+  "s": "Melanie",
+  "p": "went camping with family",
+  "o": "in the mountains",
+  "when": "last week",
+  "src": "D4:6",
+  "session": 4,
+  "date": "10:37 am on 27 June, 2023"
+ },
+ {
+  "s": "Melanie's family",
+  "p": "roasted marshmallows",
+  "o": "around the campfire",
+  "when": "last week",
+  "src": "D4:8",
+  "session": 4,
+  "date": "10:37 am on 27 June, 2023"
+ },
+ {
+  "s": "Caroline",
+  "p": "is looking into",
+  "o": "counseling and mental health career",
+  "when": "Lately",
+  "src": "D4:11",
+  "session": 4,
+  "date": "10:37 am on 27 June, 2023"
+ },
+ {
+  "s": "Caroline",
+  "p": "wants to help",
+  "o": "people who have gone through same things",
+  "when": null,
+  "src": "D4:11",
+  "session": 4,
+  "date": "10:37 am on 27 June, 2023"
+ },
+ {
+  "s": "Caroline",
+  "p": "wants to work with",
+  "o": "trans people",
+  "when": null,
+  "src": "D4:13",
+  "session": 4,
+  "date": "10:37 am on 27 June, 2023"
+ },
+ {
+  "s": "Caroline",
+  "p": "wants to help trans people",
+  "o": "accept themselves",
+  "when": null,
+  "src": "D4:13",
+  "session": 4,
+  "date": "10:37 am on 27 June, 2023"
+ },
+ {
+  "s": "Caroline",
+  "p": "wants to support mental health of",
+  "o": "trans people",
+  "when": null,
+  "src": "D4:13",
+  "session": 4,
+  "date": "10:37 am on 27 June, 2023"
+ },
+ {
+  "s": "Caroline",
+  "p": "attended",
+  "o": "LGBTQ+ counseling workshop",
+  "when": "Last Friday",
+  "src": "D4:13",
+  "session": 4,
+  "date": "10:37 am on 27 June, 2023"
+ },
+ {
+  "s": "Caroline",
+  "p": "motivated by",
+  "o": "own journey and support",
+  "when": null,
+  "src": "D4:15",
+  "session": 4,
+  "date": "10:37 am on 27 June, 2023"
+ },
+ {
+  "s": "Caroline",
+  "p": "wants to create",
+  "o": "safe, inviting place for people to grow",
+  "when": null,
+  "src": "D4:15",
+  "session": 4,
+  "date": "10:37 am on 27 June, 2023"
+ },
+ {
+  "s": "Caroline",
+  "p": "cares about",
+  "o": "mental health",
+  "when": "Now",
+  "src": "D4:15",
+  "session": 4,
+  "date": "10:37 am on 27 June, 2023"
+ },
+ {
+  "s": "Caroline",
+  "p": "cares about",
+  "o": "understanding herself",
+  "when": "Now",
+  "src": "D4:15",
+  "session": 4,
+  "date": "10:37 am on 27 June, 2023"
+ },
+ {
+  "s": "Melanie",
+  "p": "attended",
+  "o": "pottery workshop",
+  "when": "2023-07-07",
+  "src": "D8:2",
+  "session": 8,
+  "date": "1:51 pm on 15 July, 2023"
+ },
+ {
+  "s": "Melanie",
+  "p": "has",
+  "o": "kids",
+  "when": null,
+  "src": "D8:2",
+  "session": 8,
+  "date": "1:51 pm on 15 July, 2023"
+ },
+ {
+  "s": "Melanie",
+  "p": "made",
+  "o": "pots",
+  "when": "2023-07-07",
+  "src": "D8:2",
+  "session": 8,
+  "date": "1:51 pm on 15 July, 2023"
+ },
+ {
+  "s": "Melanie",
+  "p": "felt",
+  "o": "therapeutic",
+  "when": "2023-07-07",
+  "src": "D8:2",
+  "session": 8,
+  "date": "1:51 pm on 15 July, 2023"
+ },
+ {
+  "s": "Melanie",
+  "p": "painted",
+  "o": "nature-inspired paintings",
+  "when": "2023-07-08",
+  "src": "D8:6",
+  "session": 8,
+  "date": "1:51 pm on 15 July, 2023"
+ },
+ {
+  "s": "Melanie",
+  "p": "found",
+  "o": "flowers",
+  "when": "2023-07-08",
+  "src": "D8:8",
+  "session": 8,
+  "date": "1:51 pm on 15 July, 2023"
+ },
+ {
+  "s": "Melanie",
+  "p": "likes",
+  "o": "blue vase",
+  "when": null,
+  "src": "D8:10",
+  "session": 8,
+  "date": "1:51 pm on 15 July, 2023"
+ },
+ {
+  "s": "Melanie",
+  "p": "likes",
+  "o": "sunflowers",
+  "when": null,
+  "src": "D8:11",
+  "session": 8,
+  "date": "1:51 pm on 15 July, 2023"
+ },
+ {
+  "s": "Melanie",
+  "p": "likes",
+  "o": "roses",
+  "when": null,
+  "src": "D8:11",
+  "session": 8,
+  "date": "1:51 pm on 15 July, 2023"
+ },
+ {
+  "s": "Melanie",
+  "p": "feels",
+  "o": "joy from flowers",
+  "when": null,
+  "src": "D8:12",
+  "session": 8,
+  "date": "1:51 pm on 15 July, 2023"
+ },
+ {
+  "s": "Melanie",
+  "p": "remembers",
+  "o": "wedding decor",
+  "when": null,
+  "src": "D8:12",
+  "session": 8,
+  "date": "1:51 pm on 15 July, 2023"
+ },
+ {
+  "s": "Melanie",
+  "p": "got married",
+  "o": "partner",
+  "when": null,
+  "src": "D8:16",
+  "session": 8,
+  "date": "1:51 pm on 15 July, 2023"
+ },
+ {
+  "s": "Melanie",
+  "p": "went",
+  "o": "camping trip",
+  "when": null,
+  "src": "D8:32",
+  "session": 8,
+  "date": "1:51 pm on 15 July, 2023"
+ },
+ {
+  "s": "Melanie",
+  "p": "enjoys",
+  "o": "hiking in mountains",
+  "when": null,
+  "src": "D8:34",
+  "session": 8,
+  "date": "1:51 pm on 15 July, 2023"
+ },
+ {
+  "s": "Melanie",
+  "p": "enjoys",
+  "o": "exploring forests",
+  "when": null,
+  "src": "D8:34",
+  "session": 8,
+  "date": "1:51 pm on 15 July, 2023"
+ },
+ {
+  "s": "Melanie",
+  "p": "has",
+  "o": "family",
+  "when": null,
+  "src": "D8:30",
+  "session": 8,
+  "date": "1:51 pm on 15 July, 2023"
+ },
+ {
+  "s": "Melanie",
+  "p": "received",
+  "o": "love and support",
+  "when": null,
+  "src": "D8:30",
+  "session": 8,
+  "date": "1:51 pm on 15 July, 2023"
+ },
+ {
+  "s": "Caroline",
+  "p": "went",
+  "o": "council meeting for adoption",
+  "when": "2023-07-07",
+  "src": "D8:9",
+  "session": 8,
+  "date": "1:51 pm on 15 July, 2023"
+ },
+ {
+  "s": "Caroline",
+  "p": "wants",
+  "o": "to adopt",
+  "when": null,
+  "src": "D8:9",
+  "session": 8,
+  "date": "1:51 pm on 15 July, 2023"
+ },
+ {
+  "s": "Caroline",
+  "p": "likes",
+  "o": "blue vase",
+  "when": null,
+  "src": "D8:11",
+  "session": 8,
+  "date": "1:51 pm on 15 July, 2023"
+ },
+ {
+  "s": "Caroline",
+  "p": "likes",
+  "o": "blue color",
+  "when": null,
+  "src": "D8:11",
+  "session": 8,
+  "date": "1:51 pm on 15 July, 2023"
+ },
+ {
+  "s": "Caroline",
+  "p": "feels",
+  "o": "relaxed",
+  "when": null,
+  "src": "D8:11",
+  "session": 8,
+  "date": "1:51 pm on 15 July, 2023"
+ },
+ {
+  "s": "Caroline",
+  "p": "associates",
+  "o": "sunflowers with warmth and happiness",
+  "when": null,
+  "src": "D8:11",
+  "session": 8,
+  "date": "1:51 pm on 15 July, 2023"
+ },
+ {
+  "s": "Caroline",
+  "p": "associates",
+  "o": "roses with love and beauty",
+  "when": null,
+  "src": "D8:11",
+  "session": 8,
+  "date": "1:51 pm on 15 July, 2023"
+ },
+ {
+  "s": "Caroline",
+  "p": "went",
+  "o": "pride parade",
+  "when": "2023-06-24",
+  "src": "D8:17",
+  "session": 8,
+  "date": "1:51 pm on 15 July, 2023"
+ },
+ {
+  "s": "Caroline",
+  "p": "felt",
+  "o": "accepted and happy",
+  "when": "2023-06-24",
+  "src": "D8:19",
+  "session": 8,
+  "date": "1:51 pm on 15 July, 2023"
+ },
+ {
+  "s": "Caroline",
+  "p": "felt",
+  "o": "proud and grateful",
+  "when": null,
+  "src": "D8:21",
+  "session": 8,
+  "date": "1:51 pm on 15 July, 2023"
+ },
+ {
+  "s": "Caroline",
+  "p": "felt",
+  "o": "inspired",
+  "when": null,
+  "src": "D8:23",
+  "session": 8,
+  "date": "1:51 pm on 15 July, 2023"
+ },
+ {
+  "s": "Caroline",
+  "p": "realized",
+  "o": "can be herself without fear",
+  "when": null,
+  "src": "D8:25",
+  "session": 8,
+  "date": "1:51 pm on 15 July, 2023"
+ },
+ {
+  "s": "Caroline",
+  "p": "transitioned",
+  "o": "herself",
+  "when": null,
+  "src": "D8:25",
+  "session": 8,
+  "date": "1:51 pm on 15 July, 2023"
+ },
+ {
+  "s": "Caroline",
+  "p": "feels",
+  "o": "free to express herself authentically",
+  "when": null,
+  "src": "D8:25",
+  "session": 8,
+  "date": "1:51 pm on 15 July, 2023"
+ },
+ {
+  "s": "Caroline",
+  "p": "is proud",
+  "o": "of progress",
+  "when": null,
+  "src": "D8:27",
+  "session": 8,
+  "date": "1:51 pm on 15 July, 2023"
+ },
+ {
+  "s": "Caroline",
+  "p": "is friends with",
+  "o": "Melanie",
+  "when": null,
+  "src": "D8:37",
+  "session": 8,
+  "date": "1:51 pm on 15 July, 2023"
+ },
+ {
+  "s": "Caroline",
+  "p": "appreciates",
+  "o": "Melanie's friendship",
+  "when": null,
+  "src": "D8:37",
+  "session": 8,
+  "date": "1:51 pm on 15 July, 2023"
+ },
+ {
+  "s": "Caroline",
+  "p": "is interested in",
+  "o": "counseling or mental health work",
+  "when": "since last chat",
+  "src": "D6:3",
+  "session": 6,
+  "date": "8:18 pm on 6 July, 2023"
+ },
+ {
+  "s": "Caroline",
+  "p": "wants to",
+  "o": "help people and make a positive impact",
+  "when": "since last chat",
+  "src": "D6:3",
+  "session": 6,
+  "date": "8:18 pm on 6 July, 2023"
+ },
+ {
+  "s": "Melanie",
+  "p": "took kids to",
+  "o": "the museum",
+  "when": "yesterday",
+  "src": "D6:4",
+  "session": 6,
+  "date": "8:18 pm on 6 July, 2023"
+ },
+ {
+  "s": "Melanie",
+  "p": "enjoys",
+  "o": "spending time with her kids",
+  "when": "yesterday",
+  "src": "D6:4",
+  "session": 6,
+  "date": "8:18 pm on 6 July, 2023"
+ },
+ {
+  "s": "Melanie",
+  "p": "has",
+  "o": "two children",
+  "when": null,
+  "src": "D6:4",
+  "session": 6,
+  "date": "8:18 pm on 6 July, 2023"
+ },
+ {
+  "s": "Caroline",
+  "p": "shared a photo of",
+  "o": "two children playing in a water play area",
+  "when": null,
+  "src": "D6:4",
+  "session": 6,
+  "date": "8:18 pm on 6 July, 2023"
+ },
+ {
+  "s": "Melanie's children",
+  "p": "were stoked about",
+  "o": "the dinosaur exhibit",
+  "when": null,
+  "src": "D6:6",
+  "session": 6,
+  "date": "8:18 pm on 6 July, 2023"
+ },
+ {
+  "s": "Melanie's children",
+  "p": "love learning about",
+  "o": "animals",
+  "when": null,
+  "src": "D6:6",
+  "session": 6,
+  "date": "8:18 pm on 6 July, 2023"
+ },
+ {
+  "s": "Melanie",
+  "p": "loves being a",
+  "o": "mom",
+  "when": null,
+  "src": "D6:6",
+  "session": 6,
+  "date": "8:18 pm on 6 July, 2023"
+ },
+ {
+  "s": "Caroline",
+  "p": "is creating a",
+  "o": "library for when she has kids",
+  "when": null,
+  "src": "D6:7",
+  "session": 6,
+  "date": "8:18 pm on 6 July, 2023"
+ },
+ {
+  "s": "Caroline",
+  "p": "looks forward to",
+  "o": "reading to her kids",
+  "when": null,
+  "src": "D6:7",
+  "session": 6,
+  "date": "8:18 pm on 6 July, 2023"
+ },
+ {
+  "s": "Caroline",
+  "p": "looks forward to",
+  "o": "opening up her kids' minds",
+  "when": null,
+  "src": "D6:7",
+  "session": 6,
+  "date": "8:18 pm on 6 July, 2023"
+ },
+ {
+  "s": "Caroline",
+  "p": "shared a photo of",
+  "o": "a bookcase filled with books and toys",
+  "when": null,
+  "src": "D6:7",
+  "session": 6,
+  "date": "8:18 pm on 6 July, 2023"
+ },
+ {
+  "s": "Caroline",
+  "p": "has",
+  "o": "kids' books",
+  "when": null,
+  "src": "D6:9",
+  "session": 6,
+  "date": "8:18 pm on 6 July, 2023"
+ },
+ {
+  "s": "Caroline",
+  "p": "has",
+  "o": "classic kids' books",
+  "when": null,
+  "src": "D6:9",
+  "session": 6,
+  "date": "8:18 pm on 6 July, 2023"
+ },
+ {
+  "s": "Caroline",
+  "p": "has",
+  "o": "stories from different cultures",
+  "when": null,
+  "src": "D6:9",
+  "session": 6,
+  "date": "8:18 pm on 6 July, 2023"
+ },
+ {
+  "s": "Caroline",
+  "p": "has",
+  "o": "educational books",
+  "when": null,
+  "src": "D6:9",
+  "session": 6,
+  "date": "8:18 pm on 6 July, 2023"
+ },
+ {
+  "s": "Melanie",
+  "p": "loved reading",
+  "o": "\"Charlotte's Web\"",
+  "when": "childhood",
+  "src": "D6:10",
+  "session": 6,
+  "date": "8:18 pm on 6 July, 2023"
+ },
+ {
+  "s": "Melanie",
+  "p": "shared a photo of",
+  "o": "a book cover with a girl and a cat",
+  "when": null,
+  "src": "D6:10",
+  "session": 6,
+  "date": "8:18 pm on 6 July, 2023"
+ },
+ {
+  "s": "Caroline",
+  "p": "appreciates",
+  "o": "her friends and family",
+  "when": null,
+  "src": "D6:11",
+  "session": 6,
+  "date": "8:18 pm on 6 July, 2023"
+ },
+ {
+  "s": "Caroline",
+  "p": "shared a photo of",
+  "o": "women sitting on a blanket in a park",
+  "when": null,
+  "src": "D6:11",
+  "session": 6,
+  "date": "8:18 pm on 6 July, 2023"
+ },
+ {
+  "s": "Caroline",
+  "p": "has a",
+  "o": "support network",
+  "when": null,
+  "src": "D6:13",
+  "session": 6,
+  "date": "8:18 pm on 6 July, 2023"
+ },
+ {
+  "s": "Caroline",
+  "p": "is undergoing a",
+  "o": "transition",
+  "when": null,
+  "src": "D6:13",
+  "session": 6,
+  "date": "8:18 pm on 6 July, 2023"
+ },
+ {
+  "s": "Caroline",
+  "p": "has",
+  "o": "friends and family helping with her transition",
+  "when": null,
+  "src": "D6:11",
+  "session": 6,
+  "date": "8:18 pm on 6 July, 2023"
+ },
+ {
+  "s": "Melanie",
+  "p": "shared a photo of",
+  "o": "her family camping at the beach",
+  "when": null,
+  "src": "D6:16",
+  "session": 6,
+  "date": "8:18 pm on 6 July, 2023"
+ },
+ {
+  "s": "Melanie's family",
+  "p": "loves",
+  "o": "camping at the beach",
+  "when": null,
+  "src": "D6:16",
+  "session": 6,
+  "date": "8:18 pm on 6 July, 2023"
+ },
+ {
+  "s": "Caroline",
+  "p": "went biking",
+  "o": "with the gang",
+  "when": "2023-09-09",
+  "src": "D16:1",
+  "session": 16,
+  "date": "12:09 am on 13 September, 2023"
+ },
+ {
+  "s": "Caroline",
+  "p": "shared a photo",
+  "o": "of a beach with a fence and a sunset",
+  "when": null,
+  "src": "D16:1",
+  "session": 16,
+  "date": "12:09 am on 13 September, 2023"
+ },
+ {
+  "s": "Melanie",
+  "p": "went camping",
+  "o": "with the kids",
+  "when": "2023-08-27",
+  "src": "D16:2",
+  "session": 16,
+  "date": "12:09 am on 13 September, 2023"
+ },
+ {
+  "s": "Melanie",
+  "p": "went hiking",
+  "o": "in the forest",
+  "when": "2023-08-27",
+  "src": "D16:2",
+  "session": 16,
+  "date": "12:09 am on 13 September, 2023"
+ },
+ {
+  "s": "Melanie",
+  "p": "shared a photo",
+  "o": "of a dirt road surrounded by trees",
+  "when": null,
+  "src": "D16:2",
+  "session": 16,
+  "date": "12:09 am on 13 September, 2023"
+ },
+ {
+  "s": "Caroline",
+  "p": "volunteers",
+  "o": "for the LGBTQ+ community",
+  "when": null,
+  "src": "D16:5",
+  "session": 16,
+  "date": "12:09 am on 13 September, 2023"
+ },
+ {
+  "s": "Caroline",
+  "p": "shared a photo",
+  "o": "of a painting of a heart",
+  "when": null,
+  "src": "D16:5",
+  "session": 16,
+  "date": "12:09 am on 13 September, 2023"
+ },
+ {
+  "s": "Caroline",
+  "p": "has been creating art",
+  "o": "since age 17",
+  "when": null,
+  "src": "D16:7",
+  "session": 16,
+  "date": "12:09 am on 13 September, 2023"
+ },
+ {
+  "s": "Melanie",
+  "p": "has been creating art",
+  "o": "for seven years",
+  "when": null,
+  "src": "D16:8",
+  "session": 16,
+  "date": "12:09 am on 13 September, 2023"
+ },
+ {
+  "s": "Melanie",
+  "p": "creates art",
+  "o": "painting and pottery",
+  "when": null,
+  "src": "D16:8",
+  "session": 16,
+  "date": "12:09 am on 13 September, 2023"
+ },
+ {
+  "s": "Melanie",
+  "p": "shared a photo",
+  "o": "of pottery bowls and a starfish",
+  "when": null,
+  "src": "D16:8",
+  "session": 16,
+  "date": "12:09 am on 13 September, 2023"
+ },
+ {
+  "s": "Caroline",
+  "p": "uses art",
+  "o": "to express feelings",
+  "when": null,
+  "src": "D16:9",
+  "session": 16,
+  "date": "12:09 am on 13 September, 2023"
+ },
+ {
+  "s": "Caroline",
+  "p": "uses art",
+  "o": "to explore gender identity",
+  "when": null,
+  "src": "D16:9",
+  "session": 16,
+  "date": "12:09 am on 13 September, 2023"
+ },
+ {
+  "s": "Caroline",
+  "p": "shared a photo",
+  "o": "of a painting on an easel",
+  "when": null,
+  "src": "D16:11",
+  "session": 16,
+  "date": "12:09 am on 13 September, 2023"
+ },
+ {
+  "s": "Caroline",
+  "p": "made a painting",
+  "o": "to show her path as a trans woman",
+  "when": null,
+  "src": "D16:13",
+  "session": 16,
+  "date": "12:09 am on 13 September, 2023"
+ },
+ {
+  "s": "Melanie",
+  "p": "went to a cafe",
+  "o": "last weekend",
+  "when": "2023-09-09",
+  "src": "D16:16",
+  "session": 16,
+  "date": "12:09 am on 13 September, 2023"
+ },
+ {
+  "s": "Melanie",
+  "p": "shared a photo",
+  "o": "of a sign posted on a door",
+  "when": null,
+  "src": "D16:16",
+  "session": 16,
+  "date": "12:09 am on 13 September, 2023"
+ },
+ {
+  "s": "Caroline",
+  "p": "attended",
+  "o": "school event",
+  "when": "week of 2023-06-02",
+  "src": "D3:1",
+  "session": 3,
+  "date": "7:55 pm on 9 June, 2023"
+ },
+ {
+  "s": "Caroline",
+  "p": "talked about",
+  "o": "transgender journey",
+  "when": "week of 2023-06-02",
+  "src": "D3:1",
+  "session": 3,
+  "date": "7:55 pm on 9 June, 2023"
+ },
+ {
+  "s": "Caroline",
+  "p": "encouraged students",
+  "o": "to get involved in LGBTQ community",
+  "when": "week of 2023-06-02",
+  "src": "D3:1",
+  "session": 3,
+  "date": "7:55 pm on 9 June, 2023"
+ },
+ {
+  "s": "Caroline",
+  "p": "started transitioning",
+  "o": "three years ago",
+  "when": null,
+  "src": "D3:1",
+  "session": 3,
+  "date": "7:55 pm on 9 June, 2023"
+ },
+ {
+  "s": "Melanie",
+  "p": "is proud of",
+  "o": "Caroline",
+  "when": null,
+  "src": "D3:2",
+  "session": 3,
+  "date": "7:55 pm on 9 June, 2023"
+ },
+ {
+  "s": "Caroline",
+  "p": "felt",
+  "o": "powerful",
+  "when": null,
+  "src": "D3:3",
+  "session": 3,
+  "date": "7:55 pm on 9 June, 2023"
+ },
+ {
+  "s": "Caroline",
+  "p": "shared",
+  "o": "own journey",
+  "when": null,
+  "src": "D3:3",
+  "session": 3,
+  "date": "7:55 pm on 9 June, 2023"
+ },
+ {
+  "s": "Caroline",
+  "p": "shared",
+  "o": "struggles",
+  "when": null,
+  "src": "D3:3",
+  "session": 3,
+  "date": "7:55 pm on 9 June, 2023"
+ },
+ {
+  "s": "Caroline",
+  "p": "came out",
+  "o": "three years ago",
+  "when": null,
+  "src": "D3:3",
+  "session": 3,
+  "date": "7:55 pm on 9 June, 2023"
+ },
+ {
+  "s": "Caroline",
+  "p": "gave a voice to",
+  "o": "trans community",
+  "when": null,
+  "src": "D3:3",
+  "session": 3,
+  "date": "7:55 pm on 9 June, 2023"
+ },
+ {
+  "s": "Melanie",
+  "p": "thinks",
+  "o": "Caroline is inspiring others",
+  "when": null,
+  "src": "D3:4",
+  "session": 3,
+  "date": "7:55 pm on 9 June, 2023"
+ },
+ {
+  "s": "Caroline",
+  "p": "wants to pass on",
+  "o": "love and support",
+  "when": null,
+  "src": "D3:5",
+  "session": 3,
+  "date": "7:55 pm on 9 June, 2023"
+ },
+ {
+  "s": "Caroline",
+  "p": "wants to build",
+  "o": "supportive community of hope",
+  "when": null,
+  "src": "D3:5",
+  "session": 3,
+  "date": "7:55 pm on 9 June, 2023"
+ },
+ {
+  "s": "Melanie",
+  "p": "believes",
+  "o": "sharing stories creates bonds",
+  "when": null,
+  "src": "D3:6",
+  "session": 3,
+  "date": "7:55 pm on 9 June, 2023"
+ },
+ {
+  "s": "Melanie",
+  "p": "thanks",
+  "o": "Caroline",
+  "when": null,
+  "src": "D3:6",
+  "session": 3,
+  "date": "7:55 pm on 9 June, 2023"
+ },
+ {
+  "s": "Melanie",
+  "p": "wants to create",
+  "o": "love, acceptance, and hope",
+  "when": null,
+  "src": "D3:6",
+  "session": 3,
+  "date": "7:55 pm on 9 June, 2023"
+ },
+ {
+  "s": "Caroline",
+  "p": "wants to build",
+  "o": "inclusive and understanding world",
+  "when": null,
+  "src": "D3:7",
+  "session": 3,
+  "date": "7:55 pm on 9 June, 2023"
+ },
+ {
+  "s": "Caroline",
+  "p": "wants to use voice",
+  "o": "to make a change",
+  "when": null,
+  "src": "D3:7",
+  "session": 3,
+  "date": "7:55 pm on 9 June, 2023"
+ },
+ {
+  "s": "Caroline",
+  "p": "wants to use voice",
+  "o": "to lift others up",
+  "when": null,
+  "src": "D3:7",
+  "session": 3,
+  "date": "7:55 pm on 9 June, 2023"
+ },
+ {
+  "s": "Melanie",
+  "p": "is proud of",
+  "o": "Caroline's impact",
+  "when": null,
+  "src": "D3:8",
+  "session": 3,
+  "date": "7:55 pm on 9 June, 2023"
+ },
+ {
+  "s": "Melanie",
+  "p": "wants to motivate",
+  "o": "each other",
+  "when": null,
+  "src": "D3:8",
+  "session": 3,
+  "date": "7:55 pm on 9 June, 2023"
+ },
+ {
+  "s": "Melanie",
+  "p": "wants to help",
+  "o": "each other",
+  "when": null,
+  "src": "D3:8",
+  "session": 3,
+  "date": "7:55 pm on 9 June, 2023"
+ },
+ {
+  "s": "Caroline",
+  "p": "wants to spread",
+  "o": "love and understanding",
+  "when": null,
+  "src": "D3:9",
+  "session": 3,
+  "date": "7:55 pm on 9 June, 2023"
+ },
+ {
+  "s": "Caroline",
+  "p": "wants to tackle",
+  "o": "life's challenges",
+  "when": null,
+  "src": "D3:9",
+  "session": 3,
+  "date": "7:55 pm on 9 June, 2023"
+ },
+ {
+  "s": "Melanie",
+  "p": "is motivated by",
+  "o": "family",
+  "when": null,
+  "src": "D3:10",
+  "session": 3,
+  "date": "7:55 pm on 9 June, 2023"
+ },
+ {
+  "s": "Caroline",
+  "p": "is motivated by",
+  "o": "friends, family and mentors",
+  "when": null,
+  "src": "D3:11",
+  "session": 3,
+  "date": "7:55 pm on 9 June, 2023"
+ },
+ {
+  "s": "Caroline",
+  "p": "met up with friends and family",
+  "o": "last week",
+  "when": "week of 2023-06-02",
+  "src": "D3:11",
+  "session": 3,
+  "date": "7:55 pm on 9 June, 2023"
+ },
+ {
+  "s": "Caroline",
+  "p": "has known friends for",
+  "o": "4 years",
+  "when": null,
+  "src": "D3:13",
+  "session": 3,
+  "date": "7:55 pm on 9 June, 2023"
+ },
+ {
+  "s": "Caroline",
+  "p": "moved from home country",
+  "o": "4 years ago",
+  "when": null,
+  "src": "D3:13",
+  "session": 3,
+  "date": "7:55 pm on 9 June, 2023"
+ },
+ {
+  "s": "Melanie",
+  "p": "is motivated by",
+  "o": "husband and kids",
+  "when": null,
+  "src": "D3:14",
+  "session": 3,
+  "date": "7:55 pm on 9 June, 2023"
+ },
+ {
+  "s": "Melanie",
+  "p": "has been married for",
+  "o": "5 years",
+  "when": null,
+  "src": "D3:16",
+  "session": 3,
+  "date": "7:55 pm on 9 June, 2023"
+ },
+ {
+  "s": "Caroline",
+  "p": "agrees",
+  "o": "hanging with loved ones is amazing",
+  "when": null,
+  "src": "D3:23",
+  "session": 3,
+  "date": "7:55 pm on 9 June, 2023"
+ },
+ {
+  "s": "Caroline",
+  "p": "considers",
+  "o": "family everything",
+  "when": null,
+  "src": "D3:23",
+  "session": 3,
+  "date": "7:55 pm on 9 June, 2023"
+ },
+ {
+  "s": "Caroline",
+  "p": "had experience",
+  "o": "a not-so-great hike",
+  "when": "recently",
+  "src": "D12:1",
+  "session": 12,
+  "date": "1:50 pm on 17 August, 2023"
+ },
+ {
+  "s": "Caroline",
+  "p": "was upset by",
+  "o": "religious conservatives",
+  "when": "recently",
+  "src": "D12:1",
+  "session": 12,
+  "date": "1:50 pm on 17 August, 2023"
+ },
+ {
+  "s": "Caroline",
+  "p": "thought about",
+  "o": "work for LGBTQ rights",
+  "when": "recently",
+  "src": "D12:1",
+  "session": 12,
+  "date": "1:50 pm on 17 August, 2023"
+ },
+ {
+  "s": "Caroline",
+  "p": "feels",
+  "o": "accepted and supported",
+  "when": null,
+  "src": "D12:1",
+  "session": 12,
+  "date": "1:50 pm on 17 August, 2023"
+ },
+ {
+  "s": "Melanie",
+  "p": "finished",
+  "o": "a pottery project",
+  "when": null,
+  "src": "D12:2",
+  "session": 12,
+  "date": "1:50 pm on 17 August, 2023"
+ },
+ {
+  "s": "Caroline",
+  "p": "wants to see",
+  "o": "Melanie's pottery project",
+  "when": null,
+  "src": "D12:3",
+  "session": 12,
+  "date": "1:50 pm on 17 August, 2023"
+ },
+ {
+  "s": "Caroline",
+  "p": "is happy for",
+  "o": "Melanie finding happiness",
+  "when": null,
+  "src": "D12:3",
+  "session": 12,
+  "date": "1:50 pm on 17 August, 2023"
+ },
+ {
+  "s": "Melanie",
+  "p": "shared",
+  "o": "a photo of a bowl",
+  "when": null,
+  "src": "D12:4",
+  "session": 12,
+  "date": "1:50 pm on 17 August, 2023"
+ },
+ {
+  "s": "Melanie",
+  "p": "is proud of",
+  "o": "her pottery bowl",
+  "when": null,
+  "src": "D12:4",
+  "session": 12,
+  "date": "1:50 pm on 17 August, 2023"
+ },
+ {
+  "s": "Melanie",
+  "p": "had experience",
+  "o": "a great experience making pottery",
+  "when": null,
+  "src": "D12:4",
+  "session": 12,
+  "date": "1:50 pm on 17 August, 2023"
+ },
+ {
+  "s": "Caroline",
+  "p": "thinks",
+  "o": "the bowl is awesome",
+  "when": null,
+  "src": "D12:5",
+  "session": 12,
+  "date": "1:50 pm on 17 August, 2023"
+ },
+ {
+  "s": "Melanie",
+  "p": "is obsessed with",
+  "o": "colors and patterns",
+  "when": null,
+  "src": "D12:6",
+  "session": 12,
+  "date": "1:50 pm on 17 August, 2023"
+ },
+ {
+  "s": "Melanie",
+  "p": "made pottery",
+  "o": "to catch the eye",
+  "when": null,
+  "src": "D12:6",
+  "session": 12,
+  "date": "1:50 pm on 17 August, 2023"
+ },
+ {
+  "s": "Melanie",
+  "p": "made pottery",
+  "o": "to make people smile",
+  "when": null,
+  "src": "D12:6",
+  "session": 12,
+  "date": "1:50 pm on 17 August, 2023"
+ },
+ {
+  "s": "Melanie",
+  "p": "uses painting for",
+  "o": "expressing feelings",
+  "when": null,
+  "src": "D12:6",
+  "session": 12,
+  "date": "1:50 pm on 17 August, 2023"
+ },
+ {
+  "s": "Melanie",
+  "p": "uses painting for",
+  "o": "being creative",
+  "when": null,
+  "src": "D12:6",
+  "session": 12,
+  "date": "1:50 pm on 17 August, 2023"
+ },
+ {
+  "s": "Melanie",
+  "p": "puts",
+  "o": "part of herself in each stroke",
+  "when": null,
+  "src": "D12:6",
+  "session": 12,
+  "date": "1:50 pm on 17 August, 2023"
+ },
+ {
+  "s": "Caroline",
+  "p": "thinks",
+  "o": "Melanie's creativity shines",
+  "when": null,
+  "src": "D12:7",
+  "session": 12,
+  "date": "1:50 pm on 17 August, 2023"
+ },
+ {
+  "s": "Caroline",
+  "p": "finds inspiration in",
+  "o": "art as self-expression",
+  "when": null,
+  "src": "D12:7",
+  "session": 12,
+  "date": "1:50 pm on 17 August, 2023"
+ },
+ {
+  "s": "Caroline",
+  "p": "finds inspiration in",
+  "o": "art as growth",
+  "when": null,
+  "src": "D12:7",
+  "session": 12,
+  "date": "1:50 pm on 17 August, 2023"
+ },
+ {
+  "s": "Melanie",
+  "p": "feels",
+  "o": "a strong connection to art",
+  "when": null,
+  "src": "D12:8",
+  "session": 12,
+  "date": "1:50 pm on 17 August, 2023"
+ },
+ {
+  "s": "Melanie",
+  "p": "views art as",
+  "o": "a sanctuary",
+  "when": null,
+  "src": "D12:8",
+  "session": 12,
+  "date": "1:50 pm on 17 August, 2023"
+ },
+ {
+  "s": "Melanie",
+  "p": "views art as",
+  "o": "a source of comfort",
+  "when": null,
+  "src": "D12:8",
+  "session": 12,
+  "date": "1:50 pm on 17 August, 2023"
+ },
+ {
+  "s": "Melanie",
+  "p": "is glad to have",
+  "o": "art for happiness",
+  "when": null,
+  "src": "D12:8",
+  "session": 12,
+  "date": "1:50 pm on 17 August, 2023"
+ },
+ {
+  "s": "Melanie",
+  "p": "is glad to have",
+  "o": "art for fulfillment",
+  "when": null,
+  "src": "D12:8",
+  "session": 12,
+  "date": "1:50 pm on 17 August, 2023"
+ },
+ {
+  "s": "Caroline",
+  "p": "believes in",
+  "o": "surrounding oneself with joy",
+  "when": null,
+  "src": "D12:9",
+  "session": 12,
+  "date": "1:50 pm on 17 August, 2023"
+ },
+ {
+  "s": "Melanie",
+  "p": "agrees that",
+  "o": "life is tough but worth it",
+  "when": null,
+  "src": "D12:10",
+  "session": 12,
+  "date": "1:50 pm on 17 August, 2023"
+ },
+ {
+  "s": "Caroline",
+  "p": "believes in",
+  "o": "clinging to happy moments",
+  "when": null,
+  "src": "D12:11",
+  "session": 12,
+  "date": "1:50 pm on 17 August, 2023"
+ },
+ {
+  "s": "Caroline",
+  "p": "feels lucky to have",
+  "o": "Melanie",
+  "when": null,
+  "src": "D12:11",
+  "session": 12,
+  "date": "1:50 pm on 17 August, 2023"
+ },
+ {
+  "s": "Melanie",
+  "p": "feels Caroline makes",
+  "o": "life's struggles bearable",
+  "when": null,
+  "src": "D12:12",
+  "session": 12,
+  "date": "1:50 pm on 17 August, 2023"
+ },
+ {
+  "s": "Caroline",
+  "p": "appreciates",
+  "o": "Melanie's friendship",
+  "when": null,
+  "src": "D12:13",
+  "session": 12,
+  "date": "1:50 pm on 17 August, 2023"
+ },
+ {
+  "s": "Melanie",
+  "p": "appreciates",
+  "o": "Caroline's friendship",
+  "when": null,
+  "src": "D12:14",
+  "session": 12,
+  "date": "1:50 pm on 17 August, 2023"
+ },
+ {
+  "s": "Caroline",
+  "p": "has always been there for",
+  "o": "Melanie",
+  "when": null,
+  "src": "D12:14",
+  "session": 12,
+  "date": "1:50 pm on 17 August, 2023"
+ },
+ {
+  "s": "Caroline",
+  "p": "is always there for",
+  "o": "Melanie",
+  "when": null,
+  "src": "D12:15",
+  "session": 12,
+  "date": "1:50 pm on 17 August, 2023"
+ },
+ {
+  "s": "Caroline",
+  "p": "attended",
+  "o": "Pride fest",
+  "when": "last year",
+  "src": "D12:15",
+  "session": 12,
+  "date": "1:50 pm on 17 August, 2023"
+ },
+ {
+  "s": "Caroline",
+  "p": "shared",
+  "o": "a photo of Pride fest",
+  "when": null,
+  "src": "D12:15",
+  "session": 12,
+  "date": "1:50 pm on 17 August, 2023"
+ },
+ {
+  "s": "Melanie",
+  "p": "remembers",
+  "o": "Pride fest as a blast",
+  "when": "last year",
+  "src": "D12:16",
+  "session": 12,
+  "date": "1:50 pm on 17 August, 2023"
+ },
+ {
+  "s": "Melanie",
+  "p": "suggested",
+  "o": "a family outing",
+  "when": "this summer",
+  "src": "D12:16",
+  "session": 12,
+  "date": "1:50 pm on 17 August, 2023"
+ },
+ {
+  "s": "Caroline",
+  "p": "suggested",
+  "o": "a trip for two",
+  "when": "this summer",
+  "src": "D12:17",
+  "session": 12,
+  "date": "1:50 pm on 17 August, 2023"
+ },
+ {
+  "s": "Caroline",
+  "p": "wants to",
+  "o": "catch up with Melanie",
+  "when": "this summer",
+  "src": "D12:17",
+  "session": 12,
+  "date": "1:50 pm on 17 August, 2023"
+ },
+ {
+  "s": "Caroline",
+  "p": "wants to",
+  "o": "explore nature with Melanie",
+  "when": "this summer",
+  "src": "D12:17",
+  "session": 12,
+  "date": "1:50 pm on 17 August, 2023"
+ },
+ {
+  "s": "Melanie",
+  "p": "agrees to",
+  "o": "plan something special",
+  "when": "this summer",
+  "src": "D12:18",
+  "session": 12,
+  "date": "1:50 pm on 17 August, 2023"
+ },
+ {
+  "s": "Caroline",
+  "p": "wants to",
+  "o": "make awesome memories",
+  "when": "this summer",
+  "src": "D12:19",
+  "session": 12,
+  "date": "1:50 pm on 17 August, 2023"
+ },
+ {
+  "s": "Melanie",
+  "p": "will think about",
+  "o": "what to do",
+  "when": "this summer",
+  "src": "D12:20",
+  "session": 12,
+  "date": "1:50 pm on 17 August, 2023"
+ },
+ {
+  "s": "Caroline",
+  "p": "believes life is about",
+  "o": "creating memories",
+  "when": null,
+  "src": "D12:21",
+  "session": 12,
+  "date": "1:50 pm on 17 August, 2023"
+ },
+ {
+  "s": "Caroline",
+  "p": "is looking forward to",
+  "o": "the trip",
+  "when": null,
+  "src": "D12:21",
+  "session": 12,
+  "date": "1:50 pm on 17 August, 2023"
+ },
+ {
+  "s": "Caroline",
+  "p": "went hiking",
+  "o": "last week",
+  "when": "2023-08-18",
+  "src": "D14:1",
+  "session": 14,
+  "date": "1:33 pm on 25 August, 2023"
+ },
+ {
+  "s": "Caroline",
+  "p": "had a bad spot with some people",
+  "o": "last week",
+  "when": "2023-08-18",
+  "src": "D14:1",
+  "session": 14,
+  "date": "1:33 pm on 25 August, 2023"
+ },
+ {
+  "s": "Melanie",
+  "p": "shared a photo",
+  "o": "plate with flowers",
+  "when": null,
+  "src": "D14:2",
+  "session": 14,
+  "date": "1:33 pm on 25 August, 2023"
+ },
+ {
+  "s": "Melanie",
+  "p": "made a plate",
+  "o": "in pottery class",
+  "when": "2023-08-24",
+  "src": "D14:4",
+  "session": 14,
+  "date": "1:33 pm on 25 August, 2023"
+ },
+ {
+  "s": "Melanie",
+  "p": "loves pottery",
+  "o": "relaxing and creative",
+  "when": null,
+  "src": "D14:4",
+  "session": 14,
+  "date": "1:33 pm on 25 August, 2023"
+ },
+ {
+  "s": "Caroline",
+  "p": "shared a painting",
+  "o": "sunset on easel",
+  "when": null,
+  "src": "D14:5",
+  "session": 14,
+  "date": "1:33 pm on 25 August, 2023"
+ },
+ {
+  "s": "Caroline",
+  "p": "painted a sunset",
+  "o": "after visiting the beach",
+  "when": "2023-08-18",
+  "src": "D14:7",
+  "session": 14,
+  "date": "1:33 pm on 25 August, 2023"
+ },
+ {
+  "s": "Caroline",
+  "p": "shared a painting",
+  "o": "sunset over ocean",
+  "when": null,
+  "src": "D14:7",
+  "session": 14,
+  "date": "1:33 pm on 25 August, 2023"
+ },
+ {
+  "s": "Melanie",
+  "p": "volunteered",
+  "o": "at a homeless shelter",
+  "when": "2023-08-24",
+  "src": "D14:10",
+  "session": 14,
+  "date": "1:33 pm on 25 August, 2023"
+ },
+ {
+  "s": "Melanie",
+  "p": "spent the day with family",
+  "o": "volunteering",
+  "when": "2023-08-24",
+  "src": "D14:10",
+  "session": 14,
+  "date": "1:33 pm on 25 August, 2023"
+ },
+ {
+  "s": "Caroline",
+  "p": "shared a photo",
+  "o": "crowd with rainbow flag",
+  "when": null,
+  "src": "D14:11",
+  "session": 14,
+  "date": "1:33 pm on 25 August, 2023"
+ },
+ {
+  "s": "Melanie",
+  "p": "asked about transition",
+  "o": "joining transgender community",
+  "when": null,
+  "src": "D14:12",
+  "session": 14,
+  "date": "1:33 pm on 25 August, 2023"
+ },
+ {
+  "s": "Melanie",
+  "p": "shared a photo",
+  "o": "bulletin board with rainbow flag",
+  "when": null,
+  "src": "D14:12",
+  "session": 14,
+  "date": "1:33 pm on 25 August, 2023"
+ },
+ {
+  "s": "Caroline",
+  "p": "found a community",
+  "o": "where she is accepted",
+  "when": null,
+  "src": "D14:13",
+  "session": 14,
+  "date": "1:33 pm on 25 August, 2023"
+ },
+ {
+  "s": "Caroline",
+  "p": "shared a photo",
+  "o": "building with eagle mural",
+  "when": null,
+  "src": "D14:13",
+  "session": 14,
+  "date": "1:33 pm on 25 August, 2023"
+ },
+ {
+  "s": "Caroline",
+  "p": "shared a photo",
+  "o": "rainbow flag mural",
+  "when": null,
+  "src": "D14:15",
+  "session": 14,
+  "date": "1:33 pm on 25 August, 2023"
+ },
+ {
+  "s": "Caroline",
+  "p": "shared a photo",
+  "o": "stained glass window with person on horse",
+  "when": null,
+  "src": "D14:15",
+  "session": 14,
+  "date": "1:33 pm on 25 August, 2023"
+ },
+ {
+  "s": "Melanie",
+  "p": "asked about art",
+  "o": "lately",
+  "when": null,
+  "src": "D14:16",
+  "session": 14,
+  "date": "1:33 pm on 25 August, 2023"
+ },
+ {
+  "s": "Melanie",
+  "p": "shared a photo",
+  "o": "stained glass window with key",
+  "when": null,
+  "src": "D14:16",
+  "session": 14,
+  "date": "1:33 pm on 25 August, 2023"
+ },
+ {
+  "s": "Caroline",
+  "p": "made a stained glass window",
+  "o": "to remind of potential",
+  "when": null,
+  "src": "D14:17",
+  "session": 14,
+  "date": "1:33 pm on 25 August, 2023"
+ },
+ {
+  "s": "Caroline",
+  "p": "shared a photo",
+  "o": "stained glass windows in church",
+  "when": null,
+  "src": "D14:17",
+  "session": 14,
+  "date": "1:33 pm on 25 August, 2023"
+ },
+ {
+  "s": "Caroline",
+  "p": "made a stained glass window",
+  "o": "for a local church",
+  "when": null,
+  "src": "D14:19",
+  "session": 14,
+  "date": "1:33 pm on 25 August, 2023"
+ },
+ {
+  "s": "Caroline",
+  "p": "made a stained glass window",
+  "o": "to show transgender journey",
+  "when": null,
+  "src": "D14:19",
+  "session": 14,
+  "date": "1:33 pm on 25 August, 2023"
+ },
+ {
+  "s": "Caroline",
+  "p": "made a stained glass window",
+  "o": "to accept growth and change",
+  "when": null,
+  "src": "D14:19",
+  "session": 14,
+  "date": "1:33 pm on 25 August, 2023"
+ },
+ {
+  "s": "Caroline",
+  "p": "shared a photo",
+  "o": "large stained glass window in church",
+  "when": null,
+  "src": "D14:19",
+  "session": 14,
+  "date": "1:33 pm on 25 August, 2023"
+ },
+ {
+  "s": "Melanie",
+  "p": "shared a photo",
+  "o": "door with stained glass window",
+  "when": null,
+  "src": "D14:20",
+  "session": 14,
+  "date": "1:33 pm on 25 August, 2023"
+ },
+ {
+  "s": "Caroline",
+  "p": "wants to make",
+  "o": "stained glass window like Melanie's",
+  "when": null,
+  "src": "D14:21",
+  "session": 14,
+  "date": "1:33 pm on 25 August, 2023"
+ },
+ {
+  "s": "Caroline",
+  "p": "shared a photo",
+  "o": "painted sidewalk with rainbow design",
+  "when": null,
+  "src": "D14:21",
+  "session": 14,
+  "date": "1:33 pm on 25 August, 2023"
+ },
+ {
+  "s": "Caroline",
+  "p": "saw a rainbow sidewalk",
+  "o": "for Pride Month",
+  "when": null,
+  "src": "D14:23",
+  "session": 14,
+  "date": "1:33 pm on 25 August, 2023"
+ },
+ {
+  "s": "Caroline",
+  "p": "shared a photo",
+  "o": "rainbow sidewalk",
+  "when": null,
+  "src": "D14:23",
+  "session": 14,
+  "date": "1:33 pm on 25 August, 2023"
+ },
+ {
+  "s": "Melanie",
+  "p": "shared a photo",
+  "o": "person drawing flower on ground",
+  "when": null,
+  "src": "D14:24",
+  "session": 14,
+  "date": "1:33 pm on 25 August, 2023"
+ },
+ {
+  "s": "Caroline",
+  "p": "saw someone drawing",
+  "o": "on the ground",
+  "when": null,
+  "src": "D14:25",
+  "session": 14,
+  "date": "1:33 pm on 25 August, 2023"
+ },
+ {
+  "s": "Caroline",
+  "p": "shared a photo",
+  "o": "painting of flowers and palette",
+  "when": null,
+  "src": "D14:25",
+  "session": 14,
+  "date": "1:33 pm on 25 August, 2023"
+ },
+ {
+  "s": "Caroline",
+  "p": "enjoys drawing flowers",
+  "o": "as a hobby",
+  "when": null,
+  "src": "D14:29",
+  "session": 14,
+  "date": "1:33 pm on 25 August, 2023"
+ },
+ {
+  "s": "Caroline",
+  "p": "shared a photo",
+  "o": "drawing of flower bouquet",
+  "when": null,
+  "src": "D14:29",
+  "session": 14,
+  "date": "1:33 pm on 25 August, 2023"
+ },
+ {
+  "s": "Melanie",
+  "p": "loves painting landscapes",
+  "o": "and still life",
+  "when": null,
+  "src": "D14:30",
+  "session": 14,
+  "date": "1:33 pm on 25 August, 2023"
+ },
+ {
+  "s": "Melanie",
+  "p": "shared a painting",
+  "o": "of a sunflower",
+  "when": null,
+  "src": "D14:30",
+  "session": 14,
+  "date": "1:33 pm on 25 August, 2023"
+ },
+ {
+  "s": "Melanie",
+  "p": "is planning paintings",
+  "o": "inspired by autumn",
+  "when": null,
+  "src": "D14:32",
+  "session": 14,
+  "date": "1:33 pm on 25 August, 2023"
+ },
+ {
+  "s": "Caroline",
+  "p": "is putting together",
+  "o": "an LGBTQ art show",
+  "when": "next month",
+  "src": "D14:33",
+  "session": 14,
+  "date": "1:33 pm on 25 August, 2023"
+ },
+ {
+  "s": "Caroline",
+  "p": "will show paintings",
+  "o": "at LGBTQ art show",
+  "when": "next month",
+  "src": "D14:33",
+  "session": 14,
+  "date": "1:33 pm on 25 August, 2023"
+ },
+ {
+  "s": "Caroline",
+  "p": "shared a photo",
+  "o": "poster for concert",
+  "when": null,
+  "src": "D14:35",
+  "session": 14,
+  "date": "1:33 pm on 25 August, 2023"
+ },
+ {
+  "s": "Melanie",
+  "p": "son",
+  "o": "involved in an accident",
+  "when": "2023-10-15",
+  "src": "D18:1",
+  "session": 18,
+  "date": "6:55 pm on 20 October, 2023"
+ },
+ {
+  "s": "Melanie",
+  "p": "son",
+  "o": "was okay",
+  "when": "2023-10-15",
+  "src": "D18:1",
+  "session": 18,
+  "date": "6:55 pm on 20 October, 2023"
+ },
+ {
+  "s": "Melanie",
+  "p": "family",
+  "o": "cherish",
+  "when": "2023-10-15",
+  "src": "D18:3",
+  "session": 18,
+  "date": "6:55 pm on 20 October, 2023"
+ },
+ {
+  "s": "Melanie",
+  "p": "family",
+  "o": "important",
+  "when": "2023-10-20",
+  "src": "D18:5",
+  "session": 18,
+  "date": "6:55 pm on 20 October, 2023"
+ },
+ {
+  "s": "Melanie",
+  "p": "family",
+  "o": "enjoyed",
+  "object": "Grand Canyon",
+  "when": "2023-10-15",
+  "src": "D18:5",
+  "session": 18,
+  "date": "6:55 pm on 20 October, 2023"
+ },
+ {
+  "s": "Melanie",
+  "p": "children",
+  "o": "were scared",
+  "when": "2023-10-15",
+  "src": "D18:7",
+  "session": 18,
+  "date": "6:55 pm on 20 October, 2023"
+ },
+ {
+  "s": "Melanie",
+  "p": "children",
+  "o": "are tough",
+  "when": "2023-10-15",
+  "src": "D18:7",
+  "session": 18,
+  "date": "6:55 pm on 20 October, 2023"
+ },
+ {
+  "s": "Melanie",
+  "p": "children",
+  "o": "give strength",
+  "when": "2023-10-20",
+  "src": "D18:9",
+  "session": 18,
+  "date": "6:55 pm on 20 October, 2023"
+ },
+ {
+  "s": "Melanie",
+  "p": "family",
+  "o": "biggest motivation and support",
+  "when": "2023-10-20",
+  "src": "D18:11",
+  "session": 18,
+  "date": "6:55 pm on 20 October, 2023"
+ },
+ {
+  "s": "Melanie",
+  "p": "family",
+  "o": "a real support",
+  "when": "2023-10-20",
+  "src": "D18:13",
+  "session": 18,
+  "date": "6:55 pm on 20 October, 2023"
+ },
+ {
+  "s": "Melanie",
+  "p": "family",
+  "o": "helps a lot",
+  "when": "2023-10-20",
+  "src": "D18:15",
+  "session": 18,
+  "date": "6:55 pm on 20 October, 2023"
+ },
+ {
+  "s": "Melanie",
+  "p": "children",
+  "o": "loved the hike",
+  "when": "2023-10-19",
+  "src": "D18:17",
+  "session": 18,
+  "date": "6:55 pm on 20 October, 2023"
+ },
+ {
+  "s": "Melanie",
+  "p": "family",
+  "o": "bond over stories, campfires and nature",
+  "when": "2023-10-20",
+  "src": "D18:21",
+  "session": 18,
+  "date": "6:55 pm on 20 October, 2023"
+ },
+ {
+  "s": "Caroline",
+  "p": "attended",
+  "o": "LGBTQ conference",
+  "when": "2023-07-10",
+  "src": "D7:1",
+  "session": 7,
+  "date": "4:33 pm on 12 July, 2023"
+ },
+ {
+  "s": "Caroline",
+  "p": "felt",
+  "o": "accepted",
+  "when": "2023-07-10",
+  "src": "D7:1",
+  "session": 7,
+  "date": "4:33 pm on 12 July, 2023"
+ },
+ {
+  "s": "Caroline",
+  "p": "felt",
+  "o": "welcomed",
+  "when": "2023-07-10",
+  "src": "D7:1",
+  "session": 7,
+  "date": "4:33 pm on 12 July, 2023"
+ },
+ {
+  "s": "Caroline",
+  "p": "is",
+  "o": "thankful for community",
+  "when": "2023-07-10",
+  "src": "D7:1",
+  "session": 7,
+  "date": "4:33 pm on 12 July, 2023"
+ },
+ {
+  "s": "Caroline",
+  "p": "believes in importance of",
+  "o": "fighting for trans rights",
+  "when": "2023-07-10",
+  "src": "D7:1",
+  "session": 7,
+  "date": "4:33 pm on 12 July, 2023"
+ },
+ {
+  "s": "Caroline",
+  "p": "believes in importance of",
+  "o": "spreading awareness",
+  "when": "2023-07-10",
+  "src": "D7:1",
+  "session": 7,
+  "date": "4:33 pm on 12 July, 2023"
+ },
+ {
+  "s": "Melanie",
+  "p": "is",
+  "o": "glad Caroline felt accepted",
+  "when": "2023-07-12",
+  "src": "D7:2",
+  "session": 7,
+  "date": "4:33 pm on 12 July, 2023"
+ },
+ {
+  "s": "Melanie",
+  "p": "is",
+  "o": "glad Caroline felt supported",
+  "when": "2023-07-12",
+  "src": "D7:2",
+  "session": 7,
+  "date": "4:33 pm on 12 July, 2023"
+ },
+ {
+  "s": "Caroline",
+  "p": "wants to",
+  "o": "make a difference",
+  "when": "2023-07-12",
+  "src": "D7:3",
+  "session": 7,
+  "date": "4:33 pm on 12 July, 2023"
+ },
+ {
+  "s": "Caroline",
+  "p": "is looking into",
+  "o": "counseling jobs",
+  "when": "2023-07-12",
+  "src": "D7:5",
+  "session": 7,
+  "date": "4:33 pm on 12 July, 2023"
+ },
+ {
+  "s": "Caroline",
+  "p": "is looking into",
+  "o": "mental health jobs",
+  "when": "2023-07-12",
+  "src": "D7:5",
+  "session": 7,
+  "date": "4:33 pm on 12 July, 2023"
+ },
+ {
+  "s": "Caroline",
+  "p": "believes in importance of",
+  "o": "people having someone to talk to",
+  "when": "2023-07-12",
+  "src": "D7:5",
+  "session": 7,
+  "date": "4:33 pm on 12 July, 2023"
+ },
+ {
+  "s": "Caroline",
+  "p": "struggled with",
+  "o": "mental health",
+  "when": null,
+  "src": "D7:7",
+  "session": 7,
+  "date": "4:33 pm on 12 July, 2023"
+ },
+ {
+  "s": "Caroline",
+  "p": "received",
+  "o": "helpful support",
+  "when": null,
+  "src": "D7:7",
+  "session": 7,
+  "date": "4:33 pm on 12 July, 2023"
+ },
+ {
+  "s": "Caroline",
+  "p": "realized importance of",
+  "o": "support system for others",
+  "when": null,
+  "src": "D7:7",
+  "session": 7,
+  "date": "4:33 pm on 12 July, 2023"
+ },
+ {
+  "s": "Caroline",
+  "p": "started looking into",
+  "o": "counseling career options",
+  "when": null,
+  "src": "D7:7",
+  "session": 7,
+  "date": "4:33 pm on 12 July, 2023"
+ },
+ {
+  "s": "Caroline",
+  "p": "started looking into",
+  "o": "mental health career options",
+  "when": null,
+  "src": "D7:7",
+  "session": 7,
+  "date": "4:33 pm on 12 July, 2023"
+ },
+ {
+  "s": "Melanie",
+  "p": "read",
+  "o": "a book",
+  "when": "2022",
+  "src": "D7:8",
+  "session": 7,
+  "date": "4:33 pm on 12 July, 2023"
+ },
+ {
+  "s": "Melanie",
+  "p": "shared",
+  "o": "a photo of a book cover",
+  "when": "2023-07-12",
+  "src": "D7:8",
+  "session": 7,
+  "date": "4:33 pm on 12 July, 2023"
+ },
+ {
+  "s": "Caroline",
+  "p": "appreciates",
+  "o": "love of reading",
+  "when": "2023-07-12",
+  "src": "D7:9",
+  "session": 7,
+  "date": "4:33 pm on 12 July, 2023"
+ },
+ {
+  "s": "Books",
+  "p": "guide",
+  "o": "Caroline",
+  "when": null,
+  "src": "D7:9",
+  "session": 7,
+  "date": "4:33 pm on 12 July, 2023"
+ },
+ {
+  "s": "Books",
+  "p": "motivate",
+  "o": "Caroline",
+  "when": null,
+  "src": "D7:9",
+  "session": 7,
+  "date": "4:33 pm on 12 July, 2023"
+ },
+ {
+  "s": "Books",
+  "p": "help Caroline",
+  "o": "discover who she is",
+  "when": null,
+  "src": "D7:9",
+  "session": 7,
+  "date": "4:33 pm on 12 July, 2023"
+ },
+ {
+  "s": "Caroline",
+  "p": "loved",
+  "o": "Becoming Nicole by Amy Ellis Nutt",
+  "when": null,
+  "src": "D7:11",
+  "session": 7,
+  "date": "4:33 pm on 12 July, 2023"
+ },
+ {
+  "s": "Becoming Nicole by Amy Ellis Nutt",
+  "p": "is",
+  "o": "an inspiring true story",
+  "when": null,
+  "src": "D7:11",
+  "session": 7,
+  "date": "4:33 pm on 12 July, 2023"
+ },
+ {
+  "s": "Becoming Nicole by Amy Ellis Nutt",
+  "p": "is about",
+  "o": "a trans girl and her family",
+  "when": null,
+  "src": "D7:11",
+  "session": 7,
+  "date": "4:33 pm on 12 July, 2023"
+ },
+ {
+  "s": "Becoming Nicole by Amy Ellis Nutt",
+  "p": "made Caroline",
+  "o": "feel connected",
+  "when": null,
+  "src": "D7:11",
+  "session": 7,
+  "date": "4:33 pm on 12 July, 2023"
+ },
+ {
+  "s": "Becoming Nicole by Amy Ellis Nutt",
+  "p": "gave Caroline",
+  "o": "hope for her own path",
+  "when": null,
+  "src": "D7:11",
+  "session": 7,
+  "date": "4:33 pm on 12 July, 2023"
+ },
+ {
+  "s": "Caroline",
+  "p": "shared",
+  "o": "a photo of a dog in a boat",
+  "when": "2023-07-12",
+  "src": "D7:11",
+  "session": 7,
+  "date": "4:33 pm on 12 July, 2023"
+ },
+ {
+  "s": "Becoming Nicole by Amy Ellis Nutt",
+  "p": "taught Caroline",
+  "o": "self-acceptance",
+  "when": null,
+  "src": "D7:13",
+  "session": 7,
+  "date": "4:33 pm on 12 July, 2023"
+ },
+ {
+  "s": "Becoming Nicole by Amy Ellis Nutt",
+  "p": "taught Caroline",
+  "o": "how to find support",
+  "when": null,
+  "src": "D7:13",
+  "session": 7,
+  "date": "4:33 pm on 12 July, 2023"
+ },
+ {
+  "s": "Becoming Nicole by Amy Ellis Nutt",
+  "p": "showed Caroline",
+  "o": "tough times don't last",
+  "when": null,
+  "src": "D7:13",
+  "session": 7,
+  "date": "4:33 pm on 12 July, 2023"
+ },
+ {
+  "s": "Becoming Nicole by Amy Ellis Nutt",
+  "p": "showed Caroline",
+  "o": "hope and love exist",
+  "when": null,
+  "src": "D7:13",
+  "session": 7,
+  "date": "4:33 pm on 12 July, 2023"
+ },
+ {
+  "s": "Pets",
+  "p": "bring",
+  "o": "joy",
+  "when": null,
+  "src": "D7:13",
+  "session": 7,
+  "date": "4:33 pm on 12 July, 2023"
+ },
+ {
+  "s": "Melanie",
+  "p": "shared",
+  "o": "a photo of girls and a dog",
+  "when": "2023-07-12",
+  "src": "D7:14",
+  "session": 7,
+  "date": "4:33 pm on 12 July, 2023"
+ },
+ {
+  "s": "Melanie",
+  "p": "has",
+  "o": "a pup",
+  "when": null,
+  "src": "D7:16",
+  "session": 7,
+  "date": "4:33 pm on 12 July, 2023"
+ },
+ {
+  "s": "Melanie",
+  "p": "has",
+  "o": "a kitty",
+  "when": null,
+  "src": "D7:16",
+  "session": 7,
+  "date": "4:33 pm on 12 July, 2023"
+ },
+ {
+  "s": "Melanie",
+  "p": "shared",
+  "o": "a photo of a cat",
+  "when": "2023-07-12",
+  "src": "D7:16",
+  "session": 7,
+  "date": "4:33 pm on 12 July, 2023"
+ },
+ {
+  "s": "Melanie",
+  "p": "named",
+  "o": "pup Luna",
+  "when": null,
+  "src": "D7:18",
+  "session": 7,
+  "date": "4:33 pm on 12 July, 2023"
+ },
+ {
+  "s": "Melanie",
+  "p": "named",
+  "o": "kitty Oliver",
+  "when": null,
+  "src": "D7:18",
+  "session": 7,
+  "date": "4:33 pm on 12 July, 2023"
+ },
+ {
+  "s": "Melanie",
+  "p": "bought",
+  "o": "new shoes",
+  "when": null,
+  "src": "D7:18",
+  "session": 7,
+  "date": "4:33 pm on 12 July, 2023"
+ },
+ {
+  "s": "Melanie",
+  "p": "shared",
+  "o": "a photo of pink sneakers",
+  "when": "2023-07-12",
+  "src": "D7:18",
+  "session": 7,
+  "date": "4:33 pm on 12 July, 2023"
+ },
+ {
+  "s": "Melanie",
+  "p": "uses shoes for",
+  "o": "running",
+  "when": null,
+  "src": "D7:20",
+  "session": 7,
+  "date": "4:33 pm on 12 July, 2023"
+ },
+ {
+  "s": "Melanie",
+  "p": "has been running",
+  "o": "longer",
+  "when": "2023-07-12",
+  "src": "D7:20",
+  "session": 7,
+  "date": "4:33 pm on 12 July, 2023"
+ },
+ {
+  "s": "Melanie",
+  "p": "uses running to",
+  "o": "destress",
+  "when": "2023-07-12",
+  "src": "D7:20",
+  "session": 7,
+  "date": "4:33 pm on 12 July, 2023"
+ },
+ {
+  "s": "Melanie",
+  "p": "uses running to",
+  "o": "clear her mind",
+  "when": "2023-07-12",
+  "src": "D7:20",
+  "session": 7,
+  "date": "4:33 pm on 12 July, 2023"
+ },
+ {
+  "s": "Melanie",
+  "p": "has been running farther to",
+  "o": "de-stress",
+  "when": null,
+  "src": "D7:22",
+  "session": 7,
+  "date": "4:33 pm on 12 July, 2023"
+ },
+ {
+  "s": "Melanie",
+  "p": "believes running is",
+  "o": "great for her headspace",
+  "when": null,
+  "src": "D7:22",
+  "session": 7,
+  "date": "4:33 pm on 12 July, 2023"
+ },
+ {
+  "s": "Caroline",
+  "p": "believes running can",
+  "o": "boost mood",
+  "when": null,
+  "src": "D7:23",
+  "session": 7,
+  "date": "4:33 pm on 12 July, 2023"
+ },
+ {
+  "s": "Melanie",
+  "p": "believes running is",
+  "o": "great for her mental health",
+  "when": null,
+  "src": "D7:24",
+  "session": 7,
+  "date": "4:33 pm on 12 July, 2023"
+ },
+ {
+  "s": "Caroline",
+  "p": "believes",
+  "o": "mental health is a priority",
+  "when": null,
+  "src": "D7:25",
+  "session": 7,
+  "date": "4:33 pm on 12 July, 2023"
+ },
+ {
+  "s": "Melanie",
+  "p": "states",
+  "o": "mental health is important",
+  "when": null,
+  "src": "D7:26",
+  "session": 7,
+  "date": "4:33 pm on 12 July, 2023"
+ },
+ {
+  "s": "Melanie",
+  "p": "states",
+  "o": "mental health has made improvement",
+  "when": null,
+  "src": "D7:26",
+  "session": 7,
+  "date": "4:33 pm on 12 July, 2023"
+ },
+ {
+  "s": "Caroline",
+  "p": "applied to adoption agencies",
+  "o": "adoption agencies",
+  "when": "2023-08-21T00:00:00Z",
+  "src": "D13:1",
+  "session": 13,
+  "date": "3:31 pm on 23 August, 2023"
+ },
+ {
+  "s": "Caroline",
+  "p": "attended",
+  "o": "adoption advice/assistance group",
+  "when": "2023-08-21T00:00:00Z",
+  "src": "D13:1",
+  "session": 13,
+  "date": "3:31 pm on 23 August, 2023"
+ },
+ {
+  "s": "Caroline",
+  "p": "has pet",
+  "o": "Oscar",
+  "when": null,
+  "src": "D13:3",
+  "session": 13,
+  "date": "3:31 pm on 23 August, 2023"
+ },
+ {
+  "s": "Oscar",
+  "p": "is a",
+  "o": "guinea pig",
+  "when": null,
+  "src": "D13:3",
+  "session": 13,
+  "date": "3:31 pm on 23 August, 2023"
+ },
+ {
+  "s": "Melanie",
+  "p": "has pet",
+  "o": "Oliver",
+  "when": null,
+  "src": "D13:4",
+  "session": 13,
+  "date": "3:31 pm on 23 August, 2023"
+ },
+ {
+  "s": "Melanie",
+  "p": "has pet",
+  "o": "Bailey",
+  "when": null,
+  "src": "D13:4",
+  "session": 13,
+  "date": "3:31 pm on 23 August, 2023"
+ },
+ {
+  "s": "Oliver",
+  "p": "is a",
+  "o": "cat",
+  "when": null,
+  "src": "D13:4",
+  "session": 13,
+  "date": "3:31 pm on 23 August, 2023"
+ },
+ {
+  "s": "Bailey",
+  "p": "is a",
+  "o": "cat",
+  "when": null,
+  "src": "D13:4",
+  "session": 13,
+  "date": "3:31 pm on 23 August, 2023"
+ },
+ {
+  "s": "Oliver",
+  "p": "hid bone in slipper",
+  "o": "Melanie's slipper",
+  "when": null,
+  "src": "D13:6",
+  "session": 13,
+  "date": "3:31 pm on 23 August, 2023"
+ },
+ {
+  "s": "Caroline",
+  "p": "went horseback riding",
+  "o": "with her dad",
+  "when": "childhood",
+  "src": "D13:7",
+  "session": 13,
+  "date": "3:31 pm on 23 August, 2023"
+ },
+ {
+  "s": "Caroline",
+  "p": "loves",
+  "o": "horses",
+  "when": null,
+  "src": "D13:7",
+  "session": 13,
+  "date": "3:31 pm on 23 August, 2023"
+ },
+ {
+  "s": "Melanie",
+  "p": "painted",
+  "o": "a horse",
+  "when": "recently",
+  "src": "D13:8",
+  "session": 13,
+  "date": "3:31 pm on 23 August, 2023"
+ },
+ {
+  "s": "Caroline",
+  "p": "made",
+  "o": "a self-portrait",
+  "when": "2023-08-16T00:00:00Z",
+  "src": "D13:11",
+  "session": 13,
+  "date": "3:31 pm on 23 August, 2023"
+ },
+ {
+  "s": "Caroline",
+  "p": "felt",
+  "o": "liberated and empowered",
+  "when": null,
+  "src": "D13:13",
+  "session": 13,
+  "date": "3:31 pm on 23 August, 2023"
+ },
+ {
+  "s": "Caroline",
+  "p": "wants to live",
+  "o": "authentically",
+  "when": null,
+  "src": "D13:15",
+  "session": 13,
+  "date": "3:31 pm on 23 August, 2023"
+ },
+ {
+  "s": "Caroline",
+  "p": "wants to help others",
+  "o": "live authentically",
+  "when": null,
+  "src": "D13:15",
+  "session": 13,
+  "date": "3:31 pm on 23 August, 2023"
+ },
+ {
+  "s": "Caroline",
+  "p": "is supportive of",
+  "o": "LGBTQ rights",
+  "when": null,
+  "src": "D13:15",
+  "session": 13,
+  "date": "3:31 pm on 23 August, 2023"
+ },
+ {
+  "s": "Caroline",
+  "p": "passed adoption agency interviews",
+  "o": "last Friday",
+  "when": "2023-10-20",
+  "src": "D19:1",
+  "session": 19,
+  "date": "9:55 am on 22 October, 2023"
+ },
+ {
+  "s": "Caroline",
+  "p": "is excited about adoption",
+  "o": "null",
+  "when": "2023-10-22",
+  "src": "D19:1",
+  "session": 19,
+  "date": "9:55 am on 22 October, 2023"
+ },
+ {
+  "s": "Caroline",
+  "p": "is thankful about adoption",
+  "o": "null",
+  "when": "2023-10-22",
+  "src": "D19:1",
+  "session": 19,
+  "date": "9:55 am on 22 October, 2023"
+ },
+ {
+  "s": "Caroline",
+  "p": "goal is to have a family",
+  "o": "null",
+  "when": "2023-10-22",
+  "src": "D19:1",
+  "session": 19,
+  "date": "9:55 am on 22 October, 2023"
+ },
+ {
+  "s": "Melanie",
+  "p": "bought figurines",
+  "o": "yesterday",
+  "when": "2023-10-21",
+  "src": "D19:2",
+  "session": 19,
+  "date": "9:55 am on 22 October, 2023"
+ },
+ {
+  "s": "Melanie",
+  "p": "figurines remind her of family love",
+  "o": "null",
+  "when": "2023-10-22",
+  "src": "D19:2",
+  "session": 19,
+  "date": "9:55 am on 22 October, 2023"
+ },
+ {
+  "s": "Caroline",
+  "p": "hopes to build her own family",
+  "o": "null",
+  "when": "2023-10-22",
+  "src": "D19:3",
+  "session": 19,
+  "date": "9:55 am on 22 October, 2023"
+ },
+ {
+  "s": "Caroline",
+  "p": "wants to put a roof over kids",
+  "o": "null",
+  "when": "2023-10-22",
+  "src": "D19:3",
+  "session": 19,
+  "date": "9:55 am on 22 October, 2023"
+ },
+ {
+  "s": "Caroline",
+  "p": "sees adoption as giving back",
+  "o": "null",
+  "when": "2023-10-22",
+  "src": "D19:3",
+  "session": 19,
+  "date": "9:55 am on 22 October, 2023"
+ },
+ {
+  "s": "Caroline",
+  "p": "sees adoption as showing love",
+  "o": "null",
+  "when": "2023-10-22",
+  "src": "D19:3",
+  "session": 19,
+  "date": "9:55 am on 22 October, 2023"
+ },
+ {
+  "s": "Caroline",
+  "p": "sees adoption as showing acceptance",
+  "o": "null",
+  "when": "2023-10-22",
+  "src": "D19:3",
+  "session": 19,
+  "date": "9:55 am on 22 October, 2023"
+ },
+ {
+  "s": "Caroline",
+  "p": "dream is to create a safe home",
+  "o": "null",
+  "when": "2023-10-22",
+  "src": "D19:5",
+  "session": 19,
+  "date": "9:55 am on 22 October, 2023"
+ },
+ {
+  "s": "Caroline",
+  "p": "dream is to create a loving home",
+  "o": "null",
+  "when": "2023-10-22",
+  "src": "D19:5",
+  "session": 19,
+  "date": "9:55 am on 22 October, 2023"
+ },
+ {
+  "s": "Caroline",
+  "p": "believes love should be everyone's right",
+  "o": "null",
+  "when": "2023-10-22",
+  "src": "D19:5",
+  "session": 19,
+  "date": "9:55 am on 22 October, 2023"
+ },
+ {
+  "s": "Caroline",
+  "p": "wants kids to experience love",
+  "o": "null",
+  "when": "2023-10-22",
+  "src": "D19:5",
+  "session": 19,
+  "date": "9:55 am on 22 October, 2023"
+ },
+ {
+  "s": "Caroline",
+  "p": "found self-acceptance",
+  "o": "null",
+  "when": "2023-10-22",
+  "src": "D19:7",
+  "session": 19,
+  "date": "9:55 am on 22 October, 2023"
+ },
+ {
+  "s": "Caroline",
+  "p": "is ready to offer love",
+  "o": "null",
+  "when": "2023-10-22",
+  "src": "D19:7",
+  "session": 19,
+  "date": "9:55 am on 22 October, 2023"
+ },
+ {
+  "s": "Caroline",
+  "p": "is ready to offer support",
+  "o": "null",
+  "when": "2023-10-22",
+  "src": "D19:7",
+  "session": 19,
+  "date": "9:55 am on 22 October, 2023"
+ },
+ {
+  "s": "Caroline",
+  "p": "feels empowered to make a difference",
+  "o": "null",
+  "when": "2023-10-22",
+  "src": "D19:7",
+  "session": 19,
+  "date": "9:55 am on 22 October, 2023"
+ },
+ {
+  "s": "Caroline",
+  "p": "transitioning wasn't easy",
+  "o": "null",
+  "when": "2023-10-22",
+  "src": "D19:9",
+  "session": 19,
+  "date": "9:55 am on 22 October, 2023"
+ },
+ {
+  "s": "Caroline",
+  "p": "acceptance wasn't easy",
+  "o": "null",
+  "when": "2023-10-22",
+  "src": "D19:9",
+  "session": 19,
+  "date": "9:55 am on 22 October, 2023"
+ },
+ {
+  "s": "Caroline",
+  "p": "received help from friends",
+  "o": "null",
+  "when": "2023-10-22",
+  "src": "D19:9",
+  "session": 19,
+  "date": "9:55 am on 22 October, 2023"
+ },
+ {
+  "s": "Caroline",
+  "p": "received help from family",
+  "o": "null",
+  "when": "2023-10-22",
+  "src": "D19:9",
+  "session": 19,
+  "date": "9:55 am on 22 October, 2023"
+ },
+ {
+  "s": "Caroline",
+  "p": "received help from people she looked up to",
+  "o": "null",
+  "when": "2023-10-22",
+  "src": "D19:9",
+  "session": 19,
+  "date": "9:55 am on 22 October, 2023"
+ },
+ {
+  "s": "Caroline",
+  "p": "wants to pass support to others",
+  "o": "null",
+  "when": "2023-10-22",
+  "src": "D19:9",
+  "session": 19,
+  "date": "9:55 am on 22 October, 2023"
+ },
+ {
+  "s": "Caroline",
+  "p": "gets joy from bringing comfort",
+  "o": "null",
+  "when": "2023-10-22",
+  "src": "D19:9",
+  "session": 19,
+  "date": "9:55 am on 22 October, 2023"
+ },
+ {
+  "s": "Caroline",
+  "p": "gets joy from helping others grow",
+  "o": "null",
+  "when": "2023-10-22",
+  "src": "D19:9",
+  "session": 19,
+  "date": "9:55 am on 22 October, 2023"
+ },
+ {
+  "s": "Caroline",
+  "p": "found her true self",
+  "o": "null",
+  "when": "2023-10-22",
+  "src": "D19:10",
+  "session": 19,
+  "date": "9:55 am on 22 October, 2023"
+ },
+ {
+  "s": "Caroline",
+  "p": "is helping others",
+  "o": "null",
+  "when": "2023-10-22",
+  "src": "D19:10",
+  "session": 19,
+  "date": "9:55 am on 22 October, 2023"
+ },
+ {
+  "s": "Caroline",
+  "p": "is grateful to share her journey",
+  "o": "null",
+  "when": "2023-10-22",
+  "src": "D19:11",
+  "session": 19,
+  "date": "9:55 am on 22 October, 2023"
+ },
+ {
+  "s": "Caroline",
+  "p": "is grateful to help others",
+  "o": "null",
+  "when": "2023-10-22",
+  "src": "D19:11",
+  "session": 19,
+  "date": "9:55 am on 22 October, 2023"
+ },
+ {
+  "s": "Caroline",
+  "p": "appreciates support of those close to her",
+  "o": "null",
+  "when": "2023-10-22",
+  "src": "D19:13",
+  "session": 19,
+  "date": "9:55 am on 22 October, 2023"
+ },
+ {
+  "s": "Caroline",
+  "p": "encouragement made her who she is",
+  "o": "null",
+  "when": "2023-10-22",
+  "src": "D19:13",
+  "session": 19,
+  "date": "9:55 am on 22 October, 2023"
+ },
+ {
+  "s": "Caroline",
+  "p": "believes being yourself is freeing",
+  "o": "null",
+  "when": "2023-10-22",
+  "src": "D19:15",
+  "session": 19,
+  "date": "9:55 am on 22 October, 2023"
+ },
+ {
+  "s": "Caroline",
+  "p": "believes in living honestly",
+  "o": "null",
+  "when": "2023-10-22",
+  "src": "D19:15",
+  "session": 19,
+  "date": "9:55 am on 22 October, 2023"
+ },
+ {
+  "s": "Caroline",
+  "p": "believes in self-acceptance",
+  "o": "null",
+  "when": "2023-10-22",
+  "src": "D19:15",
+  "session": 19,
+  "date": "9:55 am on 22 October, 2023"
+ },
+ {
+  "s": "Caroline",
+  "p": "believes in contentment",
+  "o": "null",
+  "when": "2023-10-22",
+  "src": "D19:15",
+  "session": 19,
+  "date": "9:55 am on 22 October, 2023"
+ },
+ {
+  "s": "Caroline",
+  "p": "contacted",
+  "o": "mentor for adoption advice",
+  "when": null,
+  "src": "D17:1",
+  "session": 17,
+  "date": "10:31 am on 13 October, 2023"
+ },
+ {
+  "s": "Caroline",
+  "p": "wants to be",
+  "o": "a mom",
+  "when": null,
+  "src": "D17:1",
+  "session": 17,
+  "date": "10:31 am on 13 October, 2023"
+ },
+ {
+  "s": "Caroline",
+  "p": "feels",
+  "o": "great",
+  "when": null,
+  "src": "D17:1",
+  "session": 17,
+  "date": "10:31 am on 13 October, 2023"
+ },
+ {
+  "s": "Melanie",
+  "p": "congratulated",
+  "o": "Caroline",
+  "when": null,
+  "src": "D17:2",
+  "session": 17,
+  "date": "10:31 am on 13 October, 2023"
+ },
+ {
+  "s": "Caroline",
+  "p": "is stoked to start",
+  "o": "new chapter",
+  "when": null,
+  "src": "D17:3",
+  "session": 17,
+  "date": "10:31 am on 13 October, 2023"
+ },
+ {
+  "s": "Caroline",
+  "p": "dreams of",
+  "o": "adopting",
+  "when": null,
+  "src": "D17:3",
+  "session": 17,
+  "date": "10:31 am on 13 October, 2023"
+ },
+ {
+  "s": "Caroline",
+  "p": "wants to provide",
+  "o": "a safe, loving home",
+  "when": null,
+  "src": "D17:3",
+  "session": 17,
+  "date": "10:31 am on 13 October, 2023"
+ },
+ {
+  "s": "Melanie's buddy",
+  "p": "adopted",
+  "o": "a kid",
+  "when": "last year",
+  "src": "D17:4",
+  "session": 17,
+  "date": "10:31 am on 13 October, 2023"
+ },
+ {
+  "s": "Melanie's buddy",
+  "p": "is happy with",
+  "o": "new kid",
+  "when": null,
+  "src": "D17:4",
+  "session": 17,
+  "date": "10:31 am on 13 October, 2023"
+ },
+ {
+  "s": "Melanie",
+  "p": "feels like",
+  "o": "doing adoption",
+  "when": null,
+  "src": "D17:4",
+  "session": 17,
+  "date": "10:31 am on 13 October, 2023"
+ },
+ {
+  "s": "Caroline",
+  "p": "thinks adoption is",
+  "o": "worth it",
+  "when": null,
+  "src": "D17:5",
+  "session": 17,
+  "date": "10:31 am on 13 October, 2023"
+ },
+ {
+  "s": "Caroline",
+  "p": "offered",
+  "o": "help to Melanie",
+  "when": null,
+  "src": "D17:5",
+  "session": 17,
+  "date": "10:31 am on 13 October, 2023"
+ },
+ {
+  "s": "Melanie",
+  "p": "asked Caroline for",
+  "o": "tips for adoption",
+  "when": null,
+  "src": "D17:6",
+  "session": 17,
+  "date": "10:31 am on 13 October, 2023"
+ },
+ {
+  "s": "Caroline",
+  "p": "advised to",
+  "o": "research adoption agency",
+  "when": null,
+  "src": "D17:7",
+  "session": 17,
+  "date": "10:31 am on 13 October, 2023"
+ },
+ {
+  "s": "Caroline",
+  "p": "advised to",
+  "o": "gather documents",
+  "when": null,
+  "src": "D17:7",
+  "session": 17,
+  "date": "10:31 am on 13 October, 2023"
+ },
+ {
+  "s": "Caroline",
+  "p": "advised to",
+  "o": "prepare emotionally for adoption",
+  "when": null,
+  "src": "D17:7",
+  "session": 17,
+  "date": "10:31 am on 13 October, 2023"
+ },
+ {
+  "s": "Melanie",
+  "p": "will do",
+  "o": "research and emotional preparation",
+  "when": null,
+  "src": "D17:8",
+  "session": 17,
+  "date": "10:31 am on 13 October, 2023"
+ },
+ {
+  "s": "Melanie",
+  "p": "had a setback",
+  "o": "last month",
+  "when": "September 2023",
+  "src": "D17:8",
+  "session": 17,
+  "date": "10:31 am on 13 October, 2023"
+ },
+ {
+  "s": "Melanie",
+  "p": "had to take a break from",
+  "o": "pottery",
+  "when": "last month",
+  "src": "D17:8",
+  "session": 17,
+  "date": "10:31 am on 13 October, 2023"
+ },
+ {
+  "s": "Melanie",
+  "p": "uses pottery for",
+  "o": "self-expression and peace",
+  "when": null,
+  "src": "D17:8",
+  "session": 17,
+  "date": "10:31 am on 13 October, 2023"
+ },
+ {
+  "s": "Caroline",
+  "p": "is sorry to hear about",
+  "o": "Melanie's setback",
+  "when": null,
+  "src": "D17:9",
+  "session": 17,
+  "date": "10:31 am on 13 October, 2023"
+ },
+ {
+  "s": "Caroline",
+  "p": "thinks pottery is",
+  "o": "a great way to relax",
+  "when": null,
+  "src": "D17:9",
+  "session": 17,
+  "date": "10:31 am on 13 October, 2023"
+ },
+ {
+  "s": "Caroline",
+  "p": "offered",
+  "o": "help to Melanie",
+  "when": null,
+  "src": "D17:9",
+  "session": 17,
+  "date": "10:31 am on 13 October, 2023"
+ },
+ {
+  "s": "Melanie",
+  "p": "is reading",
+  "o": "a book",
+  "when": null,
+  "src": "D17:10",
+  "session": 17,
+  "date": "10:31 am on 13 October, 2023"
+ },
+ {
+  "s": "Caroline",
+  "p": "thinks creative outlets are",
+  "o": "cool",
+  "when": null,
+  "src": "D17:11",
+  "session": 17,
+  "date": "10:31 am on 13 October, 2023"
+ },
+ {
+  "s": "Caroline",
+  "p": "wants to check out",
+  "o": "Melanie's paintings",
+  "when": null,
+  "src": "D17:11",
+  "session": 17,
+  "date": "10:31 am on 13 October, 2023"
+ },
+ {
+  "s": "Melanie",
+  "p": "shared a photo of",
+  "o": "a painting of a sunset",
+  "when": null,
+  "src": "D17:12",
+  "session": 17,
+  "date": "10:31 am on 13 October, 2023"
+ },
+ {
+  "s": "Melanie's painting",
+  "p": "is inspired by",
+  "o": "sunsets",
+  "when": null,
+  "src": "D17:12",
+  "session": 17,
+  "date": "10:31 am on 13 October, 2023"
+ },
+ {
+  "s": "Melanie's painting",
+  "p": "makes Melanie feel",
+  "o": "calm",
+  "when": null,
+  "src": "D17:12",
+  "session": 17,
+  "date": "10:31 am on 13 October, 2023"
+ },
+ {
+  "s": "Caroline",
+  "p": "thinks Melanie's painting is",
+  "o": "stunning",
+  "when": null,
+  "src": "D17:13",
+  "session": 17,
+  "date": "10:31 am on 13 October, 2023"
+ },
+ {
+  "s": "Caroline",
+  "p": "loves the colors and vibe of",
+  "o": "Melanie's painting",
+  "when": null,
+  "src": "D17:13",
+  "session": 17,
+  "date": "10:31 am on 13 October, 2023"
+ },
+ {
+  "s": "Caroline",
+  "p": "has been trying",
+  "o": "abstract art",
+  "when": null,
+  "src": "D17:13",
+  "session": 17,
+  "date": "10:31 am on 13 October, 2023"
+ },
+ {
+  "s": "Caroline's abstract art",
+  "p": "is a form of",
+  "o": "self-expression",
+  "when": null,
+  "src": "D17:13",
+  "session": 17,
+  "date": "10:31 am on 13 October, 2023"
+ },
+ {
+  "s": "Melanie",
+  "p": "painted her sunset painting because it was",
+  "o": "calming",
+  "when": null,
+  "src": "D17:14",
+  "session": 17,
+  "date": "10:31 am on 13 October, 2023"
+ },
+ {
+  "s": "Melanie",
+  "p": "has done",
+  "o": "an abstract painting",
+  "when": null,
+  "src": "D17:14",
+  "session": 17,
+  "date": "10:31 am on 13 October, 2023"
+ },
+ {
+  "s": "Melanie",
+  "p": "loves how art lets us",
+  "o": "get emotions out",
+  "when": null,
+  "src": "D17:14",
+  "session": 17,
+  "date": "10:31 am on 13 October, 2023"
+ },
+ {
+  "s": "Caroline",
+  "p": "thinks Melanie's abstract painting looks",
+  "o": "great",
+  "when": null,
+  "src": "D17:15",
+  "session": 17,
+  "date": "10:31 am on 13 October, 2023"
+ },
+ {
+  "s": "Caroline",
+  "p": "thinks the blue adds",
+  "o": "a lot to the painting",
+  "when": null,
+  "src": "D17:15",
+  "session": 17,
+  "date": "10:31 am on 13 October, 2023"
+ },
+ {
+  "s": "Melanie",
+  "p": "wanted peaceful blue streaks to show",
+  "o": "tranquility",
+  "when": null,
+  "src": "D17:16",
+  "session": 17,
+  "date": "10:31 am on 13 October, 2023"
+ },
+ {
+  "s": "Melanie",
+  "p": "wanted her painting to have a",
+  "o": "serene vibe",
+  "when": null,
+  "src": "D17:16",
+  "session": 17,
+  "date": "10:31 am on 13 October, 2023"
+ },
+ {
+  "s": "Caroline",
+  "p": "thinks Melanie's painting is",
+  "o": "calming",
+  "when": null,
+  "src": "D17:17",
+  "session": 17,
+  "date": "10:31 am on 13 October, 2023"
+ },
+ {
+  "s": "Caroline",
+  "p": "found the poetry reading",
+  "o": "powerful",
+  "when": null,
+  "src": "D17:17",
+  "session": 17,
+  "date": "10:31 am on 13 October, 2023"
+ },
+ {
+  "s": "Melanie",
+  "p": "has never been to a",
+  "o": "poetry reading",
+  "when": null,
+  "src": "D17:18",
+  "session": 17,
+  "date": "10:31 am on 13 October, 2023"
+ },
+ {
+  "s": "Caroline",
+  "p": "attended a",
+  "o": "transgender poetry reading",
+  "when": null,
+  "src": "D17:19",
+  "session": 17,
+  "date": "10:31 am on 13 October, 2023"
+ },
+ {
+  "s": "Transgender people",
+  "p": "shared their stories through",
+  "o": "poetry",
+  "when": null,
+  "src": "D17:19",
+  "session": 17,
+  "date": "10:31 am on 13 October, 2023"
+ },
+ {
+  "s": "The transgender poetry reading",
+  "p": "was a safe place for",
+  "o": "self-expression",
+  "when": null,
+  "src": "D17:19",
+  "session": 17,
+  "date": "10:31 am on 13 October, 2023"
+ },
+ {
+  "s": "Caroline",
+  "p": "was inspired to make art by",
+  "o": "the poetry reading",
+  "when": null,
+  "src": "D17:21",
+  "session": 17,
+  "date": "10:31 am on 13 October, 2023"
+ },
+ {
+  "s": "Caroline",
+  "p": "shared a photo of",
+  "o": "a drawing of a woman",
+  "when": null,
+  "src": "D17:21",
+  "session": 17,
+  "date": "10:31 am on 13 October, 2023"
+ },
+ {
+  "s": "Caroline",
+  "p": "drew",
+  "o": "a woman in a dress",
+  "when": null,
+  "src": "D17:22",
+  "session": 17,
+  "date": "10:31 am on 13 October, 2023"
+ },
+ {
+  "s": "Caroline's drawing",
+  "p": "stands for",
+  "o": "freedom and being real",
+  "when": null,
+  "src": "D17:23",
+  "session": 17,
+  "date": "10:31 am on 13 October, 2023"
+ },
+ {
+  "s": "Caroline's drawing",
+  "p": "is a nudge to",
+  "o": "stay true to herself",
+  "when": null,
+  "src": "D17:23",
+  "session": 17,
+  "date": "10:31 am on 13 October, 2023"
+ },
+ {
+  "s": "Caroline's drawing",
+  "p": "is a nudge to",
+  "o": "embrace her womanhood",
+  "when": null,
+  "src": "D17:23",
+  "session": 17,
+  "date": "10:31 am on 13 October, 2023"
+ },
+ {
+  "s": "Melanie",
+  "p": "thinks showing true selves is",
+  "o": "the best thing",
+  "when": null,
+  "src": "D17:24",
+  "session": 17,
+  "date": "10:31 am on 13 October, 2023"
+ },
+ {
+  "s": "Caroline",
+  "p": "thinks being ourselves is",
+  "o": "a great feeling",
+  "when": null,
+  "src": "D17:25",
+  "session": 17,
+  "date": "10:31 am on 13 October, 2023"
+ },
+ {
+  "s": "Being ourselves",
+  "p": "is an adventure of",
+  "o": "learning and growing",
+  "when": null,
+  "src": "D17:25",
+  "session": 17,
+  "date": "10:31 am on 13 October, 2023"
+ },
+ {
+  "s": "Melanie",
+  "p": "thinks life is about",
+  "o": "learning and exploring",
+  "when": null,
+  "src": "D17:26",
+  "session": 17,
+  "date": "10:31 am on 13 October, 2023"
+ },
+ {
+  "s": "Melanie",
+  "p": "is glad to be on this trip with",
+  "o": "Caroline",
+  "when": null,
+  "src": "D17:26",
+  "session": 17,
+  "date": "10:31 am on 13 October, 2023"
+ }
+]

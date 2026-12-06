@@ -1,0 +1,49 @@
+{
+ "version": "2.4.5",
+ "model": "openrouter/anthropic/claude-haiku-5.5",
+ "task": "file-based variant: read orders.json and rates.json",
+ "answer": "**244.43**",
+ "tools": [
+  "glob",
+  "read",
+  "read"
+ ],
+ "steps": [
+  {
+   "cost": 0.000790375,
+   "tokens": {
+    "input": 4,
+    "output": 58,
+    "reasoning": 0,
+    "cache": {
+     "read": 1385,
+     "write": 5977
+    }
+   }
+  },
+  {
+   "cost": 0.00016332,
+   "tokens": {
+    "input": 2,
+    "output": 147,
+    "reasoning": 0,
+    "cache": {
+     "read": 7362,
+     "write": 128
+    }
+   }
+  },
+  {
+   "cost": 0.000153725,
+   "tokens": {
+    "input": 2,
+    "output": 7,
+    "reasoning": 53,
+    "cache": {
+     "read": 7490,
+     "write": 389
+    }
+   }
+  }
+ ]
+}

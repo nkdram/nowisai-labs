@@ -1,0 +1,207 @@
+{
+ "runId": "51832c27-8388-4550-9bf6-7ecbe5ec1caa",
+ "wallMs": 38241,
+ "calls": 14,
+ "tokens": {
+  "in": 18926,
+  "out": 4236,
+  "cache": 7488,
+  "cost": 0.004930940599999999
+ },
+ "redactions": {
+  "email": 194,
+  "card": 14,
+  "phone": 14
+ },
+ "scores": [
+  {
+   "name": "check_passed",
+   "value": 1,
+   "dataType": "BOOLEAN",
+   "source": "API"
+  },
+  {
+   "name": "review_score",
+   "value": 0.6,
+   "dataType": "NUMERIC",
+   "source": "EVAL",
+   "comment": "charAt(0) takes a UTF-16 code unit, so an emoji or other astral-plane first character in the local part becomes a lone surrogate and corrupts the output. Use Array.from or a code-point-aware first-character extraction, and add a test for it. | The local-part class `[^\\s@]+` also absorbs preceding punctuation with no whitespace separator. For example, \"to:jane@x.com\" becomes \"t***@x.com\", and \"(jane@x.com)\" becomes \"(***@x.com)\". Consider a narrower local-part character set (e.g. `[A-Za-z0-9._%+-"
+  },
+  {
+   "name": "review_verdict",
+   "value": "request_changes",
+   "dataType": "CATEGORICAL",
+   "source": "EVAL"
+  }
+ ],
+ "ledger": [
+  {
+   "agent": "planner",
+   "model": "deepseek/deepseek-v4.1-flash",
+   "upstream": "Wafer",
+   "ms": 3872,
+   "input": 210,
+   "output": 525,
+   "cacheRead": 192,
+   "reasoning": 368,
+   "cost": 0.0002563614,
+   "calls": 1
+  },
+  {
+   "agent": "builder",
+   "model": "openai/gpt-5.4-nano",
+   "upstream": "OpenAI",
+   "ms": 1708,
+   "input": 873,
+   "output": 134,
+   "cacheRead": 0,
+   "reasoning": 33,
+   "cost": 0.0003421,
+   "calls": 1
+  },
+  {
+   "agent": "builder",
+   "model": "openai/gpt-5.4-nano",
+   "upstream": "OpenAI",
+   "ms": 921,
+   "input": 987,
+   "output": 78,
+   "cacheRead": 0,
+   "reasoning": 0,
+   "cost": 0.0002949,
+   "calls": 1
+  },
+  {
+   "agent": "builder",
+   "model": "openai/gpt-5.4-nano",
+   "upstream": "OpenAI",
+   "ms": 1704,
+   "input": 1249,
+   "output": 60,
+   "cacheRead": 0,
+   "reasoning": 25,
+   "cost": 0.0003248,
+   "calls": 1
+  },
+  {
+   "agent": "builder",
+   "model": "openai/gpt-5.4-nano",
+   "upstream": "OpenAI",
+   "ms": 2101,
+   "input": 1346,
+   "output": 158,
+   "cacheRead": 0,
+   "reasoning": 66,
+   "cost": 0.0004667,
+   "calls": 1
+  },
+  {
+   "agent": "builder",
+   "model": "openai/gpt-5.4-nano",
+   "upstream": "OpenAI",
+   "ms": 2690,
+   "input": 1719,
+   "output": 406,
+   "cacheRead": 0,
+   "reasoning": 180,
+   "cost": 0.0008513,
+   "calls": 1
+  },
+  {
+   "agent": "builder",
+   "model": "openai/gpt-5.4-nano",
+   "upstream": "OpenAI",
+   "ms": 1509,
+   "input": 1965,
+   "output": 165,
+   "cacheRead": 1536,
+   "reasoning": 0,
+   "cost": 0.00032277,
+   "calls": 1
+  },
+  {
+   "agent": "tester",
+   "model": "deepseek/deepseek-v4.1-flash",
+   "upstream": "Wafer",
+   "ms": 862,
+   "input": 932,
+   "output": 49,
+   "cacheRead": 0,
+   "reasoning": 8,
+   "cost": 0.0000703996,
+   "calls": 1
+  },
+  {
+   "agent": "tester",
+   "model": "deepseek/deepseek-v4.1-flash",
+   "upstream": "DeepInfra",
+   "ms": 4221,
+   "input": 1154,
+   "output": 773,
+   "cacheRead": 0,
+   "reasoning": 432,
+   "cost": 0.00048622,
+   "calls": 1
+  },
+  {
+   "agent": "tester",
+   "model": "deepseek/deepseek-v4.1-flash",
+   "upstream": "DeepInfra",
+   "ms": 892,
+   "input": 1517,
+   "output": 23,
+   "cacheRead": 1152,
+   "reasoning": 0,
+   "cost": 0.0000655984,
+   "calls": 1
+  },
+  {
+   "agent": "tester",
+   "model": "deepseek/deepseek-v4.1-flash",
+   "upstream": "DeepInfra",
+   "ms": 2080,
+   "input": 1570,
+   "output": 257,
+   "cacheRead": 1536,
+   "reasoning": 183,
+   "cost": 0.0001191512,
+   "calls": 1
+  },
+  {
+   "agent": "builder",
+   "model": "openai/gpt-5.4-nano",
+   "upstream": "OpenAI",
+   "ms": 600,
+   "input": 2210,
+   "output": 14,
+   "cacheRead": 1536,
+   "reasoning": 0,
+   "cost": 0.00018302,
+   "calls": 1
+  },
+  {
+   "agent": "builder",
+   "model": "openai/gpt-5.4-nano",
+   "upstream": "OpenAI",
+   "ms": 1152,
+   "input": 2252,
+   "output": 110,
+   "cacheRead": 1536,
+   "reasoning": 0,
+   "cost": 0.00031142,
+   "calls": 1
+  },
+  {
+   "agent": "reviewer",
+   "model": "anthropic/claude-haiku-5.5",
+   "upstream": "Claude Platform on AWS",
+   "ms": 8585,
+   "input": 942,
+   "output": 1484,
+   "cacheRead": 0,
+   "reasoning": 1029,
+   "cost": 0.0008362,
+   "calls": 1
+  }
+ ]
+}
