@@ -1,0 +1,28 @@
+{
+  "name": "nowisai-labs-site-context",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "scripts": {
+    "crawl": "tsx src/crawl.ts",
+    "clean": "tsx src/clean.ts",
+    "chunk": "tsx src/chunk.ts",
+    "index": "tsx src/index-build.ts",
+    "search": "tsx src/search.ts",
+    "ask": "tsx src/ask.ts",
+    "eval": "tsx src/eval.ts"
+  },
+  "dependencies": {
+    "@huggingface/transformers": "^4.3.2",
+    "@types/node": "^26.6.11",
+    "@types/turndown": "^5.0.6",
+    "cheerio": "^1.2.0",
+    "fast-xml-parser": "^5.12.1",
+    "sqlite-vec": "^0.1.9",
+    "tsx": "^4.23.15",
+    "turndown": "^7.2.5",
+    "turndown-plugin-gfm": "^1.0.2",
+    "typescript": "^7.0.2"
+  }
+}
