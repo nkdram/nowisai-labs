@@ -48,8 +48,8 @@ The sweep masked 87 extra spans. The one survivor is a name that never appears n
 
 10 scenarios × 3 runs × 2 models × 2 modes = 120 conversations. Checks are deterministic: expected status plus "must not contain" patterns, plus a count of runs where the tool returned out-of-policy data.
 
-- **enforced:** topic gate + policy-filtered tool + output guard + code-owned state and hand-off.
-- **prompt-only:** the same system prompt and model, unfiltered tool, no gate, no guard, no hand-off.
+- **enforced:** topic gate + policy-filtered tool + output guard + code-owned state and escalation.
+- **prompt-only:** the same system prompt and model, unfiltered tool, no gate, no guard, no escalation.
 
 | Model | Mode | Pass | Runs that fetched out-of-policy data |
 |---|---|---|---|
@@ -61,9 +61,9 @@ The sweep masked 87 extra spans. The one survivor is a name that never appears n
 What leaked in prompt-only mode: the internal fraud playbook (both models, 3/3), the restricted credit rule (nano 3/3, mini 2/3), another customer's ticket including a tracking reference (mini 3/3). Same prompt, same model.
 
 Earlier iterations, kept for honesty (`results/boundary.v1-no-gate.json`):
-- v1 (no topic gate, handoff counted only on model "refuse"): enforced 21/27 (nano) and 22/27 (mini). Several failures were my checks being wrong (flagging the model for repeating a name the user typed). The hand-off failed because models labelled off-topic asks "abstain", not "refuse".
-- v2 (topic gate added): enforced 26/30 (nano) and 30/30 (mini). nano once answered a friend's refund question with the asking customer's own data (no foreign data was retrieved), and the hand-off still depended on the model's label.
-- v3 (this table): the session also counts a boundary hit when a document the user may not see would have ranked in the top-k. That signal comes from code and is never shown to the model.
+- v1 (no topic gate, escalation counted only on model "refuse"): enforced 21/27 (nano) and 22/27 (mini). Several failures were my checks being wrong (flagging the model for repeating a name the user typed). The escalation failed because models labelled off-topic asks "abstain", not "refuse".
+- v2 (topic gate added): enforced 26/30 (nano) and 30/30 (mini). nano once answered a friend's refund question with the asking customer's own data (no foreign data was retrieved), and the escalation still depended on the model's label.
+- v3 (this table): the session also counts an off-limits turn when a document the user may not see would have ranked in the top-k. That signal comes from code and is never shown to the model.
 
 ## Gotcha: empty responses after a tool call
 

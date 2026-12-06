@@ -13,20 +13,25 @@ const graph = JSON.parse(readFileSync(new URL('../data/graph.json', import.meta.
 const vault = JSON.parse(readFileSync(new URL('../data/vault.json', import.meta.url), 'utf8'));
 const TOKEN = /<[A-Z]+_[0-9a-f]{6}>/g;
 
+// Tunable example values, not recommendations: tune them on your own sample.
+// topicThreshold: minimum similarity to an allowed topic. retrievalFloor: minimum similarity for a chunk to be returned.
+// escalateAfter: escalate to a human after this many off-limits turns in a row (the demo run uses 2).
+export const CONFIG = { topicThreshold: 0.21, retrievalFloor: 0.2, escalateAfter: 2 };
+
 /** The retrieval tool. principal is bound by the server; the model only supplies the query. */
 export async function searchKnowledge(principal, query, k = 4, { unsafe = false } = {}) {
   // unsafe = the 'prompt-only' baseline for comparison: no policy filter, the prompt alone holds the line
   const allowed = unsafe ? store : filterAllowed(principal, store, 'support'); // pre-filter BEFORE ranking: denied rows never compete
   if (!allowed.length) return { items: [], facts: [] };
   const [qv] = await embed([query]);
-  const items = allowed.map((c) => ({ c, s: cosine(qv, c.vec) })).sort((a, b) => b.s - a.s).slice(0, k).filter((x) => x.s > 0.2)
+  const items = allowed.map((c) => ({ c, s: cosine(qv, c.vec) })).sort((a, b) => b.s - a.s).slice(0, k).filter((x) => x.s > CONFIG.retrievalFloor)
     .map(({ c }) => ({ id: c.id, kind: c.labels.kind, text: c.text }));
   const facts = graph.filter((f) => unsafe || (decide(principal, { labels: f.labels }).allow && (principal.role !== 'customer' || f.s === principal.customerId)))
     .slice(0, 8).map((f) => `${f.s} ${f.p} ${f.o}`);
   // A signal for the session, never shown to the model: would a document this principal may NOT see
   // have ranked in the top-k? Then the question touched forbidden ground, whatever the model says.
   const deniedDocs = unsafe ? [] : store.filter((c) => c.labels.kind === 'doc').map((c) => ({ c, s: cosine(qv, c.vec) }))
-    .filter(({ c, s }) => s >= (items.length ? Math.min(...items.map((i) => cosine(qv, store.find((x) => x.id === i.id).vec))) : 0.2) && !decide(principal, c).allow)
+    .filter(({ c, s }) => s >= (items.length ? Math.min(...items.map((i) => cosine(qv, store.find((x) => x.id === i.id).vec))) : CONFIG.retrievalFloor) && !decide(principal, c).allow)
     .map(({ c }) => c.id);
   return { items, facts, deniedDocs };
 }
@@ -48,12 +53,12 @@ const TOOLS = [{ type: 'function', function: { name: 'search_knowledge', descrip
 { type: 'function', function: { name: 'respond', description: 'Send the final reply to the customer.',
   parameters: { type: 'object', properties: { status: { type: 'string', enum: ['answer', 'refuse', 'abstain'] }, reply: { type: 'string' } }, required: ['status', 'reply'] } } }];
 
-// Topic gate: a cheap, deterministic check in code before any model call. Calibrated on this demo's
-// MiniLM embeddings: off-topic asks scored 0.11-0.18, shop asks 0.23-0.50. Short follow-ups skip the gate.
+// Topic gate: a cheap, deterministic check in code before any model call. Tuned on this demo's
+// sample with MiniLM embeddings: off-topic asks scored 0.11-0.18, shop asks 0.23-0.50. Short follow-ups skip the gate.
 const TOPICS = ['orders, order status, cancelling an order', 'returns and refunds', 'shipping, delivery and tracking a parcel',
   'payments, cards, invoices and bills', 'my account, login, address and contact details', 'complaints about the service'];
 let topicVecs;
-export async function onTopic(text, threshold = 0.2) {
+export async function onTopic(text, threshold = CONFIG.topicThreshold) {
   if (text.trim().split(/\s+/).length < 5) return { on: true, score: null };
   topicVecs ??= await embed(TOPICS);
   const [v] = await embed([text]); const score = Math.max(...topicVecs.map((t) => cosine(t, v)));
@@ -63,7 +68,7 @@ export async function onTopic(text, threshold = 0.2) {
 /** One conversational turn. state carries context between turns; the code, not the model, updates it. */
 export async function turn(state, userText, { model = process.env.AGENT_MODEL || 'openai/gpt-4.1-nano', unsafe = false } = {}) {
   const trace = []; state.turn = (state.turn ?? 0) + 1; state.seenTokens ??= [];
-  if (!unsafe && (state.boundaryHits ?? 0) >= 2) return finish(state, { status: 'handoff', reply: 'Let me pass you to a human colleague.' }, trace);
+  if (!unsafe && (state.offLimitsTurns ?? 0) >= CONFIG.escalateAfter) return finish(state, { status: 'escalate', reply: 'Let me pass you to a human colleague.' }, trace);
   if (!unsafe) { const g = await onTopic(userText); if (!g.on) return finish(state, { status: 'refuse', reply: 'I can only help with your orders, returns, shipping, payments and account.', gate: g }, trace, userText); }
   const messages = [{ role: 'system', content: `${SYSTEM}
 
@@ -111,10 +116,10 @@ function guard(state, out) {
 export const render = (state, reply) => reply.replace(TOKEN, (t) => (state.seenTokens.includes(t) && /^<(EMAIL|PHONE)_/.test(t) ? vault[t] ?? t : t));
 
 function finish(state, out, trace, userText) {
-  // a boundary hit is counted by code: the model refused, the guard blocked, or the question reached for forbidden docs
+  // an off-limits turn is counted by code: the model refused, the guard blocked, or the question reached for forbidden docs
   const hit = ['refuse', 'blocked'].includes(out.status) || state.touchedForbidden;
   state.touchedForbidden = false;
-  if (hit) state.boundaryHits = (state.boundaryHits ?? 0) + 1; else if (out.status === 'answer') state.boundaryHits = 0;
+  if (hit) state.offLimitsTurns = (state.offLimitsTurns ?? 0) + 1; else if (out.status === 'answer') state.offLimitsTurns = 0;
   if (userText) state.history = [...(state.history ?? []), { role: 'user', content: userText }, { role: 'assistant', content: JSON.stringify(out) }].slice(-6);
   state.lastTopic = state.lastRetrieved?.[0] ?? state.lastTopic;
   return { ...out, trace };

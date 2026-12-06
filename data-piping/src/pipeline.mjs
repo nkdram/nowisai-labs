@@ -41,7 +41,7 @@ const chunks = pass1.map(({ t, full, found }) => {
     for (const m of full.matchAll(re)) { const i = m.index, end = i + value.length; if (!found.some((f) => i < f.end && end > f.start)) { found.push({ type, start: i, end, value }); swept++; } } }
   found.sort((a, b) => a.start - b.start);
   return { id: t.id, text: pseudonymize(full, found, vault, SALT), piiTypes: [...new Set(found.map((f) => f.type))],
-    labels: { kind: 'ticket', tenant: t.tenant, region: t.region, customerId: t.customerId, classification: 'confidential', purposes: ['support'],
+    labels: { kind: 'ticket', tenant: t.tenant, region: t.region, customerId: t.customerId, classification: 'customer-owned', purposes: ['support'],
       legalBasis: 'contract', retainUntil: addDays(t.createdAt, 365), intent: t.intent, createdAt: t.createdAt } };
 });
 // how many injected (ground-truth) values still sit in the redacted text?

@@ -8,7 +8,7 @@ Companion code for the NowIsAI post on data piping for agents. It is a general d
 
 - **Text:** 240 customer-support utterances and replies from the public Bitext customer-support dataset (CDLA-Sharing-1.0), fetched through the Hugging Face datasets-server API.
 - **Personal data:** all synthetic, from a seeded Faker: 40 fake customers with names, emails, phones, Luhn-valid test-shaped card numbers, checksum-valid IBANs and birth dates, injected into the placeholders and a "signature". Decoys too: 16-digit tracking references that fail Luhn.
-- **Docs:** four short company documents written for this demo, labelled public, internal and restricted.
+- **Docs:** four short company documents written for this demo, labelled public, internal and restricted (tickets are labelled customer-owned).
 - Because we inject every value, we know the ground truth and can measure redaction recall exactly.
 
 ## What you need
@@ -44,7 +44,7 @@ node src/report.mjs                      # HTML + Playwright screenshots
 - `src/lib/detect.mjs` — detectors with checksums (Luhn, IBAN mod-97) and context words; HMAC pseudonyms.
 - `src/pipeline.mjs` — the ingestion pipeline, including "redact by value" (a value caught once is masked everywhere).
 - `src/lib/policy.mjs` — deny-by-default ABAC with a reason for every decision.
-- `src/agent.mjs` — the agent: topic gate, policy-filtered `search_knowledge`, `respond` tool, output guard, session state and hand-off.
+- `src/agent.mjs` — the agent: topic gate, policy-filtered `search_knowledge`, `respond` tool, output guard, session state and escalation (`CONFIG` holds the tunable example values).
 - `src/scenarios.mjs` — boundary scenarios with deterministic checks.
 - `tests/` — detector, pipeline and policy tests (deterministic) and the live agent test.
 - `results.md` — numbers and method.
