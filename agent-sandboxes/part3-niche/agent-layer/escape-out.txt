@@ -1,0 +1,13 @@
+-- network:
+wget: bad address 'example.com'
+exit=1
+-- write /data:
+sh: line 0: can't create /data/sales.csv: Read-only file systemexit=1
+
+-- write /:
+sh: line 0: can't create /etc/pwn: Read-only file system
+exit=1
+-- fork bomb (pids-limit 64):
+survived
+-- user:
+65534

@@ -1,0 +1,2 @@
+{ "name": "connected-sandboxes", "private": true, "type": "module", "license": "MIT",
+  "dependencies": { "@vercel/sandbox": "^5.2.0", "e2b": "^2.67.1", "@deno/sandbox": "^0.13.2", "@daytona/sdk": "^2.9.0" } }

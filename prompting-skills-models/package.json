@@ -1,0 +1,12 @@
+{
+  "name": "nowisai-labs-prompting-skills-models",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "scripts": {
+    "run": "node src/run.mjs",
+    "grade": "node src/grade.mjs",
+    "report": "node src/report.mjs"
+  }
+}

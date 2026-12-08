@@ -1,0 +1,5 @@
+== boot: InstanceStart -> first userspace marker (N=10, 1 vCPU, 256 MiB) ==
+configure API calls ms: median 243.1; boot ms: median 7004.0 min 4750.1 max 9089.3
+== snapshot create and restore ==
+snapshot create ms: median 2545.1; mem file 256 MiB
+restore: load API call -> first TICK ms: median 1828.8 min 501.6 max 4144.1; state continued in 5/5 runs

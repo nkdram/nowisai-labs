@@ -1,0 +1,15 @@
+# Sketch only (the real run used ../wsl-kvm/as-run.sh).
+# runtimeClassName is a standard Pod field inside podTemplate.spec. SandboxTemplate / SandboxWarmPool / SandboxClaim
+# field names were not visible in the pages I could read, so they are deliberately not guessed here.
+apiVersion: agents.x-k8s.io/v1beta1
+kind: Sandbox
+metadata:
+  name: demo-sandbox
+spec:
+  podTemplate:
+    spec:
+      runtimeClassName: gvisor
+      containers:
+      - name: agent
+        image: alpine:3
+        command: ["sleep", "infinity"]

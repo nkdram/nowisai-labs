@@ -1,0 +1,7 @@
+# LLMLingua-2 comparison, CPU only. Build: docker build -f Dockerfile.lingua -t hr-lingua .
+FROM python:3.13-slim
+RUN pip install --no-cache-dir torch --index-url https://download.pytorch.org/whl/cpu \
+ && pip install --no-cache-dir llmlingua tiktoken openai
+WORKDIR /w
+COPY workload.py baselines.py ./
+CMD ["python", "baselines.py", "lingua", "--offline-only"]

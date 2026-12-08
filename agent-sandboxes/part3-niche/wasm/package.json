@@ -1,0 +1,3 @@
+{ "name": "wasm-sandbox-spike", "private": true, "type": "module", "license": "MIT",
+  "scripts": { "start": "node index.mjs" },
+  "dependencies": { "quickjs-emscripten": "^0.31.0" } }

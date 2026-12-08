@@ -1,0 +1,6 @@
+hello                                {"ok":true,"value":42,"logs":["hi"],"ms":208.87}
+reads process/env                    {"ok":true,"value":"undefined,undefined,undefined","logs":[],"ms":3.7}
+infinite loop (200 ms CPU budget)    {"ok":false,"error":"{\"name\":\"InternalError\",\"message\":\"interrupted\",\"stack\":\"    at <eval> (eval.js)\\n\"}","logs":[],"ms":274.4}
+memory bomb (32 MB cap)              {"ok":false,"error":"{\"name\":\"InternalError\",\"message\":\"out of memory\",\"stack\":\"    at <eval> (eval.js:1)\\n\"}","logs":[],"ms":183.38}
+deep recursion                       {"ok":false,"error":"{\"name\":\"InternalError\",\"message\":\"stack overflow\",\"stack\":\"    at f (eval.js)\\n    at f (eval.js)\\n    at f (eval.js)\\n","logs":[],"ms":126.11}
+fresh sandbox per call, mean ms: 4.807 (N=200)

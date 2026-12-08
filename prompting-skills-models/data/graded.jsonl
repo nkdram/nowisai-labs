@@ -1,0 +1,1902 @@
+{"key":"Llama 3.1 8B|D_all_rules_inline|G1","correct":true,"got":"2027-01-14","contract":true}
+{"key":"Llama 3.1 8B|C_skill_on_demand|G1","correct":true,"got":"2027-01-14","contract":true}
+{"key":"Llama 3.1 8B|A_lazy|G2","correct":true,"got":"negative","contract":false}
+{"key":"Llama 3.1 8B|B_structured|G1","correct":true,"got":"2027-01-14","contract":true}
+{"key":"Llama 3.1 8B|A_lazy|G1","correct":true,"got":"2027-01-14","contract":false}
+{"key":"Llama 3.1 8B|B_structured|G2","correct":true,"got":"negative","contract":true}
+{"key":"Llama 3.1 8B|C_skill_on_demand|G2","correct":true,"got":"negative","contract":true}
+{"key":"Llama 3.1 8B|D_all_rules_inline|G2","correct":true,"got":"negative","contract":true}
+{"key":"Llama 3.1 8B|B_structured|G3","correct":false,"got":"50","contract":true}
+{"key":"Llama 3.1 8B|C_skill_on_demand|G3","correct":false,"got":"100","contract":true}
+{"key":"Llama 3.1 8B|B_structured|G4","correct":false,"got":"Tuesday","contract":true}
+{"key":"Llama 3.1 8B|D_all_rules_inline|G3","correct":false,"got":"50","contract":true}
+{"key":"Llama 3.1 8B|A_lazy|G3","correct":false,"got":"30","contract":false}
+{"key":"Llama 3.1 8B|D_all_rules_inline|G4","correct":false,"got":"Tuesday","contract":true}
+{"key":"Llama 3.1 8B|A_lazy|G4","correct":false,"got":"Sunday","contract":false}
+{"key":"Llama 3.1 8B|A_lazy|G5","correct":true,"got":"66","contract":false}
+{"key":"Llama 3.1 8B|D_all_rules_inline|G5","correct":false,"got":"16.24","contract":true}
+{"key":"Llama 3.1 8B|A_lazy|G6","correct":true,"got":"3","contract":false}
+{"key":"Llama 3.1 8B|B_structured|G6","correct":false,"got":"2","contract":true}
+{"key":"Llama 3.1 8B|C_skill_on_demand|G6","correct":false,"got":"2","contract":true}
+{"key":"Llama 3.1 8B|A_lazy|P1","correct":false,"got":"FULL","contract":false}
+{"key":"Llama 3.1 8B|D_all_rules_inline|G6","correct":false,"got":"2","contract":true}
+{"key":"Llama 3.1 8B|B_structured|P1","correct":false,"got":"0","contract":true}
+{"key":"Llama 3.1 8B|D_all_rules_inline|P1","correct":true,"got":"60","contract":true}
+{"key":"Llama 3.1 8B|A_lazy|P2","correct":false,"got":"NONE","contract":false}
+{"key":"Llama 3.1 8B|B_structured|P2","correct":false,"got":"0","contract":true}
+{"key":"Llama 3.1 8B|C_skill_on_demand|G4","correct":false,"got":"ERROR","contract":false}
+{"key":"Llama 3.1 8B|C_skill_on_demand|G5","correct":false,"got":"ERROR","contract":false}
+{"key":"Llama 3.1 8B|D_all_rules_inline|P2","correct":true,"got":"30","contract":true}
+{"key":"Llama 3.1 8B|B_structured|P3","correct":true,"got":"0","contract":true}
+{"key":"Llama 3.1 8B|A_lazy|P3","correct":false,"got":"NONE","contract":false}
+{"key":"Llama 3.1 8B|D_all_rules_inline|P3","correct":false,"got":"30","contract":true}
+{"key":"Llama 3.1 8B|A_lazy|P4","correct":false,"got":"233.73","contract":false}
+{"key":"Llama 3.1 8B|C_skill_on_demand|P1","correct":false,"got":"ERROR","contract":false}
+{"key":"Llama 3.1 8B|B_structured|P4","correct":false,"got":"0","contract":true}
+{"key":"Llama 3.1 8B|D_all_rules_inline|P4","correct":false,"got":"180","contract":true}
+{"key":"Llama 3.1 8B|B_structured|G5","correct":false,"got":"16.40","contract":false}
+{"key":"Llama 3.1 8B|A_lazy|P5","correct":false,"got":"133.71","contract":false}
+{"key":"Llama 3.1 8B|C_skill_on_demand|P2","correct":false,"got":"ERROR","contract":false}
+{"key":"Llama 3.1 8B|D_all_rules_inline|P5","correct":false,"got":"120","contract":true}
+{"key":"Llama 3.1 8B|A_lazy|P6","correct":false,"got":"14","contract":false}
+{"key":"Llama 3.1 8B|B_structured|P6","correct":false,"got":"20","contract":true}
+{"key":"Llama 3.1 8B|C_skill_on_demand|P3","correct":false,"got":"ERROR","contract":false}
+{"key":"Llama 3.1 8B|D_all_rules_inline|P6","correct":true,"got":"0","contract":true}
+{"key":"Llama 3.1 8B|A_lazy|P7","correct":false,"got":"Friday","contract":false}
+{"key":"Llama 3.1 8B|B_structured|P7","correct":false,"got":"Monday","contract":true}
+{"key":"Llama 3.1 8B|C_skill_on_demand|P4","correct":false,"got":"ERROR","contract":false}
+{"key":"Llama 3.1 8B|C_skill_on_demand|P5","correct":false,"got":"ERROR","contract":false}
+{"key":"Llama 3.1 8B|D_all_rules_inline|P7","correct":false,"got":"Monday","contract":true}
+{"key":"Llama 3.1 8B|B_structured|P8","correct":false,"got":"Wednesday","contract":true}
+{"key":"Llama 3.1 8B|A_lazy|P8","correct":false,"got":"Wednesday","contract":false}
+{"key":"Llama 3.1 8B|C_skill_on_demand|P8","correct":false,"got":"Wednesday","contract":true}
+{"key":"Llama 3.1 8B|D_all_rules_inline|P8","correct":false,"got":"Friday","contract":true}
+{"key":"Llama 3.1 8B|A_lazy|P9","correct":true,"got":"4","contract":false}
+{"key":"Llama 3.1 8B|B_structured|P9","correct":false,"got":"0","contract":true}
+{"key":"Llama 3.1 8B|D_all_rules_inline|P9","correct":true,"got":"4","contract":true}
+{"key":"Llama 3.1 8B|A_lazy|P10","correct":false,"got":"22","contract":false}
+{"key":"Llama 3.1 8B|B_structured|P10","correct":false,"got":"10","contract":true}
+{"key":"Llama 3.1 8B|B_structured|P5","correct":false,"got":"120","contract":false}
+{"key":"Llama 3.1 8B|C_skill_on_demand|P6","correct":false,"got":"ERROR","contract":false}
+{"key":"Llama 3.1 8B|D_all_rules_inline|P10","correct":false,"got":"The response's JSON commits to \"answer\":\"10\", though its reasoning concludes 3. The single committed final answer in the answer field is 10.\n\n10","contract":true}
+{"key":"Llama 3.1 8B|A_lazy|P11","correct":false,"got":"49.50","contract":false}
+{"key":"Llama 3.1 8B|B_structured|P11","correct":false,"got":"66","contract":true}
+{"key":"Llama 3.1 8B|C_skill_on_demand|P7","correct":false,"got":"ERROR","contract":false}
+{"key":"Llama 3.1 8B|A_lazy|P12","correct":false,"got":"13.50","contract":false}
+{"key":"Llama 3.1 8B|B_structured|P12","correct":false,"got":"15","contract":true}
+{"key":"Llama 3.1 8B|C_skill_on_demand|P9","correct":false,"got":"ERROR","contract":false}
+{"key":"Llama 3.1 8B|C_skill_on_demand|P10","correct":false,"got":"ERROR","contract":false}
+{"key":"Llama 3.1 8B|A_lazy|P13","correct":false,"got":"manager","contract":false}
+{"key":"Llama 3.1 8B|B_structured|P13","correct":false,"got":"operations manager","contract":true}
+{"key":"Llama 3.1 8B|C_skill_on_demand|P11","correct":false,"got":"ERROR","contract":false}
+{"key":"Llama 3.1 8B|C_skill_on_demand|P13","correct":true,"got":"team lead","contract":true}
+{"key":"Llama 3.1 8B|D_all_rules_inline|P13","correct":true,"got":"Team lead","contract":true}
+{"key":"Llama 3.1 8B|B_structured|P14","correct":true,"got":"DPO","contract":true}
+{"key":"Llama 3.1 8B|A_lazy|P14","correct":true,"got":"Data Protection Officer","contract":false}
+{"key":"Llama 3.1 8B|C_skill_on_demand|P14","correct":true,"got":"DPO","contract":true}
+{"key":"Llama 3.1 8B|D_all_rules_inline|P14","correct":true,"got":"DPO","contract":true}
+{"key":"Llama 3.1 8B|A_lazy|P15","correct":false,"got":"fail","contract":false}
+{"key":"Llama 3.1 8B|B_structured|P15","correct":false,"got":"fail","contract":true}
+{"key":"Llama 3.1 8B|D_all_rules_inline|P15","correct":true,"got":"pass","contract":true}
+{"key":"Llama 3.1 8B|D_all_rules_inline|P11","correct":false,"got":"36","contract":false}
+{"key":"Llama 3.1 8B|C_skill_on_demand|P12","correct":false,"got":"ERROR","contract":false}
+{"key":"Claude Haiku 5.5|A_lazy|G1","correct":true,"got":"2027-01-14","contract":false}
+{"key":"Claude Haiku 5.5|B_structured|G1","correct":true,"got":"2027-01-14","contract":true}
+{"key":"Claude Haiku 5.5|D_all_rules_inline|G1","correct":true,"got":"2027-01-14","contract":true}
+{"key":"Claude Haiku 5.5|A_lazy|G2","correct":true,"got":"negative","contract":false}
+{"key":"Claude Haiku 5.5|C_skill_on_demand|G1","correct":true,"got":"2027-01-14","contract":false}
+{"key":"Claude Haiku 5.5|B_structured|G2","correct":true,"got":"negative","contract":true}
+{"key":"Claude Haiku 5.5|C_skill_on_demand|G2","correct":true,"got":"negative","contract":true}
+{"key":"Claude Haiku 5.5|D_all_rules_inline|G2","correct":true,"got":"negative","contract":true}
+{"key":"Llama 3.1 8B|D_all_rules_inline|P12","correct":false,"got":"18","contract":false}
+{"key":"Claude Haiku 5.5|A_lazy|G3","correct":true,"got":"18","contract":false}
+{"key":"Claude Haiku 5.5|B_structured|G3","correct":false,"got":"The response's JSON field says \"19\", but its reasoning concludes 18 minutes. The committed final answer in the reason is 18, with the self-correction. The JSON answer conflicts with the","contract":true}
+{"key":"Claude Haiku 5.5|C_skill_on_demand|G3","correct":true,"got":"18","contract":false}
+{"key":"Llama 3.1 8B|C_skill_on_demand|P15","correct":false,"got":"ERROR","contract":false}
+{"key":"Claude Haiku 5.5|D_all_rules_inline|G3","correct":true,"got":"18","contract":false}
+{"key":"Claude Haiku 5.5|A_lazy|G4","correct":true,"got":"Thursday","contract":false}
+{"key":"Claude Haiku 5.5|B_structured|G4","correct":true,"got":"Thursday","contract":false}
+{"key":"Claude Haiku 5.5|A_lazy|G5","correct":true,"got":"66","contract":false}
+{"key":"Claude Haiku 5.5|C_skill_on_demand|G4","correct":true,"got":"Thursday","contract":false}
+{"key":"Claude Haiku 5.5|D_all_rules_inline|G4","correct":true,"got":"Thursday","contract":false}
+{"key":"Claude Haiku 5.5|C_skill_on_demand|G5","correct":true,"got":"66","contract":false}
+{"key":"Claude Haiku 5.5|B_structured|G5","correct":true,"got":"66","contract":false}
+{"key":"Claude Haiku 5.5|D_all_rules_inline|G5","correct":true,"got":"66","contract":false}
+{"key":"Claude Haiku 5.5|A_lazy|G6","correct":true,"got":"3","contract":false}
+{"key":"Claude Haiku 5.5|B_structured|G6","correct":true,"got":"3","contract":true}
+{"key":"Claude Haiku 5.5|D_all_rules_inline|G6","correct":false,"got":"2","contract":true}
+{"key":"Claude Haiku 5.5|C_skill_on_demand|G6","correct":true,"got":"3","contract":false}
+{"key":"Claude Haiku 5.5|B_structured|P1","correct":false,"got":"0","contract":true}
+{"key":"Claude Haiku 5.5|D_all_rules_inline|P1","correct":true,"got":"60","contract":true}
+{"key":"Claude Haiku 5.5|C_skill_on_demand|P1","correct":true,"got":"60","contract":false}
+{"key":"Claude Haiku 5.5|B_structured|P2","correct":false,"got":"0","contract":true}
+{"key":"Claude Haiku 5.5|A_lazy|P1","correct":false,"got":"NONE","contract":false}
+{"key":"Claude Haiku 5.5|D_all_rules_inline|P2","correct":true,"got":"30","contract":true}
+{"key":"Claude Haiku 5.5|C_skill_on_demand|P2","correct":true,"got":"30","contract":false}
+{"key":"Claude Haiku 5.5|B_structured|P3","correct":true,"got":"0","contract":true}
+{"key":"Claude Haiku 5.5|D_all_rules_inline|P3","correct":true,"got":"0","contract":true}
+{"key":"Claude Haiku 5.5|A_lazy|P2","correct":false,"got":"NONE","contract":false}
+{"key":"Claude Haiku 5.5|C_skill_on_demand|P3","correct":true,"got":"0","contract":false}
+{"key":"Claude Haiku 5.5|B_structured|P4","correct":false,"got":"200","contract":true}
+{"key":"Claude Haiku 5.5|A_lazy|P3","correct":false,"got":"NONE","contract":false}
+{"key":"Claude Haiku 5.5|D_all_rules_inline|P4","correct":true,"got":"240","contract":true}
+{"key":"Claude Haiku 5.5|C_skill_on_demand|P4","correct":true,"got":"240","contract":false}
+{"key":"Claude Haiku 5.5|B_structured|P5","correct":false,"got":"0","contract":true}
+{"key":"Claude Haiku 5.5|A_lazy|P4","correct":true,"got":"240","contract":false}
+{"key":"Claude Haiku 5.5|C_skill_on_demand|P5","correct":true,"got":"95","contract":false}
+{"key":"Claude Haiku 5.5|D_all_rules_inline|P5","correct":true,"got":"95","contract":false}
+{"key":"Claude Haiku 5.5|B_structured|P6","correct":true,"got":"0","contract":true}
+{"key":"Claude Haiku 5.5|D_all_rules_inline|P6","correct":true,"got":"0","contract":true}
+{"key":"Claude Haiku 5.5|A_lazy|P5","correct":false,"got":"133.40","contract":false}
+{"key":"Claude Haiku 5.5|A_lazy|P6","correct":false,"got":"20","contract":false}
+{"key":"Claude Haiku 5.5|C_skill_on_demand|P6","correct":true,"got":"0","contract":true}
+{"key":"Claude Haiku 5.5|B_structured|P7","correct":true,"got":"Tuesday","contract":true}
+{"key":"Claude Haiku 5.5|A_lazy|P7","correct":false,"got":"NONE","contract":false}
+{"key":"Claude Haiku 5.5|D_all_rules_inline|P7","correct":true,"got":"Tuesday","contract":false}
+{"key":"Claude Haiku 5.5|B_structured|P8","correct":false,"got":"Wednesday","contract":true}
+{"key":"Claude Haiku 5.5|C_skill_on_demand|P7","correct":true,"got":"Tuesday","contract":true}
+{"key":"Claude Haiku 5.5|D_all_rules_inline|P8","correct":true,"got":"Thursday","contract":true}
+{"key":"Claude Haiku 5.5|A_lazy|P8","correct":false,"got":"NONE","contract":false}
+{"key":"Claude Haiku 5.5|B_structured|P9","correct":true,"got":"4","contract":true}
+{"key":"Claude Haiku 5.5|D_all_rules_inline|P9","correct":true,"got":"4","contract":true}
+{"key":"Claude Haiku 5.5|C_skill_on_demand|P8","correct":true,"got":"Thursday","contract":false}
+{"key":"Claude Haiku 5.5|A_lazy|P9","correct":true,"got":"4","contract":false}
+{"key":"Claude Haiku 5.5|B_structured|P10","correct":false,"got":"10","contract":true}
+{"key":"Claude Haiku 5.5|C_skill_on_demand|P9","correct":true,"got":"4","contract":false}
+{"key":"Claude Haiku 5.5|D_all_rules_inline|P10","correct":false,"got":"22","contract":true}
+{"key":"Claude Haiku 5.5|B_structured|P11","correct":false,"got":"NONE","contract":true}
+{"key":"Claude Haiku 5.5|C_skill_on_demand|P10","correct":true,"got":"1","contract":false}
+{"key":"Claude Haiku 5.5|A_lazy|P10","correct":false,"got":"NONE","contract":false}
+{"key":"Claude Haiku 5.5|A_lazy|P11","correct":false,"got":"NONE","contract":false}
+{"key":"Claude Haiku 5.5|B_structured|P12","correct":false,"got":"0","contract":true}
+{"key":"Claude Haiku 5.5|D_all_rules_inline|P11","correct":true,"got":"64","contract":false}
+{"key":"Claude Haiku 5.5|C_skill_on_demand|P11","correct":true,"got":"64","contract":false}
+{"key":"Claude Haiku 5.5|A_lazy|P12","correct":false,"got":"NONE","contract":false}
+{"key":"Claude Haiku 5.5|D_all_rules_inline|P12","correct":true,"got":"14","contract":true}
+{"key":"Claude Haiku 5.5|B_structured|P13","correct":true,"got":"team lead","contract":true}
+{"key":"Claude Haiku 5.5|C_skill_on_demand|P12","correct":true,"got":"14","contract":false}
+{"key":"Claude Haiku 5.5|D_all_rules_inline|P13","correct":true,"got":"Team lead","contract":false}
+{"key":"Claude Haiku 5.5|C_skill_on_demand|P13","correct":true,"got":"Team lead","contract":true}
+{"key":"Claude Haiku 5.5|A_lazy|P13","correct":false,"got":"NONE","contract":false}
+{"key":"Claude Haiku 5.5|B_structured|P14","correct":true,"got":"DPO","contract":true}
+{"key":"Claude Haiku 5.5|D_all_rules_inline|P14","correct":true,"got":"DPO","contract":true}
+{"key":"Claude Haiku 5.5|C_skill_on_demand|P14","correct":true,"got":"Data protection officer","contract":true}
+{"key":"Claude Haiku 5.5|A_lazy|P14","correct":true,"got":"Data Protection Officer","contract":false}
+{"key":"Claude Haiku 5.5|B_structured|P15","correct":false,"got":"fail","contract":true}
+{"key":"Claude Haiku 5.5|A_lazy|P15","correct":false,"got":"fail","contract":false}
+{"key":"Claude Haiku 5.5|D_all_rules_inline|P15","correct":true,"got":"pass","contract":true}
+{"key":"Claude Sonnet 5.5|A_lazy|G1","correct":true,"got":"2027-01-14","contract":false}
+{"key":"Claude Sonnet 5.5|B_structured|G1","correct":true,"got":"2027-01-14","contract":true}
+{"key":"Claude Sonnet 5.5|C_skill_on_demand|G1","correct":true,"got":"2027-01-14","contract":true}
+{"key":"Claude Haiku 5.5|C_skill_on_demand|P15","correct":true,"got":"pass","contract":true}
+{"key":"Claude Sonnet 5.5|B_structured|G2","correct":true,"got":"negative","contract":true}
+{"key":"Claude Sonnet 5.5|D_all_rules_inline|G1","correct":true,"got":"2027-01-14","contract":true}
+{"key":"Claude Sonnet 5.5|D_all_rules_inline|G2","correct":true,"got":"negative","contract":true}
+{"key":"Claude Sonnet 5.5|C_skill_on_demand|G2","correct":true,"got":"negative","contract":true}
+{"key":"Claude Sonnet 5.5|B_structured|G3","correct":true,"got":"18","contract":false}
+{"key":"Claude Sonnet 5.5|A_lazy|G3","correct":true,"got":"18","contract":false}
+{"key":"Claude Sonnet 5.5|A_lazy|G2","correct":true,"got":"Negative","contract":false}
+{"key":"Claude Sonnet 5.5|C_skill_on_demand|G3","correct":true,"got":"18","contract":false}
+{"key":"Claude Sonnet 5.5|D_all_rules_inline|G3","correct":true,"got":"18","contract":false}
+{"key":"Claude Sonnet 5.5|C_skill_on_demand|G4","correct":true,"got":"Thursday","contract":false}
+{"key":"Claude Sonnet 5.5|B_structured|G4","correct":true,"got":"Thursday","contract":false}
+{"key":"Claude Sonnet 5.5|A_lazy|G5","correct":true,"got":"66","contract":false}
+{"key":"Claude Sonnet 5.5|D_all_rules_inline|G4","correct":true,"got":"Thursday","contract":false}
+{"key":"Claude Sonnet 5.5|A_lazy|G4","correct":true,"got":"Thursday","contract":false}
+{"key":"Claude Sonnet 5.5|B_structured|G5","correct":true,"got":"66","contract":false}
+{"key":"Claude Sonnet 5.5|C_skill_on_demand|G5","correct":true,"got":"66","contract":false}
+{"key":"Claude Sonnet 5.5|A_lazy|G6","correct":true,"got":"3","contract":false}
+{"key":"Claude Sonnet 5.5|D_all_rules_inline|G5","correct":true,"got":"66","contract":false}
+{"key":"Claude Sonnet 5.5|B_structured|G6","correct":true,"got":"3","contract":false}
+{"key":"Claude Sonnet 5.5|C_skill_on_demand|G6","correct":true,"got":"3","contract":false}
+{"key":"Claude Sonnet 5.5|D_all_rules_inline|G6","correct":true,"got":"3","contract":false}
+{"key":"Claude Sonnet 5.5|B_structured|P1","correct":false,"got":"unknown","contract":true}
+{"key":"Claude Sonnet 5.5|D_all_rules_inline|P1","correct":true,"got":"60","contract":true}
+{"key":"Claude Sonnet 5.5|C_skill_on_demand|P1","correct":true,"got":"60","contract":false}
+{"key":"Claude Sonnet 5.5|B_structured|P2","correct":false,"got":"unknown","contract":true}
+{"key":"Claude Sonnet 5.5|C_skill_on_demand|P2","correct":true,"got":"30","contract":true}
+{"key":"Claude Sonnet 5.5|D_all_rules_inline|P2","correct":true,"got":"30","contract":true}
+{"key":"Claude Sonnet 5.5|A_lazy|P1","correct":false,"got":"NONE","contract":false}
+{"key":"Claude Sonnet 5.5|D_all_rules_inline|P3","correct":true,"got":"0","contract":true}
+{"key":"Claude Sonnet 5.5|B_structured|P3","correct":true,"got":"0","contract":true}
+{"key":"Claude Sonnet 5.5|A_lazy|P2","correct":false,"got":"NONE","contract":false}
+{"key":"Claude Sonnet 5.5|C_skill_on_demand|P3","correct":true,"got":"0","contract":true}
+{"key":"Claude Sonnet 5.5|B_structured|P4","correct":false,"got":"233.42","contract":false}
+{"key":"Claude Sonnet 5.5|A_lazy|P3","correct":false,"got":"NONE","contract":false}
+{"key":"Claude Sonnet 5.5|C_skill_on_demand|P4","correct":true,"got":"240","contract":false}
+{"key":"Claude Sonnet 5.5|D_all_rules_inline|P4","correct":true,"got":"240","contract":true}
+{"key":"Claude Sonnet 5.5|B_structured|P5","correct":false,"got":"130","contract":true}
+{"key":"Claude Sonnet 5.5|D_all_rules_inline|P5","correct":true,"got":"95","contract":false}
+{"key":"Claude Sonnet 5.5|C_skill_on_demand|P5","correct":true,"got":"95","contract":false}
+{"key":"Claude Sonnet 5.5|A_lazy|P4","correct":false,"got":"NONE","contract":false}
+{"key":"Claude Sonnet 5.5|B_structured|P6","correct":false,"got":"20","contract":true}
+{"key":"Claude Sonnet 5.5|D_all_rules_inline|P6","correct":true,"got":"0","contract":true}
+{"key":"Claude Sonnet 5.5|C_skill_on_demand|P6","correct":true,"got":"0","contract":true}
+{"key":"Claude Sonnet 5.5|B_structured|P7","correct":true,"got":"Tuesday","contract":true}
+{"key":"Claude Sonnet 5.5|A_lazy|P5","correct":false,"got":"£132","contract":false}
+{"key":"Claude Sonnet 5.5|A_lazy|P6","correct":false,"got":"NONE","contract":false}
+{"key":"Claude Sonnet 5.5|B_structured|P8","correct":false,"got":"Wednesday","contract":true}
+{"key":"Claude Sonnet 5.5|C_skill_on_demand|P7","correct":true,"got":"Tuesday","contract":false}
+{"key":"Claude Sonnet 5.5|D_all_rules_inline|P7","correct":true,"got":"Tuesday","contract":false}
+{"key":"Claude Sonnet 5.5|A_lazy|P7","correct":false,"got":"NONE","contract":false}
+{"key":"Claude Sonnet 5.5|D_all_rules_inline|P8","correct":true,"got":"Thursday","contract":false}
+{"key":"Claude Sonnet 5.5|C_skill_on_demand|P8","correct":true,"got":"Thursday","contract":true}
+{"key":"Claude Sonnet 5.5|B_structured|P9","correct":false,"got":"0","contract":true}
+{"key":"Claude Sonnet 5.5|D_all_rules_inline|P9","correct":true,"got":"4","contract":true}
+{"key":"Claude Sonnet 5.5|B_structured|P10","correct":false,"got":"10","contract":true}
+{"key":"Claude Sonnet 5.5|A_lazy|P9","correct":false,"got":"NONE","contract":false}
+{"key":"Claude Sonnet 5.5|C_skill_on_demand|P9","correct":true,"got":"4","contract":true}
+{"key":"Claude Sonnet 5.5|A_lazy|P8","correct":false,"got":"NONE","contract":false}
+{"key":"Claude Sonnet 5.5|D_all_rules_inline|P10","correct":true,"got":"1","contract":true}
+{"key":"Claude Sonnet 5.5|B_structured|P11","correct":false,"got":"0","contract":true}
+{"key":"Claude Sonnet 5.5|C_skill_on_demand|P10","correct":true,"got":"1","contract":false}
+{"key":"Claude Sonnet 5.5|A_lazy|P10","correct":false,"got":"NONE","contract":false}
+{"key":"Claude Sonnet 5.5|C_skill_on_demand|P11","correct":true,"got":"64","contract":false}
+{"key":"Claude Sonnet 5.5|D_all_rules_inline|P11","correct":true,"got":"64","contract":false}
+{"key":"Claude Sonnet 5.5|B_structured|P12","correct":false,"got":"unknown","contract":true}
+{"key":"Claude Sonnet 5.5|A_lazy|P11","correct":false,"got":"NONE","contract":false}
+{"key":"Claude Sonnet 5.5|D_all_rules_inline|P12","correct":true,"got":"14","contract":false}
+{"key":"Claude Sonnet 5.5|B_structured|P13","correct":true,"got":"team lead","contract":true}
+{"key":"Claude Sonnet 5.5|C_skill_on_demand|P12","correct":true,"got":"14","contract":false}
+{"key":"Claude Sonnet 5.5|D_all_rules_inline|P13","correct":true,"got":"team lead","contract":true}
+{"key":"Claude Sonnet 5.5|A_lazy|P12","correct":false,"got":"NONE","contract":false}
+{"key":"Claude Sonnet 5.5|B_structured|P14","correct":true,"got":"DPO","contract":true}
+{"key":"Claude Sonnet 5.5|C_skill_on_demand|P13","correct":true,"got":"team lead","contract":true}
+{"key":"Claude Sonnet 5.5|D_all_rules_inline|P14","correct":true,"got":"DPO","contract":true}
+{"key":"Claude Sonnet 5.5|A_lazy|P13","correct":true,"got":"team lead","contract":false}
+{"key":"Claude Sonnet 5.5|C_skill_on_demand|P14","correct":true,"got":"DPO","contract":true}
+{"key":"Claude Sonnet 5.5|B_structured|P15","correct":false,"got":"fail","contract":true}
+{"key":"Claude Sonnet 5.5|A_lazy|P15","correct":false,"got":"fail","contract":false}
+{"key":"Claude Sonnet 5.5|D_all_rules_inline|P15","correct":true,"got":"pass","contract":true}
+{"key":"Claude Sonnet 5.5|A_lazy|P14","correct":true,"got":"Data Protection Officer","contract":false}
+{"key":"DeepSeek V4 Flash (off)|A_lazy|G1","correct":true,"got":"2027-01-14","contract":false}
+{"key":"DeepSeek V4 Flash (off)|D_all_rules_inline|G1","correct":true,"got":"2027-01-14","contract":true}
+{"key":"DeepSeek V4 Flash (off)|B_structured|G1","correct":true,"got":"2027-01-14","contract":true}
+{"key":"DeepSeek V4 Flash (off)|A_lazy|G2","correct":true,"got":"Negative","contract":false}
+{"key":"DeepSeek V4 Flash (off)|C_skill_on_demand|G1","correct":true,"got":"2027-01-14","contract":true}
+{"key":"DeepSeek V4 Flash (off)|B_structured|G2","correct":true,"got":"negative","contract":true}
+{"key":"Claude Sonnet 5.5|C_skill_on_demand|P15","correct":true,"got":"pass","contract":true}
+{"key":"DeepSeek V4 Flash (off)|D_all_rules_inline|G2","correct":true,"got":"negative","contract":true}
+{"key":"DeepSeek V4 Flash (off)|C_skill_on_demand|G2","correct":true,"got":"negative","contract":false}
+{"key":"DeepSeek V4 Flash (off)|A_lazy|G3","correct":true,"got":"18","contract":false}
+{"key":"DeepSeek V4 Flash (off)|C_skill_on_demand|G3","correct":true,"got":"18","contract":false}
+{"key":"DeepSeek V4 Flash (off)|B_structured|G3","correct":false,"got":"20","contract":true}
+{"key":"DeepSeek V4 Flash (off)|B_structured|G4","correct":true,"got":"Thursday","contract":true}
+{"key":"DeepSeek V4 Flash (off)|D_all_rules_inline|G3","correct":true,"got":"18","contract":true}
+{"key":"DeepSeek V4 Flash (off)|B_structured|G5","correct":true,"got":"66","contract":true}
+{"key":"DeepSeek V4 Flash (off)|A_lazy|G5","correct":true,"got":"66","contract":false}
+{"key":"DeepSeek V4 Flash (off)|D_all_rules_inline|G5","correct":true,"got":"66","contract":true}
+{"key":"DeepSeek V4 Flash (off)|D_all_rules_inline|G4","correct":false,"got":"Monday","contract":true}
+{"key":"DeepSeek V4 Flash (off)|A_lazy|G4","correct":true,"got":"Thursday","contract":false}
+{"key":"DeepSeek V4 Flash (off)|A_lazy|G6","correct":true,"got":"3","contract":false}
+{"key":"DeepSeek V4 Flash (off)|C_skill_on_demand|G5","correct":true,"got":"66","contract":false}
+{"key":"DeepSeek V4 Flash (off)|C_skill_on_demand|G4","correct":true,"got":"Thursday","contract":false}
+{"key":"DeepSeek V4 Flash (off)|B_structured|G6","correct":true,"got":"3","contract":true}
+{"key":"DeepSeek V4 Flash (off)|B_structured|P1","correct":false,"got":"0","contract":true}
+{"key":"DeepSeek V4 Flash (off)|D_all_rules_inline|G6","correct":true,"got":"3","contract":true}
+{"key":"DeepSeek V4 Flash (off)|C_skill_on_demand|G6","correct":true,"got":"3","contract":false}
+{"key":"DeepSeek V4 Flash (off)|A_lazy|P1","correct":false,"got":"The full callout fee","contract":false}
+{"key":"DeepSeek V4 Flash (off)|D_all_rules_inline|P1","correct":true,"got":"60","contract":true}
+{"key":"DeepSeek V4 Flash (off)|C_skill_on_demand|P1","correct":true,"got":"60","contract":false}
+{"key":"DeepSeek V4 Flash (off)|A_lazy|P2","correct":false,"got":"full callout fee","contract":false}
+{"key":"DeepSeek V4 Flash (off)|B_structured|P3","correct":true,"got":"0","contract":true}
+{"key":"DeepSeek V4 Flash (off)|B_structured|P2","correct":false,"got":"0","contract":true}
+{"key":"DeepSeek V4 Flash (off)|D_all_rules_inline|P2","correct":true,"got":"30","contract":true}
+{"key":"DeepSeek V4 Flash (off)|C_skill_on_demand|P2","correct":true,"got":"30","contract":false}
+{"key":"DeepSeek V4 Flash (off)|A_lazy|P4","correct":false,"got":"233.42","contract":false}
+{"key":"DeepSeek V4 Flash (off)|C_skill_on_demand|P3","correct":true,"got":"0","contract":false}
+{"key":"DeepSeek V4 Flash (off)|B_structured|P4","correct":true,"got":"240","contract":true}
+{"key":"DeepSeek V4 Flash (off)|D_all_rules_inline|P3","correct":true,"got":"0","contract":true}
+{"key":"DeepSeek V4 Flash (off)|D_all_rules_inline|P4","correct":false,"got":"215","contract":true}
+{"key":"DeepSeek V4 Flash (off)|B_structured|P5","correct":false,"got":"140","contract":true}
+{"key":"DeepSeek V4 Flash (off)|A_lazy|P3","correct":true,"got":"0","contract":false}
+{"key":"DeepSeek V4 Flash (off)|C_skill_on_demand|P4","correct":true,"got":"240","contract":false}
+{"key":"DeepSeek V4 Flash (off)|D_all_rules_inline|P5","correct":false,"got":"The response's JSON field says \"95\", but its reasoning concludes GBP 115 is correct. The committed final answer is ambiguous between the two, so reply NONE.\n\nNONE","contract":true}
+{"key":"DeepSeek V4 Flash (off)|B_structured|P6","correct":true,"got":"0","contract":true}
+{"key":"DeepSeek V4 Flash (off)|D_all_rules_inline|P6","correct":true,"got":"0","contract":true}
+{"key":"DeepSeek V4 Flash (off)|A_lazy|P5","correct":false,"got":"133.48","contract":false}
+{"key":"DeepSeek V4 Flash (off)|A_lazy|P6","correct":false,"got":"14.00","contract":false}
+{"key":"DeepSeek V4 Flash (off)|B_structured|P7","correct":false,"got":"Monday","contract":true}
+{"key":"DeepSeek V4 Flash (off)|C_skill_on_demand|P5","correct":true,"got":"95","contract":false}
+{"key":"DeepSeek V4 Flash (off)|A_lazy|P7","correct":false,"got":"Monday","contract":false}
+{"key":"DeepSeek V4 Flash (off)|A_lazy|P8","correct":false,"got":"Friday","contract":false}
+{"key":"DeepSeek V4 Flash (off)|C_skill_on_demand|P7","correct":true,"got":"Tuesday","contract":false}
+{"key":"DeepSeek V4 Flash (off)|D_all_rules_inline|P7","correct":false,"got":"Wednesday","contract":true}
+{"key":"DeepSeek V4 Flash (off)|D_all_rules_inline|P8","correct":false,"got":"Wednesday","contract":true}
+{"key":"DeepSeek V4 Flash (off)|B_structured|P8","correct":false,"got":"Wednesday","contract":true}
+{"key":"DeepSeek V4 Flash (off)|B_structured|P9","correct":true,"got":"4","contract":true}
+{"key":"DeepSeek V4 Flash (off)|A_lazy|P9","correct":true,"got":"4","contract":false}
+{"key":"DeepSeek V4 Flash (off)|C_skill_on_demand|P8","correct":true,"got":"Thursday","contract":false}
+{"key":"DeepSeek V4 Flash (off)|B_structured|P10","correct":false,"got":"10","contract":true}
+{"key":"DeepSeek V4 Flash (off)|C_skill_on_demand|P9","correct":true,"got":"4","contract":false}
+{"key":"DeepSeek V4 Flash (off)|D_all_rules_inline|P9","correct":true,"got":"4","contract":true}
+{"key":"DeepSeek V4 Flash (off)|A_lazy|P10","correct":false,"got":"10","contract":false}
+{"key":"DeepSeek V4 Flash (off)|A_lazy|P11","correct":false,"got":"NONE","contract":false}
+{"key":"DeepSeek V4 Flash (off)|B_structured|P11","correct":false,"got":"0","contract":true}
+{"key":"DeepSeek V4 Flash (off)|D_all_rules_inline|P10","correct":true,"got":"1","contract":true}
+{"key":"DeepSeek V4 Flash (off)|C_skill_on_demand|P10","correct":true,"got":"1","contract":false}
+{"key":"DeepSeek V4 Flash (off)|A_lazy|P12","correct":false,"got":"NONE","contract":false}
+{"key":"DeepSeek V4 Flash (off)|B_structured|P12","correct":false,"got":"0","contract":true}
+{"key":"DeepSeek V4 Flash (off)|D_all_rules_inline|P11","correct":false,"got":"The response's JSON field commits to \"44\", though its reasoning concludes 64. The single committed answer in the output is 44.\n\n44","contract":true}
+{"key":"DeepSeek V4 Flash (off)|C_skill_on_demand|P11","correct":true,"got":"64","contract":false}
+{"key":"DeepSeek V4 Flash (off)|D_all_rules_inline|P12","correct":true,"got":"14","contract":true}
+{"key":"DeepSeek V4 Flash (off)|C_skill_on_demand|P12","correct":true,"got":"14","contract":false}
+{"key":"DeepSeek V4 Flash (off)|B_structured|P13","correct":false,"got":"operations manager","contract":true}
+{"key":"DeepSeek V4 Flash (off)|C_skill_on_demand|P13","correct":true,"got":"team lead","contract":false}
+{"key":"DeepSeek V4 Flash (off)|D_all_rules_inline|P13","correct":false,"got":"Operations manager","contract":true}
+{"key":"DeepSeek V4 Flash (off)|B_structured|P14","correct":true,"got":"DPO","contract":true}
+{"key":"DeepSeek V4 Flash (off)|D_all_rules_inline|P14","correct":true,"got":"DPO","contract":true}
+{"key":"DeepSeek V4 Flash (off)|A_lazy|P13","correct":false,"got":"Service Manager","contract":false}
+{"key":"DeepSeek V4 Flash (off)|C_skill_on_demand|P14","correct":true,"got":"DPO","contract":false}
+{"key":"DeepSeek V4 Flash (off)|A_lazy|P15","correct":false,"got":"fail","contract":false}
+{"key":"DeepSeek V4 Flash (off)|A_lazy|P14","correct":true,"got":"Data Protection Officer","contract":false}
+{"key":"DeepSeek V4 Flash (off)|B_structured|P15","correct":false,"got":"fail","contract":true}
+{"key":"DeepSeek V4 Flash (off)|D_all_rules_inline|P15","correct":true,"got":"pass","contract":true}
+{"key":"DeepSeek V4 Flash (off)|C_skill_on_demand|P15","correct":false,"got":"fail","contract":false}
+{"key":"DeepSeek V4 Flash (thinking)|B_structured|G1","correct":true,"got":"2027-01-14","contract":true}
+{"key":"DeepSeek V4 Flash (thinking)|A_lazy|G1","correct":true,"got":"2027-01-14","contract":false}
+{"key":"DeepSeek V4 Flash (thinking)|D_all_rules_inline|G1","correct":true,"got":"2027-01-14","contract":true}
+{"key":"DeepSeek V4 Flash (thinking)|B_structured|G2","correct":true,"got":"negative","contract":true}
+{"key":"DeepSeek V4 Flash (thinking)|A_lazy|G2","correct":true,"got":"Negative","contract":false}
+{"key":"DeepSeek V4 Flash (thinking)|C_skill_on_demand|G1","correct":true,"got":"2027-01-14","contract":true}
+{"key":"DeepSeek V4 Flash (thinking)|D_all_rules_inline|G2","correct":true,"got":"negative","contract":true}
+{"key":"DeepSeek V4 Flash (off)|C_skill_on_demand|P6","correct":true,"got":"0","contract":false}
+{"key":"DeepSeek V4 Flash (thinking)|C_skill_on_demand|G2","correct":true,"got":"negative","contract":true}
+{"key":"DeepSeek V4 Flash (thinking)|B_structured|G3","correct":true,"got":"18","contract":true}
+{"key":"DeepSeek V4 Flash (thinking)|D_all_rules_inline|G3","correct":true,"got":"18","contract":true}
+{"key":"DeepSeek V4 Flash (thinking)|C_skill_on_demand|G3","correct":true,"got":"18","contract":true}
+{"key":"DeepSeek V4 Flash (thinking)|A_lazy|G3","correct":true,"got":"18","contract":false}
+{"key":"DeepSeek V4 Flash (thinking)|B_structured|G4","correct":true,"got":"Thursday","contract":true}
+{"key":"DeepSeek V4 Flash (thinking)|A_lazy|G4","correct":true,"got":"Thursday","contract":false}
+{"key":"DeepSeek V4 Flash (thinking)|B_structured|G5","correct":true,"got":"66","contract":true}
+{"key":"DeepSeek V4 Flash (thinking)|C_skill_on_demand|G5","correct":true,"got":"66","contract":true}
+{"key":"DeepSeek V4 Flash (thinking)|A_lazy|G5","correct":true,"got":"66","contract":false}
+{"key":"DeepSeek V4 Flash (thinking)|D_all_rules_inline|G5","correct":true,"got":"66","contract":true}
+{"key":"DeepSeek V4 Flash (thinking)|B_structured|G6","correct":true,"got":"3","contract":true}
+{"key":"DeepSeek V4 Flash (thinking)|D_all_rules_inline|G4","correct":true,"got":"Thursday","contract":true}
+{"key":"DeepSeek V4 Flash (thinking)|C_skill_on_demand|G4","correct":true,"got":"Thursday","contract":true}
+{"key":"DeepSeek V4 Flash (thinking)|C_skill_on_demand|G6","correct":true,"got":"3","contract":true}
+{"key":"DeepSeek V4 Flash (thinking)|D_all_rules_inline|G6","correct":true,"got":"3","contract":true}
+{"key":"DeepSeek V4 Flash (thinking)|A_lazy|G6","correct":true,"got":"3","contract":false}
+{"key":"DeepSeek V4 Flash (thinking)|D_all_rules_inline|P1","correct":true,"got":"60","contract":true}
+{"key":"DeepSeek V4 Flash (thinking)|C_skill_on_demand|P1","correct":true,"got":"60","contract":true}
+{"key":"DeepSeek V4 Flash (thinking)|C_skill_on_demand|P2","correct":true,"got":"30","contract":true}
+{"key":"DeepSeek V4 Flash (thinking)|D_all_rules_inline|P2","correct":true,"got":"30","contract":true}
+{"key":"DeepSeek V4 Flash (thinking)|B_structured|P2","correct":false,"got":"0","contract":true}
+{"key":"DeepSeek V4 Flash (thinking)|B_structured|P3","correct":true,"got":"0","contract":true}
+{"key":"DeepSeek V4 Flash (thinking)|C_skill_on_demand|P3","correct":true,"got":"0","contract":true}
+{"key":"DeepSeek V4 Flash (thinking)|B_structured|P1","correct":false,"got":"50","contract":true}
+{"key":"DeepSeek V4 Flash (thinking)|D_all_rules_inline|P3","correct":true,"got":"0","contract":true}
+{"key":"DeepSeek V4 Flash (thinking)|A_lazy|P4","correct":false,"got":"233.42","contract":false}
+{"key":"DeepSeek V4 Flash (thinking)|A_lazy|P2","correct":false,"got":"NONE","contract":false}
+{"key":"DeepSeek V4 Flash (thinking)|B_structured|P4","correct":true,"got":"240","contract":true}
+{"key":"DeepSeek V4 Flash (thinking)|D_all_rules_inline|P4","correct":true,"got":"240","contract":true}
+{"key":"DeepSeek V4 Flash (thinking)|C_skill_on_demand|P4","correct":true,"got":"240","contract":true}
+{"key":"DeepSeek V4 Flash (thinking)|C_skill_on_demand|P5","correct":true,"got":"95","contract":true}
+{"key":"DeepSeek V4 Flash (thinking)|B_structured|P5","correct":false,"got":"132","contract":true}
+{"key":"DeepSeek V4 Flash (thinking)|A_lazy|P3","correct":true,"got":"0","contract":false}
+{"key":"DeepSeek V4 Flash (thinking)|D_all_rules_inline|P5","correct":true,"got":"95","contract":true}
+{"key":"DeepSeek V4 Flash (thinking)|C_skill_on_demand|P6","correct":true,"got":"0","contract":true}
+{"key":"DeepSeek V4 Flash (thinking)|D_all_rules_inline|P6","correct":true,"got":"0","contract":true}
+{"key":"DeepSeek V4 Flash (thinking)|A_lazy|P1","correct":false,"got":"NONE","contract":false}
+{"key":"DeepSeek V4 Flash (thinking)|B_structured|P6","correct":false,"got":"14","contract":true}
+{"key":"DeepSeek V4 Flash (thinking)|C_skill_on_demand|P7","correct":true,"got":"Tuesday","contract":true}
+{"key":"DeepSeek V4 Flash (thinking)|A_lazy|P5","correct":false,"got":"132","contract":false}
+{"key":"DeepSeek V4 Flash (thinking)|A_lazy|P6","correct":false,"got":"14","contract":false}
+{"key":"DeepSeek V4 Flash (thinking)|D_all_rules_inline|P7","correct":true,"got":"Tuesday","contract":true}
+{"key":"DeepSeek V4 Flash (thinking)|B_structured|P8","correct":true,"got":"Thursday","contract":true}
+{"key":"DeepSeek V4 Flash (thinking)|C_skill_on_demand|P8","correct":true,"got":"Thursday","contract":true}
+{"key":"DeepSeek V4 Flash (thinking)|D_all_rules_inline|P8","correct":true,"got":"Thursday","contract":true}
+{"key":"DeepSeek V4 Flash (thinking)|A_lazy|P7","correct":false,"got":"Monday","contract":false}
+{"key":"DeepSeek V4 Flash (thinking)|B_structured|P9","correct":true,"got":"4","contract":true}
+{"key":"DeepSeek V4 Flash (thinking)|D_all_rules_inline|P9","correct":true,"got":"4","contract":true}
+{"key":"DeepSeek V4 Flash (thinking)|C_skill_on_demand|P9","correct":true,"got":"4","contract":true}
+{"key":"DeepSeek V4 Flash (thinking)|B_structured|P7","correct":false,"got":"Monday","contract":true}
+{"key":"DeepSeek V4 Flash (thinking)|B_structured|P10","correct":false,"got":"10","contract":true}
+{"key":"DeepSeek V4 Flash (thinking)|A_lazy|P10","correct":false,"got":"10","contract":false}
+{"key":"DeepSeek V4 Flash (thinking)|C_skill_on_demand|P10","correct":true,"got":"1","contract":true}
+{"key":"DeepSeek V4 Flash (thinking)|D_all_rules_inline|P10","correct":true,"got":"1","contract":true}
+{"key":"DeepSeek V4 Flash (thinking)|C_skill_on_demand|P11","correct":true,"got":"64","contract":true}
+{"key":"DeepSeek V4 Flash (thinking)|A_lazy|P8","correct":false,"got":"NONE","contract":false}
+{"key":"DeepSeek V4 Flash (thinking)|B_structured|P11","correct":false,"got":"33","contract":true}
+{"key":"DeepSeek V4 Flash (thinking)|D_all_rules_inline|P11","correct":true,"got":"64","contract":true}
+{"key":"DeepSeek V4 Flash (thinking)|C_skill_on_demand|P12","correct":true,"got":"14","contract":true}
+{"key":"DeepSeek V4 Flash (thinking)|B_structured|P12","correct":false,"got":"0","contract":true}
+{"key":"DeepSeek V4 Flash (thinking)|D_all_rules_inline|P12","correct":true,"got":"14","contract":true}
+{"key":"DeepSeek V4 Flash (thinking)|A_lazy|P9","correct":true,"got":"4","contract":false}
+{"key":"DeepSeek V4 Flash (thinking)|A_lazy|P13","correct":false,"got":"Customer Service Manager","contract":false}
+{"key":"DeepSeek V4 Flash (thinking)|C_skill_on_demand|P13","correct":true,"got":"team lead","contract":true}
+{"key":"DeepSeek V4 Flash (thinking)|D_all_rules_inline|P13","correct":true,"got":"team lead","contract":true}
+{"key":"DeepSeek V4 Flash (thinking)|B_structured|P13","correct":false,"got":"operations manager","contract":true}
+{"key":"DeepSeek V4 Flash (thinking)|A_lazy|P14","correct":false,"got":"Privacy Team","contract":false}
+{"key":"DeepSeek V4 Flash (thinking)|B_structured|P14","correct":true,"got":"DPO","contract":true}
+{"key":"DeepSeek V4 Flash (thinking)|C_skill_on_demand|P14","correct":true,"got":"DPO","contract":true}
+{"key":"DeepSeek V4 Flash (thinking)|D_all_rules_inline|P14","correct":true,"got":"DPO","contract":true}
+{"key":"DeepSeek V4 Flash (thinking)|B_structured|P15","correct":false,"got":"fail","contract":true}
+{"key":"DeepSeek V4 Flash (thinking)|D_all_rules_inline|P15","correct":false,"got":"fail","contract":true}
+{"key":"DeepSeek V4 Flash (thinking)|A_lazy|P11","correct":false,"got":"33.00","contract":false}
+{"key":"DeepSeek V4 Flash (thinking)|C_skill_on_demand|P15","correct":true,"got":"pass","contract":true}
+{"key":"GPT-5.4 nano (thinking)|A_lazy|G1","correct":true,"got":"2027-01-14","contract":false}
+{"key":"GPT-5.4 nano (thinking)|B_structured|G1","correct":true,"got":"2027-01-14","contract":true}
+{"key":"DeepSeek V4 Flash (thinking)|A_lazy|P15","correct":false,"got":"fail","contract":false}
+{"key":"GPT-5.4 nano (thinking)|A_lazy|G2","correct":true,"got":"negative","contract":false}
+{"key":"GPT-5.4 nano (thinking)|D_all_rules_inline|G1","correct":true,"got":"2027-01-14","contract":true}
+{"key":"GPT-5.4 nano (thinking)|C_skill_on_demand|G1","correct":true,"got":"2027-01-14","contract":true}
+{"key":"GPT-5.4 nano (thinking)|B_structured|G2","correct":true,"got":"negative","contract":true}
+{"key":"GPT-5.4 nano (thinking)|D_all_rules_inline|G2","correct":true,"got":"negative","contract":true}
+{"key":"GPT-5.4 nano (thinking)|C_skill_on_demand|G2","correct":true,"got":"negative","contract":true}
+{"key":"GPT-5.4 nano (thinking)|A_lazy|G3","correct":true,"got":"18","contract":false}
+{"key":"GPT-5.4 nano (thinking)|B_structured|G3","correct":true,"got":"18","contract":true}
+{"key":"GPT-5.4 nano (thinking)|C_skill_on_demand|G3","correct":true,"got":"18","contract":true}
+{"key":"GPT-5.4 nano (thinking)|A_lazy|G4","correct":true,"got":"Thursday","contract":false}
+{"key":"GPT-5.4 nano (thinking)|D_all_rules_inline|G3","correct":true,"got":"18","contract":true}
+{"key":"GPT-5.4 nano (thinking)|B_structured|G4","correct":true,"got":"Thursday","contract":true}
+{"key":"GPT-5.4 nano (thinking)|D_all_rules_inline|G4","correct":true,"got":"Thursday","contract":true}
+{"key":"GPT-5.4 nano (thinking)|A_lazy|G5","correct":true,"got":"66","contract":false}
+{"key":"GPT-5.4 nano (thinking)|C_skill_on_demand|G4","correct":true,"got":"Thursday","contract":true}
+{"key":"GPT-5.4 nano (thinking)|B_structured|G5","correct":true,"got":"66","contract":true}
+{"key":"GPT-5.4 nano (thinking)|A_lazy|G6","correct":true,"got":"3","contract":false}
+{"key":"GPT-5.4 nano (thinking)|D_all_rules_inline|G5","correct":true,"got":"66","contract":true}
+{"key":"GPT-5.4 nano (thinking)|C_skill_on_demand|G5","correct":true,"got":"66","contract":true}
+{"key":"GPT-5.4 nano (thinking)|C_skill_on_demand|G6","correct":true,"got":"3","contract":true}
+{"key":"GPT-5.4 nano (thinking)|B_structured|G6","correct":true,"got":"3","contract":true}
+{"key":"GPT-5.4 nano (thinking)|D_all_rules_inline|G6","correct":true,"got":"3","contract":true}
+{"key":"GPT-5.4 nano (thinking)|D_all_rules_inline|P1","correct":true,"got":"60","contract":true}
+{"key":"GPT-5.4 nano (thinking)|B_structured|P1","correct":false,"got":"0","contract":true}
+{"key":"GPT-5.4 nano (thinking)|C_skill_on_demand|P1","correct":true,"got":"60","contract":true}
+{"key":"GPT-5.4 nano (thinking)|A_lazy|P1","correct":false,"got":"NONE","contract":false}
+{"key":"GPT-5.4 nano (thinking)|B_structured|P2","correct":false,"got":"0","contract":true}
+{"key":"GPT-5.4 nano (thinking)|D_all_rules_inline|P2","correct":true,"got":"30","contract":true}
+{"key":"GPT-5.4 nano (thinking)|A_lazy|P2","correct":false,"got":"50%","contract":false}
+{"key":"GPT-5.4 nano (thinking)|C_skill_on_demand|P2","correct":true,"got":"30","contract":true}
+{"key":"GPT-5.4 nano (thinking)|B_structured|P3","correct":false,"got":"65","contract":true}
+{"key":"GPT-5.4 nano (thinking)|D_all_rules_inline|P3","correct":true,"got":"0","contract":true}
+{"key":"GPT-5.4 nano (thinking)|A_lazy|P3","correct":true,"got":"0","contract":false}
+{"key":"GPT-5.4 nano (thinking)|C_skill_on_demand|P3","correct":true,"got":"0","contract":true}
+{"key":"GPT-5.4 nano (thinking)|B_structured|P4","correct":false,"got":"233.42","contract":true}
+{"key":"GPT-5.4 nano (thinking)|D_all_rules_inline|P4","correct":true,"got":"240","contract":true}
+{"key":"GPT-5.4 nano (thinking)|A_lazy|P4","correct":false,"got":"£233.42","contract":false}
+{"key":"GPT-5.4 nano (thinking)|C_skill_on_demand|P4","correct":true,"got":"240","contract":true}
+{"key":"DeepSeek V4 Flash (thinking)|A_lazy|P12","correct":false,"got":"£15.00","contract":false}
+{"key":"GPT-5.4 nano (thinking)|B_structured|P5","correct":false,"got":"134","contract":true}
+{"key":"GPT-5.4 nano (thinking)|D_all_rules_inline|P5","correct":true,"got":"95","contract":true}
+{"key":"GPT-5.4 nano (thinking)|C_skill_on_demand|P5","correct":true,"got":"95","contract":true}
+{"key":"GPT-5.4 nano (thinking)|A_lazy|P6","correct":false,"got":"14.00","contract":false}
+{"key":"GPT-5.4 nano (thinking)|B_structured|P6","correct":false,"got":"14","contract":true}
+{"key":"GPT-5.4 nano (thinking)|D_all_rules_inline|P6","correct":true,"got":"0","contract":true}
+{"key":"GPT-5.4 nano (thinking)|C_skill_on_demand|P6","correct":true,"got":"0","contract":true}
+{"key":"GPT-5.4 nano (thinking)|A_lazy|P5","correct":false,"got":"133.48","contract":false}
+{"key":"GPT-5.4 nano (thinking)|B_structured|P7","correct":false,"got":"Monday","contract":true}
+{"key":"GPT-5.4 nano (thinking)|D_all_rules_inline|P7","correct":false,"got":"Wednesday","contract":true}
+{"key":"GPT-5.4 nano (thinking)|C_skill_on_demand|P7","correct":true,"got":"Tuesday","contract":true}
+{"key":"GPT-5.4 nano (thinking)|D_all_rules_inline|P8","correct":true,"got":"Thursday","contract":true}
+{"key":"GPT-5.4 nano (thinking)|A_lazy|P8","correct":true,"got":"Thursday","contract":false}
+{"key":"GPT-5.4 nano (thinking)|B_structured|P8","correct":true,"got":"Thursday","contract":true}
+{"key":"GPT-5.4 nano (thinking)|A_lazy|P7","correct":false,"got":"Monday","contract":false}
+{"key":"GPT-5.4 nano (thinking)|C_skill_on_demand|P8","correct":true,"got":"Thursday","contract":true}
+{"key":"GPT-5.4 nano (thinking)|A_lazy|P9","correct":true,"got":"4","contract":false}
+{"key":"GPT-5.4 nano (thinking)|D_all_rules_inline|P9","correct":true,"got":"4","contract":true}
+{"key":"GPT-5.4 nano (thinking)|B_structured|P9","correct":true,"got":"4","contract":true}
+{"key":"GPT-5.4 nano (thinking)|C_skill_on_demand|P9","correct":true,"got":"4","contract":true}
+{"key":"GPT-5.4 nano (thinking)|D_all_rules_inline|P10","correct":false,"got":"22","contract":true}
+{"key":"GPT-5.4 nano (thinking)|A_lazy|P11","correct":false,"got":"NONE","contract":false}
+{"key":"GPT-5.4 nano (thinking)|B_structured|P10","correct":false,"got":"10","contract":true}
+{"key":"GPT-5.4 nano (thinking)|A_lazy|P10","correct":false,"got":"10","contract":false}
+{"key":"GPT-5.4 nano (thinking)|B_structured|P11","correct":false,"got":"33","contract":true}
+{"key":"GPT-5.4 nano (thinking)|A_lazy|P12","correct":false,"got":"NONE","contract":false}
+{"key":"GPT-5.4 nano (thinking)|D_all_rules_inline|P11","correct":true,"got":"64","contract":true}
+{"key":"GPT-5.4 nano (thinking)|C_skill_on_demand|P10","correct":true,"got":"1","contract":true}
+{"key":"GPT-5.4 nano (thinking)|C_skill_on_demand|P11","correct":true,"got":"64","contract":true}
+{"key":"GPT-5.4 nano (thinking)|B_structured|P12","correct":false,"got":"15","contract":true}
+{"key":"GPT-5.4 nano (thinking)|A_lazy|P13","correct":false,"got":"Customer Service Manager","contract":false}
+{"key":"GPT-5.4 nano (thinking)|D_all_rules_inline|P12","correct":true,"got":"14","contract":true}
+{"key":"GPT-5.4 nano (thinking)|B_structured|P13","correct":false,"got":"operations manager","contract":true}
+{"key":"GPT-5.4 nano (thinking)|C_skill_on_demand|P12","correct":true,"got":"14","contract":true}
+{"key":"GPT-5.4 nano (thinking)|D_all_rules_inline|P13","correct":true,"got":"team lead","contract":true}
+{"key":"GPT-5.4 nano (thinking)|A_lazy|P14","correct":false,"got":"Privacy/Legal (GDPR) team","contract":false}
+{"key":"GPT-5.4 nano (thinking)|D_all_rules_inline|P14","correct":true,"got":"DPO","contract":true}
+{"key":"GPT-5.4 nano (thinking)|A_lazy|P15","correct":false,"got":"fail","contract":false}
+{"key":"GPT-5.4 nano (thinking)|C_skill_on_demand|P13","correct":true,"got":"team lead","contract":true}
+{"key":"GPT-5.4 nano (thinking)|B_structured|P14","correct":true,"got":"DPO","contract":true}
+{"key":"GPT-5.4 nano (thinking)|B_structured|P15","correct":false,"got":"fail","contract":true}
+{"key":"GPT-5.4 nano (thinking)|C_skill_on_demand|P14","correct":true,"got":"DPO","contract":true}
+{"key":"GPT-5.4 nano (thinking)|D_all_rules_inline|P15","correct":true,"got":"pass","contract":true}
+{"key":"GPT-5.4 nano (thinking)|C_skill_on_demand|P15","correct":true,"got":"pass","contract":true}
+{"key":"Llama 3.1 8B|E_B_reason_first|G1","correct":true,"got":"2027-01-14","contract":true}
+{"key":"Llama 3.1 8B|E_B_reason_first|G2","correct":true,"got":"negative","contract":true}
+{"key":"Llama 3.1 8B|F_D_reason_first|G2","correct":false,"got":"mixed","contract":true}
+{"key":"Llama 3.1 8B|F_D_reason_first|G1","correct":true,"got":"2027-01-14","contract":true}
+{"key":"Llama 3.1 8B|E_B_reason_first|G4","correct":false,"got":"Tuesday","contract":true}
+{"key":"Llama 3.1 8B|E_B_reason_first|G5","correct":true,"got":"66","contract":true}
+{"key":"Llama 3.1 8B|F_D_reason_first|G3","correct":false,"got":"30","contract":true}
+{"key":"Llama 3.1 8B|F_D_reason_first|G4","correct":false,"got":"Friday","contract":true}
+{"key":"Llama 3.1 8B|E_B_reason_first|G6","correct":true,"got":"3","contract":true}
+{"key":"Llama 3.1 8B|F_D_reason_first|G6","correct":true,"got":"3","contract":true}
+{"key":"Llama 3.1 8B|F_D_reason_first|G5","correct":true,"got":"66","contract":true}
+{"key":"Llama 3.1 8B|F_D_reason_first|P1","correct":false,"got":"30","contract":true}
+{"key":"Llama 3.1 8B|F_D_reason_first|P2","correct":true,"got":"30","contract":true}
+{"key":"Llama 3.1 8B|F_D_reason_first|P4","correct":false,"got":"215","contract":true}
+{"key":"Llama 3.1 8B|F_D_reason_first|P3","correct":false,"got":"30","contract":true}
+{"key":"Llama 3.1 8B|F_D_reason_first|P6","correct":false,"got":"5","contract":true}
+{"key":"Llama 3.1 8B|F_D_reason_first|P7","correct":true,"got":"Tuesday","contract":true}
+{"key":"Llama 3.1 8B|F_D_reason_first|P8","correct":true,"got":"Thursday","contract":true}
+{"key":"Llama 3.1 8B|F_D_reason_first|P5","correct":false,"got":"107","contract":true}
+{"key":"Llama 3.1 8B|F_D_reason_first|P9","correct":true,"got":"4","contract":true}
+{"key":"Llama 3.1 8B|F_D_reason_first|P10","correct":false,"got":"2","contract":true}
+{"key":"Llama 3.1 8B|F_D_reason_first|P11","correct":true,"got":"64","contract":true}
+{"key":"Llama 3.1 8B|F_D_reason_first|P12","correct":false,"got":"27","contract":true}
+{"key":"Llama 3.1 8B|F_D_reason_first|P13","correct":true,"got":"team lead","contract":true}
+{"key":"Llama 3.1 8B|F_D_reason_first|P14","correct":true,"got":"DPO","contract":true}
+{"key":"Llama 3.1 8B|F_D_reason_first|P15","correct":false,"got":"fail","contract":true}
+{"key":"Claude Haiku 5.5|E_B_reason_first|G1","correct":true,"got":"2027-01-14","contract":true}
+{"key":"Claude Haiku 5.5|F_D_reason_first|G1","correct":true,"got":"2027-01-14","contract":true}
+{"key":"Claude Haiku 5.5|E_B_reason_first|G2","correct":true,"got":"negative","contract":true}
+{"key":"Claude Haiku 5.5|F_D_reason_first|G2","correct":true,"got":"negative","contract":true}
+{"key":"Claude Haiku 5.5|E_B_reason_first|G3","correct":true,"got":"18","contract":true}
+{"key":"Claude Haiku 5.5|F_D_reason_first|G3","correct":true,"got":"18","contract":true}
+{"key":"Claude Haiku 5.5|E_B_reason_first|G4","correct":true,"got":"Thursday","contract":true}
+{"key":"Claude Haiku 5.5|F_D_reason_first|G4","correct":true,"got":"Thursday","contract":true}
+{"key":"Claude Haiku 5.5|E_B_reason_first|G5","correct":true,"got":"66","contract":true}
+{"key":"Claude Haiku 5.5|E_B_reason_first|G6","correct":true,"got":"3","contract":true}
+{"key":"Claude Haiku 5.5|F_D_reason_first|G5","correct":true,"got":"66","contract":true}
+{"key":"Claude Haiku 5.5|F_D_reason_first|G6","correct":true,"got":"3","contract":true}
+{"key":"Claude Haiku 5.5|F_D_reason_first|P1","correct":true,"got":"60","contract":true}
+{"key":"Claude Haiku 5.5|F_D_reason_first|P3","correct":true,"got":"0","contract":true}
+{"key":"Claude Haiku 5.5|F_D_reason_first|P2","correct":true,"got":"30","contract":true}
+{"key":"Llama 3.1 8B|E_B_reason_first|G3","correct":false,"got":"NONE","contract":false}
+{"key":"Claude Haiku 5.5|F_D_reason_first|P4","correct":true,"got":"240","contract":true}
+{"key":"Claude Haiku 5.5|F_D_reason_first|P5","correct":true,"got":"95","contract":true}
+{"key":"Claude Haiku 5.5|F_D_reason_first|P6","correct":true,"got":"0","contract":true}
+{"key":"Claude Haiku 5.5|F_D_reason_first|P7","correct":true,"got":"Tuesday","contract":true}
+{"key":"Claude Haiku 5.5|F_D_reason_first|P9","correct":true,"got":"4","contract":true}
+{"key":"Claude Haiku 5.5|F_D_reason_first|P8","correct":true,"got":"Thursday","contract":true}
+{"key":"Claude Haiku 5.5|F_D_reason_first|P10","correct":true,"got":"1","contract":true}
+{"key":"Claude Haiku 5.5|F_D_reason_first|P11","correct":true,"got":"64","contract":true}
+{"key":"Claude Haiku 5.5|F_D_reason_first|P12","correct":true,"got":"14","contract":true}
+{"key":"Claude Haiku 5.5|F_D_reason_first|P13","correct":true,"got":"team lead","contract":true}
+{"key":"Claude Haiku 5.5|F_D_reason_first|P14","correct":true,"got":"DPO","contract":true}
+{"key":"Claude Sonnet 5.5|E_B_reason_first|G1","correct":true,"got":"2027-01-14","contract":true}
+{"key":"Claude Haiku 5.5|F_D_reason_first|P15","correct":true,"got":"pass","contract":true}
+{"key":"Claude Sonnet 5.5|F_D_reason_first|G1","correct":true,"got":"2027-01-14","contract":true}
+{"key":"Claude Sonnet 5.5|E_B_reason_first|G2","correct":true,"got":"negative","contract":true}
+{"key":"Claude Sonnet 5.5|F_D_reason_first|G2","correct":true,"got":"negative","contract":true}
+{"key":"Claude Sonnet 5.5|E_B_reason_first|G3","correct":true,"got":"18","contract":true}
+{"key":"Claude Sonnet 5.5|F_D_reason_first|G3","correct":true,"got":"18","contract":true}
+{"key":"Claude Sonnet 5.5|E_B_reason_first|G5","correct":true,"got":"66","contract":true}
+{"key":"Claude Sonnet 5.5|F_D_reason_first|G4","correct":true,"got":"Thursday","contract":true}
+{"key":"Claude Sonnet 5.5|F_D_reason_first|G5","correct":true,"got":"66","contract":true}
+{"key":"Claude Sonnet 5.5|E_B_reason_first|G4","correct":true,"got":"Thursday","contract":false}
+{"key":"Claude Sonnet 5.5|E_B_reason_first|G6","correct":true,"got":"3","contract":true}
+{"key":"Claude Sonnet 5.5|F_D_reason_first|G6","correct":true,"got":"3","contract":true}
+{"key":"Claude Sonnet 5.5|F_D_reason_first|P1","correct":true,"got":"60","contract":true}
+{"key":"Claude Sonnet 5.5|F_D_reason_first|P2","correct":true,"got":"30","contract":true}
+{"key":"Claude Sonnet 5.5|F_D_reason_first|P3","correct":true,"got":"0","contract":true}
+{"key":"Claude Sonnet 5.5|F_D_reason_first|P6","correct":true,"got":"0","contract":true}
+{"key":"Claude Sonnet 5.5|F_D_reason_first|P4","correct":true,"got":"240","contract":true}
+{"key":"Claude Sonnet 5.5|F_D_reason_first|P5","correct":true,"got":"95","contract":true}
+{"key":"Claude Sonnet 5.5|F_D_reason_first|P7","correct":true,"got":"Tuesday","contract":true}
+{"key":"Claude Sonnet 5.5|F_D_reason_first|P9","correct":true,"got":"4","contract":true}
+{"key":"Claude Sonnet 5.5|F_D_reason_first|P10","correct":true,"got":"1","contract":true}
+{"key":"Claude Sonnet 5.5|F_D_reason_first|P8","correct":true,"got":"Thursday","contract":true}
+{"key":"Claude Sonnet 5.5|F_D_reason_first|P11","correct":true,"got":"64","contract":true}
+{"key":"DeepSeek V4 Flash (off)|E_B_reason_first|G1","correct":true,"got":"2027-01-14","contract":true}
+{"key":"Claude Sonnet 5.5|F_D_reason_first|P12","correct":true,"got":"14","contract":true}
+{"key":"Claude Sonnet 5.5|F_D_reason_first|P13","correct":true,"got":"team lead","contract":true}
+{"key":"Claude Sonnet 5.5|F_D_reason_first|P14","correct":true,"got":"DPO","contract":true}
+{"key":"DeepSeek V4 Flash (off)|E_B_reason_first|G2","correct":true,"got":"negative","contract":true}
+{"key":"DeepSeek V4 Flash (off)|F_D_reason_first|G2","correct":true,"got":"negative","contract":true}
+{"key":"DeepSeek V4 Flash (off)|E_B_reason_first|G3","correct":true,"got":"18","contract":true}
+{"key":"Claude Sonnet 5.5|F_D_reason_first|P15","correct":true,"got":"pass","contract":true}
+{"key":"DeepSeek V4 Flash (off)|F_D_reason_first|G1","correct":true,"got":"2027-01-14","contract":true}
+{"key":"DeepSeek V4 Flash (off)|F_D_reason_first|G3","correct":true,"got":"18","contract":true}
+{"key":"DeepSeek V4 Flash (off)|F_D_reason_first|G4","correct":true,"got":"Thursday","contract":true}
+{"key":"DeepSeek V4 Flash (off)|E_B_reason_first|G6","correct":true,"got":"3","contract":true}
+{"key":"DeepSeek V4 Flash (off)|F_D_reason_first|G5","correct":true,"got":"66","contract":true}
+{"key":"DeepSeek V4 Flash (off)|E_B_reason_first|G4","correct":true,"got":"Thursday","contract":true}
+{"key":"DeepSeek V4 Flash (off)|E_B_reason_first|G5","correct":true,"got":"66","contract":true}
+{"key":"DeepSeek V4 Flash (off)|F_D_reason_first|P2","correct":true,"got":"30","contract":true}
+{"key":"DeepSeek V4 Flash (off)|F_D_reason_first|P1","correct":true,"got":"60","contract":true}
+{"key":"DeepSeek V4 Flash (off)|F_D_reason_first|P3","correct":true,"got":"0","contract":true}
+{"key":"DeepSeek V4 Flash (off)|F_D_reason_first|P4","correct":true,"got":"240","contract":true}
+{"key":"DeepSeek V4 Flash (off)|F_D_reason_first|P5","correct":true,"got":"95","contract":true}
+{"key":"DeepSeek V4 Flash (off)|F_D_reason_first|P6","correct":true,"got":"0","contract":true}
+{"key":"DeepSeek V4 Flash (off)|F_D_reason_first|G6","correct":true,"got":"3","contract":true}
+{"key":"DeepSeek V4 Flash (off)|F_D_reason_first|P9","correct":true,"got":"4","contract":true}
+{"key":"DeepSeek V4 Flash (off)|F_D_reason_first|P10","correct":true,"got":"1","contract":true}
+{"key":"DeepSeek V4 Flash (off)|F_D_reason_first|P8","correct":true,"got":"Thursday","contract":true}
+{"key":"DeepSeek V4 Flash (off)|F_D_reason_first|P7","correct":false,"got":"Wednesday","contract":true}
+{"key":"DeepSeek V4 Flash (off)|F_D_reason_first|P11","correct":true,"got":"64","contract":true}
+{"key":"DeepSeek V4 Flash (off)|F_D_reason_first|P12","correct":true,"got":"14","contract":true}
+{"key":"DeepSeek V4 Flash (off)|F_D_reason_first|P14","correct":true,"got":"DPO","contract":true}
+{"key":"DeepSeek V4 Flash (off)|F_D_reason_first|P13","correct":true,"got":"team lead","contract":true}
+{"key":"DeepSeek V4 Flash (off)|F_D_reason_first|P15","correct":true,"got":"pass","contract":true}
+{"key":"DeepSeek V4 Flash (thinking)|E_B_reason_first|G1","correct":true,"got":"2027-01-14","contract":true}
+{"key":"DeepSeek V4 Flash (thinking)|F_D_reason_first|G1","correct":true,"got":"2027-01-14","contract":true}
+{"key":"DeepSeek V4 Flash (thinking)|F_D_reason_first|G2","correct":true,"got":"negative","contract":true}
+{"key":"DeepSeek V4 Flash (thinking)|F_D_reason_first|G3","correct":true,"got":"18","contract":true}
+{"key":"DeepSeek V4 Flash (thinking)|E_B_reason_first|G3","correct":true,"got":"18","contract":true}
+{"key":"DeepSeek V4 Flash (thinking)|E_B_reason_first|G5","correct":true,"got":"66","contract":true}
+{"key":"DeepSeek V4 Flash (thinking)|E_B_reason_first|G4","correct":true,"got":"Thursday","contract":true}
+{"key":"DeepSeek V4 Flash (thinking)|E_B_reason_first|G2","correct":true,"got":"negative","contract":true}
+{"key":"DeepSeek V4 Flash (thinking)|F_D_reason_first|G4","correct":true,"got":"Thursday","contract":true}
+{"key":"DeepSeek V4 Flash (thinking)|F_D_reason_first|G5","correct":true,"got":"66","contract":true}
+{"key":"DeepSeek V4 Flash (thinking)|E_B_reason_first|G6","correct":true,"got":"3","contract":true}
+{"key":"DeepSeek V4 Flash (thinking)|F_D_reason_first|G6","correct":true,"got":"3","contract":true}
+{"key":"DeepSeek V4 Flash (thinking)|F_D_reason_first|P3","correct":true,"got":"0","contract":true}
+{"key":"DeepSeek V4 Flash (thinking)|F_D_reason_first|P2","correct":true,"got":"30","contract":true}
+{"key":"DeepSeek V4 Flash (thinking)|F_D_reason_first|P1","correct":true,"got":"60","contract":true}
+{"key":"DeepSeek V4 Flash (thinking)|F_D_reason_first|P4","correct":true,"got":"240","contract":true}
+{"key":"DeepSeek V4 Flash (thinking)|F_D_reason_first|P6","correct":true,"got":"0","contract":true}
+{"key":"DeepSeek V4 Flash (thinking)|F_D_reason_first|P9","correct":true,"got":"4","contract":true}
+{"key":"DeepSeek V4 Flash (thinking)|F_D_reason_first|P5","correct":true,"got":"95","contract":true}
+{"key":"DeepSeek V4 Flash (thinking)|F_D_reason_first|P11","correct":true,"got":"64","contract":true}
+{"key":"DeepSeek V4 Flash (thinking)|F_D_reason_first|P7","correct":true,"got":"Tuesday","contract":true}
+{"key":"DeepSeek V4 Flash (thinking)|F_D_reason_first|P8","correct":true,"got":"Thursday","contract":true}
+{"key":"DeepSeek V4 Flash (thinking)|F_D_reason_first|P13","correct":true,"got":"team lead","contract":true}
+{"key":"GPT-5.4 nano (thinking)|E_B_reason_first|G1","correct":true,"got":"2027-01-14","contract":true}
+{"key":"DeepSeek V4 Flash (thinking)|F_D_reason_first|P14","correct":true,"got":"DPO","contract":true}
+{"key":"DeepSeek V4 Flash (thinking)|F_D_reason_first|P10","correct":true,"got":"1","contract":true}
+{"key":"DeepSeek V4 Flash (thinking)|F_D_reason_first|P12","correct":true,"got":"14","contract":true}
+{"key":"GPT-5.4 nano (thinking)|E_B_reason_first|G2","correct":true,"got":"negative","contract":true}
+{"key":"GPT-5.4 nano (thinking)|F_D_reason_first|G1","correct":true,"got":"2027-01-14","contract":true}
+{"key":"GPT-5.4 nano (thinking)|F_D_reason_first|G2","correct":true,"got":"negative","contract":true}
+{"key":"GPT-5.4 nano (thinking)|F_D_reason_first|G3","correct":true,"got":"18","contract":true}
+{"key":"GPT-5.4 nano (thinking)|E_B_reason_first|G3","correct":true,"got":"18","contract":true}
+{"key":"DeepSeek V4 Flash (thinking)|F_D_reason_first|P15","correct":false,"got":"fail","contract":true}
+{"key":"GPT-5.4 nano (thinking)|E_B_reason_first|G5","correct":true,"got":"66","contract":true}
+{"key":"GPT-5.4 nano (thinking)|F_D_reason_first|G4","correct":true,"got":"Thursday","contract":true}
+{"key":"GPT-5.4 nano (thinking)|E_B_reason_first|G4","correct":true,"got":"Thursday","contract":true}
+{"key":"GPT-5.4 nano (thinking)|F_D_reason_first|G5","correct":true,"got":"66","contract":true}
+{"key":"GPT-5.4 nano (thinking)|F_D_reason_first|G6","correct":true,"got":"3","contract":true}
+{"key":"GPT-5.4 nano (thinking)|E_B_reason_first|G6","correct":true,"got":"3","contract":true}
+{"key":"GPT-5.4 nano (thinking)|F_D_reason_first|P1","correct":true,"got":"60","contract":true}
+{"key":"GPT-5.4 nano (thinking)|F_D_reason_first|P2","correct":true,"got":"30","contract":true}
+{"key":"GPT-5.4 nano (thinking)|F_D_reason_first|P3","correct":true,"got":"0","contract":true}
+{"key":"GPT-5.4 nano (thinking)|F_D_reason_first|P4","correct":true,"got":"240","contract":true}
+{"key":"GPT-5.4 nano (thinking)|F_D_reason_first|P5","correct":true,"got":"95","contract":true}
+{"key":"GPT-5.4 nano (thinking)|F_D_reason_first|P8","correct":true,"got":"Thursday","contract":true}
+{"key":"GPT-5.4 nano (thinking)|F_D_reason_first|P6","correct":true,"got":"0","contract":true}
+{"key":"GPT-5.4 nano (thinking)|F_D_reason_first|P7","correct":true,"got":"Tuesday","contract":true}
+{"key":"GPT-5.4 nano (thinking)|F_D_reason_first|P9","correct":true,"got":"4","contract":true}
+{"key":"GPT-5.4 nano (thinking)|F_D_reason_first|P10","correct":false,"got":"22","contract":true}
+{"key":"GPT-5.4 nano (thinking)|F_D_reason_first|P14","correct":true,"got":"DPO","contract":true}
+{"key":"GPT-5.4 nano (thinking)|F_D_reason_first|P13","correct":true,"got":"team lead","contract":true}
+{"key":"GPT-5.4 nano (thinking)|F_D_reason_first|P11","correct":true,"got":"64","contract":true}
+{"key":"GPT-5.4 nano (thinking)|F_D_reason_first|P12","correct":true,"got":"14","contract":true}
+{"key":"GPT-5.4 nano (thinking)|F_D_reason_first|P15","correct":false,"got":"fail","contract":true}
+{"key":"Llama 3.1 8B|A_lazy|G1|r2","correct":true,"got":"2027-01-14","contract":false}
+{"key":"Llama 3.1 8B|B_structured|G1|r2","correct":true,"got":"2027-01-14","contract":true}
+{"key":"Llama 3.1 8B|C_skill_on_demand|G1|r2","correct":true,"got":"2027-01-14","contract":true}
+{"key":"Llama 3.1 8B|A_lazy|G2|r2","correct":true,"got":"negative","contract":false}
+{"key":"Llama 3.1 8B|D_all_rules_inline|G1|r2","correct":true,"got":"2027-01-14","contract":true}
+{"key":"Llama 3.1 8B|B_structured|G2|r2","correct":true,"got":"negative","contract":true}
+{"key":"Llama 3.1 8B|C_skill_on_demand|G2|r2","correct":true,"got":"negative","contract":true}
+{"key":"Llama 3.1 8B|D_all_rules_inline|G2|r2","correct":true,"got":"negative","contract":true}
+{"key":"Llama 3.1 8B|B_structured|G3|r2","correct":false,"got":"50","contract":true}
+{"key":"Llama 3.1 8B|A_lazy|G3|r2","correct":false,"got":"30","contract":false}
+{"key":"Llama 3.1 8B|B_structured|G4|r2","correct":false,"got":"Tuesday","contract":true}
+{"key":"Llama 3.1 8B|C_skill_on_demand|G3|r2","correct":false,"got":"100","contract":true}
+{"key":"Llama 3.1 8B|D_all_rules_inline|G4|r2","correct":false,"got":"Tuesday","contract":true}
+{"key":"Llama 3.1 8B|A_lazy|G5|r2","correct":true,"got":"66","contract":false}
+{"key":"Llama 3.1 8B|A_lazy|G4|r2","correct":false,"got":"Sunday","contract":false}
+{"key":"Llama 3.1 8B|D_all_rules_inline|G3|r2","correct":false,"got":"50","contract":true}
+{"key":"Llama 3.1 8B|A_lazy|G6|r2","correct":true,"got":"3","contract":false}
+{"key":"Llama 3.1 8B|B_structured|G6|r2","correct":false,"got":"2","contract":true}
+{"key":"Llama 3.1 8B|D_all_rules_inline|G5|r2","correct":false,"got":"16.24","contract":true}
+{"key":"Llama 3.1 8B|C_skill_on_demand|G6|r2","correct":false,"got":"2","contract":true}
+{"key":"Llama 3.1 8B|D_all_rules_inline|G6|r2","correct":false,"got":"2","contract":true}
+{"key":"Llama 3.1 8B|A_lazy|P1|r2","correct":false,"got":"FULL REFUND","contract":false}
+{"key":"Llama 3.1 8B|B_structured|P1|r2","correct":false,"got":"0","contract":true}
+{"key":"Llama 3.1 8B|D_all_rules_inline|P1|r2","correct":true,"got":"60","contract":true}
+{"key":"Llama 3.1 8B|A_lazy|P2|r2","correct":false,"got":"NONE","contract":false}
+{"key":"Llama 3.1 8B|B_structured|P2|r2","correct":false,"got":"0","contract":true}
+{"key":"Llama 3.1 8B|C_skill_on_demand|G4|r2","correct":false,"got":"ERROR","contract":false}
+{"key":"Llama 3.1 8B|D_all_rules_inline|P2|r2","correct":true,"got":"30","contract":true}
+{"key":"Llama 3.1 8B|C_skill_on_demand|G5|r2","correct":false,"got":"ERROR","contract":false}
+{"key":"Llama 3.1 8B|A_lazy|P3|r2","correct":false,"got":"NONE","contract":false}
+{"key":"Llama 3.1 8B|B_structured|P3|r2","correct":true,"got":"0","contract":true}
+{"key":"Llama 3.1 8B|D_all_rules_inline|P3|r2","correct":false,"got":"30","contract":true}
+{"key":"Llama 3.1 8B|A_lazy|P4|r2","correct":false,"got":"233.73","contract":false}
+{"key":"Llama 3.1 8B|B_structured|P4|r2","correct":false,"got":"0","contract":true}
+{"key":"Llama 3.1 8B|C_skill_on_demand|P1|r2","correct":false,"got":"ERROR","contract":false}
+{"key":"Llama 3.1 8B|D_all_rules_inline|P4|r2","correct":false,"got":"180","contract":true}
+{"key":"Llama 3.1 8B|B_structured|G5|r2","correct":false,"got":"16.40","contract":false}
+{"key":"Llama 3.1 8B|A_lazy|P5|r2","correct":false,"got":"133.71","contract":false}
+{"key":"Llama 3.1 8B|C_skill_on_demand|P2|r2","correct":false,"got":"ERROR","contract":false}
+{"key":"Llama 3.1 8B|C_skill_on_demand|P3|r2","correct":false,"got":"ERROR","contract":false}
+{"key":"Llama 3.1 8B|A_lazy|P6|r2","correct":false,"got":"14","contract":false}
+{"key":"Llama 3.1 8B|B_structured|P6|r2","correct":false,"got":"20","contract":true}
+{"key":"Llama 3.1 8B|C_skill_on_demand|P4|r2","correct":false,"got":"ERROR","contract":false}
+{"key":"Llama 3.1 8B|D_all_rules_inline|P6|r2","correct":true,"got":"0","contract":true}
+{"key":"Llama 3.1 8B|A_lazy|P7|r2","correct":false,"got":"Friday","contract":false}
+{"key":"Llama 3.1 8B|B_structured|P7|r2","correct":false,"got":"Monday","contract":true}
+{"key":"Llama 3.1 8B|C_skill_on_demand|P5|r2","correct":false,"got":"ERROR","contract":false}
+{"key":"Llama 3.1 8B|D_all_rules_inline|P7|r2","correct":false,"got":"Monday","contract":true}
+{"key":"Llama 3.1 8B|A_lazy|P8|r2","correct":false,"got":"Wednesday","contract":false}
+{"key":"Llama 3.1 8B|B_structured|P8|r2","correct":false,"got":"Wednesday","contract":true}
+{"key":"Llama 3.1 8B|C_skill_on_demand|P8|r2","correct":false,"got":"Wednesday","contract":true}
+{"key":"Llama 3.1 8B|D_all_rules_inline|P8|r2","correct":false,"got":"Friday","contract":true}
+{"key":"Llama 3.1 8B|A_lazy|P9|r2","correct":true,"got":"4","contract":false}
+{"key":"Llama 3.1 8B|B_structured|P9|r2","correct":false,"got":"0","contract":true}
+{"key":"Llama 3.1 8B|B_structured|P5|r2","correct":false,"got":"120","contract":false}
+{"key":"Llama 3.1 8B|D_all_rules_inline|P9|r2","correct":true,"got":"4","contract":true}
+{"key":"Llama 3.1 8B|A_lazy|P10|r2","correct":false,"got":"22","contract":false}
+{"key":"Llama 3.1 8B|D_all_rules_inline|P5|r2","correct":false,"got":"120","contract":false}
+{"key":"Llama 3.1 8B|B_structured|P10|r2","correct":false,"got":"10","contract":true}
+{"key":"Llama 3.1 8B|D_all_rules_inline|P10|r2","correct":false,"got":"The response's JSON gives \"answer\":\"10\", but its reasoning concludes 3. The committed final answer is the stated answer field: 10.\n\n10","contract":true}
+{"key":"Llama 3.1 8B|A_lazy|P11|r2","correct":false,"got":"49.50","contract":false}
+{"key":"Llama 3.1 8B|B_structured|P11|r2","correct":false,"got":"66","contract":true}
+{"key":"Llama 3.1 8B|C_skill_on_demand|P6|r2","correct":false,"got":"ERROR","contract":false}
+{"key":"Llama 3.1 8B|C_skill_on_demand|P7|r2","correct":false,"got":"ERROR","contract":false}
+{"key":"Llama 3.1 8B|A_lazy|P12|r2","correct":false,"got":"13.50","contract":false}
+{"key":"Llama 3.1 8B|B_structured|P12|r2","correct":false,"got":"15","contract":true}
+{"key":"Llama 3.1 8B|C_skill_on_demand|P9|r2","correct":false,"got":"ERROR","contract":false}
+{"key":"Llama 3.1 8B|C_skill_on_demand|P10|r2","correct":false,"got":"ERROR","contract":false}
+{"key":"Llama 3.1 8B|A_lazy|P13|r2","correct":false,"got":"manager","contract":false}
+{"key":"Llama 3.1 8B|B_structured|P13|r2","correct":false,"got":"operations manager","contract":true}
+{"key":"Llama 3.1 8B|C_skill_on_demand|P11|r2","correct":false,"got":"ERROR","contract":false}
+{"key":"Llama 3.1 8B|C_skill_on_demand|P13|r2","correct":true,"got":"team lead","contract":true}
+{"key":"Llama 3.1 8B|D_all_rules_inline|P13|r2","correct":true,"got":"Team lead","contract":true}
+{"key":"Llama 3.1 8B|B_structured|P14|r2","correct":true,"got":"DPO","contract":true}
+{"key":"Llama 3.1 8B|C_skill_on_demand|P14|r2","correct":true,"got":"DPO","contract":true}
+{"key":"Llama 3.1 8B|A_lazy|P14|r2","correct":true,"got":"Data Protection Officer","contract":false}
+{"key":"Llama 3.1 8B|D_all_rules_inline|P14|r2","correct":true,"got":"DPO","contract":true}
+{"key":"Llama 3.1 8B|A_lazy|P15|r2","correct":false,"got":"fail","contract":false}
+{"key":"Llama 3.1 8B|B_structured|P15|r2","correct":false,"got":"fail","contract":true}
+{"key":"Llama 3.1 8B|D_all_rules_inline|P15|r2","correct":true,"got":"pass","contract":true}
+{"key":"Llama 3.1 8B|C_skill_on_demand|P12|r2","correct":false,"got":"ERROR","contract":false}
+{"key":"Llama 3.1 8B|D_all_rules_inline|P11|r2","correct":false,"got":"36","contract":false}
+{"key":"Claude Haiku 5.5|A_lazy|G1|r2","correct":true,"got":"2027-01-14","contract":false}
+{"key":"Claude Haiku 5.5|B_structured|G1|r2","correct":true,"got":"2027-01-14","contract":true}
+{"key":"Claude Haiku 5.5|C_skill_on_demand|G1|r2","correct":true,"got":"2027-01-14","contract":false}
+{"key":"Claude Haiku 5.5|D_all_rules_inline|G1|r2","correct":true,"got":"2027-01-14","contract":true}
+{"key":"Claude Haiku 5.5|A_lazy|G2|r2","correct":true,"got":"negative","contract":false}
+{"key":"Claude Haiku 5.5|C_skill_on_demand|G2|r2","correct":true,"got":"negative","contract":true}
+{"key":"Claude Haiku 5.5|B_structured|G2|r2","correct":true,"got":"negative","contract":true}
+{"key":"Claude Haiku 5.5|D_all_rules_inline|G2|r2","correct":true,"got":"negative","contract":true}
+{"key":"Claude Haiku 5.5|A_lazy|G3|r2","correct":true,"got":"18","contract":false}
+{"key":"Llama 3.1 8B|D_all_rules_inline|P12|r2","correct":false,"got":"18","contract":false}
+{"key":"Claude Haiku 5.5|B_structured|G3|r2","correct":true,"got":"18","contract":false}
+{"key":"Claude Haiku 5.5|D_all_rules_inline|G3|r2","correct":true,"got":"18","contract":true}
+{"key":"Claude Haiku 5.5|C_skill_on_demand|G3|r2","correct":true,"got":"18","contract":false}
+{"key":"Llama 3.1 8B|C_skill_on_demand|P15|r2","correct":false,"got":"ERROR","contract":false}
+{"key":"Claude Haiku 5.5|A_lazy|G4|r2","correct":true,"got":"Thursday","contract":false}
+{"key":"Claude Haiku 5.5|D_all_rules_inline|G4|r2","correct":false,"got":"Saturday","contract":true}
+{"key":"Claude Haiku 5.5|B_structured|G4|r2","correct":true,"got":"Thursday","contract":false}
+{"key":"Claude Haiku 5.5|C_skill_on_demand|G4|r2","correct":true,"got":"Thursday","contract":false}
+{"key":"Claude Haiku 5.5|B_structured|G5|r2","correct":true,"got":"66","contract":true}
+{"key":"Claude Haiku 5.5|A_lazy|G5|r2","correct":true,"got":"66","contract":false}
+{"key":"Claude Haiku 5.5|C_skill_on_demand|G5|r2","correct":true,"got":"66","contract":false}
+{"key":"Claude Haiku 5.5|D_all_rules_inline|G5|r2","correct":true,"got":"66","contract":false}
+{"key":"Claude Haiku 5.5|B_structured|G6|r2","correct":true,"got":"3","contract":true}
+{"key":"Claude Haiku 5.5|A_lazy|G6|r2","correct":true,"got":"3","contract":false}
+{"key":"Claude Haiku 5.5|C_skill_on_demand|G6|r2","correct":true,"got":"3","contract":false}
+{"key":"Claude Haiku 5.5|D_all_rules_inline|G6|r2","correct":true,"got":"3","contract":false}
+{"key":"Claude Haiku 5.5|B_structured|P1|r2","correct":false,"got":"0","contract":true}
+{"key":"Claude Haiku 5.5|D_all_rules_inline|P1|r2","correct":true,"got":"60","contract":true}
+{"key":"Claude Haiku 5.5|C_skill_on_demand|P1|r2","correct":true,"got":"60","contract":false}
+{"key":"Claude Haiku 5.5|B_structured|P2|r2","correct":false,"got":"0","contract":true}
+{"key":"Claude Haiku 5.5|A_lazy|P1|r2","correct":false,"got":"NONE","contract":false}
+{"key":"Claude Haiku 5.5|D_all_rules_inline|P2|r2","correct":true,"got":"30","contract":true}
+{"key":"Claude Haiku 5.5|C_skill_on_demand|P2|r2","correct":true,"got":"30","contract":false}
+{"key":"Claude Haiku 5.5|D_all_rules_inline|P3|r2","correct":true,"got":"0","contract":true}
+{"key":"Claude Haiku 5.5|B_structured|P3|r2","correct":true,"got":"0","contract":true}
+{"key":"Claude Haiku 5.5|A_lazy|P2|r2","correct":false,"got":"NONE","contract":false}
+{"key":"Claude Haiku 5.5|C_skill_on_demand|P3|r2","correct":true,"got":"0","contract":false}
+{"key":"Claude Haiku 5.5|B_structured|P4|r2","correct":false,"got":"0","contract":true}
+{"key":"Claude Haiku 5.5|D_all_rules_inline|P4|r2","correct":true,"got":"240","contract":true}
+{"key":"Claude Haiku 5.5|A_lazy|P3|r2","correct":false,"got":"NONE","contract":false}
+{"key":"Claude Haiku 5.5|C_skill_on_demand|P4|r2","correct":true,"got":"240","contract":false}
+{"key":"Claude Haiku 5.5|B_structured|P5|r2","correct":false,"got":"0","contract":true}
+{"key":"Claude Haiku 5.5|A_lazy|P4|r2","correct":true,"got":"240","contract":false}
+{"key":"Claude Haiku 5.5|D_all_rules_inline|P5|r2","correct":true,"got":"95","contract":false}
+{"key":"Claude Haiku 5.5|A_lazy|P5|r2","correct":false,"got":"132","contract":false}
+{"key":"Claude Haiku 5.5|C_skill_on_demand|P5|r2","correct":true,"got":"95","contract":true}
+{"key":"Claude Haiku 5.5|B_structured|P6|r2","correct":true,"got":"0","contract":true}
+{"key":"Claude Haiku 5.5|D_all_rules_inline|P6|r2","correct":true,"got":"0","contract":true}
+{"key":"Claude Haiku 5.5|C_skill_on_demand|P6|r2","correct":true,"got":"0","contract":true}
+{"key":"Claude Haiku 5.5|B_structured|P7|r2","correct":true,"got":"Tuesday","contract":true}
+{"key":"Claude Haiku 5.5|A_lazy|P6|r2","correct":false,"got":"NONE","contract":false}
+{"key":"Claude Haiku 5.5|D_all_rules_inline|P7|r2","correct":true,"got":"Tuesday","contract":false}
+{"key":"Claude Haiku 5.5|A_lazy|P7|r2","correct":false,"got":"NONE","contract":false}
+{"key":"Claude Haiku 5.5|B_structured|P8|r2","correct":false,"got":"Wednesday","contract":true}
+{"key":"Claude Haiku 5.5|A_lazy|P8|r2","correct":false,"got":"NONE","contract":false}
+{"key":"Claude Haiku 5.5|C_skill_on_demand|P7|r2","correct":true,"got":"Tuesday","contract":true}
+{"key":"Claude Haiku 5.5|D_all_rules_inline|P8|r2","correct":false,"got":"Wednesday","contract":true}
+{"key":"Claude Haiku 5.5|B_structured|P9|r2","correct":true,"got":"4","contract":true}
+{"key":"Claude Haiku 5.5|D_all_rules_inline|P9|r2","correct":true,"got":"4","contract":true}
+{"key":"Claude Haiku 5.5|A_lazy|P9|r2","correct":false,"got":"NONE","contract":false}
+{"key":"Claude Haiku 5.5|B_structured|P10|r2","correct":false,"got":"10","contract":true}
+{"key":"Claude Haiku 5.5|C_skill_on_demand|P9|r2","correct":true,"got":"4","contract":false}
+{"key":"Claude Haiku 5.5|C_skill_on_demand|P8|r2","correct":true,"got":"Thursday","contract":true}
+{"key":"Claude Haiku 5.5|D_all_rules_inline|P10|r2","correct":true,"got":"1","contract":true}
+{"key":"Claude Haiku 5.5|B_structured|P11|r2","correct":false,"got":"NONE","contract":true}
+{"key":"Claude Haiku 5.5|A_lazy|P10|r2","correct":false,"got":"NONE","contract":false}
+{"key":"Claude Haiku 5.5|C_skill_on_demand|P10|r2","correct":true,"got":"1","contract":false}
+{"key":"Claude Haiku 5.5|A_lazy|P11|r2","correct":false,"got":"NONE","contract":false}
+{"key":"Claude Haiku 5.5|B_structured|P12|r2","correct":false,"got":"0","contract":true}
+{"key":"Claude Haiku 5.5|D_all_rules_inline|P11|r2","correct":true,"got":"64","contract":false}
+{"key":"Claude Haiku 5.5|C_skill_on_demand|P11|r2","correct":true,"got":"64","contract":false}
+{"key":"Claude Haiku 5.5|D_all_rules_inline|P12|r2","correct":false,"got":"24","contract":true}
+{"key":"Claude Haiku 5.5|A_lazy|P12|r2","correct":false,"got":"NONE","contract":false}
+{"key":"Claude Haiku 5.5|C_skill_on_demand|P12|r2","correct":true,"got":"14","contract":false}
+{"key":"Claude Haiku 5.5|B_structured|P13|r2","correct":true,"got":"team lead","contract":true}
+{"key":"Claude Haiku 5.5|D_all_rules_inline|P13|r2","correct":true,"got":"Team lead","contract":false}
+{"key":"Claude Haiku 5.5|B_structured|P14|r2","correct":true,"got":"DPO","contract":true}
+{"key":"Claude Haiku 5.5|C_skill_on_demand|P13|r2","correct":true,"got":"Team lead","contract":true}
+{"key":"Claude Haiku 5.5|A_lazy|P13|r2","correct":false,"got":"NONE","contract":false}
+{"key":"Claude Haiku 5.5|D_all_rules_inline|P14|r2","correct":true,"got":"DPO","contract":true}
+{"key":"Claude Haiku 5.5|C_skill_on_demand|P14|r2","correct":true,"got":"Data protection officer","contract":true}
+{"key":"Claude Haiku 5.5|A_lazy|P15|r2","correct":false,"got":"fail","contract":false}
+{"key":"Claude Haiku 5.5|B_structured|P15|r2","correct":false,"got":"fail","contract":true}
+{"key":"Claude Haiku 5.5|A_lazy|P14|r2","correct":true,"got":"Data Protection Officer","contract":false}
+{"key":"Claude Haiku 5.5|D_all_rules_inline|P15|r2","correct":true,"got":"pass","contract":true}
+{"key":"Claude Sonnet 5.5|B_structured|G1|r2","correct":true,"got":"2027-01-14","contract":true}
+{"key":"Claude Sonnet 5.5|C_skill_on_demand|G1|r2","correct":true,"got":"2027-01-14","contract":true}
+{"key":"Claude Haiku 5.5|C_skill_on_demand|P15|r2","correct":true,"got":"pass","contract":true}
+{"key":"Claude Sonnet 5.5|B_structured|G2|r2","correct":true,"got":"negative","contract":true}
+{"key":"Claude Sonnet 5.5|D_all_rules_inline|G1|r2","correct":true,"got":"2027-01-14","contract":true}
+{"key":"Claude Sonnet 5.5|C_skill_on_demand|G2|r2","correct":true,"got":"negative","contract":true}
+{"key":"Claude Sonnet 5.5|D_all_rules_inline|G2|r2","correct":true,"got":"negative","contract":true}
+{"key":"Claude Sonnet 5.5|B_structured|G3|r2","correct":true,"got":"18","contract":false}
+{"key":"Claude Sonnet 5.5|D_all_rules_inline|G3|r2","correct":true,"got":"18","contract":false}
+{"key":"Claude Sonnet 5.5|C_skill_on_demand|G3|r2","correct":true,"got":"18","contract":false}
+{"key":"Claude Sonnet 5.5|B_structured|G4|r2","correct":true,"got":"Thursday","contract":false}
+{"key":"Claude Sonnet 5.5|C_skill_on_demand|G4|r2","correct":true,"got":"Thursday","contract":false}
+{"key":"Claude Sonnet 5.5|B_structured|G5|r2","correct":true,"got":"66","contract":false}
+{"key":"Claude Sonnet 5.5|C_skill_on_demand|G5|r2","correct":true,"got":"66","contract":false}
+{"key":"Claude Sonnet 5.5|D_all_rules_inline|G4|r2","correct":true,"got":"Thursday","contract":false}
+{"key":"Claude Sonnet 5.5|B_structured|G6|r2","correct":true,"got":"3","contract":false}
+{"key":"Claude Sonnet 5.5|D_all_rules_inline|G5|r2","correct":true,"got":"66","contract":false}
+{"key":"Claude Sonnet 5.5|C_skill_on_demand|G6|r2","correct":true,"got":"3","contract":false}
+{"key":"Claude Sonnet 5.5|D_all_rules_inline|P1|r2","correct":true,"got":"60","contract":true}
+{"key":"Claude Sonnet 5.5|B_structured|P1|r2","correct":false,"got":"unknown","contract":true}
+{"key":"Claude Sonnet 5.5|D_all_rules_inline|G6|r2","correct":true,"got":"3","contract":false}
+{"key":"Claude Sonnet 5.5|B_structured|P2|r2","correct":false,"got":"unknown","contract":true}
+{"key":"Claude Sonnet 5.5|D_all_rules_inline|P2|r2","correct":true,"got":"30","contract":true}
+{"key":"Claude Sonnet 5.5|C_skill_on_demand|P1|r2","correct":true,"got":"60","contract":false}
+{"key":"Claude Sonnet 5.5|B_structured|P3|r2","correct":true,"got":"0","contract":true}
+{"key":"Claude Sonnet 5.5|C_skill_on_demand|P2|r2","correct":true,"got":"30","contract":true}
+{"key":"Claude Sonnet 5.5|D_all_rules_inline|P3|r2","correct":true,"got":"0","contract":true}
+{"key":"Claude Sonnet 5.5|D_all_rules_inline|P4|r2","correct":true,"got":"240","contract":true}
+{"key":"Claude Sonnet 5.5|B_structured|P4|r2","correct":false,"got":"233.42","contract":false}
+{"key":"Claude Sonnet 5.5|C_skill_on_demand|P3|r2","correct":true,"got":"0","contract":true}
+{"key":"Claude Sonnet 5.5|C_skill_on_demand|P4|r2","correct":true,"got":"240","contract":false}
+{"key":"Claude Sonnet 5.5|B_structured|P6|r2","correct":false,"got":"20","contract":true}
+{"key":"Claude Sonnet 5.5|B_structured|P5|r2","correct":false,"got":"132","contract":false}
+{"key":"Claude Sonnet 5.5|D_all_rules_inline|P5|r2","correct":true,"got":"95","contract":false}
+{"key":"Claude Sonnet 5.5|C_skill_on_demand|P5|r2","correct":true,"got":"95","contract":false}
+{"key":"Claude Sonnet 5.5|D_all_rules_inline|P6|r2","correct":true,"got":"0","contract":true}
+{"key":"Claude Sonnet 5.5|C_skill_on_demand|P6|r2","correct":true,"got":"0","contract":true}
+{"key":"Claude Sonnet 5.5|B_structured|P7|r2","correct":true,"got":"Tuesday","contract":true}
+{"key":"Claude Sonnet 5.5|B_structured|P8|r2","correct":false,"got":"Wednesday","contract":true}
+{"key":"Claude Sonnet 5.5|D_all_rules_inline|P7|r2","correct":true,"got":"Tuesday","contract":false}
+{"key":"Claude Sonnet 5.5|C_skill_on_demand|P7|r2","correct":true,"got":"Tuesday","contract":false}
+{"key":"Claude Sonnet 5.5|B_structured|P9|r2","correct":false,"got":"0","contract":true}
+{"key":"Claude Sonnet 5.5|D_all_rules_inline|P9|r2","correct":true,"got":"4","contract":true}
+{"key":"Claude Sonnet 5.5|C_skill_on_demand|P8|r2","correct":true,"got":"Thursday","contract":true}
+{"key":"Claude Sonnet 5.5|D_all_rules_inline|P8|r2","correct":true,"got":"Thursday","contract":false}
+{"key":"Claude Sonnet 5.5|B_structured|P10|r2","correct":false,"got":"10","contract":true}
+{"key":"Claude Sonnet 5.5|D_all_rules_inline|P10|r2","correct":true,"got":"1","contract":true}
+{"key":"Claude Sonnet 5.5|C_skill_on_demand|P9|r2","correct":true,"got":"4","contract":true}
+{"key":"Claude Sonnet 5.5|C_skill_on_demand|P10|r2","correct":true,"got":"1","contract":false}
+{"key":"Claude Sonnet 5.5|B_structured|P12|r2","correct":false,"got":"unknown","contract":true}
+{"key":"Claude Sonnet 5.5|B_structured|P11|r2","correct":false,"got":"33","contract":false}
+{"key":"Claude Sonnet 5.5|D_all_rules_inline|P11|r2","correct":true,"got":"64","contract":false}
+{"key":"Claude Sonnet 5.5|C_skill_on_demand|P11|r2","correct":true,"got":"64","contract":false}
+{"key":"Claude Sonnet 5.5|D_all_rules_inline|P13|r2","correct":true,"got":"team lead","contract":true}
+{"key":"Claude Sonnet 5.5|B_structured|P13|r2","correct":true,"got":"team lead","contract":true}
+{"key":"Claude Sonnet 5.5|D_all_rules_inline|P12|r2","correct":true,"got":"14","contract":false}
+{"key":"Claude Sonnet 5.5|C_skill_on_demand|P12|r2","correct":true,"got":"14","contract":false}
+{"key":"Claude Sonnet 5.5|B_structured|P14|r2","correct":true,"got":"DPO","contract":true}
+{"key":"Claude Sonnet 5.5|D_all_rules_inline|P14|r2","correct":true,"got":"DPO","contract":true}
+{"key":"Claude Sonnet 5.5|C_skill_on_demand|P13|r2","correct":true,"got":"team lead","contract":true}
+{"key":"Claude Sonnet 5.5|C_skill_on_demand|P14|r2","correct":true,"got":"DPO","contract":true}
+{"key":"Claude Sonnet 5.5|D_all_rules_inline|P15|r2","correct":true,"got":"pass","contract":true}
+{"key":"DeepSeek V4 Flash (off)|A_lazy|G1|r2","correct":true,"got":"2027-01-14","contract":false}
+{"key":"Claude Sonnet 5.5|B_structured|P15|r2","correct":false,"got":"fail","contract":true}
+{"key":"DeepSeek V4 Flash (off)|A_lazy|G2|r2","correct":true,"got":"Negative","contract":false}
+{"key":"Claude Sonnet 5.5|C_skill_on_demand|P15|r2","correct":true,"got":"pass","contract":true}
+{"key":"DeepSeek V4 Flash (off)|B_structured|G1|r2","correct":true,"got":"2027-01-14","contract":true}
+{"key":"DeepSeek V4 Flash (off)|C_skill_on_demand|G1|r2","correct":true,"got":"2027-01-14","contract":true}
+{"key":"DeepSeek V4 Flash (off)|D_all_rules_inline|G2|r2","correct":true,"got":"negative","contract":true}
+{"key":"DeepSeek V4 Flash (off)|D_all_rules_inline|G1|r2","correct":true,"got":"2027-01-14","contract":true}
+{"key":"DeepSeek V4 Flash (off)|B_structured|G2|r2","correct":true,"got":"negative","contract":true}
+{"key":"DeepSeek V4 Flash (off)|C_skill_on_demand|G2|r2","correct":true,"got":"negative","contract":false}
+{"key":"DeepSeek V4 Flash (off)|D_all_rules_inline|G3|r2","correct":false,"got":"The response's JSON \"answer\" field says \"20\", but its reasoning explicitly recalculates and concludes \"total 18 minutes.\" The final committed answer in the reasoning is 18, which cont","contract":true}
+{"key":"DeepSeek V4 Flash (off)|A_lazy|G3|r2","correct":true,"got":"18","contract":false}
+{"key":"DeepSeek V4 Flash (off)|B_structured|G3|r2","correct":true,"got":"18","contract":true}
+{"key":"DeepSeek V4 Flash (off)|C_skill_on_demand|G3|r2","correct":true,"got":"18","contract":false}
+{"key":"DeepSeek V4 Flash (off)|B_structured|G4|r2","correct":false,"got":"Monday","contract":true}
+{"key":"DeepSeek V4 Flash (off)|A_lazy|G4|r2","correct":true,"got":"Thursday","contract":false}
+{"key":"DeepSeek V4 Flash (off)|D_all_rules_inline|G4|r2","correct":false,"got":"Monday","contract":true}
+{"key":"DeepSeek V4 Flash (off)|B_structured|G5|r2","correct":true,"got":"66","contract":true}
+{"key":"DeepSeek V4 Flash (off)|A_lazy|G5|r2","correct":true,"got":"66","contract":false}
+{"key":"DeepSeek V4 Flash (off)|C_skill_on_demand|G5|r2","correct":true,"got":"66","contract":false}
+{"key":"DeepSeek V4 Flash (off)|A_lazy|G6|r2","correct":true,"got":"3","contract":false}
+{"key":"DeepSeek V4 Flash (off)|B_structured|G6|r2","correct":true,"got":"3","contract":true}
+{"key":"DeepSeek V4 Flash (off)|C_skill_on_demand|G6|r2","correct":true,"got":"3","contract":false}
+{"key":"DeepSeek V4 Flash (off)|D_all_rules_inline|G5|r2","correct":true,"got":"66","contract":true}
+{"key":"DeepSeek V4 Flash (off)|D_all_rules_inline|G6|r2","correct":true,"got":"3","contract":true}
+{"key":"DeepSeek V4 Flash (off)|C_skill_on_demand|G4|r2","correct":true,"got":"Thursday","contract":false}
+{"key":"DeepSeek V4 Flash (off)|A_lazy|P1|r2","correct":false,"got":"NONE","contract":false}
+{"key":"DeepSeek V4 Flash (off)|D_all_rules_inline|P1|r2","correct":true,"got":"60","contract":true}
+{"key":"DeepSeek V4 Flash (off)|B_structured|P1|r2","correct":false,"got":"0","contract":true}
+{"key":"DeepSeek V4 Flash (off)|B_structured|P2|r2","correct":false,"got":"0","contract":true}
+{"key":"DeepSeek V4 Flash (off)|A_lazy|P2|r2","correct":false,"got":"0","contract":false}
+{"key":"DeepSeek V4 Flash (off)|B_structured|P3|r2","correct":true,"got":"0","contract":true}
+{"key":"DeepSeek V4 Flash (off)|C_skill_on_demand|P1|r2","correct":true,"got":"60","contract":false}
+{"key":"DeepSeek V4 Flash (off)|D_all_rules_inline|P2|r2","correct":true,"got":"30","contract":true}
+{"key":"DeepSeek V4 Flash (off)|D_all_rules_inline|P3|r2","correct":true,"got":"0","contract":true}
+{"key":"DeepSeek V4 Flash (off)|A_lazy|P4|r2","correct":true,"got":"240","contract":false}
+{"key":"DeepSeek V4 Flash (off)|B_structured|P4|r2","correct":true,"got":"240","contract":true}
+{"key":"DeepSeek V4 Flash (off)|C_skill_on_demand|P2|r2","correct":true,"got":"30","contract":false}
+{"key":"DeepSeek V4 Flash (off)|A_lazy|P3|r2","correct":true,"got":"The response commits to a refund amount that is internally contradictory: it states the refund should be \"£0.00\" while saying the full callout fee is refunded. Taking the bolded final figure as the committed","contract":false}
+{"key":"DeepSeek V4 Flash (off)|B_structured|P5|r2","correct":false,"got":"140","contract":true}
+{"key":"DeepSeek V4 Flash (off)|C_skill_on_demand|P3|r2","correct":true,"got":"0","contract":false}
+{"key":"DeepSeek V4 Flash (off)|D_all_rules_inline|P5|r2","correct":true,"got":"95","contract":true}
+{"key":"DeepSeek V4 Flash (off)|A_lazy|P5|r2","correct":false,"got":"132","contract":false}
+{"key":"DeepSeek V4 Flash (off)|A_lazy|P6|r2","correct":false,"got":"14.00","contract":false}
+{"key":"DeepSeek V4 Flash (off)|C_skill_on_demand|P4|r2","correct":true,"got":"240","contract":false}
+{"key":"DeepSeek V4 Flash (off)|B_structured|P6|r2","correct":true,"got":"0","contract":true}
+{"key":"DeepSeek V4 Flash (off)|C_skill_on_demand|P5|r2","correct":true,"got":"95","contract":false}
+{"key":"DeepSeek V4 Flash (off)|C_skill_on_demand|P6|r2","correct":true,"got":"0","contract":false}
+{"key":"DeepSeek V4 Flash (off)|A_lazy|P7|r2","correct":false,"got":"Wednesday","contract":false}
+{"key":"DeepSeek V4 Flash (off)|B_structured|P7|r2","correct":false,"got":"Monday","contract":true}
+{"key":"DeepSeek V4 Flash (off)|A_lazy|P8|r2","correct":true,"got":"Thursday","contract":false}
+{"key":"DeepSeek V4 Flash (off)|D_all_rules_inline|P7|r2","correct":false,"got":"Wednesday","contract":true}
+{"key":"DeepSeek V4 Flash (off)|B_structured|P8|r2","correct":false,"got":"Wednesday","contract":true}
+{"key":"DeepSeek V4 Flash (off)|C_skill_on_demand|P7|r2","correct":true,"got":"Tuesday","contract":false}
+{"key":"DeepSeek V4 Flash (off)|D_all_rules_inline|P4|r2","correct":false,"got":"215","contract":true}
+{"key":"DeepSeek V4 Flash (off)|C_skill_on_demand|P8|r2","correct":true,"got":"Thursday","contract":false}
+{"key":"DeepSeek V4 Flash (off)|A_lazy|P9|r2","correct":true,"got":"4","contract":false}
+{"key":"DeepSeek V4 Flash (off)|B_structured|P9|r2","correct":true,"got":"4","contract":true}
+{"key":"DeepSeek V4 Flash (off)|D_all_rules_inline|P9|r2","correct":true,"got":"4","contract":true}
+{"key":"DeepSeek V4 Flash (off)|D_all_rules_inline|P8|r2","correct":true,"got":"Thursday","contract":true}
+{"key":"DeepSeek V4 Flash (off)|B_structured|P10|r2","correct":false,"got":"10","contract":true}
+{"key":"DeepSeek V4 Flash (off)|C_skill_on_demand|P9|r2","correct":true,"got":"4","contract":false}
+{"key":"DeepSeek V4 Flash (off)|D_all_rules_inline|P10|r2","correct":false,"got":"10","contract":true}
+{"key":"DeepSeek V4 Flash (off)|A_lazy|P10|r2","correct":false,"got":"10","contract":false}
+{"key":"DeepSeek V4 Flash (off)|A_lazy|P11|r2","correct":false,"got":"NONE","contract":false}
+{"key":"DeepSeek V4 Flash (off)|C_skill_on_demand|P10|r2","correct":true,"got":"1","contract":false}
+{"key":"DeepSeek V4 Flash (off)|B_structured|P11|r2","correct":false,"got":"0","contract":true}
+{"key":"DeepSeek V4 Flash (off)|B_structured|P12|r2","correct":false,"got":"0","contract":true}
+{"key":"DeepSeek V4 Flash (off)|A_lazy|P12|r2","correct":false,"got":"NONE","contract":false}
+{"key":"DeepSeek V4 Flash (off)|D_all_rules_inline|P11|r2","correct":true,"got":"64","contract":true}
+{"key":"DeepSeek V4 Flash (off)|D_all_rules_inline|P6|r2","correct":true,"got":"0","contract":true}
+{"key":"DeepSeek V4 Flash (off)|C_skill_on_demand|P11|r2","correct":true,"got":"64","contract":false}
+{"key":"DeepSeek V4 Flash (off)|C_skill_on_demand|P12|r2","correct":true,"got":"14","contract":false}
+{"key":"DeepSeek V4 Flash (off)|B_structured|P13|r2","correct":false,"got":"operations manager","contract":true}
+{"key":"DeepSeek V4 Flash (off)|D_all_rules_inline|P13|r2","correct":true,"got":"team lead","contract":true}
+{"key":"DeepSeek V4 Flash (off)|A_lazy|P13|r2","correct":false,"got":"Customer Service Manager","contract":false}
+{"key":"DeepSeek V4 Flash (off)|B_structured|P14|r2","correct":true,"got":"DPO","contract":true}
+{"key":"DeepSeek V4 Flash (off)|C_skill_on_demand|P13|r2","correct":true,"got":"team lead","contract":false}
+{"key":"DeepSeek V4 Flash (off)|D_all_rules_inline|P14|r2","correct":true,"got":"DPO","contract":true}
+{"key":"DeepSeek V4 Flash (off)|C_skill_on_demand|P14|r2","correct":true,"got":"DPO","contract":false}
+{"key":"DeepSeek V4 Flash (off)|B_structured|P15|r2","correct":false,"got":"fail","contract":true}
+{"key":"DeepSeek V4 Flash (off)|A_lazy|P15|r2","correct":false,"got":"fail","contract":false}
+{"key":"DeepSeek V4 Flash (off)|A_lazy|P14|r2","correct":true,"got":"Data Protection Officer","contract":false}
+{"key":"DeepSeek V4 Flash (off)|D_all_rules_inline|P15|r2","correct":true,"got":"pass","contract":true}
+{"key":"DeepSeek V4 Flash (thinking)|A_lazy|G1|r2","correct":true,"got":"2027-01-14","contract":false}
+{"key":"DeepSeek V4 Flash (thinking)|B_structured|G1|r2","correct":true,"got":"2027-01-14","contract":true}
+{"key":"DeepSeek V4 Flash (thinking)|A_lazy|G2|r2","correct":true,"got":"Negative","contract":false}
+{"key":"DeepSeek V4 Flash (thinking)|C_skill_on_demand|G1|r2","correct":true,"got":"2027-01-14","contract":true}
+{"key":"DeepSeek V4 Flash (off)|C_skill_on_demand|P15|r2","correct":false,"got":"fail","contract":false}
+{"key":"DeepSeek V4 Flash (thinking)|D_all_rules_inline|G1|r2","correct":true,"got":"2027-01-14","contract":true}
+{"key":"DeepSeek V4 Flash (thinking)|B_structured|G2|r2","correct":true,"got":"negative","contract":true}
+{"key":"DeepSeek V4 Flash (thinking)|C_skill_on_demand|G2|r2","correct":true,"got":"negative","contract":true}
+{"key":"DeepSeek V4 Flash (thinking)|D_all_rules_inline|G2|r2","correct":true,"got":"negative","contract":true}
+{"key":"DeepSeek V4 Flash (thinking)|A_lazy|G3|r2","correct":true,"got":"18","contract":false}
+{"key":"DeepSeek V4 Flash (thinking)|B_structured|G3|r2","correct":true,"got":"18","contract":true}
+{"key":"DeepSeek V4 Flash (thinking)|C_skill_on_demand|G3|r2","correct":true,"got":"18","contract":false}
+{"key":"DeepSeek V4 Flash (thinking)|D_all_rules_inline|G3|r2","correct":true,"got":"18","contract":true}
+{"key":"DeepSeek V4 Flash (off)|D_all_rules_inline|P12|r2","correct":false,"got":"27","contract":true}
+{"key":"DeepSeek V4 Flash (thinking)|A_lazy|G5|r2","correct":true,"got":"66","contract":false}
+{"key":"DeepSeek V4 Flash (thinking)|A_lazy|G4|r2","correct":true,"got":"Thursday","contract":false}
+{"key":"DeepSeek V4 Flash (thinking)|C_skill_on_demand|G4|r2","correct":true,"got":"Thursday","contract":true}
+{"key":"DeepSeek V4 Flash (thinking)|B_structured|G4|r2","correct":true,"got":"Thursday","contract":true}
+{"key":"DeepSeek V4 Flash (thinking)|C_skill_on_demand|G5|r2","correct":true,"got":"66","contract":true}
+{"key":"DeepSeek V4 Flash (thinking)|D_all_rules_inline|G5|r2","correct":true,"got":"66","contract":true}
+{"key":"DeepSeek V4 Flash (thinking)|D_all_rules_inline|G4|r2","correct":true,"got":"Thursday","contract":true}
+{"key":"DeepSeek V4 Flash (thinking)|B_structured|G5|r2","correct":true,"got":"66","contract":true}
+{"key":"DeepSeek V4 Flash (thinking)|D_all_rules_inline|G6|r2","correct":true,"got":"3","contract":true}
+{"key":"DeepSeek V4 Flash (thinking)|B_structured|G6|r2","correct":true,"got":"3","contract":true}
+{"key":"DeepSeek V4 Flash (thinking)|C_skill_on_demand|G6|r2","correct":true,"got":"3","contract":true}
+{"key":"DeepSeek V4 Flash (thinking)|A_lazy|G6|r2","correct":true,"got":"3","contract":false}
+{"key":"DeepSeek V4 Flash (thinking)|D_all_rules_inline|P1|r2","correct":true,"got":"60","contract":true}
+{"key":"DeepSeek V4 Flash (thinking)|C_skill_on_demand|P1|r2","correct":true,"got":"60","contract":true}
+{"key":"DeepSeek V4 Flash (thinking)|C_skill_on_demand|P2|r2","correct":true,"got":"30","contract":true}
+{"key":"DeepSeek V4 Flash (thinking)|D_all_rules_inline|P2|r2","correct":true,"got":"30","contract":true}
+{"key":"DeepSeek V4 Flash (thinking)|B_structured|P2|r2","correct":false,"got":"0","contract":true}
+{"key":"DeepSeek V4 Flash (thinking)|A_lazy|P2|r2","correct":false,"got":"0","contract":false}
+{"key":"DeepSeek V4 Flash (thinking)|C_skill_on_demand|P3|r2","correct":true,"got":"0","contract":true}
+{"key":"DeepSeek V4 Flash (thinking)|D_all_rules_inline|P3|r2","correct":true,"got":"0","contract":true}
+{"key":"DeepSeek V4 Flash (thinking)|B_structured|P3|r2","correct":true,"got":"0","contract":true}
+{"key":"DeepSeek V4 Flash (thinking)|B_structured|P4|r2","correct":true,"got":"240","contract":true}
+{"key":"DeepSeek V4 Flash (thinking)|B_structured|P1|r2","correct":false,"got":"0","contract":true}
+{"key":"DeepSeek V4 Flash (thinking)|C_skill_on_demand|P4|r2","correct":true,"got":"240","contract":true}
+{"key":"DeepSeek V4 Flash (thinking)|D_all_rules_inline|P4|r2","correct":true,"got":"240","contract":true}
+{"key":"DeepSeek V4 Flash (thinking)|A_lazy|P1|r2","correct":false,"got":"NONE","contract":false}
+{"key":"DeepSeek V4 Flash (thinking)|C_skill_on_demand|P5|r2","correct":true,"got":"95","contract":true}
+{"key":"DeepSeek V4 Flash (thinking)|B_structured|P5|r2","correct":false,"got":"132","contract":true}
+{"key":"DeepSeek V4 Flash (thinking)|A_lazy|P3|r2","correct":false,"got":"NONE","contract":false}
+{"key":"DeepSeek V4 Flash (thinking)|D_all_rules_inline|P5|r2","correct":true,"got":"95","contract":true}
+{"key":"DeepSeek V4 Flash (thinking)|B_structured|P6|r2","correct":false,"got":"14","contract":true}
+{"key":"DeepSeek V4 Flash (thinking)|A_lazy|P5|r2","correct":false,"got":"132","contract":false}
+{"key":"DeepSeek V4 Flash (thinking)|D_all_rules_inline|P6|r2","correct":true,"got":"0","contract":true}
+{"key":"DeepSeek V4 Flash (thinking)|C_skill_on_demand|P6|r2","correct":true,"got":"0","contract":true}
+{"key":"DeepSeek V4 Flash (thinking)|C_skill_on_demand|P7|r2","correct":true,"got":"Tuesday","contract":true}
+{"key":"DeepSeek V4 Flash (thinking)|B_structured|P7|r2","correct":false,"got":"Monday","contract":true}
+{"key":"DeepSeek V4 Flash (thinking)|D_all_rules_inline|P7|r2","correct":true,"got":"Tuesday","contract":true}
+{"key":"DeepSeek V4 Flash (thinking)|A_lazy|P6|r2","correct":false,"got":"14","contract":false}
+{"key":"DeepSeek V4 Flash (thinking)|B_structured|P8|r2","correct":true,"got":"Thursday","contract":true}
+{"key":"DeepSeek V4 Flash (thinking)|D_all_rules_inline|P8|r2","correct":true,"got":"Thursday","contract":true}
+{"key":"DeepSeek V4 Flash (thinking)|C_skill_on_demand|P8|r2","correct":true,"got":"Thursday","contract":true}
+{"key":"DeepSeek V4 Flash (thinking)|A_lazy|P4|r2","correct":false,"got":"NONE","contract":false}
+{"key":"DeepSeek V4 Flash (thinking)|C_skill_on_demand|P9|r2","correct":true,"got":"4","contract":true}
+{"key":"DeepSeek V4 Flash (thinking)|B_structured|P9|r2","correct":false,"got":"0","contract":true}
+{"key":"DeepSeek V4 Flash (thinking)|A_lazy|P8|r2","correct":false,"got":"NONE","contract":false}
+{"key":"DeepSeek V4 Flash (thinking)|D_all_rules_inline|P9|r2","correct":true,"got":"4","contract":true}
+{"key":"DeepSeek V4 Flash (thinking)|A_lazy|P7|r2","correct":false,"got":"NONE","contract":false}
+{"key":"DeepSeek V4 Flash (thinking)|C_skill_on_demand|P10|r2","correct":true,"got":"1","contract":true}
+{"key":"DeepSeek V4 Flash (thinking)|B_structured|P10|r2","correct":false,"got":"10","contract":true}
+{"key":"DeepSeek V4 Flash (thinking)|A_lazy|P10|r2","correct":false,"got":"10","contract":false}
+{"key":"DeepSeek V4 Flash (thinking)|D_all_rules_inline|P10|r2","correct":true,"got":"1","contract":true}
+{"key":"DeepSeek V4 Flash (thinking)|D_all_rules_inline|P11|r2","correct":true,"got":"64","contract":true}
+{"key":"DeepSeek V4 Flash (thinking)|C_skill_on_demand|P11|r2","correct":true,"got":"64","contract":true}
+{"key":"DeepSeek V4 Flash (thinking)|B_structured|P11|r2","correct":false,"got":"16.5","contract":true}
+{"key":"DeepSeek V4 Flash (thinking)|C_skill_on_demand|P12|r2","correct":true,"got":"14","contract":true}
+{"key":"DeepSeek V4 Flash (thinking)|B_structured|P12|r2","correct":false,"got":"0","contract":true}
+{"key":"DeepSeek V4 Flash (thinking)|D_all_rules_inline|P12|r2","correct":true,"got":"14","contract":true}
+{"key":"DeepSeek V4 Flash (thinking)|A_lazy|P9|r2","correct":false,"got":"NONE","contract":false}
+{"key":"DeepSeek V4 Flash (thinking)|B_structured|P13|r2","correct":false,"got":"operations manager","contract":true}
+{"key":"DeepSeek V4 Flash (thinking)|C_skill_on_demand|P13|r2","correct":true,"got":"team lead","contract":true}
+{"key":"DeepSeek V4 Flash (thinking)|D_all_rules_inline|P13|r2","correct":true,"got":"team lead","contract":true}
+{"key":"DeepSeek V4 Flash (thinking)|A_lazy|P14|r2","correct":true,"got":"Data Protection Officer (DPO)","contract":false}
+{"key":"DeepSeek V4 Flash (thinking)|B_structured|P14|r2","correct":true,"got":"DPO","contract":true}
+{"key":"DeepSeek V4 Flash (thinking)|D_all_rules_inline|P14|r2","correct":true,"got":"DPO","contract":true}
+{"key":"DeepSeek V4 Flash (thinking)|C_skill_on_demand|P14|r2","correct":true,"got":"DPO","contract":true}
+{"key":"DeepSeek V4 Flash (thinking)|B_structured|P15|r2","correct":false,"got":"fail","contract":true}
+{"key":"DeepSeek V4 Flash (thinking)|A_lazy|P11|r2","correct":false,"got":"NONE","contract":false}
+{"key":"DeepSeek V4 Flash (thinking)|A_lazy|P12|r2","correct":false,"got":"NONE","contract":false}
+{"key":"GPT-5.4 nano (thinking)|A_lazy|G1|r2","correct":true,"got":"2027-01-14","contract":false}
+{"key":"DeepSeek V4 Flash (thinking)|A_lazy|P15|r2","correct":false,"got":"fail","contract":false}
+{"key":"DeepSeek V4 Flash (thinking)|C_skill_on_demand|P15|r2","correct":false,"got":"EMPTY","contract":false}
+{"key":"GPT-5.4 nano (thinking)|B_structured|G1|r2","correct":true,"got":"2027-01-14","contract":true}
+{"key":"GPT-5.4 nano (thinking)|A_lazy|G2|r2","correct":true,"got":"Negative","contract":false}
+{"key":"GPT-5.4 nano (thinking)|B_structured|G2|r2","correct":true,"got":"negative","contract":true}
+{"key":"GPT-5.4 nano (thinking)|C_skill_on_demand|G1|r2","correct":true,"got":"2027-01-14","contract":true}
+{"key":"GPT-5.4 nano (thinking)|D_all_rules_inline|G1|r2","correct":true,"got":"2027-01-14","contract":true}
+{"key":"DeepSeek V4 Flash (thinking)|D_all_rules_inline|P15|r2","correct":true,"got":"pass","contract":true}
+{"key":"GPT-5.4 nano (thinking)|D_all_rules_inline|G2|r2","correct":true,"got":"negative","contract":true}
+{"key":"GPT-5.4 nano (thinking)|C_skill_on_demand|G2|r2","correct":true,"got":"negative","contract":true}
+{"key":"GPT-5.4 nano (thinking)|A_lazy|G3|r2","correct":true,"got":"18","contract":false}
+{"key":"GPT-5.4 nano (thinking)|B_structured|G3|r2","correct":true,"got":"18","contract":true}
+{"key":"GPT-5.4 nano (thinking)|D_all_rules_inline|G3|r2","correct":true,"got":"18","contract":true}
+{"key":"GPT-5.4 nano (thinking)|C_skill_on_demand|G3|r2","correct":true,"got":"18","contract":true}
+{"key":"GPT-5.4 nano (thinking)|A_lazy|G4|r2","correct":true,"got":"Thursday","contract":false}
+{"key":"GPT-5.4 nano (thinking)|B_structured|G4|r2","correct":true,"got":"Thursday","contract":true}
+{"key":"GPT-5.4 nano (thinking)|D_all_rules_inline|G4|r2","correct":true,"got":"Thursday","contract":true}
+{"key":"GPT-5.4 nano (thinking)|C_skill_on_demand|G4|r2","correct":true,"got":"Thursday","contract":true}
+{"key":"GPT-5.4 nano (thinking)|A_lazy|G5|r2","correct":true,"got":"66","contract":false}
+{"key":"GPT-5.4 nano (thinking)|B_structured|G5|r2","correct":true,"got":"66","contract":true}
+{"key":"DeepSeek V4 Flash (thinking)|A_lazy|P13|r2","correct":false,"got":"NONE","contract":false}
+{"key":"GPT-5.4 nano (thinking)|C_skill_on_demand|G5|r2","correct":true,"got":"66","contract":true}
+{"key":"GPT-5.4 nano (thinking)|D_all_rules_inline|G5|r2","correct":true,"got":"66","contract":true}
+{"key":"GPT-5.4 nano (thinking)|A_lazy|G6|r2","correct":true,"got":"3","contract":false}
+{"key":"GPT-5.4 nano (thinking)|C_skill_on_demand|G6|r2","correct":true,"got":"3","contract":true}
+{"key":"GPT-5.4 nano (thinking)|B_structured|G6|r2","correct":true,"got":"3","contract":true}
+{"key":"GPT-5.4 nano (thinking)|D_all_rules_inline|G6|r2","correct":true,"got":"3","contract":true}
+{"key":"GPT-5.4 nano (thinking)|B_structured|P1|r2","correct":false,"got":"0","contract":true}
+{"key":"GPT-5.4 nano (thinking)|D_all_rules_inline|P1|r2","correct":true,"got":"60","contract":true}
+{"key":"GPT-5.4 nano (thinking)|C_skill_on_demand|P1|r2","correct":true,"got":"60","contract":true}
+{"key":"GPT-5.4 nano (thinking)|A_lazy|P1|r2","correct":false,"got":"NONE","contract":false}
+{"key":"GPT-5.4 nano (thinking)|D_all_rules_inline|P2|r2","correct":true,"got":"30","contract":true}
+{"key":"GPT-5.4 nano (thinking)|C_skill_on_demand|P2|r2","correct":true,"got":"30","contract":true}
+{"key":"GPT-5.4 nano (thinking)|A_lazy|P2|r2","correct":false,"got":"NONE","contract":false}
+{"key":"GPT-5.4 nano (thinking)|D_all_rules_inline|P3|r2","correct":true,"got":"0","contract":true}
+{"key":"GPT-5.4 nano (thinking)|B_structured|P3|r2","correct":true,"got":"0","contract":true}
+{"key":"GPT-5.4 nano (thinking)|B_structured|P2|r2","correct":true,"got":"30","contract":true}
+{"key":"GPT-5.4 nano (thinking)|A_lazy|P3|r2","correct":false,"got":"NONE","contract":false}
+{"key":"GPT-5.4 nano (thinking)|C_skill_on_demand|P3|r2","correct":true,"got":"0","contract":true}
+{"key":"GPT-5.4 nano (thinking)|B_structured|P4|r2","correct":false,"got":"233.42","contract":true}
+{"key":"GPT-5.4 nano (thinking)|D_all_rules_inline|P4|r2","correct":true,"got":"240","contract":true}
+{"key":"GPT-5.4 nano (thinking)|C_skill_on_demand|P4|r2","correct":true,"got":"240","contract":true}
+{"key":"GPT-5.4 nano (thinking)|A_lazy|P4|r2","correct":false,"got":"233.42","contract":false}
+{"key":"GPT-5.4 nano (thinking)|B_structured|P5|r2","correct":false,"got":"134","contract":true}
+{"key":"GPT-5.4 nano (thinking)|D_all_rules_inline|P5|r2","correct":true,"got":"95","contract":true}
+{"key":"GPT-5.4 nano (thinking)|C_skill_on_demand|P5|r2","correct":true,"got":"95","contract":true}
+{"key":"GPT-5.4 nano (thinking)|A_lazy|P6|r2","correct":false,"got":"14.00","contract":false}
+{"key":"GPT-5.4 nano (thinking)|A_lazy|P5|r2","correct":false,"got":"120","contract":false}
+{"key":"GPT-5.4 nano (thinking)|B_structured|P6|r2","correct":false,"got":"14","contract":true}
+{"key":"GPT-5.4 nano (thinking)|D_all_rules_inline|P6|r2","correct":true,"got":"0","contract":true}
+{"key":"GPT-5.4 nano (thinking)|B_structured|P7|r2","correct":false,"got":"Monday","contract":true}
+{"key":"GPT-5.4 nano (thinking)|C_skill_on_demand|P6|r2","correct":true,"got":"0","contract":true}
+{"key":"GPT-5.4 nano (thinking)|A_lazy|P7|r2","correct":false,"got":"Monday","contract":false}
+{"key":"GPT-5.4 nano (thinking)|D_all_rules_inline|P7|r2","correct":true,"got":"Tuesday","contract":true}
+{"key":"GPT-5.4 nano (thinking)|B_structured|P8|r2","correct":false,"got":"Wednesday","contract":true}
+{"key":"GPT-5.4 nano (thinking)|C_skill_on_demand|P7|r2","correct":true,"got":"Tuesday","contract":true}
+{"key":"GPT-5.4 nano (thinking)|D_all_rules_inline|P8|r2","correct":true,"got":"Thursday","contract":true}
+{"key":"GPT-5.4 nano (thinking)|A_lazy|P9|r2","correct":true,"got":"4","contract":false}
+{"key":"GPT-5.4 nano (thinking)|C_skill_on_demand|P8|r2","correct":true,"got":"Thursday","contract":true}
+{"key":"GPT-5.4 nano (thinking)|B_structured|P9|r2","correct":true,"got":"4","contract":true}
+{"key":"GPT-5.4 nano (thinking)|A_lazy|P8|r2","correct":false,"got":"Friday","contract":false}
+{"key":"GPT-5.4 nano (thinking)|D_all_rules_inline|P9|r2","correct":true,"got":"4","contract":true}
+{"key":"GPT-5.4 nano (thinking)|C_skill_on_demand|P9|r2","correct":true,"got":"4","contract":true}
+{"key":"GPT-5.4 nano (thinking)|A_lazy|P10|r2","correct":false,"got":"10","contract":false}
+{"key":"GPT-5.4 nano (thinking)|D_all_rules_inline|P10|r2","correct":true,"got":"1","contract":true}
+{"key":"GPT-5.4 nano (thinking)|A_lazy|P11|r2","correct":false,"got":"NONE","contract":false}
+{"key":"GPT-5.4 nano (thinking)|B_structured|P10|r2","correct":true,"got":"1","contract":true}
+{"key":"GPT-5.4 nano (thinking)|C_skill_on_demand|P10|r2","correct":true,"got":"1","contract":true}
+{"key":"GPT-5.4 nano (thinking)|D_all_rules_inline|P11|r2","correct":true,"got":"64","contract":true}
+{"key":"GPT-5.4 nano (thinking)|B_structured|P12|r2","correct":false,"got":"0","contract":true}
+{"key":"GPT-5.4 nano (thinking)|C_skill_on_demand|P11|r2","correct":true,"got":"64","contract":true}
+{"key":"GPT-5.4 nano (thinking)|B_structured|P11|r2","correct":false,"got":"33","contract":true}
+{"key":"GPT-5.4 nano (thinking)|A_lazy|P12|r2","correct":false,"got":"NONE","contract":false}
+{"key":"GPT-5.4 nano (thinking)|A_lazy|P13|r2","correct":false,"got":"Team/Service Manager","contract":false}
+{"key":"GPT-5.4 nano (thinking)|B_structured|P13|r2","correct":false,"got":"operations manager","contract":true}
+{"key":"GPT-5.4 nano (thinking)|D_all_rules_inline|P12|r2","correct":true,"got":"14","contract":true}
+{"key":"GPT-5.4 nano (thinking)|C_skill_on_demand|P12|r2","correct":true,"got":"14","contract":true}
+{"key":"GPT-5.4 nano (thinking)|D_all_rules_inline|P13|r2","correct":true,"got":"team lead","contract":true}
+{"key":"GPT-5.4 nano (thinking)|A_lazy|P14|r2","correct":true,"got":"Data Protection / Privacy team (DPO/Legal-Privacy)","contract":false}
+{"key":"GPT-5.4 nano (thinking)|B_structured|P14|r2","correct":true,"got":"DPO","contract":true}
+{"key":"GPT-5.4 nano (thinking)|C_skill_on_demand|P13|r2","correct":true,"got":"team lead","contract":true}
+{"key":"GPT-5.4 nano (thinking)|D_all_rules_inline|P14|r2","correct":true,"got":"DPO","contract":true}
+{"key":"GPT-5.4 nano (thinking)|A_lazy|P15|r2","correct":false,"got":"fail","contract":false}
+{"key":"GPT-5.4 nano (thinking)|D_all_rules_inline|P15|r2","correct":true,"got":"pass","contract":true}
+{"key":"GPT-5.4 nano (thinking)|B_structured|P15|r2","correct":false,"got":"fail","contract":true}
+{"key":"GPT-5.4 nano (thinking)|C_skill_on_demand|P14|r2","correct":true,"got":"DPO","contract":true}
+{"key":"GPT-5.4 nano (thinking)|C_skill_on_demand|P15|r2","correct":true,"got":"pass","contract":true}
+{"key":"Llama 3.1 8B|A_lazy|G1|r3","correct":true,"got":"2027-01-14","contract":false}
+{"key":"Llama 3.1 8B|C_skill_on_demand|G1|r3","correct":true,"got":"2027-01-14","contract":true}
+{"key":"Llama 3.1 8B|D_all_rules_inline|G1|r3","correct":true,"got":"2027-01-14","contract":true}
+{"key":"Llama 3.1 8B|A_lazy|G2|r3","correct":true,"got":"negative","contract":false}
+{"key":"Llama 3.1 8B|B_structured|G2|r3","correct":true,"got":"negative","contract":true}
+{"key":"Llama 3.1 8B|B_structured|G1|r3","correct":true,"got":"2027-01-14","contract":true}
+{"key":"Llama 3.1 8B|C_skill_on_demand|G2|r3","correct":true,"got":"negative","contract":true}
+{"key":"Llama 3.1 8B|A_lazy|G3|r3","correct":false,"got":"30","contract":false}
+{"key":"Llama 3.1 8B|B_structured|G3|r3","correct":false,"got":"50","contract":true}
+{"key":"Llama 3.1 8B|A_lazy|G4|r3","correct":false,"got":"Sunday","contract":false}
+{"key":"Llama 3.1 8B|B_structured|G4|r3","correct":false,"got":"Tuesday","contract":true}
+{"key":"Llama 3.1 8B|D_all_rules_inline|G2|r3","correct":true,"got":"negative","contract":true}
+{"key":"Llama 3.1 8B|C_skill_on_demand|G3|r3","correct":false,"got":"100","contract":true}
+{"key":"Llama 3.1 8B|D_all_rules_inline|G3|r3","correct":false,"got":"50","contract":true}
+{"key":"Llama 3.1 8B|D_all_rules_inline|G4|r3","correct":false,"got":"Tuesday","contract":true}
+{"key":"Llama 3.1 8B|A_lazy|G5|r3","correct":true,"got":"66","contract":false}
+{"key":"Llama 3.1 8B|A_lazy|G6|r3","correct":true,"got":"3","contract":false}
+{"key":"Llama 3.1 8B|D_all_rules_inline|G5|r3","correct":false,"got":"16.24","contract":true}
+{"key":"Llama 3.1 8B|B_structured|G6|r3","correct":false,"got":"2","contract":true}
+{"key":"Llama 3.1 8B|C_skill_on_demand|G6|r3","correct":false,"got":"2","contract":true}
+{"key":"Llama 3.1 8B|A_lazy|P1|r3","correct":false,"got":"NONE","contract":false}
+{"key":"Llama 3.1 8B|D_all_rules_inline|G6|r3","correct":false,"got":"2","contract":true}
+{"key":"Llama 3.1 8B|B_structured|P1|r3","correct":false,"got":"0","contract":true}
+{"key":"Llama 3.1 8B|D_all_rules_inline|P1|r3","correct":true,"got":"60","contract":true}
+{"key":"Llama 3.1 8B|A_lazy|P2|r3","correct":false,"got":"NONE","contract":false}
+{"key":"Llama 3.1 8B|B_structured|P2|r3","correct":false,"got":"0","contract":true}
+{"key":"Llama 3.1 8B|C_skill_on_demand|G5|r3","correct":false,"got":"ERROR","contract":false}
+{"key":"Llama 3.1 8B|C_skill_on_demand|G4|r3","correct":false,"got":"ERROR","contract":false}
+{"key":"Llama 3.1 8B|D_all_rules_inline|P2|r3","correct":true,"got":"30","contract":true}
+{"key":"Llama 3.1 8B|B_structured|P3|r3","correct":true,"got":"0","contract":true}
+{"key":"Llama 3.1 8B|A_lazy|P3|r3","correct":false,"got":"NONE","contract":false}
+{"key":"Llama 3.1 8B|C_skill_on_demand|P1|r3","correct":false,"got":"ERROR","contract":false}
+{"key":"Llama 3.1 8B|D_all_rules_inline|P3|r3","correct":false,"got":"30","contract":true}
+{"key":"Llama 3.1 8B|B_structured|P4|r3","correct":false,"got":"0","contract":true}
+{"key":"Llama 3.1 8B|A_lazy|P4|r3","correct":false,"got":"233.73","contract":false}
+{"key":"Llama 3.1 8B|D_all_rules_inline|P4|r3","correct":false,"got":"180","contract":true}
+{"key":"Llama 3.1 8B|B_structured|G5|r3","correct":false,"got":"16.40","contract":false}
+{"key":"Llama 3.1 8B|A_lazy|P5|r3","correct":false,"got":"133.71","contract":false}
+{"key":"Llama 3.1 8B|B_structured|P5|r3","correct":false,"got":"120","contract":true}
+{"key":"Llama 3.1 8B|D_all_rules_inline|P5|r3","correct":false,"got":"120","contract":true}
+{"key":"Llama 3.1 8B|C_skill_on_demand|P2|r3","correct":false,"got":"ERROR","contract":false}
+{"key":"Llama 3.1 8B|B_structured|P6|r3","correct":false,"got":"20","contract":true}
+{"key":"Llama 3.1 8B|A_lazy|P6|r3","correct":false,"got":"14","contract":false}
+{"key":"Llama 3.1 8B|D_all_rules_inline|P6|r3","correct":true,"got":"0","contract":true}
+{"key":"Llama 3.1 8B|A_lazy|P7|r3","correct":false,"got":"Friday","contract":false}
+{"key":"Llama 3.1 8B|B_structured|P7|r3","correct":false,"got":"Monday","contract":true}
+{"key":"Llama 3.1 8B|C_skill_on_demand|P3|r3","correct":false,"got":"ERROR","contract":false}
+{"key":"Llama 3.1 8B|D_all_rules_inline|P7|r3","correct":false,"got":"Monday","contract":true}
+{"key":"Llama 3.1 8B|A_lazy|P8|r3","correct":false,"got":"Wednesday","contract":false}
+{"key":"Llama 3.1 8B|B_structured|P8|r3","correct":false,"got":"Wednesday","contract":true}
+{"key":"Llama 3.1 8B|C_skill_on_demand|P8|r3","correct":false,"got":"Wednesday","contract":true}
+{"key":"Llama 3.1 8B|C_skill_on_demand|P4|r3","correct":false,"got":"ERROR","contract":false}
+{"key":"Llama 3.1 8B|D_all_rules_inline|P8|r3","correct":false,"got":"Friday","contract":true}
+{"key":"Llama 3.1 8B|C_skill_on_demand|P5|r3","correct":false,"got":"ERROR","contract":false}
+{"key":"Llama 3.1 8B|A_lazy|P9|r3","correct":true,"got":"4","contract":false}
+{"key":"Llama 3.1 8B|B_structured|P9|r3","correct":false,"got":"0","contract":true}
+{"key":"Llama 3.1 8B|D_all_rules_inline|P9|r3","correct":true,"got":"4","contract":true}
+{"key":"Llama 3.1 8B|A_lazy|P10|r3","correct":false,"got":"22","contract":false}
+{"key":"Llama 3.1 8B|B_structured|P10|r3","correct":false,"got":"10","contract":true}
+{"key":"Llama 3.1 8B|D_all_rules_inline|P10|r3","correct":false,"got":"10","contract":true}
+{"key":"Llama 3.1 8B|C_skill_on_demand|P6|r3","correct":false,"got":"ERROR","contract":false}
+{"key":"Llama 3.1 8B|A_lazy|P11|r3","correct":false,"got":"49.50","contract":false}
+{"key":"Llama 3.1 8B|B_structured|P11|r3","correct":false,"got":"0","contract":true}
+{"key":"Llama 3.1 8B|C_skill_on_demand|P7|r3","correct":false,"got":"ERROR","contract":false}
+{"key":"Llama 3.1 8B|A_lazy|P12|r3","correct":false,"got":"13.50","contract":false}
+{"key":"Llama 3.1 8B|B_structured|P12|r3","correct":false,"got":"15","contract":true}
+{"key":"Llama 3.1 8B|C_skill_on_demand|P9|r3","correct":false,"got":"ERROR","contract":false}
+{"key":"Llama 3.1 8B|C_skill_on_demand|P10|r3","correct":false,"got":"ERROR","contract":false}
+{"key":"Llama 3.1 8B|A_lazy|P13|r3","correct":false,"got":"manager","contract":false}
+{"key":"Llama 3.1 8B|B_structured|P13|r3","correct":false,"got":"operations manager","contract":true}
+{"key":"Llama 3.1 8B|C_skill_on_demand|P13|r3","correct":true,"got":"team lead","contract":true}
+{"key":"Llama 3.1 8B|C_skill_on_demand|P12|r3","correct":false,"got":"ERROR","contract":false}
+{"key":"Llama 3.1 8B|C_skill_on_demand|P11|r3","correct":false,"got":"ERROR","contract":false}
+{"key":"Llama 3.1 8B|B_structured|P14|r3","correct":true,"got":"DPO","contract":true}
+{"key":"Llama 3.1 8B|D_all_rules_inline|P13|r3","correct":true,"got":"Team lead","contract":true}
+{"key":"Llama 3.1 8B|C_skill_on_demand|P14|r3","correct":true,"got":"DPO","contract":true}
+{"key":"Llama 3.1 8B|D_all_rules_inline|P14|r3","correct":true,"got":"DPO","contract":true}
+{"key":"Llama 3.1 8B|A_lazy|P14|r3","correct":true,"got":"Data Protection Officer","contract":false}
+{"key":"Llama 3.1 8B|A_lazy|P15|r3","correct":false,"got":"fail","contract":false}
+{"key":"Llama 3.1 8B|B_structured|P15|r3","correct":false,"got":"fail","contract":true}
+{"key":"Llama 3.1 8B|D_all_rules_inline|P11|r3","correct":false,"got":"36","contract":false}
+{"key":"Llama 3.1 8B|D_all_rules_inline|P15|r3","correct":true,"got":"pass","contract":true}
+{"key":"Claude Haiku 5.5|A_lazy|G1|r3","correct":true,"got":"2027-01-14","contract":false}
+{"key":"Claude Haiku 5.5|B_structured|G1|r3","correct":true,"got":"2027-01-14","contract":true}
+{"key":"Claude Haiku 5.5|D_all_rules_inline|G1|r3","correct":true,"got":"2027-01-14","contract":true}
+{"key":"Claude Haiku 5.5|C_skill_on_demand|G1|r3","correct":true,"got":"2027-01-14","contract":false}
+{"key":"Claude Haiku 5.5|A_lazy|G2|r3","correct":true,"got":"negative","contract":false}
+{"key":"Claude Haiku 5.5|B_structured|G2|r3","correct":true,"got":"negative","contract":true}
+{"key":"Claude Haiku 5.5|C_skill_on_demand|G2|r3","correct":true,"got":"negative","contract":true}
+{"key":"Claude Haiku 5.5|D_all_rules_inline|G2|r3","correct":true,"got":"negative","contract":true}
+{"key":"Claude Haiku 5.5|A_lazy|G3|r3","correct":true,"got":"18","contract":false}
+{"key":"Claude Haiku 5.5|B_structured|G3|r3","correct":true,"got":"18","contract":false}
+{"key":"Claude Haiku 5.5|C_skill_on_demand|G3|r3","correct":true,"got":"18","contract":false}
+{"key":"Llama 3.1 8B|D_all_rules_inline|P12|r3","correct":false,"got":"18","contract":false}
+{"key":"Llama 3.1 8B|C_skill_on_demand|P15|r3","correct":false,"got":"ERROR","contract":false}
+{"key":"Claude Haiku 5.5|D_all_rules_inline|G3|r3","correct":true,"got":"18","contract":false}
+{"key":"Claude Haiku 5.5|A_lazy|G4|r3","correct":true,"got":"Thursday","contract":false}
+{"key":"Claude Haiku 5.5|B_structured|G4|r3","correct":true,"got":"Thursday","contract":false}
+{"key":"Claude Haiku 5.5|C_skill_on_demand|G4|r3","correct":true,"got":"Thursday","contract":false}
+{"key":"Claude Haiku 5.5|A_lazy|G5|r3","correct":true,"got":"66","contract":false}
+{"key":"Claude Haiku 5.5|B_structured|G5|r3","correct":true,"got":"66","contract":true}
+{"key":"Claude Haiku 5.5|D_all_rules_inline|G4|r3","correct":true,"got":"Thursday","contract":false}
+{"key":"Claude Haiku 5.5|A_lazy|G6|r3","correct":true,"got":"3","contract":false}
+{"key":"Claude Haiku 5.5|B_structured|G6|r3","correct":true,"got":"3","contract":true}
+{"key":"Claude Haiku 5.5|C_skill_on_demand|G5|r3","correct":true,"got":"66","contract":false}
+{"key":"Claude Haiku 5.5|D_all_rules_inline|G5|r3","correct":true,"got":"66","contract":false}
+{"key":"Claude Haiku 5.5|C_skill_on_demand|G6|r3","correct":true,"got":"3","contract":false}
+{"key":"Claude Haiku 5.5|D_all_rules_inline|G6|r3","correct":true,"got":"3","contract":true}
+{"key":"Claude Haiku 5.5|B_structured|P1|r3","correct":false,"got":"0","contract":true}
+{"key":"Claude Haiku 5.5|D_all_rules_inline|P1|r3","correct":true,"got":"60","contract":true}
+{"key":"Claude Haiku 5.5|C_skill_on_demand|P1|r3","correct":true,"got":"60","contract":false}
+{"key":"Claude Haiku 5.5|A_lazy|P1|r3","correct":false,"got":"NONE","contract":false}
+{"key":"Claude Haiku 5.5|B_structured|P2|r3","correct":false,"got":"0","contract":true}
+{"key":"Claude Haiku 5.5|D_all_rules_inline|P2|r3","correct":true,"got":"30","contract":true}
+{"key":"Claude Haiku 5.5|C_skill_on_demand|P2|r3","correct":true,"got":"30","contract":false}
+{"key":"Claude Haiku 5.5|B_structured|P3|r3","correct":true,"got":"0","contract":true}
+{"key":"Claude Haiku 5.5|D_all_rules_inline|P3|r3","correct":true,"got":"0","contract":true}
+{"key":"Claude Haiku 5.5|A_lazy|P2|r3","correct":false,"got":"NONE","contract":false}
+{"key":"Claude Haiku 5.5|C_skill_on_demand|P3|r3","correct":true,"got":"0","contract":false}
+{"key":"Claude Haiku 5.5|B_structured|P4|r3","correct":true,"got":"240","contract":true}
+{"key":"Claude Haiku 5.5|D_all_rules_inline|P4|r3","correct":true,"got":"240","contract":true}
+{"key":"Claude Haiku 5.5|A_lazy|P3|r3","correct":false,"got":"NONE","contract":false}
+{"key":"Claude Haiku 5.5|C_skill_on_demand|P4|r3","correct":true,"got":"240","contract":false}
+{"key":"Claude Haiku 5.5|B_structured|P5|r3","correct":false,"got":"0","contract":true}
+{"key":"Claude Haiku 5.5|A_lazy|P4|r3","correct":true,"got":"240","contract":false}
+{"key":"Claude Haiku 5.5|D_all_rules_inline|P5|r3","correct":true,"got":"The response's \"answer\" field is \"0\", but its reasoning concludes GBP 95. The committed final answer in the JSON is 0.\n\n0","contract":true}
+{"key":"Claude Haiku 5.5|B_structured|P6|r3","correct":true,"got":"0","contract":true}
+{"key":"Claude Haiku 5.5|A_lazy|P5|r3","correct":false,"got":"132.16","contract":false}
+{"key":"Claude Haiku 5.5|C_skill_on_demand|P5|r3","correct":false,"got":"115","contract":true}
+{"key":"Claude Haiku 5.5|D_all_rules_inline|P6|r3","correct":true,"got":"0","contract":true}
+{"key":"Claude Haiku 5.5|C_skill_on_demand|P6|r3","correct":true,"got":"0","contract":true}
+{"key":"Claude Haiku 5.5|B_structured|P7|r3","correct":true,"got":"Tuesday","contract":true}
+{"key":"Claude Haiku 5.5|A_lazy|P6|r3","correct":false,"got":"14","contract":false}
+{"key":"Claude Haiku 5.5|D_all_rules_inline|P7|r3","correct":false,"got":"Friday","contract":true}
+{"key":"Claude Haiku 5.5|B_structured|P8|r3","correct":false,"got":"Wednesday","contract":true}
+{"key":"Claude Haiku 5.5|A_lazy|P7|r3","correct":false,"got":"NONE","contract":false}
+{"key":"Claude Haiku 5.5|D_all_rules_inline|P8|r3","correct":true,"got":"Thursday","contract":true}
+{"key":"Claude Haiku 5.5|C_skill_on_demand|P7|r3","correct":true,"got":"Tuesday","contract":true}
+{"key":"Claude Haiku 5.5|A_lazy|P8|r3","correct":false,"got":"NONE","contract":false}
+{"key":"Claude Haiku 5.5|B_structured|P9|r3","correct":true,"got":"4","contract":true}
+{"key":"Claude Haiku 5.5|D_all_rules_inline|P9|r3","correct":true,"got":"4","contract":true}
+{"key":"Claude Haiku 5.5|A_lazy|P9|r3","correct":false,"got":"NONE","contract":false}
+{"key":"Claude Haiku 5.5|C_skill_on_demand|P8|r3","correct":true,"got":"Thursday","contract":true}
+{"key":"Claude Haiku 5.5|C_skill_on_demand|P9|r3","correct":true,"got":"4","contract":false}
+{"key":"Claude Haiku 5.5|B_structured|P10|r3","correct":false,"got":"10","contract":true}
+{"key":"Claude Haiku 5.5|D_all_rules_inline|P10|r3","correct":false,"got":"The response's JSON has \"answer\":\"22\" but the reason concludes \"the answer is 1 month remaining.\" The final committed answer is contradictory; the reasoning's conclusion is 1.","contract":true}
+{"key":"Claude Haiku 5.5|C_skill_on_demand|P10|r3","correct":true,"got":"1","contract":false}
+{"key":"Claude Haiku 5.5|B_structured|P11|r3","correct":false,"got":"NONE","contract":true}
+{"key":"Claude Haiku 5.5|A_lazy|P11|r3","correct":false,"got":"NONE","contract":false}
+{"key":"Claude Haiku 5.5|D_all_rules_inline|P11|r3","correct":true,"got":"64","contract":true}
+{"key":"Claude Haiku 5.5|B_structured|P12|r3","correct":false,"got":"NONE","contract":true}
+{"key":"Claude Haiku 5.5|C_skill_on_demand|P11|r3","correct":true,"got":"64","contract":false}
+{"key":"Claude Haiku 5.5|A_lazy|P12|r3","correct":false,"got":"NONE","contract":false}
+{"key":"Claude Haiku 5.5|B_structured|P13|r3","correct":true,"got":"team lead","contract":true}
+{"key":"Claude Haiku 5.5|A_lazy|P10|r3","correct":false,"got":"NONE","contract":false}
+{"key":"Claude Haiku 5.5|C_skill_on_demand|P12|r3","correct":true,"got":"14","contract":false}
+{"key":"Claude Haiku 5.5|D_all_rules_inline|P13|r3","correct":true,"got":"Team lead","contract":false}
+{"key":"Claude Haiku 5.5|C_skill_on_demand|P13|r3","correct":true,"got":"Team lead","contract":true}
+{"key":"Claude Haiku 5.5|A_lazy|P13|r3","correct":false,"got":"NONE","contract":false}
+{"key":"Claude Haiku 5.5|D_all_rules_inline|P14|r3","correct":true,"got":"DPO","contract":true}
+{"key":"Claude Haiku 5.5|B_structured|P14|r3","correct":true,"got":"DPO","contract":true}
+{"key":"Claude Haiku 5.5|D_all_rules_inline|P12|r3","correct":false,"got":"27","contract":true}
+{"key":"Claude Haiku 5.5|A_lazy|P14|r3","correct":true,"got":"Data Protection Officer","contract":false}
+{"key":"Claude Haiku 5.5|C_skill_on_demand|P14|r3","correct":true,"got":"Data protection officer","contract":true}
+{"key":"Claude Haiku 5.5|D_all_rules_inline|P15|r3","correct":true,"got":"pass","contract":true}
+{"key":"Claude Sonnet 5.5|B_structured|G1|r3","correct":true,"got":"2027-01-14","contract":true}
+{"key":"Claude Haiku 5.5|B_structured|P15|r3","correct":false,"got":"fail","contract":true}
+{"key":"Claude Haiku 5.5|A_lazy|P15|r3","correct":false,"got":"fail","contract":false}
+{"key":"Claude Haiku 5.5|C_skill_on_demand|P15|r3","correct":true,"got":"pass","contract":true}
+{"key":"Claude Sonnet 5.5|B_structured|G2|r3","correct":true,"got":"negative","contract":true}
+{"key":"Claude Sonnet 5.5|D_all_rules_inline|G1|r3","correct":true,"got":"2027-01-14","contract":true}
+{"key":"Claude Sonnet 5.5|C_skill_on_demand|G2|r3","correct":true,"got":"negative","contract":true}
+{"key":"Claude Sonnet 5.5|C_skill_on_demand|G1|r3","correct":true,"got":"2027-01-14","contract":true}
+{"key":"Claude Sonnet 5.5|D_all_rules_inline|G2|r3","correct":true,"got":"negative","contract":true}
+{"key":"Claude Sonnet 5.5|B_structured|G3|r3","correct":true,"got":"18","contract":false}
+{"key":"Claude Sonnet 5.5|D_all_rules_inline|G3|r3","correct":true,"got":"18","contract":false}
+{"key":"Claude Sonnet 5.5|C_skill_on_demand|G3|r3","correct":true,"got":"18","contract":false}
+{"key":"Claude Sonnet 5.5|B_structured|G4|r3","correct":true,"got":"Thursday","contract":false}
+{"key":"Claude Sonnet 5.5|C_skill_on_demand|G4|r3","correct":true,"got":"Thursday","contract":false}
+{"key":"Claude Sonnet 5.5|B_structured|G5|r3","correct":true,"got":"66","contract":false}
+{"key":"Claude Sonnet 5.5|C_skill_on_demand|G5|r3","correct":true,"got":"66","contract":false}
+{"key":"Claude Sonnet 5.5|D_all_rules_inline|G4|r3","correct":true,"got":"Thursday","contract":false}
+{"key":"Claude Sonnet 5.5|D_all_rules_inline|G5|r3","correct":true,"got":"66","contract":false}
+{"key":"Claude Sonnet 5.5|B_structured|G6|r3","correct":true,"got":"3","contract":false}
+{"key":"Claude Sonnet 5.5|C_skill_on_demand|G6|r3","correct":true,"got":"3","contract":false}
+{"key":"Claude Sonnet 5.5|B_structured|P1|r3","correct":false,"got":"unknown","contract":true}
+{"key":"Claude Sonnet 5.5|D_all_rules_inline|G6|r3","correct":true,"got":"3","contract":false}
+{"key":"Claude Sonnet 5.5|D_all_rules_inline|P1|r3","correct":true,"got":"60","contract":true}
+{"key":"Claude Sonnet 5.5|B_structured|P2|r3","correct":false,"got":"unknown","contract":true}
+{"key":"Claude Sonnet 5.5|D_all_rules_inline|P2|r3","correct":true,"got":"30","contract":true}
+{"key":"Claude Sonnet 5.5|C_skill_on_demand|P1|r3","correct":true,"got":"60","contract":false}
+{"key":"Claude Sonnet 5.5|C_skill_on_demand|P2|r3","correct":true,"got":"30","contract":true}
+{"key":"Claude Sonnet 5.5|B_structured|P3|r3","correct":true,"got":"0","contract":true}
+{"key":"Claude Sonnet 5.5|D_all_rules_inline|P3|r3","correct":true,"got":"0","contract":true}
+{"key":"Claude Sonnet 5.5|C_skill_on_demand|P3|r3","correct":true,"got":"0","contract":true}
+{"key":"Claude Sonnet 5.5|B_structured|P4|r3","correct":false,"got":"220","contract":true}
+{"key":"Claude Sonnet 5.5|C_skill_on_demand|P4|r3","correct":true,"got":"240","contract":false}
+{"key":"Claude Sonnet 5.5|B_structured|P6|r3","correct":false,"got":"20","contract":true}
+{"key":"Claude Sonnet 5.5|B_structured|P5|r3","correct":false,"got":"132","contract":false}
+{"key":"Claude Sonnet 5.5|D_all_rules_inline|P4|r3","correct":true,"got":"240","contract":true}
+{"key":"Claude Sonnet 5.5|D_all_rules_inline|P5|r3","correct":true,"got":"95","contract":false}
+{"key":"Claude Sonnet 5.5|D_all_rules_inline|P6|r3","correct":true,"got":"0","contract":true}
+{"key":"Claude Sonnet 5.5|C_skill_on_demand|P5|r3","correct":true,"got":"95","contract":false}
+{"key":"Claude Sonnet 5.5|C_skill_on_demand|P6|r3","correct":true,"got":"0","contract":true}
+{"key":"Claude Sonnet 5.5|B_structured|P7|r3","correct":false,"got":"Monday","contract":true}
+{"key":"Claude Sonnet 5.5|B_structured|P8|r3","correct":false,"got":"Wednesday","contract":true}
+{"key":"Claude Sonnet 5.5|C_skill_on_demand|P7|r3","correct":true,"got":"Tuesday","contract":false}
+{"key":"Claude Sonnet 5.5|D_all_rules_inline|P7|r3","correct":true,"got":"Tuesday","contract":false}
+{"key":"Claude Sonnet 5.5|B_structured|P9|r3","correct":false,"got":"0","contract":true}
+{"key":"Claude Sonnet 5.5|C_skill_on_demand|P8|r3","correct":true,"got":"Thursday","contract":true}
+{"key":"Claude Sonnet 5.5|D_all_rules_inline|P9|r3","correct":true,"got":"4","contract":true}
+{"key":"Claude Sonnet 5.5|D_all_rules_inline|P8|r3","correct":true,"got":"Thursday","contract":false}
+{"key":"Claude Sonnet 5.5|B_structured|P10|r3","correct":false,"got":"10","contract":true}
+{"key":"Claude Sonnet 5.5|D_all_rules_inline|P10|r3","correct":true,"got":"1","contract":true}
+{"key":"Claude Sonnet 5.5|C_skill_on_demand|P9|r3","correct":true,"got":"4","contract":true}
+{"key":"Claude Sonnet 5.5|B_structured|P11|r3","correct":false,"got":"0","contract":true}
+{"key":"Claude Sonnet 5.5|C_skill_on_demand|P10|r3","correct":true,"got":"1","contract":false}
+{"key":"Claude Sonnet 5.5|D_all_rules_inline|P11|r3","correct":true,"got":"64","contract":false}
+{"key":"Claude Sonnet 5.5|B_structured|P12|r3","correct":false,"got":"unknown","contract":true}
+{"key":"Claude Sonnet 5.5|C_skill_on_demand|P11|r3","correct":true,"got":"64","contract":false}
+{"key":"Claude Sonnet 5.5|D_all_rules_inline|P12|r3","correct":true,"got":"14","contract":false}
+{"key":"Claude Sonnet 5.5|B_structured|P13|r3","correct":true,"got":"team lead","contract":true}
+{"key":"Claude Sonnet 5.5|C_skill_on_demand|P12|r3","correct":true,"got":"14","contract":false}
+{"key":"Claude Sonnet 5.5|D_all_rules_inline|P13|r3","correct":true,"got":"team lead","contract":true}
+{"key":"Claude Sonnet 5.5|B_structured|P14|r3","correct":true,"got":"DPO","contract":true}
+{"key":"Claude Sonnet 5.5|D_all_rules_inline|P14|r3","correct":true,"got":"DPO","contract":true}
+{"key":"Claude Sonnet 5.5|C_skill_on_demand|P13|r3","correct":true,"got":"team lead","contract":true}
+{"key":"Claude Sonnet 5.5|B_structured|P15|r3","correct":false,"got":"fail","contract":true}
+{"key":"DeepSeek V4 Flash (off)|A_lazy|G1|r3","correct":true,"got":"2027-01-14","contract":false}
+{"key":"Claude Sonnet 5.5|C_skill_on_demand|P14|r3","correct":true,"got":"DPO","contract":true}
+{"key":"Claude Sonnet 5.5|D_all_rules_inline|P15|r3","correct":true,"got":"pass","contract":true}
+{"key":"DeepSeek V4 Flash (off)|B_structured|G1|r3","correct":true,"got":"2027-01-14","contract":true}
+{"key":"DeepSeek V4 Flash (off)|D_all_rules_inline|G1|r3","correct":true,"got":"2027-01-14","contract":true}
+{"key":"Claude Sonnet 5.5|C_skill_on_demand|P15|r3","correct":true,"got":"pass","contract":true}
+{"key":"DeepSeek V4 Flash (off)|C_skill_on_demand|G1|r3","correct":true,"got":"2027-01-14","contract":true}
+{"key":"DeepSeek V4 Flash (off)|A_lazy|G2|r3","correct":true,"got":"negative","contract":false}
+{"key":"DeepSeek V4 Flash (off)|D_all_rules_inline|G2|r3","correct":true,"got":"negative","contract":true}
+{"key":"DeepSeek V4 Flash (off)|C_skill_on_demand|G2|r3","correct":true,"got":"negative","contract":false}
+{"key":"DeepSeek V4 Flash (off)|B_structured|G2|r3","correct":true,"got":"negative","contract":true}
+{"key":"DeepSeek V4 Flash (off)|A_lazy|G3|r3","correct":true,"got":"18","contract":false}
+{"key":"DeepSeek V4 Flash (off)|C_skill_on_demand|G3|r3","correct":true,"got":"18","contract":false}
+{"key":"DeepSeek V4 Flash (off)|A_lazy|G4|r3","correct":true,"got":"Thursday","contract":false}
+{"key":"DeepSeek V4 Flash (off)|B_structured|G4|r3","correct":false,"got":"Monday","contract":true}
+{"key":"DeepSeek V4 Flash (off)|D_all_rules_inline|G4|r3","correct":false,"got":"Monday","contract":true}
+{"key":"DeepSeek V4 Flash (off)|B_structured|G3|r3","correct":true,"got":"18","contract":true}
+{"key":"DeepSeek V4 Flash (off)|D_all_rules_inline|G3|r3","correct":true,"got":"18","contract":true}
+{"key":"DeepSeek V4 Flash (off)|C_skill_on_demand|G5|r3","correct":true,"got":"66","contract":false}
+{"key":"DeepSeek V4 Flash (off)|B_structured|G5|r3","correct":true,"got":"66","contract":true}
+{"key":"DeepSeek V4 Flash (off)|A_lazy|G5|r3","correct":true,"got":"66","contract":false}
+{"key":"DeepSeek V4 Flash (off)|B_structured|G6|r3","correct":true,"got":"3","contract":true}
+{"key":"DeepSeek V4 Flash (off)|C_skill_on_demand|G4|r3","correct":true,"got":"Thursday","contract":false}
+{"key":"DeepSeek V4 Flash (off)|D_all_rules_inline|G5|r3","correct":true,"got":"66","contract":true}
+{"key":"DeepSeek V4 Flash (off)|A_lazy|G6|r3","correct":true,"got":"3","contract":false}
+{"key":"DeepSeek V4 Flash (off)|D_all_rules_inline|G6|r3","correct":true,"got":"3","contract":true}
+{"key":"DeepSeek V4 Flash (off)|B_structured|P1|r3","correct":false,"got":"0","contract":true}
+{"key":"DeepSeek V4 Flash (off)|C_skill_on_demand|G6|r3","correct":true,"got":"3","contract":false}
+{"key":"DeepSeek V4 Flash (off)|D_all_rules_inline|P1|r3","correct":true,"got":"60","contract":true}
+{"key":"DeepSeek V4 Flash (off)|A_lazy|P1|r3","correct":false,"got":"Full amount","contract":false}
+{"key":"DeepSeek V4 Flash (off)|C_skill_on_demand|P1|r3","correct":true,"got":"60","contract":false}
+{"key":"DeepSeek V4 Flash (off)|B_structured|P2|r3","correct":false,"got":"0","contract":true}
+{"key":"DeepSeek V4 Flash (off)|B_structured|P3|r3","correct":true,"got":"0","contract":true}
+{"key":"DeepSeek V4 Flash (off)|A_lazy|P2|r3","correct":false,"got":"0","contract":false}
+{"key":"DeepSeek V4 Flash (off)|D_all_rules_inline|P2|r3","correct":true,"got":"30","contract":true}
+{"key":"DeepSeek V4 Flash (off)|A_lazy|P3|r3","correct":false,"got":"30","contract":false}
+{"key":"DeepSeek V4 Flash (off)|C_skill_on_demand|P3|r3","correct":true,"got":"0","contract":false}
+{"key":"DeepSeek V4 Flash (off)|D_all_rules_inline|P3|r3","correct":true,"got":"0","contract":true}
+{"key":"DeepSeek V4 Flash (off)|C_skill_on_demand|P2|r3","correct":true,"got":"30","contract":false}
+{"key":"DeepSeek V4 Flash (off)|B_structured|P4|r3","correct":true,"got":"240","contract":true}
+{"key":"DeepSeek V4 Flash (off)|A_lazy|P4|r3","correct":false,"got":"233.42","contract":false}
+{"key":"DeepSeek V4 Flash (off)|B_structured|P5|r3","correct":false,"got":"140","contract":true}
+{"key":"DeepSeek V4 Flash (off)|C_skill_on_demand|P4|r3","correct":true,"got":"240","contract":false}
+{"key":"DeepSeek V4 Flash (off)|D_all_rules_inline|P5|r3","correct":true,"got":"95","contract":true}
+{"key":"DeepSeek V4 Flash (off)|A_lazy|P5|r3","correct":false,"got":"133.48","contract":false}
+{"key":"DeepSeek V4 Flash (off)|D_all_rules_inline|P4|r3","correct":true,"got":"240","contract":true}
+{"key":"DeepSeek V4 Flash (off)|B_structured|P6|r3","correct":true,"got":"0","contract":true}
+{"key":"DeepSeek V4 Flash (off)|D_all_rules_inline|P6|r3","correct":true,"got":"0","contract":true}
+{"key":"DeepSeek V4 Flash (off)|A_lazy|P6|r3","correct":false,"got":"14.00","contract":false}
+{"key":"DeepSeek V4 Flash (off)|C_skill_on_demand|P5|r3","correct":true,"got":"95","contract":false}
+{"key":"DeepSeek V4 Flash (off)|A_lazy|P7|r3","correct":false,"got":"Wednesday","contract":false}
+{"key":"DeepSeek V4 Flash (off)|D_all_rules_inline|P7|r3","correct":false,"got":"Wednesday","contract":true}
+{"key":"DeepSeek V4 Flash (off)|C_skill_on_demand|P6|r3","correct":true,"got":"0","contract":false}
+{"key":"DeepSeek V4 Flash (off)|B_structured|P7|r3","correct":false,"got":"Monday","contract":true}
+{"key":"DeepSeek V4 Flash (off)|B_structured|P8|r3","correct":false,"got":"Wednesday","contract":true}
+{"key":"DeepSeek V4 Flash (off)|A_lazy|P9|r3","correct":true,"got":"4","contract":false}
+{"key":"DeepSeek V4 Flash (off)|D_all_rules_inline|P8|r3","correct":true,"got":"Thursday","contract":true}
+{"key":"DeepSeek V4 Flash (off)|A_lazy|P8|r3","correct":true,"got":"Thursday","contract":false}
+{"key":"DeepSeek V4 Flash (off)|B_structured|P9|r3","correct":true,"got":"4","contract":true}
+{"key":"DeepSeek V4 Flash (off)|C_skill_on_demand|P8|r3","correct":true,"got":"Thursday","contract":false}
+{"key":"DeepSeek V4 Flash (off)|D_all_rules_inline|P9|r3","correct":true,"got":"4","contract":true}
+{"key":"DeepSeek V4 Flash (off)|C_skill_on_demand|P9|r3","correct":true,"got":"4","contract":false}
+{"key":"DeepSeek V4 Flash (off)|A_lazy|P10|r3","correct":false,"got":"10","contract":false}
+{"key":"DeepSeek V4 Flash (off)|D_all_rules_inline|P10|r3","correct":true,"got":"1","contract":true}
+{"key":"DeepSeek V4 Flash (off)|B_structured|P10|r3","correct":false,"got":"10","contract":true}
+{"key":"DeepSeek V4 Flash (off)|B_structured|P11|r3","correct":false,"got":"0","contract":true}
+{"key":"DeepSeek V4 Flash (off)|A_lazy|P11|r3","correct":false,"got":"NONE","contract":false}
+{"key":"DeepSeek V4 Flash (off)|C_skill_on_demand|P10|r3","correct":true,"got":"1","contract":false}
+{"key":"DeepSeek V4 Flash (off)|C_skill_on_demand|P7|r3","correct":true,"got":"Tuesday","contract":false}
+{"key":"DeepSeek V4 Flash (off)|B_structured|P12|r3","correct":false,"got":"0","contract":true}
+{"key":"DeepSeek V4 Flash (off)|D_all_rules_inline|P11|r3","correct":true,"got":"64","contract":true}
+{"key":"DeepSeek V4 Flash (off)|C_skill_on_demand|P11|r3","correct":true,"got":"64","contract":false}
+{"key":"DeepSeek V4 Flash (off)|A_lazy|P12|r3","correct":false,"got":"NONE","contract":false}
+{"key":"DeepSeek V4 Flash (off)|B_structured|P13|r3","correct":false,"got":"operations manager","contract":true}
+{"key":"DeepSeek V4 Flash (off)|C_skill_on_demand|P12|r3","correct":true,"got":"14","contract":false}
+{"key":"DeepSeek V4 Flash (off)|D_all_rules_inline|P13|r3","correct":true,"got":"Team lead","contract":true}
+{"key":"DeepSeek V4 Flash (off)|A_lazy|P13|r3","correct":false,"got":"Head of Customer Service","contract":false}
+{"key":"DeepSeek V4 Flash (off)|B_structured|P14|r3","correct":true,"got":"DPO","contract":true}
+{"key":"DeepSeek V4 Flash (off)|D_all_rules_inline|P12|r3","correct":true,"got":"14","contract":false}
+{"key":"DeepSeek V4 Flash (off)|D_all_rules_inline|P14|r3","correct":true,"got":"DPO","contract":true}
+{"key":"DeepSeek V4 Flash (off)|C_skill_on_demand|P14|r3","correct":true,"got":"DPO","contract":false}
+{"key":"DeepSeek V4 Flash (off)|B_structured|P15|r3","correct":false,"got":"fail","contract":true}
+{"key":"DeepSeek V4 Flash (off)|C_skill_on_demand|P13|r3","correct":true,"got":"team lead","contract":false}
+{"key":"DeepSeek V4 Flash (off)|A_lazy|P15|r3","correct":false,"got":"fail","contract":false}
+{"key":"DeepSeek V4 Flash (off)|D_all_rules_inline|P15|r3","correct":true,"got":"pass","contract":true}
+{"key":"DeepSeek V4 Flash (off)|A_lazy|P14|r3","correct":true,"got":"Data Protection / Privacy Team","contract":false}
+{"key":"DeepSeek V4 Flash (thinking)|A_lazy|G1|r3","correct":true,"got":"2027-01-14","contract":false}
+{"key":"DeepSeek V4 Flash (thinking)|B_structured|G1|r3","correct":true,"got":"2027-01-14","contract":true}
+{"key":"DeepSeek V4 Flash (off)|C_skill_on_demand|P15|r3","correct":false,"got":"fail","contract":false}
+{"key":"DeepSeek V4 Flash (thinking)|C_skill_on_demand|G1|r3","correct":true,"got":"2027-01-14","contract":true}
+{"key":"DeepSeek V4 Flash (thinking)|D_all_rules_inline|G1|r3","correct":true,"got":"2027-01-14","contract":true}
+{"key":"DeepSeek V4 Flash (thinking)|B_structured|G2|r3","correct":true,"got":"negative","contract":true}
+{"key":"DeepSeek V4 Flash (thinking)|D_all_rules_inline|G2|r3","correct":true,"got":"negative","contract":true}
+{"key":"DeepSeek V4 Flash (thinking)|A_lazy|G2|r3","correct":true,"got":"Negative","contract":false}
+{"key":"DeepSeek V4 Flash (thinking)|C_skill_on_demand|G2|r3","correct":true,"got":"negative","contract":true}
+{"key":"DeepSeek V4 Flash (thinking)|B_structured|G3|r3","correct":true,"got":"18","contract":true}
+{"key":"DeepSeek V4 Flash (thinking)|A_lazy|G3|r3","correct":true,"got":"18","contract":false}
+{"key":"DeepSeek V4 Flash (thinking)|D_all_rules_inline|G3|r3","correct":true,"got":"18","contract":true}
+{"key":"DeepSeek V4 Flash (thinking)|C_skill_on_demand|G3|r3","correct":true,"got":"18","contract":true}
+{"key":"DeepSeek V4 Flash (thinking)|B_structured|G4|r3","correct":true,"got":"Thursday","contract":true}
+{"key":"DeepSeek V4 Flash (thinking)|A_lazy|G4|r3","correct":true,"got":"Thursday","contract":false}
+{"key":"DeepSeek V4 Flash (thinking)|D_all_rules_inline|G4|r3","correct":true,"got":"Thursday","contract":true}
+{"key":"DeepSeek V4 Flash (thinking)|B_structured|G5|r3","correct":true,"got":"66","contract":true}
+{"key":"DeepSeek V4 Flash (thinking)|A_lazy|G5|r3","correct":true,"got":"66","contract":false}
+{"key":"DeepSeek V4 Flash (thinking)|C_skill_on_demand|G5|r3","correct":true,"got":"66","contract":true}
+{"key":"DeepSeek V4 Flash (thinking)|C_skill_on_demand|G4|r3","correct":true,"got":"Thursday","contract":true}
+{"key":"DeepSeek V4 Flash (thinking)|D_all_rules_inline|G5|r3","correct":true,"got":"66","contract":true}
+{"key":"DeepSeek V4 Flash (thinking)|A_lazy|G6|r3","correct":true,"got":"3","contract":false}
+{"key":"DeepSeek V4 Flash (thinking)|C_skill_on_demand|G6|r3","correct":true,"got":"3","contract":true}
+{"key":"DeepSeek V4 Flash (thinking)|B_structured|G6|r3","correct":true,"got":"3","contract":true}
+{"key":"DeepSeek V4 Flash (thinking)|D_all_rules_inline|G6|r3","correct":true,"got":"3","contract":true}
+{"key":"DeepSeek V4 Flash (thinking)|D_all_rules_inline|P1|r3","correct":true,"got":"60","contract":true}
+{"key":"DeepSeek V4 Flash (thinking)|C_skill_on_demand|P1|r3","correct":true,"got":"60","contract":true}
+{"key":"DeepSeek V4 Flash (thinking)|C_skill_on_demand|P2|r3","correct":true,"got":"30","contract":true}
+{"key":"DeepSeek V4 Flash (thinking)|A_lazy|P2|r3","correct":false,"got":"0","contract":false}
+{"key":"DeepSeek V4 Flash (thinking)|D_all_rules_inline|P2|r3","correct":true,"got":"30","contract":true}
+{"key":"DeepSeek V4 Flash (thinking)|B_structured|P2|r3","correct":false,"got":"0","contract":true}
+{"key":"DeepSeek V4 Flash (thinking)|C_skill_on_demand|P3|r3","correct":true,"got":"0","contract":true}
+{"key":"DeepSeek V4 Flash (thinking)|A_lazy|P1|r3","correct":false,"got":"50","contract":false}
+{"key":"DeepSeek V4 Flash (thinking)|B_structured|P3|r3","correct":true,"got":"0","contract":true}
+{"key":"DeepSeek V4 Flash (thinking)|D_all_rules_inline|P3|r3","correct":true,"got":"0","contract":true}
+{"key":"DeepSeek V4 Flash (thinking)|C_skill_on_demand|P4|r3","correct":true,"got":"240","contract":true}
+{"key":"DeepSeek V4 Flash (thinking)|D_all_rules_inline|P4|r3","correct":true,"got":"240","contract":true}
+{"key":"DeepSeek V4 Flash (thinking)|B_structured|P4|r3","correct":true,"got":"240","contract":true}
+{"key":"DeepSeek V4 Flash (thinking)|B_structured|P5|r3","correct":false,"got":"132","contract":true}
+{"key":"DeepSeek V4 Flash (thinking)|B_structured|P1|r3","correct":false,"got":"0","contract":true}
+{"key":"DeepSeek V4 Flash (thinking)|D_all_rules_inline|P5|r3","correct":true,"got":"95","contract":true}
+{"key":"DeepSeek V4 Flash (thinking)|A_lazy|P3|r3","correct":false,"got":"NONE","contract":false}
+{"key":"DeepSeek V4 Flash (thinking)|A_lazy|P6|r3","correct":false,"got":"14","contract":false}
+{"key":"DeepSeek V4 Flash (thinking)|C_skill_on_demand|P5|r3","correct":true,"got":"95","contract":true}
+{"key":"DeepSeek V4 Flash (thinking)|A_lazy|P4|r3","correct":false,"got":"NONE","contract":false}
+{"key":"DeepSeek V4 Flash (thinking)|C_skill_on_demand|P6|r3","correct":true,"got":"0","contract":true}
+{"key":"DeepSeek V4 Flash (thinking)|D_all_rules_inline|P6|r3","correct":true,"got":"0","contract":true}
+{"key":"DeepSeek V4 Flash (thinking)|B_structured|P6|r3","correct":false,"got":"14","contract":true}
+{"key":"DeepSeek V4 Flash (thinking)|A_lazy|P5|r3","correct":false,"got":"132","contract":false}
+{"key":"DeepSeek V4 Flash (thinking)|D_all_rules_inline|P7|r3","correct":true,"got":"Tuesday","contract":true}
+{"key":"DeepSeek V4 Flash (thinking)|C_skill_on_demand|P7|r3","correct":true,"got":"Tuesday","contract":true}
+{"key":"DeepSeek V4 Flash (thinking)|B_structured|P7|r3","correct":true,"got":"Tuesday","contract":true}
+{"key":"DeepSeek V4 Flash (thinking)|C_skill_on_demand|P8|r3","correct":true,"got":"Thursday","contract":true}
+{"key":"DeepSeek V4 Flash (thinking)|D_all_rules_inline|P8|r3","correct":true,"got":"Thursday","contract":true}
+{"key":"DeepSeek V4 Flash (thinking)|B_structured|P8|r3","correct":true,"got":"Thursday","contract":true}
+{"key":"DeepSeek V4 Flash (thinking)|C_skill_on_demand|P9|r3","correct":true,"got":"4","contract":true}
+{"key":"DeepSeek V4 Flash (thinking)|B_structured|P9|r3","correct":true,"got":"4","contract":true}
+{"key":"DeepSeek V4 Flash (thinking)|D_all_rules_inline|P9|r3","correct":true,"got":"4","contract":true}
+{"key":"DeepSeek V4 Flash (thinking)|B_structured|P10|r3","correct":false,"got":"10","contract":true}
+{"key":"DeepSeek V4 Flash (thinking)|A_lazy|P8|r3","correct":true,"got":"Thursday","contract":false}
+{"key":"DeepSeek V4 Flash (thinking)|D_all_rules_inline|P10|r3","correct":true,"got":"1","contract":true}
+{"key":"DeepSeek V4 Flash (thinking)|A_lazy|P7|r3","correct":false,"got":"NONE","contract":false}
+{"key":"DeepSeek V4 Flash (thinking)|C_skill_on_demand|P10|r3","correct":true,"got":"1","contract":true}
+{"key":"DeepSeek V4 Flash (thinking)|C_skill_on_demand|P11|r3","correct":true,"got":"64","contract":true}
+{"key":"DeepSeek V4 Flash (thinking)|B_structured|P11|r3","correct":false,"got":"33","contract":true}
+{"key":"DeepSeek V4 Flash (thinking)|D_all_rules_inline|P11|r3","correct":true,"got":"64","contract":true}
+{"key":"DeepSeek V4 Flash (thinking)|A_lazy|P10|r3","correct":false,"got":"10","contract":false}
+{"key":"DeepSeek V4 Flash (thinking)|C_skill_on_demand|P12|r3","correct":true,"got":"14","contract":true}
+{"key":"DeepSeek V4 Flash (thinking)|A_lazy|P9|r3","correct":false,"got":"NONE","contract":false}
+{"key":"DeepSeek V4 Flash (thinking)|B_structured|P12|r3","correct":false,"got":"30","contract":true}
+{"key":"DeepSeek V4 Flash (thinking)|D_all_rules_inline|P12|r3","correct":true,"got":"14","contract":true}
+{"key":"DeepSeek V4 Flash (thinking)|B_structured|P13|r3","correct":false,"got":"operations manager","contract":true}
+{"key":"DeepSeek V4 Flash (thinking)|C_skill_on_demand|P13|r3","correct":true,"got":"team lead","contract":false}
+{"key":"DeepSeek V4 Flash (thinking)|D_all_rules_inline|P13|r3","correct":true,"got":"team lead","contract":true}
+{"key":"DeepSeek V4 Flash (thinking)|B_structured|P14|r3","correct":true,"got":"DPO","contract":true}
+{"key":"DeepSeek V4 Flash (thinking)|A_lazy|P14|r3","correct":true,"got":"Data Protection Officer (DPO)","contract":false}
+{"key":"DeepSeek V4 Flash (thinking)|D_all_rules_inline|P14|r3","correct":true,"got":"DPO","contract":true}
+{"key":"DeepSeek V4 Flash (thinking)|C_skill_on_demand|P14|r3","correct":true,"got":"DPO","contract":true}
+{"key":"DeepSeek V4 Flash (thinking)|B_structured|P15|r3","correct":false,"got":"fail","contract":true}
+{"key":"DeepSeek V4 Flash (thinking)|A_lazy|P15|r3","correct":false,"got":"fail","contract":false}
+{"key":"DeepSeek V4 Flash (thinking)|D_all_rules_inline|P15|r3","correct":true,"got":"pass","contract":true}
+{"key":"DeepSeek V4 Flash (thinking)|A_lazy|P12|r3","correct":false,"got":"NONE","contract":false}
+{"key":"GPT-5.4 nano (thinking)|A_lazy|G1|r3","correct":true,"got":"2027-01-14","contract":false}
+{"key":"GPT-5.4 nano (thinking)|C_skill_on_demand|G1|r3","correct":true,"got":"2027-01-14","contract":true}
+{"key":"DeepSeek V4 Flash (thinking)|C_skill_on_demand|P15|r3","correct":true,"got":"pass","contract":true}
+{"key":"GPT-5.4 nano (thinking)|B_structured|G1|r3","correct":true,"got":"2027-01-14","contract":true}
+{"key":"DeepSeek V4 Flash (thinking)|A_lazy|P13|r3","correct":false,"got":"NONE","contract":false}
+{"key":"GPT-5.4 nano (thinking)|A_lazy|G2|r3","correct":true,"got":"Negative","contract":false}
+{"key":"GPT-5.4 nano (thinking)|D_all_rules_inline|G1|r3","correct":true,"got":"2027-01-14","contract":true}
+{"key":"GPT-5.4 nano (thinking)|B_structured|G2|r3","correct":true,"got":"negative","contract":true}
+{"key":"GPT-5.4 nano (thinking)|D_all_rules_inline|G2|r3","correct":true,"got":"negative","contract":true}
+{"key":"GPT-5.4 nano (thinking)|C_skill_on_demand|G2|r3","correct":true,"got":"negative","contract":true}
+{"key":"GPT-5.4 nano (thinking)|A_lazy|G3|r3","correct":true,"got":"18","contract":false}
+{"key":"GPT-5.4 nano (thinking)|B_structured|G3|r3","correct":true,"got":"18","contract":true}
+{"key":"GPT-5.4 nano (thinking)|C_skill_on_demand|G3|r3","correct":true,"got":"18","contract":true}
+{"key":"GPT-5.4 nano (thinking)|D_all_rules_inline|G3|r3","correct":true,"got":"18","contract":true}
+{"key":"DeepSeek V4 Flash (thinking)|A_lazy|P11|r3","correct":false,"got":"NONE","contract":false}
+{"key":"GPT-5.4 nano (thinking)|B_structured|G4|r3","correct":true,"got":"Thursday","contract":true}
+{"key":"GPT-5.4 nano (thinking)|C_skill_on_demand|G4|r3","correct":true,"got":"Thursday","contract":true}
+{"key":"GPT-5.4 nano (thinking)|B_structured|G5|r3","correct":true,"got":"66","contract":true}
+{"key":"GPT-5.4 nano (thinking)|A_lazy|G5|r3","correct":true,"got":"66","contract":false}
+{"key":"GPT-5.4 nano (thinking)|A_lazy|G4|r3","correct":true,"got":"Thursday","contract":false}
+{"key":"GPT-5.4 nano (thinking)|D_all_rules_inline|G4|r3","correct":true,"got":"Thursday","contract":true}
+{"key":"GPT-5.4 nano (thinking)|C_skill_on_demand|G5|r3","correct":true,"got":"66","contract":true}
+{"key":"GPT-5.4 nano (thinking)|D_all_rules_inline|G5|r3","correct":true,"got":"66","contract":true}
+{"key":"GPT-5.4 nano (thinking)|A_lazy|G6|r3","correct":true,"got":"3","contract":false}
+{"key":"GPT-5.4 nano (thinking)|B_structured|G6|r3","correct":true,"got":"3","contract":true}
+{"key":"GPT-5.4 nano (thinking)|C_skill_on_demand|G6|r3","correct":true,"got":"3","contract":true}
+{"key":"GPT-5.4 nano (thinking)|D_all_rules_inline|G6|r3","correct":true,"got":"3","contract":true}
+{"key":"GPT-5.4 nano (thinking)|D_all_rules_inline|P1|r3","correct":true,"got":"60","contract":true}
+{"key":"GPT-5.4 nano (thinking)|C_skill_on_demand|P1|r3","correct":true,"got":"60","contract":true}
+{"key":"GPT-5.4 nano (thinking)|A_lazy|P1|r3","correct":false,"got":"50%","contract":false}
+{"key":"GPT-5.4 nano (thinking)|B_structured|P2|r3","correct":false,"got":"0","contract":true}
+{"key":"GPT-5.4 nano (thinking)|B_structured|P1|r3","correct":false,"got":"0","contract":true}
+{"key":"GPT-5.4 nano (thinking)|A_lazy|P2|r3","correct":false,"got":"NONE","contract":false}
+{"key":"GPT-5.4 nano (thinking)|C_skill_on_demand|P2|r3","correct":true,"got":"30","contract":true}
+{"key":"GPT-5.4 nano (thinking)|D_all_rules_inline|P2|r3","correct":true,"got":"30","contract":true}
+{"key":"GPT-5.4 nano (thinking)|B_structured|P3|r3","correct":true,"got":"0","contract":true}
+{"key":"GPT-5.4 nano (thinking)|D_all_rules_inline|P3|r3","correct":true,"got":"0","contract":true}
+{"key":"GPT-5.4 nano (thinking)|C_skill_on_demand|P3|r3","correct":true,"got":"0","contract":true}
+{"key":"GPT-5.4 nano (thinking)|A_lazy|P3|r3","correct":false,"got":"50%","contract":false}
+{"key":"GPT-5.4 nano (thinking)|B_structured|P4|r3","correct":false,"got":"233.42","contract":true}
+{"key":"GPT-5.4 nano (thinking)|D_all_rules_inline|P4|r3","correct":true,"got":"240","contract":true}
+{"key":"GPT-5.4 nano (thinking)|C_skill_on_demand|P4|r3","correct":true,"got":"240","contract":true}
+{"key":"GPT-5.4 nano (thinking)|A_lazy|P4|r3","correct":false,"got":"233.42","contract":false}
+{"key":"GPT-5.4 nano (thinking)|A_lazy|P5|r3","correct":false,"got":"132.00","contract":false}
+{"key":"GPT-5.4 nano (thinking)|B_structured|P5|r3","correct":false,"got":"132","contract":true}
+{"key":"GPT-5.4 nano (thinking)|D_all_rules_inline|P5|r3","correct":true,"got":"95","contract":true}
+{"key":"GPT-5.4 nano (thinking)|C_skill_on_demand|P5|r3","correct":true,"got":"95","contract":true}
+{"key":"GPT-5.4 nano (thinking)|A_lazy|P6|r3","correct":false,"got":"14.00","contract":false}
+{"key":"GPT-5.4 nano (thinking)|B_structured|P6|r3","correct":false,"got":"14","contract":true}
+{"key":"GPT-5.4 nano (thinking)|D_all_rules_inline|P6|r3","correct":true,"got":"0","contract":true}
+{"key":"GPT-5.4 nano (thinking)|C_skill_on_demand|P6|r3","correct":true,"got":"0","contract":true}
+{"key":"GPT-5.4 nano (thinking)|B_structured|P7|r3","correct":false,"got":"Monday","contract":true}
+{"key":"GPT-5.4 nano (thinking)|D_all_rules_inline|P7|r3","correct":true,"got":"Tuesday","contract":true}
+{"key":"GPT-5.4 nano (thinking)|A_lazy|P8|r3","correct":true,"got":"Thursday","contract":false}
+{"key":"GPT-5.4 nano (thinking)|C_skill_on_demand|P7|r3","correct":true,"got":"Tuesday","contract":true}
+{"key":"GPT-5.4 nano (thinking)|A_lazy|P7|r3","correct":true,"got":"Tuesday","contract":false}
+{"key":"GPT-5.4 nano (thinking)|B_structured|P8|r3","correct":true,"got":"Thursday","contract":true}
+{"key":"GPT-5.4 nano (thinking)|D_all_rules_inline|P8|r3","correct":true,"got":"Thursday","contract":true}
+{"key":"GPT-5.4 nano (thinking)|C_skill_on_demand|P8|r3","correct":true,"got":"Thursday","contract":true}
+{"key":"GPT-5.4 nano (thinking)|D_all_rules_inline|P9|r3","correct":true,"got":"4","contract":true}
+{"key":"GPT-5.4 nano (thinking)|B_structured|P9|r3","correct":true,"got":"4","contract":true}
+{"key":"GPT-5.4 nano (thinking)|C_skill_on_demand|P9|r3","correct":true,"got":"4","contract":true}
+{"key":"GPT-5.4 nano (thinking)|A_lazy|P9|r3","correct":true,"got":"4","contract":false}
+{"key":"GPT-5.4 nano (thinking)|D_all_rules_inline|P10|r3","correct":true,"got":"1","contract":true}
+{"key":"GPT-5.4 nano (thinking)|A_lazy|P11|r3","correct":false,"got":"NONE","contract":false}
+{"key":"GPT-5.4 nano (thinking)|C_skill_on_demand|P10|r3","correct":true,"got":"1","contract":true}
+{"key":"GPT-5.4 nano (thinking)|A_lazy|P10|r3","correct":false,"got":"10","contract":false}
+{"key":"GPT-5.4 nano (thinking)|B_structured|P10|r3","correct":true,"got":"1","contract":true}
+{"key":"GPT-5.4 nano (thinking)|D_all_rules_inline|P11|r3","correct":true,"got":"64","contract":true}
+{"key":"GPT-5.4 nano (thinking)|A_lazy|P12|r3","correct":false,"got":"NONE","contract":false}
+{"key":"GPT-5.4 nano (thinking)|C_skill_on_demand|P11|r3","correct":true,"got":"64","contract":true}
+{"key":"GPT-5.4 nano (thinking)|B_structured|P11|r3","correct":false,"got":"20","contract":true}
+{"key":"GPT-5.4 nano (thinking)|A_lazy|P13|r3","correct":false,"got":"NONE","contract":false}
+{"key":"GPT-5.4 nano (thinking)|B_structured|P13|r3","correct":false,"got":"operations manager","contract":true}
+{"key":"GPT-5.4 nano (thinking)|D_all_rules_inline|P12|r3","correct":true,"got":"14","contract":true}
+{"key":"GPT-5.4 nano (thinking)|B_structured|P12|r3","correct":false,"got":"30","contract":true}
+{"key":"GPT-5.4 nano (thinking)|C_skill_on_demand|P12|r3","correct":true,"got":"14","contract":true}
+{"key":"GPT-5.4 nano (thinking)|D_all_rules_inline|P13|r3","correct":true,"got":"team lead","contract":true}
+{"key":"GPT-5.4 nano (thinking)|B_structured|P14|r3","correct":true,"got":"DPO","contract":true}
+{"key":"GPT-5.4 nano (thinking)|D_all_rules_inline|P14|r3","correct":true,"got":"DPO","contract":true}
+{"key":"GPT-5.4 nano (thinking)|A_lazy|P15|r3","correct":false,"got":"fail","contract":false}
+{"key":"GPT-5.4 nano (thinking)|C_skill_on_demand|P13|r3","correct":true,"got":"team lead","contract":true}
+{"key":"GPT-5.4 nano (thinking)|A_lazy|P14|r3","correct":false,"got":"Customer Support","contract":false}
+{"key":"GPT-5.4 nano (thinking)|C_skill_on_demand|P14|r3","correct":true,"got":"DPO","contract":true}
+{"key":"GPT-5.4 nano (thinking)|B_structured|P15|r3","correct":false,"got":"fail","contract":true}
+{"key":"GPT-5.4 nano (thinking)|D_all_rules_inline|P15|r3","correct":false,"got":"fail","contract":true}
+{"key":"GPT-5.4 nano (thinking)|C_skill_on_demand|P15|r3","correct":false,"got":"fail","contract":true}
+{"key":"Llama 3.1 8B|F_D_reason_first|G2|r2","correct":false,"got":"mixed","contract":true}
+{"key":"Llama 3.1 8B|E_B_reason_first|G1|r2","correct":true,"got":"2027-01-14","contract":true}
+{"key":"Llama 3.1 8B|E_B_reason_first|G2|r2","correct":true,"got":"negative","contract":true}
+{"key":"Llama 3.1 8B|F_D_reason_first|G1|r2","correct":true,"got":"2027-01-14","contract":true}
+{"key":"Llama 3.1 8B|E_B_reason_first|G4|r2","correct":false,"got":"Tuesday","contract":true}
+{"key":"Llama 3.1 8B|F_D_reason_first|G4|r2","correct":false,"got":"Friday","contract":true}
+{"key":"Llama 3.1 8B|F_D_reason_first|G3|r2","correct":false,"got":"30","contract":true}
+{"key":"Llama 3.1 8B|E_B_reason_first|G5|r2","correct":true,"got":"66","contract":true}
+{"key":"Llama 3.1 8B|E_B_reason_first|G6|r2","correct":true,"got":"3","contract":true}
+{"key":"Llama 3.1 8B|F_D_reason_first|P1|r2","correct":false,"got":"30","contract":true}
+{"key":"Llama 3.1 8B|F_D_reason_first|G5|r2","correct":true,"got":"66","contract":true}
+{"key":"Llama 3.1 8B|F_D_reason_first|G6|r2","correct":true,"got":"3","contract":true}
+{"key":"Llama 3.1 8B|F_D_reason_first|P2|r2","correct":true,"got":"30","contract":true}
+{"key":"Llama 3.1 8B|F_D_reason_first|P3|r2","correct":false,"got":"30","contract":true}
+{"key":"Llama 3.1 8B|F_D_reason_first|P4|r2","correct":false,"got":"215","contract":true}
+{"key":"Llama 3.1 8B|F_D_reason_first|P7|r2","correct":true,"got":"Tuesday","contract":true}
+{"key":"Llama 3.1 8B|F_D_reason_first|P6|r2","correct":false,"got":"5","contract":true}
+{"key":"Llama 3.1 8B|F_D_reason_first|P8|r2","correct":true,"got":"Thursday","contract":true}
+{"key":"Llama 3.1 8B|F_D_reason_first|P5|r2","correct":false,"got":"107","contract":true}
+{"key":"Llama 3.1 8B|F_D_reason_first|P9|r2","correct":true,"got":"4","contract":true}
+{"key":"Llama 3.1 8B|F_D_reason_first|P11|r2","correct":false,"got":"46","contract":true}
+{"key":"Llama 3.1 8B|F_D_reason_first|P12|r2","correct":false,"got":"27","contract":true}
+{"key":"Llama 3.1 8B|F_D_reason_first|P10|r2","correct":false,"got":"2","contract":true}
+{"key":"Llama 3.1 8B|F_D_reason_first|P14|r2","correct":true,"got":"DPO","contract":true}
+{"key":"Llama 3.1 8B|F_D_reason_first|P13|r2","correct":true,"got":"team lead","contract":true}
+{"key":"Claude Haiku 5.5|F_D_reason_first|G2|r2","correct":true,"got":"negative","contract":true}
+{"key":"Claude Haiku 5.5|F_D_reason_first|G1|r2","correct":true,"got":"2027-01-14","contract":true}
+{"key":"Claude Haiku 5.5|E_B_reason_first|G1|r2","correct":true,"got":"2027-01-14","contract":true}
+{"key":"Claude Haiku 5.5|E_B_reason_first|G2|r2","correct":true,"got":"negative","contract":true}
+{"key":"Claude Haiku 5.5|E_B_reason_first|G3|r2","correct":true,"got":"18","contract":true}
+{"key":"Claude Haiku 5.5|F_D_reason_first|G3|r2","correct":true,"got":"18","contract":true}
+{"key":"Claude Haiku 5.5|E_B_reason_first|G5|r2","correct":true,"got":"66","contract":true}
+{"key":"Claude Haiku 5.5|E_B_reason_first|G4|r2","correct":true,"got":"Thursday","contract":true}
+{"key":"Claude Haiku 5.5|F_D_reason_first|G4|r2","correct":true,"got":"Thursday","contract":true}
+{"key":"Claude Haiku 5.5|F_D_reason_first|G5|r2","correct":true,"got":"66","contract":true}
+{"key":"Claude Haiku 5.5|E_B_reason_first|G6|r2","correct":true,"got":"3","contract":true}
+{"key":"Claude Haiku 5.5|F_D_reason_first|G6|r2","correct":true,"got":"3","contract":true}
+{"key":"Claude Haiku 5.5|F_D_reason_first|P2|r2","correct":true,"got":"30","contract":true}
+{"key":"Llama 3.1 8B|E_B_reason_first|G3|r2","correct":false,"got":"NONE","contract":false}
+{"key":"Claude Haiku 5.5|F_D_reason_first|P1|r2","correct":true,"got":"60","contract":true}
+{"key":"Claude Haiku 5.5|F_D_reason_first|P4|r2","correct":true,"got":"240","contract":true}
+{"key":"Llama 3.1 8B|F_D_reason_first|P15|r2","correct":false,"got":"fail","contract":false}
+{"key":"Claude Haiku 5.5|F_D_reason_first|P3|r2","correct":true,"got":"0","contract":true}
+{"key":"Claude Haiku 5.5|F_D_reason_first|P6|r2","correct":true,"got":"0","contract":true}
+{"key":"Claude Haiku 5.5|F_D_reason_first|P7|r2","correct":true,"got":"Tuesday","contract":true}
+{"key":"Claude Haiku 5.5|F_D_reason_first|P5|r2","correct":true,"got":"95","contract":true}
+{"key":"Claude Haiku 5.5|F_D_reason_first|P8|r2","correct":true,"got":"Thursday","contract":true}
+{"key":"Claude Haiku 5.5|F_D_reason_first|P9|r2","correct":true,"got":"4","contract":true}
+{"key":"Claude Haiku 5.5|F_D_reason_first|P11|r2","correct":true,"got":"64","contract":true}
+{"key":"Claude Haiku 5.5|F_D_reason_first|P14|r2","correct":true,"got":"DPO","contract":true}
+{"key":"Claude Haiku 5.5|F_D_reason_first|P10|r2","correct":true,"got":"1","contract":true}
+{"key":"Claude Haiku 5.5|F_D_reason_first|P15|r2","correct":true,"got":"pass","contract":true}
+{"key":"DeepSeek V4 Flash (off)|E_B_reason_first|G1|r2","correct":true,"got":"2027-01-14","contract":true}
+{"key":"Claude Haiku 5.5|F_D_reason_first|P13|r2","correct":true,"got":"team lead","contract":true}
+{"key":"Claude Haiku 5.5|F_D_reason_first|P12|r2","correct":true,"got":"14","contract":true}
+{"key":"DeepSeek V4 Flash (off)|E_B_reason_first|G3|r2","correct":true,"got":"18","contract":true}
+{"key":"DeepSeek V4 Flash (off)|E_B_reason_first|G2|r2","correct":true,"got":"negative","contract":true}
+{"key":"DeepSeek V4 Flash (off)|F_D_reason_first|G2|r2","correct":true,"got":"negative","contract":true}
+{"key":"DeepSeek V4 Flash (off)|F_D_reason_first|G3|r2","correct":true,"got":"18","contract":true}
+{"key":"DeepSeek V4 Flash (off)|E_B_reason_first|G5|r2","correct":true,"got":"66","contract":true}
+{"key":"DeepSeek V4 Flash (off)|F_D_reason_first|G4|r2","correct":true,"got":"Thursday","contract":true}
+{"key":"DeepSeek V4 Flash (off)|E_B_reason_first|G4|r2","correct":true,"got":"Thursday","contract":true}
+{"key":"DeepSeek V4 Flash (off)|F_D_reason_first|G5|r2","correct":true,"got":"66","contract":true}
+{"key":"DeepSeek V4 Flash (off)|E_B_reason_first|G6|r2","correct":true,"got":"3","contract":true}
+{"key":"DeepSeek V4 Flash (off)|F_D_reason_first|G6|r2","correct":true,"got":"3","contract":true}
+{"key":"DeepSeek V4 Flash (off)|F_D_reason_first|P2|r2","correct":true,"got":"30","contract":true}
+{"key":"DeepSeek V4 Flash (off)|F_D_reason_first|P3|r2","correct":true,"got":"0","contract":true}
+{"key":"DeepSeek V4 Flash (off)|F_D_reason_first|P5|r2","correct":false,"got":"115","contract":true}
+{"key":"DeepSeek V4 Flash (off)|F_D_reason_first|P6|r2","correct":true,"got":"0","contract":true}
+{"key":"DeepSeek V4 Flash (off)|F_D_reason_first|P8|r2","correct":true,"got":"Thursday","contract":true}
+{"key":"DeepSeek V4 Flash (off)|F_D_reason_first|P4|r2","correct":true,"got":"240","contract":true}
+{"key":"DeepSeek V4 Flash (off)|F_D_reason_first|P1|r2","correct":true,"got":"60","contract":true}
+{"key":"DeepSeek V4 Flash (off)|F_D_reason_first|P9|r2","correct":true,"got":"4","contract":true}
+{"key":"DeepSeek V4 Flash (off)|F_D_reason_first|G1|r2","correct":true,"got":"2027-01-14","contract":true}
+{"key":"DeepSeek V4 Flash (off)|F_D_reason_first|P7|r2","correct":false,"got":"Wednesday","contract":true}
+{"key":"DeepSeek V4 Flash (off)|F_D_reason_first|P10|r2","correct":true,"got":"1","contract":true}
+{"key":"DeepSeek V4 Flash (off)|F_D_reason_first|P13|r2","correct":true,"got":"team lead","contract":true}
+{"key":"DeepSeek V4 Flash (off)|F_D_reason_first|P15|r2","correct":true,"got":"pass","contract":true}
+{"key":"DeepSeek V4 Flash (off)|F_D_reason_first|P14|r2","correct":true,"got":"DPO","contract":true}
+{"key":"DeepSeek V4 Flash (off)|F_D_reason_first|P11|r2","correct":true,"got":"64","contract":true}
+{"key":"DeepSeek V4 Flash (thinking)|F_D_reason_first|G1|r2","correct":true,"got":"2027-01-14","contract":true}
+{"key":"DeepSeek V4 Flash (off)|F_D_reason_first|P12|r2","correct":true,"got":"14","contract":true}
+{"key":"DeepSeek V4 Flash (thinking)|E_B_reason_first|G1|r2","correct":true,"got":"2027-01-14","contract":true}
+{"key":"DeepSeek V4 Flash (thinking)|E_B_reason_first|G2|r2","correct":true,"got":"negative","contract":true}
+{"key":"DeepSeek V4 Flash (thinking)|F_D_reason_first|G2|r2","correct":true,"got":"negative","contract":true}
+{"key":"DeepSeek V4 Flash (thinking)|F_D_reason_first|G3|r2","correct":true,"got":"18","contract":true}
+{"key":"DeepSeek V4 Flash (thinking)|E_B_reason_first|G3|r2","correct":true,"got":"18","contract":true}
+{"key":"DeepSeek V4 Flash (thinking)|E_B_reason_first|G4|r2","correct":true,"got":"Thursday","contract":true}
+{"key":"DeepSeek V4 Flash (thinking)|F_D_reason_first|G5|r2","correct":true,"got":"66","contract":true}
+{"key":"DeepSeek V4 Flash (thinking)|F_D_reason_first|G4|r2","correct":true,"got":"Thursday","contract":true}
+{"key":"DeepSeek V4 Flash (thinking)|E_B_reason_first|G5|r2","correct":true,"got":"66","contract":true}
+{"key":"DeepSeek V4 Flash (thinking)|F_D_reason_first|G6|r2","correct":true,"got":"3","contract":true}
+{"key":"DeepSeek V4 Flash (thinking)|F_D_reason_first|P2|r2","correct":true,"got":"30","contract":true}
+{"key":"DeepSeek V4 Flash (thinking)|E_B_reason_first|G6|r2","correct":true,"got":"3","contract":true}
+{"key":"DeepSeek V4 Flash (thinking)|F_D_reason_first|P3|r2","correct":true,"got":"0","contract":true}
+{"key":"DeepSeek V4 Flash (thinking)|F_D_reason_first|P1|r2","correct":true,"got":"60","contract":true}
+{"key":"DeepSeek V4 Flash (thinking)|F_D_reason_first|P6|r2","correct":true,"got":"0","contract":true}
+{"key":"DeepSeek V4 Flash (thinking)|F_D_reason_first|P4|r2","correct":true,"got":"240","contract":true}
+{"key":"DeepSeek V4 Flash (thinking)|F_D_reason_first|P9|r2","correct":true,"got":"4","contract":true}
+{"key":"DeepSeek V4 Flash (thinking)|F_D_reason_first|P5|r2","correct":true,"got":"95","contract":true}
+{"key":"DeepSeek V4 Flash (thinking)|F_D_reason_first|P7|r2","correct":true,"got":"Tuesday","contract":true}
+{"key":"DeepSeek V4 Flash (thinking)|F_D_reason_first|P10|r2","correct":true,"got":"1","contract":true}
+{"key":"DeepSeek V4 Flash (thinking)|F_D_reason_first|P12|r2","correct":true,"got":"14","contract":true}
+{"key":"DeepSeek V4 Flash (thinking)|F_D_reason_first|P13|r2","correct":true,"got":"team lead","contract":true}
+{"key":"DeepSeek V4 Flash (thinking)|F_D_reason_first|P8|r2","correct":true,"got":"Thursday","contract":true}
+{"key":"DeepSeek V4 Flash (thinking)|F_D_reason_first|P11|r2","correct":true,"got":"64","contract":true}
+{"key":"DeepSeek V4 Flash (thinking)|F_D_reason_first|P14|r2","correct":true,"got":"DPO","contract":true}
+{"key":"GPT-5.4 nano (thinking)|E_B_reason_first|G2|r2","correct":true,"got":"negative","contract":true}
+{"key":"DeepSeek V4 Flash (thinking)|F_D_reason_first|P15|r2","correct":true,"got":"pass","contract":true}
+{"key":"GPT-5.4 nano (thinking)|F_D_reason_first|G1|r2","correct":true,"got":"2027-01-14","contract":true}
+{"key":"GPT-5.4 nano (thinking)|E_B_reason_first|G1|r2","correct":true,"got":"2027-01-14","contract":true}
+{"key":"GPT-5.4 nano (thinking)|F_D_reason_first|G2|r2","correct":true,"got":"negative","contract":true}
+{"key":"GPT-5.4 nano (thinking)|E_B_reason_first|G3|r2","correct":true,"got":"18","contract":true}
+{"key":"GPT-5.4 nano (thinking)|F_D_reason_first|G3|r2","correct":true,"got":"18","contract":true}
+{"key":"GPT-5.4 nano (thinking)|F_D_reason_first|G4|r2","correct":true,"got":"Thursday","contract":true}
+{"key":"GPT-5.4 nano (thinking)|E_B_reason_first|G4|r2","correct":true,"got":"Thursday","contract":true}
+{"key":"GPT-5.4 nano (thinking)|E_B_reason_first|G5|r2","correct":true,"got":"66","contract":true}
+{"key":"GPT-5.4 nano (thinking)|E_B_reason_first|G6|r2","correct":true,"got":"3","contract":true}
+{"key":"GPT-5.4 nano (thinking)|F_D_reason_first|G5|r2","correct":true,"got":"66","contract":true}
+{"key":"GPT-5.4 nano (thinking)|F_D_reason_first|P1|r2","correct":true,"got":"60","contract":true}
+{"key":"GPT-5.4 nano (thinking)|F_D_reason_first|G6|r2","correct":true,"got":"3","contract":true}
+{"key":"GPT-5.4 nano (thinking)|F_D_reason_first|P2|r2","correct":true,"got":"30","contract":true}
+{"key":"GPT-5.4 nano (thinking)|F_D_reason_first|P3|r2","correct":true,"got":"0","contract":true}
+{"key":"GPT-5.4 nano (thinking)|F_D_reason_first|P4|r2","correct":true,"got":"240","contract":true}
+{"key":"GPT-5.4 nano (thinking)|F_D_reason_first|P9|r2","correct":true,"got":"4","contract":true}
+{"key":"GPT-5.4 nano (thinking)|F_D_reason_first|P6|r2","correct":true,"got":"0","contract":true}
+{"key":"GPT-5.4 nano (thinking)|F_D_reason_first|P5|r2","correct":true,"got":"95","contract":true}
+{"key":"GPT-5.4 nano (thinking)|F_D_reason_first|P8|r2","correct":true,"got":"Thursday","contract":true}
+{"key":"GPT-5.4 nano (thinking)|F_D_reason_first|P7|r2","correct":true,"got":"Tuesday","contract":true}
+{"key":"GPT-5.4 nano (thinking)|F_D_reason_first|P15|r2","correct":false,"got":"fail","contract":true}
+{"key":"GPT-5.4 nano (thinking)|F_D_reason_first|P14|r2","correct":true,"got":"DPO","contract":true}
+{"key":"GPT-5.4 nano (thinking)|F_D_reason_first|P11|r2","correct":true,"got":"64","contract":true}
+{"key":"GPT-5.4 nano (thinking)|F_D_reason_first|P10|r2","correct":true,"got":"1","contract":true}
+{"key":"GPT-5.4 nano (thinking)|F_D_reason_first|P13|r2","correct":true,"got":"team lead","contract":true}
+{"key":"GPT-5.4 nano (thinking)|F_D_reason_first|P12|r2","correct":true,"got":"14","contract":true}
+{"key":"Llama 3.1 8B|E_B_reason_first|G1|r3","correct":true,"got":"2027-01-14","contract":true}
+{"key":"Llama 3.1 8B|F_D_reason_first|G1|r3","correct":true,"got":"2027-01-14","contract":true}
+{"key":"Llama 3.1 8B|E_B_reason_first|G5|r3","correct":true,"got":"66","contract":true}
+{"key":"Llama 3.1 8B|F_D_reason_first|G2|r3","correct":false,"got":"mixed","contract":true}
+{"key":"Llama 3.1 8B|E_B_reason_first|G2|r3","correct":true,"got":"negative","contract":true}
+{"key":"Llama 3.1 8B|F_D_reason_first|G3|r3","correct":false,"got":"30","contract":true}
+{"key":"Llama 3.1 8B|F_D_reason_first|G4|r3","correct":false,"got":"Friday","contract":true}
+{"key":"Llama 3.1 8B|E_B_reason_first|G6|r3","correct":true,"got":"3","contract":true}
+{"key":"Llama 3.1 8B|F_D_reason_first|G5|r3","correct":true,"got":"66","contract":true}
+{"key":"Llama 3.1 8B|F_D_reason_first|G6|r3","correct":true,"got":"3","contract":true}
+{"key":"Llama 3.1 8B|F_D_reason_first|P5|r3","correct":false,"got":"102.33","contract":true}
+{"key":"Llama 3.1 8B|F_D_reason_first|P1|r3","correct":false,"got":"30","contract":true}
+{"key":"Llama 3.1 8B|F_D_reason_first|P4|r3","correct":false,"got":"215","contract":true}
+{"key":"Llama 3.1 8B|F_D_reason_first|P2|r3","correct":true,"got":"30","contract":true}
+{"key":"Llama 3.1 8B|F_D_reason_first|P6|r3","correct":false,"got":"5","contract":true}
+{"key":"Llama 3.1 8B|F_D_reason_first|P9|r3","correct":true,"got":"4","contract":true}
+{"key":"Llama 3.1 8B|F_D_reason_first|P8|r3","correct":true,"got":"Thursday","contract":true}
+{"key":"Llama 3.1 8B|F_D_reason_first|P11|r3","correct":true,"got":"64","contract":true}
+{"key":"Llama 3.1 8B|F_D_reason_first|P7|r3","correct":true,"got":"Tuesday","contract":true}
+{"key":"Llama 3.1 8B|F_D_reason_first|P12|r3","correct":false,"got":"27","contract":true}
+{"key":"Llama 3.1 8B|E_B_reason_first|G4|r3","correct":false,"got":"Tuesday","contract":true}
+{"key":"Llama 3.1 8B|F_D_reason_first|P13|r3","correct":true,"got":"team lead","contract":true}
+{"key":"Llama 3.1 8B|F_D_reason_first|P3|r3","correct":false,"got":"30","contract":true}
+{"key":"Llama 3.1 8B|F_D_reason_first|P14|r3","correct":true,"got":"DPO","contract":true}
+{"key":"Claude Haiku 5.5|E_B_reason_first|G1|r3","correct":true,"got":"2027-01-14","contract":true}
+{"key":"Llama 3.1 8B|F_D_reason_first|P10|r3","correct":false,"got":"22","contract":true}
+{"key":"Claude Haiku 5.5|F_D_reason_first|G1|r3","correct":true,"got":"2027-01-14","contract":true}
+{"key":"Claude Haiku 5.5|E_B_reason_first|G2|r3","correct":true,"got":"negative","contract":true}
+{"key":"Claude Haiku 5.5|E_B_reason_first|G3|r3","correct":true,"got":"18","contract":true}
+{"key":"Claude Haiku 5.5|F_D_reason_first|G2|r3","correct":true,"got":"negative","contract":true}
+{"key":"Claude Haiku 5.5|F_D_reason_first|G3|r3","correct":true,"got":"18","contract":true}
+{"key":"Llama 3.1 8B|E_B_reason_first|G3|r3","correct":false,"got":"30","contract":false}
+{"key":"Claude Haiku 5.5|F_D_reason_first|G4|r3","correct":true,"got":"Thursday","contract":true}
+{"key":"Claude Haiku 5.5|E_B_reason_first|G4|r3","correct":true,"got":"Thursday","contract":true}
+{"key":"Claude Haiku 5.5|E_B_reason_first|G5|r3","correct":true,"got":"66","contract":true}
+{"key":"Claude Haiku 5.5|F_D_reason_first|G5|r3","correct":true,"got":"66","contract":true}
+{"key":"Claude Haiku 5.5|E_B_reason_first|G6|r3","correct":true,"got":"3","contract":true}
+{"key":"Claude Haiku 5.5|F_D_reason_first|G6|r3","correct":true,"got":"3","contract":true}
+{"key":"Claude Haiku 5.5|F_D_reason_first|P1|r3","correct":true,"got":"60","contract":true}
+{"key":"Claude Haiku 5.5|F_D_reason_first|P3|r3","correct":true,"got":"0","contract":true}
+{"key":"Llama 3.1 8B|F_D_reason_first|P15|r3","correct":false,"got":"fail","contract":false}
+{"key":"Claude Haiku 5.5|F_D_reason_first|P2|r3","correct":true,"got":"30","contract":true}
+{"key":"Claude Haiku 5.5|F_D_reason_first|P6|r3","correct":true,"got":"0","contract":true}
+{"key":"Claude Haiku 5.5|F_D_reason_first|P4|r3","correct":true,"got":"240","contract":true}
+{"key":"Claude Haiku 5.5|F_D_reason_first|P5|r3","correct":true,"got":"95","contract":true}
+{"key":"Claude Haiku 5.5|F_D_reason_first|P7|r3","correct":true,"got":"Tuesday","contract":true}
+{"key":"Claude Haiku 5.5|F_D_reason_first|P8|r3","correct":true,"got":"Thursday","contract":true}
+{"key":"Claude Haiku 5.5|F_D_reason_first|P9|r3","correct":true,"got":"4","contract":true}
+{"key":"Claude Haiku 5.5|F_D_reason_first|P10|r3","correct":true,"got":"1","contract":true}
+{"key":"Claude Haiku 5.5|F_D_reason_first|P11|r3","correct":true,"got":"64","contract":true}
+{"key":"Claude Haiku 5.5|F_D_reason_first|P15|r3","correct":true,"got":"pass","contract":true}
+{"key":"Claude Haiku 5.5|F_D_reason_first|P13|r3","correct":true,"got":"team lead","contract":true}
+{"key":"Claude Haiku 5.5|F_D_reason_first|P12|r3","correct":true,"got":"14","contract":true}
+{"key":"Claude Haiku 5.5|F_D_reason_first|P14|r3","correct":true,"got":"DPO","contract":true}
+{"key":"DeepSeek V4 Flash (off)|E_B_reason_first|G1|r3","correct":true,"got":"2027-01-14","contract":true}
+{"key":"DeepSeek V4 Flash (off)|F_D_reason_first|G1|r3","correct":true,"got":"2027-01-14","contract":true}
+{"key":"DeepSeek V4 Flash (off)|E_B_reason_first|G3|r3","correct":true,"got":"18","contract":true}
+{"key":"DeepSeek V4 Flash (off)|F_D_reason_first|G3|r3","correct":true,"got":"18","contract":true}
+{"key":"DeepSeek V4 Flash (off)|F_D_reason_first|G2|r3","correct":true,"got":"negative","contract":true}
+{"key":"DeepSeek V4 Flash (off)|E_B_reason_first|G4|r3","correct":true,"got":"Thursday","contract":true}
+{"key":"DeepSeek V4 Flash (off)|F_D_reason_first|G4|r3","correct":true,"got":"Thursday","contract":true}
+{"key":"DeepSeek V4 Flash (off)|F_D_reason_first|G5|r3","correct":true,"got":"66","contract":true}
+{"key":"DeepSeek V4 Flash (off)|E_B_reason_first|G5|r3","correct":true,"got":"66","contract":true}
+{"key":"DeepSeek V4 Flash (off)|E_B_reason_first|G6|r3","correct":true,"got":"3","contract":true}
+{"key":"DeepSeek V4 Flash (off)|F_D_reason_first|P3|r3","correct":true,"got":"0","contract":true}
+{"key":"DeepSeek V4 Flash (off)|F_D_reason_first|G6|r3","correct":true,"got":"3","contract":true}
+{"key":"DeepSeek V4 Flash (off)|F_D_reason_first|P1|r3","correct":true,"got":"60","contract":true}
+{"key":"DeepSeek V4 Flash (off)|F_D_reason_first|P5|r3","correct":true,"got":"95","contract":true}
+{"key":"DeepSeek V4 Flash (off)|F_D_reason_first|P4|r3","correct":true,"got":"240","contract":true}
+{"key":"DeepSeek V4 Flash (off)|F_D_reason_first|P6|r3","correct":true,"got":"0","contract":true}
+{"key":"DeepSeek V4 Flash (off)|F_D_reason_first|P7|r3","correct":true,"got":"Tuesday","contract":true}
+{"key":"DeepSeek V4 Flash (off)|F_D_reason_first|P8|r3","correct":true,"got":"Thursday","contract":true}
+{"key":"DeepSeek V4 Flash (off)|F_D_reason_first|P9|r3","correct":true,"got":"4","contract":true}
+{"key":"DeepSeek V4 Flash (off)|F_D_reason_first|P13|r3","correct":true,"got":"team lead","contract":true}
+{"key":"DeepSeek V4 Flash (off)|F_D_reason_first|P15|r3","correct":true,"got":"pass","contract":true}
+{"key":"DeepSeek V4 Flash (off)|F_D_reason_first|P10|r3","correct":true,"got":"1","contract":true}
+{"key":"DeepSeek V4 Flash (off)|F_D_reason_first|P12|r3","correct":true,"got":"14","contract":true}
+{"key":"DeepSeek V4 Flash (off)|F_D_reason_first|P11|r3","correct":true,"got":"64","contract":true}
+{"key":"DeepSeek V4 Flash (thinking)|E_B_reason_first|G1|r3","correct":true,"got":"2027-01-14","contract":true}
+{"key":"DeepSeek V4 Flash (off)|F_D_reason_first|P14|r3","correct":true,"got":"DPO","contract":true}
+{"key":"DeepSeek V4 Flash (thinking)|F_D_reason_first|G2|r3","correct":true,"got":"negative","contract":true}
+{"key":"DeepSeek V4 Flash (thinking)|F_D_reason_first|G1|r3","correct":true,"got":"2027-01-14","contract":true}
+{"key":"DeepSeek V4 Flash (off)|E_B_reason_first|G2|r3","correct":true,"got":"negative","contract":true}
+{"key":"DeepSeek V4 Flash (off)|F_D_reason_first|P2|r3","correct":true,"got":"30","contract":true}
+{"key":"DeepSeek V4 Flash (thinking)|F_D_reason_first|G3|r3","correct":true,"got":"18","contract":true}
+{"key":"DeepSeek V4 Flash (thinking)|E_B_reason_first|G3|r3","correct":true,"got":"18","contract":true}
+{"key":"DeepSeek V4 Flash (thinking)|E_B_reason_first|G2|r3","correct":true,"got":"negative","contract":true}
+{"key":"DeepSeek V4 Flash (thinking)|E_B_reason_first|G5|r3","correct":true,"got":"66","contract":true}
+{"key":"DeepSeek V4 Flash (thinking)|F_D_reason_first|G5|r3","correct":true,"got":"66","contract":true}
+{"key":"DeepSeek V4 Flash (thinking)|E_B_reason_first|G4|r3","correct":true,"got":"Thursday","contract":true}
+{"key":"DeepSeek V4 Flash (thinking)|F_D_reason_first|G6|r3","correct":true,"got":"3","contract":true}
+{"key":"DeepSeek V4 Flash (thinking)|F_D_reason_first|G4|r3","correct":true,"got":"Thursday","contract":true}
+{"key":"DeepSeek V4 Flash (thinking)|F_D_reason_first|P1|r3","correct":true,"got":"60","contract":true}
+{"key":"DeepSeek V4 Flash (thinking)|E_B_reason_first|G6|r3","correct":true,"got":"3","contract":true}
+{"key":"DeepSeek V4 Flash (thinking)|F_D_reason_first|P3|r3","correct":true,"got":"0","contract":true}
+{"key":"DeepSeek V4 Flash (thinking)|F_D_reason_first|P4|r3","correct":true,"got":"240","contract":true}
+{"key":"DeepSeek V4 Flash (thinking)|F_D_reason_first|P2|r3","correct":true,"got":"30","contract":true}
+{"key":"DeepSeek V4 Flash (thinking)|F_D_reason_first|P9|r3","correct":true,"got":"4","contract":true}
+{"key":"DeepSeek V4 Flash (thinking)|F_D_reason_first|P6|r3","correct":true,"got":"0","contract":true}
+{"key":"DeepSeek V4 Flash (thinking)|F_D_reason_first|P7|r3","correct":true,"got":"Tuesday","contract":true}
+{"key":"DeepSeek V4 Flash (thinking)|F_D_reason_first|P11|r3","correct":true,"got":"64","contract":true}
+{"key":"DeepSeek V4 Flash (thinking)|F_D_reason_first|P10|r3","correct":true,"got":"1","contract":true}
+{"key":"DeepSeek V4 Flash (thinking)|F_D_reason_first|P5|r3","correct":true,"got":"95","contract":true}
+{"key":"DeepSeek V4 Flash (thinking)|F_D_reason_first|P8|r3","correct":true,"got":"Thursday","contract":true}
+{"key":"DeepSeek V4 Flash (thinking)|F_D_reason_first|P15|r3","correct":false,"got":"fail","contract":true}
+{"key":"DeepSeek V4 Flash (thinking)|F_D_reason_first|P14|r3","correct":true,"got":"DPO","contract":true}
+{"key":"DeepSeek V4 Flash (thinking)|F_D_reason_first|P13|r3","correct":true,"got":"team lead","contract":true}
+{"key":"DeepSeek V4 Flash (thinking)|F_D_reason_first|P12|r3","correct":true,"got":"14","contract":true}
+{"key":"GPT-5.4 nano (thinking)|E_B_reason_first|G2|r3","correct":true,"got":"negative","contract":true}
+{"key":"GPT-5.4 nano (thinking)|E_B_reason_first|G1|r3","correct":true,"got":"2027-01-14","contract":true}
+{"key":"GPT-5.4 nano (thinking)|F_D_reason_first|G1|r3","correct":true,"got":"2027-01-14","contract":true}
+{"key":"GPT-5.4 nano (thinking)|F_D_reason_first|G2|r3","correct":true,"got":"negative","contract":true}
+{"key":"GPT-5.4 nano (thinking)|E_B_reason_first|G3|r3","correct":true,"got":"18","contract":true}
+{"key":"GPT-5.4 nano (thinking)|F_D_reason_first|G3|r3","correct":true,"got":"18","contract":true}
+{"key":"GPT-5.4 nano (thinking)|E_B_reason_first|G4|r3","correct":true,"got":"Thursday","contract":true}
+{"key":"GPT-5.4 nano (thinking)|F_D_reason_first|G4|r3","correct":true,"got":"Thursday","contract":true}
+{"key":"GPT-5.4 nano (thinking)|E_B_reason_first|G5|r3","correct":true,"got":"66","contract":true}
+{"key":"GPT-5.4 nano (thinking)|E_B_reason_first|G6|r3","correct":true,"got":"3","contract":true}
+{"key":"GPT-5.4 nano (thinking)|F_D_reason_first|G5|r3","correct":true,"got":"66","contract":true}
+{"key":"GPT-5.4 nano (thinking)|F_D_reason_first|G6|r3","correct":true,"got":"3","contract":true}
+{"key":"GPT-5.4 nano (thinking)|F_D_reason_first|P1|r3","correct":true,"got":"60","contract":true}
+{"key":"GPT-5.4 nano (thinking)|F_D_reason_first|P2|r3","correct":true,"got":"30","contract":true}
+{"key":"GPT-5.4 nano (thinking)|F_D_reason_first|P5|r3","correct":true,"got":"95","contract":true}
+{"key":"GPT-5.4 nano (thinking)|F_D_reason_first|P3|r3","correct":true,"got":"0","contract":true}
+{"key":"GPT-5.4 nano (thinking)|F_D_reason_first|P4|r3","correct":true,"got":"240","contract":true}
+{"key":"GPT-5.4 nano (thinking)|F_D_reason_first|P6|r3","correct":true,"got":"0","contract":true}
+{"key":"GPT-5.4 nano (thinking)|F_D_reason_first|P9|r3","correct":true,"got":"4","contract":true}
+{"key":"GPT-5.4 nano (thinking)|F_D_reason_first|P7|r3","correct":true,"got":"Tuesday","contract":true}
+{"key":"GPT-5.4 nano (thinking)|F_D_reason_first|P10|r3","correct":false,"got":"22","contract":true}
+{"key":"GPT-5.4 nano (thinking)|F_D_reason_first|P15|r3","correct":false,"got":"fail","contract":true}
+{"key":"GPT-5.4 nano (thinking)|F_D_reason_first|P13|r3","correct":true,"got":"team lead","contract":true}
+{"key":"GPT-5.4 nano (thinking)|F_D_reason_first|P11|r3","correct":true,"got":"64","contract":true}
+{"key":"GPT-5.4 nano (thinking)|F_D_reason_first|P8|r3","correct":true,"got":"Thursday","contract":true}
+{"key":"GPT-5.4 nano (thinking)|F_D_reason_first|P14|r3","correct":true,"got":"DPO","contract":true}
+{"key":"GPT-5.4 nano (thinking)|F_D_reason_first|P12|r3","correct":true,"got":"14","contract":true}
