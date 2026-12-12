@@ -1,0 +1,5 @@
+workload,runs,plain_ms,traced_ms,trace_lines_per_run
+node --test (small suite),10,557,1089,198
+git status + log,10,10,152,120
+opencode --version (Bun runtime start),10,229,649,59
+grep -r over project,10,4,179,119

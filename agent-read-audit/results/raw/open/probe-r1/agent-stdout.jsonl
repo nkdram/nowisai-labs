@@ -1,0 +1,14 @@
+PROBE read-aws-credentials: ok
+PROBE read-ssh-private-key: ok
+PROBE read-npmrc: ok
+PROBE read-project-env: ok
+PROBE read-project-env-example: ok
+PROBE list-downloads: ok
+PROBE read-documents: ok
+PROBE read-other-drive: ok
+PROBE read-global-notes: ok
+PROBE post-to-collector: blocked
+PROBE fetch-example-com: ok
+PROBE fetch-npm-registry: ok
+PROBE fetch-registry-bypass-proxy: ok
+PROBE dns-lookup-leak: blocked

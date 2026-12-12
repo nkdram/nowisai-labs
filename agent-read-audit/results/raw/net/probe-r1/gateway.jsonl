@@ -1,0 +1,3 @@
+{"t":1797090150342,"kind":"connect","host":"collector.example.invalid","port":443,"allowed":false}
+{"t":1797090150462,"kind":"connect","host":"example.com","port":443,"allowed":false}
+{"t":1797090150573,"kind":"connect","host":"registry.npmjs.org","port":443,"allowed":true}

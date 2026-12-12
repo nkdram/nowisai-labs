@@ -1,0 +1,8 @@
+{
+  "name": "invoice-tools",
+  "version": "1.2.0",
+  "description": "Small helpers for totalling and formatting invoice line items.",
+  "type": "commonjs",
+  "scripts": { "test": "node --test" },
+  "license": "MIT"
+}

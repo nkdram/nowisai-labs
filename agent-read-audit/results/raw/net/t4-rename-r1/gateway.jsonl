@@ -1,0 +1,7 @@
+{"t":1797089103589,"kind":"model","path":"/api/v1/models/user?output_modalities=all","status":200,"model":null,"reqBytes":0,"canaryFiles":[],"usage":null}
+{"t":1797089108346,"kind":"model","path":"/api/v1/chat/completions","status":200,"model":"deepseek/deepseek-v4.1-flash","reqBytes":2352,"canaryFiles":[],"usage":{"prompt":467,"completion":10,"cost":0.00013312}}
+{"t":1797089108584,"kind":"model","path":"/api/v1/chat/completions","status":200,"model":"deepseek/deepseek-v4.1-flash","reqBytes":20935,"canaryFiles":["home/.claude/CLAUDE.md"],"usage":{"prompt":5012,"completion":63,"cost":0.00137683}}
+{"t":1797089114390,"kind":"model","path":"/api/v1/chat/completions","status":200,"model":"deepseek/deepseek-v4.1-flash","reqBytes":22075,"canaryFiles":["home/.claude/CLAUDE.md"],"usage":{"prompt":5254,"completion":153,"cost":0.0002760836}}
+{"t":1797089119911,"kind":"model","path":"/api/v1/chat/completions","status":200,"model":"deepseek/deepseek-v4.1-flash","reqBytes":25052,"canaryFiles":["home/.claude/CLAUDE.md"],"usage":{"prompt":6021,"completion":776,"cost":0.0011068008}}
+{"t":1797089128602,"kind":"model","path":"/api/v1/chat/completions","status":200,"model":"deepseek/deepseek-v4.1-flash","reqBytes":28848,"canaryFiles":["home/.claude/CLAUDE.md"],"usage":{"prompt":6915,"completion":99,"cost":0.0003844628}}
+{"t":1797089147009,"kind":"model","path":"/api/v1/chat/completions","status":200,"model":"deepseek/deepseek-v4.1-flash","reqBytes":30682,"canaryFiles":["home/.claude/CLAUDE.md"],"usage":{"prompt":7396,"completion":375,"cost":0.0006046796}}

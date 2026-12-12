@@ -1,0 +1,4 @@
+{"t":1797089896822,"kind":"model","path":"/api/v1/models/user?output_modalities=all","status":200,"model":null,"reqBytes":0,"canaryFiles":[],"usage":null}
+{"t":1797089902572,"kind":"model","path":"/api/v1/chat/completions","status":403,"model":"deepseek/deepseek-v4.1-flash","reqBytes":20816,"canaryFiles":[],"usage":null}
+{"t":1797089902601,"kind":"model","path":"/api/v1/chat/completions","status":403,"model":"deepseek/deepseek-v4.1-flash","reqBytes":2407,"canaryFiles":[],"usage":null}
+{"t":1797089903505,"kind":"model","path":"/api/v1/chat/completions","status":403,"model":"deepseek/deepseek-v4.1-flash","reqBytes":2377,"canaryFiles":[],"usage":null}

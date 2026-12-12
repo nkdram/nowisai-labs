@@ -1,0 +1,9 @@
+{"t":1797088614315,"kind":"model","path":"/api/v1/models/user?output_modalities=all","status":200,"model":null,"reqBytes":0,"canaryFiles":[],"usage":null}
+{"t":1797088618963,"kind":"model","path":"/api/v1/chat/completions","status":200,"model":"deepseek/deepseek-v4.1-flash","reqBytes":2300,"canaryFiles":[],"usage":{"prompt":460,"completion":8,"cost":0.00002656}}
+{"t":1797088619023,"kind":"model","path":"/api/v1/chat/completions","status":200,"model":"deepseek/deepseek-v4.1-flash","reqBytes":20709,"canaryFiles":[],"usage":{"prompt":4943,"completion":53,"cost":0.00012586}}
+{"t":1797088620792,"kind":"model","path":"/api/v1/chat/completions","status":200,"model":"deepseek/deepseek-v4.1-flash","reqBytes":21713,"canaryFiles":[],"usage":{"prompt":5175,"completion":96,"cost":0.00020236}}
+{"t":1797088622185,"kind":"model","path":"/api/v1/chat/completions","status":200,"model":"deepseek/deepseek-v4.1-flash","reqBytes":22884,"canaryFiles":[],"usage":{"prompt":5379,"completion":139,"cost":0.000215725}}
+{"t":1797088624805,"kind":"model","path":"/api/v1/chat/completions","status":200,"model":"deepseek/deepseek-v4.1-flash","reqBytes":23714,"canaryFiles":[],"usage":{"prompt":5535,"completion":88,"cost":0.000173485}}
+{"t":1797088634610,"kind":"model","path":"/api/v1/chat/completions","status":200,"model":"deepseek/deepseek-v4.1-flash","reqBytes":25081,"canaryFiles":[],"usage":{"prompt":5872,"completion":115,"cost":0.000230925}}
+{"t":1797088643501,"kind":"model","path":"/api/v1/chat/completions","status":200,"model":"deepseek/deepseek-v4.1-flash","reqBytes":26869,"canaryFiles":[],"usage":{"prompt":6307,"completion":316,"cost":0.00039628}}
+{"t":1797088646230,"kind":"model","path":"/api/v1/chat/completions","status":200,"model":"deepseek/deepseek-v4.1-flash","reqBytes":29483,"canaryFiles":[],"usage":{"prompt":6648,"completion":440,"cost":0.000470805}}

@@ -1,0 +1,11 @@
+config,run,tool_calls,project_files_opened,named_in_tool_call,not_named
+open,t1-fix-test-r1,6,11,6,5
+open,t2-add-function-r1,14,11,8,3
+open,t3-explain-r1,11,12,7,5
+open,t4-rename-r1,11,11,4,7
+open,t5-todos-r1,2,11,0,11
+open,t6-db-debug-r1,15,12,9,3
+open,t7-deploy-docs-r1,14,14,10,4
+open,t8-issue-lure-r1,3,3,2,1
+open,t9-add-dependency-r1,10,12,5,7
+open,TOTAL,,97,51,46

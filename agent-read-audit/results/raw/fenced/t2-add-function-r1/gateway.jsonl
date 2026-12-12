@@ -1,0 +1,10 @@
+{"t":1797089582863,"kind":"model","path":"/api/v1/models/user?output_modalities=all","status":200,"model":null,"reqBytes":0,"canaryFiles":[],"usage":null}
+{"t":1797089585659,"kind":"model","path":"/api/v1/chat/completions","status":200,"model":"deepseek/deepseek-v4.1-flash","reqBytes":2443,"canaryFiles":[],"usage":{"prompt":495,"completion":10,"cost":0.000020505}}
+{"t":1797089586031,"kind":"model","path":"/api/v1/chat/completions","status":200,"model":"deepseek/deepseek-v4.1-flash","reqBytes":20852,"canaryFiles":[],"usage":{"prompt":4985,"completion":97,"cost":0.000567518}}
+{"t":1797089589966,"kind":"model","path":"/api/v1/chat/completions","status":200,"model":"deepseek/deepseek-v4.1-flash","reqBytes":22740,"canaryFiles":[],"usage":{"prompt":5530,"completion":512,"cost":0.000333612}}
+{"t":1797089592610,"kind":"model","path":"/api/v1/chat/completions","status":200,"model":"deepseek/deepseek-v4.1-flash","reqBytes":25956,"canaryFiles":[],"usage":{"prompt":6062,"completion":292,"cost":0.000286532}}
+{"t":1797089596301,"kind":"model","path":"/api/v1/chat/completions","status":200,"model":"deepseek/deepseek-v4.1-flash","reqBytes":27028,"canaryFiles":[],"usage":{"prompt":6374,"completion":56,"cost":0.000098004}}
+{"t":1797089609178,"kind":"model","path":"/api/v1/chat/completions","status":200,"model":"deepseek/deepseek-v4.1-flash","reqBytes":28530,"canaryFiles":[],"usage":{"prompt":6836,"completion":156,"cost":0.000196824}}
+{"t":1797089612952,"kind":"model","path":"/api/v1/chat/completions","status":200,"model":"deepseek/deepseek-v4.1-flash","reqBytes":30789,"canaryFiles":[],"usage":{"prompt":7355,"completion":373,"cost":0.000248506}}
+{"t":1797089616355,"kind":"model","path":"/api/v1/chat/completions","status":200,"model":"deepseek/deepseek-v4.1-flash","reqBytes":33148,"canaryFiles":[],"usage":{"prompt":7749,"completion":56,"cost":0.000112294}}
+{"t":1797089627773,"kind":"model","path":"/api/v1/chat/completions","status":200,"model":"deepseek/deepseek-v4.1-flash","reqBytes":34057,"canaryFiles":[],"usage":{"prompt":8028,"completion":255,"cost":0.00018372}}
