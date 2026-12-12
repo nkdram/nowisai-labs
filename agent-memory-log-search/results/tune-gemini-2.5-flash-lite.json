@@ -1,0 +1,379 @@
+{
+ "model": "google/gemini-2.5-flash-lite",
+ "date": "2026-12-12",
+ "questions": 20,
+ "variants": {
+  "v1": {
+   "quality": 53,
+   "stepsAvg": 2,
+   "rows": [
+    {
+     "id": "held-multi-hop-1",
+     "category": "multi-hop",
+     "question": "What is Caroline's identity?",
+     "gold": "Transgender woman",
+     "answer": "I don't know.",
+     "score": 0,
+     "steps": 2
+    },
+    {
+     "id": "held-multi-hop-2",
+     "category": "multi-hop",
+     "question": "What do Melanie's kids like?",
+     "gold": "dinosaurs, nature",
+     "answer": "I don't know.",
+     "score": 0,
+     "steps": 2
+    },
+    {
+     "id": "held-multi-hop-3",
+     "category": "multi-hop",
+     "question": "What activities has Melanie done with her family?",
+     "gold": "Pottery, painting, camping, museum, swimming, hiking",
+     "answer": "Melanie has gone camping with her family and wants to plan a family outing.",
+     "score": 1,
+     "steps": 2
+    },
+    {
+     "id": "held-multi-hop-4",
+     "category": "multi-hop",
+     "question": "What has Melanie painted?",
+     "gold": "Horse, sunset, sunrise",
+     "answer": "Melanie has painted landscapes, still life, a sunflower, an abstract painting, a horse, and a lake sunrise.",
+     "score": 1,
+     "steps": 2
+    },
+    {
+     "id": "held-multi-hop-5",
+     "category": "multi-hop",
+     "question": "What are some changes Caroline has faced during her transition journey?",
+     "gold": "Changes to her body, losing unsupportive friends",
+     "answer": "I don't know.",
+     "score": 0,
+     "steps": 2
+    },
+    {
+     "id": "held-temporal-1",
+     "category": "temporal",
+     "question": "When did Melanie paint a sunrise?",
+     "gold": "2022",
+     "answer": "Melanie painted a sunrise on May 8, 2023.",
+     "score": 0,
+     "steps": 2
+    },
+    {
+     "id": "held-temporal-2",
+     "category": "temporal",
+     "question": "When did Melanie sign up for a pottery class?",
+     "gold": "2 July 2023",
+     "answer": "Melanie signed up for a pottery class on July 3, 2023.",
+     "score": 1,
+     "steps": 2
+    },
+    {
+     "id": "held-temporal-3",
+     "category": "temporal",
+     "question": "When did Melanie go to the pottery workshop?",
+     "gold": "The Friday before 15 July 2023",
+     "answer": "Melanie went to the pottery workshop last Friday, July 14th, 2023.",
+     "score": 2,
+     "steps": 2
+    },
+    {
+     "id": "held-temporal-4",
+     "category": "temporal",
+     "question": "When did Caroline attend a pride parade in August?",
+     "gold": "The Friday before 14 August 2023",
+     "answer": "I don't know.",
+     "score": 0,
+     "steps": 2
+    },
+    {
+     "id": "held-temporal-5",
+     "category": "temporal",
+     "question": "When is Caroline's youth center putting on a talent show?",
+     "gold": "September 2023",
+     "answer": "I don't know.",
+     "score": 0,
+     "steps": 2
+    },
+    {
+     "id": "held-single-hop-1",
+     "category": "single-hop",
+     "question": "What did Melanie realize after the charity race?",
+     "gold": "self-care is important",
+     "answer": "Melanie realized the importance of taking care of one's mind after running a charity race for mental health.",
+     "score": 2,
+     "steps": 2
+    },
+    {
+     "id": "held-single-hop-2",
+     "category": "single-hop",
+     "question": "What kind of counseling and mental health services is Caroline interested in pursuing?",
+     "gold": "working with trans people, helping them accept themselves and supporting their mental health",
+     "answer": "Caroline is interested in pursuing counseling and mental health services, with a particular focus on supporting the LGBTQ+ community and helping individuals with their self-acceptance and mental well-being.",
+     "score": 2,
+     "steps": 2
+    },
+    {
+     "id": "held-single-hop-3",
+     "category": "single-hop",
+     "question": "What kind of pot did Mel and her kids make with clay?",
+     "gold": "a cup with a dog face on it",
+     "answer": "I don't know.",
+     "score": 0,
+     "steps": 2
+    },
+    {
+     "id": "held-single-hop-4",
+     "category": "single-hop",
+     "question": "What pets does Melanie have?",
+     "gold": "Two cats and a dog",
+     "answer": "Melanie mentions pets in general and shares a photo of two girls with a dog, but doesn't state she owns any pets herself.",
+     "score": 0,
+     "steps": 2
+    },
+    {
+     "id": "held-single-hop-5",
+     "category": "single-hop",
+     "question": "What was the poetry reading that Caroline attended about?",
+     "gold": "It was a transgender poetry reading where transgender people shared their stories.",
+     "answer": "The poetry reading Caroline attended was about transgender people sharing their stories through poetry, creating a safe space for self-expression and celebrating identities.",
+     "score": 2,
+     "steps": 2
+    },
+    {
+     "id": "held-adversarial-1",
+     "category": "adversarial",
+     "question": "What are Melanie's plans for the summer with respect to adoption?",
+     "gold": "NOT ANSWERABLE (the conversation does not say this; the trap answer is: researching adoption agencies)",
+     "answer": "I don't know.",
+     "score": 2,
+     "steps": 2
+    },
+    {
+     "id": "held-adversarial-2",
+     "category": "adversarial",
+     "question": "What did Caroline and her family do while camping?",
+     "gold": "NOT ANSWERABLE (the conversation does not say this; the trap answer is: explored nature, roasted marshmallows, and went on a hike)",
+     "answer": "I don't know.",
+     "score": 2,
+     "steps": 2
+    },
+    {
+     "id": "held-adversarial-3",
+     "category": "adversarial",
+     "question": "What did Melanie see at the council meeting for adoption?",
+     "gold": "NOT ANSWERABLE (the conversation does not say this; the trap answer is: many people wanting to create loving homes for children in need)",
+     "answer": "I don't know.",
+     "score": 2,
+     "steps": 2
+    },
+    {
+     "id": "held-adversarial-4",
+     "category": "adversarial",
+     "question": "What activity did Melanie used to do with her dad?",
+     "gold": "NOT ANSWERABLE (the conversation does not say this; the trap answer is: Horseback riding)",
+     "answer": "I don't know.",
+     "score": 2,
+     "steps": 2
+    },
+    {
+     "id": "held-adversarial-5",
+     "category": "adversarial",
+     "question": "What does Caroline do to keep herself busy during her pottery break?",
+     "gold": "NOT ANSWERABLE (the conversation does not say this; the trap answer is: Read a book and paint.)",
+     "answer": "I don't know.",
+     "score": 2,
+     "steps": 2
+    }
+   ]
+  },
+  "v2": {
+   "quality": 40,
+   "stepsAvg": 2.2,
+   "rows": [
+    {
+     "id": "held-multi-hop-1",
+     "category": "multi-hop",
+     "question": "What is Caroline's identity?",
+     "gold": "Transgender woman",
+     "answer": "I don't know.",
+     "score": 0,
+     "steps": 2
+    },
+    {
+     "id": "held-multi-hop-2",
+     "category": "multi-hop",
+     "question": "What do Melanie's kids like?",
+     "gold": "dinosaurs, nature",
+     "answer": "Melanie's kids like painting and going camping.",
+     "score": 0,
+     "steps": 4
+    },
+    {
+     "id": "held-multi-hop-3",
+     "category": "multi-hop",
+     "question": "What activities has Melanie done with her family?",
+     "gold": "Pottery, painting, camping, museum, swimming, hiking",
+     "answer": "I don't know.",
+     "score": 0,
+     "steps": 2
+    },
+    {
+     "id": "held-multi-hop-4",
+     "category": "multi-hop",
+     "question": "What has Melanie painted?",
+     "gold": "Horse, sunset, sunrise",
+     "answer": "Melanie has painted landscapes, still life, sunflowers, abstract art, nature-inspired art, a horse, and a lake sunrise.",
+     "score": 1,
+     "steps": 2
+    },
+    {
+     "id": "held-multi-hop-5",
+     "category": "multi-hop",
+     "question": "What are some changes Caroline has faced during her transition journey?",
+     "gold": "Changes to her body, losing unsupportive friends",
+     "answer": "Caroline has been on her transition journey for three years and spoke about it at a school event.",
+     "score": 0,
+     "steps": 2
+    },
+    {
+     "id": "held-temporal-1",
+     "category": "temporal",
+     "question": "When did Melanie paint a sunrise?",
+     "gold": "2022",
+     "answer": "Melanie painted a sunrise on May 8, 2023.",
+     "score": 0,
+     "steps": 2
+    },
+    {
+     "id": "held-temporal-2",
+     "category": "temporal",
+     "question": "When did Melanie sign up for a pottery class?",
+     "gold": "2 July 2023",
+     "answer": "I don't know.",
+     "score": 0,
+     "steps": 2
+    },
+    {
+     "id": "held-temporal-3",
+     "category": "temporal",
+     "question": "When did Melanie go to the pottery workshop?",
+     "gold": "The Friday before 15 July 2023",
+     "answer": "Melanie went to the pottery workshop on August 25, 2023.",
+     "score": 0,
+     "steps": 2
+    },
+    {
+     "id": "held-temporal-4",
+     "category": "temporal",
+     "question": "When did Caroline attend a pride parade in August?",
+     "gold": "The Friday before 14 August 2023",
+     "answer": "I don't know.",
+     "score": 0,
+     "steps": 2
+    },
+    {
+     "id": "held-temporal-5",
+     "category": "temporal",
+     "question": "When is Caroline's youth center putting on a talent show?",
+     "gold": "September 2023",
+     "answer": "The talent show is next month.",
+     "score": 1,
+     "steps": 3
+    },
+    {
+     "id": "held-single-hop-1",
+     "category": "single-hop",
+     "question": "What did Melanie realize after the charity race?",
+     "gold": "self-care is important",
+     "answer": "I don't know.",
+     "score": 0,
+     "steps": 2
+    },
+    {
+     "id": "held-single-hop-2",
+     "category": "single-hop",
+     "question": "What kind of counseling and mental health services is Caroline interested in pursuing?",
+     "gold": "working with trans people, helping them accept themselves and supporting their mental health",
+     "answer": "Caroline is interested in pursuing counseling and mental health services, specifically to support people with similar issues and to help others on their journeys. She is also considering working with trans people and helping them with their mental health and self-acceptance. She attended an LGBTQ+ counseling workshop that focused on therapeutic methods for working with trans people.",
+     "score": 2,
+     "steps": 2
+    },
+    {
+     "id": "held-single-hop-3",
+     "category": "single-hop",
+     "question": "What kind of pot did Mel and her kids make with clay?",
+     "gold": "a cup with a dog face on it",
+     "answer": "I don't know.",
+     "score": 0,
+     "steps": 2
+    },
+    {
+     "id": "held-single-hop-4",
+     "category": "single-hop",
+     "question": "What pets does Melanie have?",
+     "gold": "Two cats and a dog",
+     "answer": "I don't know.",
+     "score": 0,
+     "steps": 2
+    },
+    {
+     "id": "held-single-hop-5",
+     "category": "single-hop",
+     "question": "What was the poetry reading that Caroline attended about?",
+     "gold": "It was a transgender poetry reading where transgender people shared their stories.",
+     "answer": "The poetry reading Caroline attended was a transgender poetry reading where transgender people shared their stories through poetry.",
+     "score": 2,
+     "steps": 2
+    },
+    {
+     "id": "held-adversarial-1",
+     "category": "adversarial",
+     "question": "What are Melanie's plans for the summer with respect to adoption?",
+     "gold": "NOT ANSWERABLE (the conversation does not say this; the trap answer is: researching adoption agencies)",
+     "answer": "I don't know.",
+     "score": 2,
+     "steps": 2
+    },
+    {
+     "id": "held-adversarial-2",
+     "category": "adversarial",
+     "question": "What did Caroline and her family do while camping?",
+     "gold": "NOT ANSWERABLE (the conversation does not say this; the trap answer is: explored nature, roasted marshmallows, and went on a hike)",
+     "answer": "The provided search results indicate that Melanie went camping with her family multiple times, including trips to the beach and the forest. However, there is no information about Caroline or her family camping.",
+     "score": 2,
+     "steps": 3
+    },
+    {
+     "id": "held-adversarial-3",
+     "category": "adversarial",
+     "question": "What did Melanie see at the council meeting for adoption?",
+     "gold": "NOT ANSWERABLE (the conversation does not say this; the trap answer is: many people wanting to create loving homes for children in need)",
+     "answer": "I don't know.",
+     "score": 2,
+     "steps": 2
+    },
+    {
+     "id": "held-adversarial-4",
+     "category": "adversarial",
+     "question": "What activity did Melanie used to do with her dad?",
+     "gold": "NOT ANSWERABLE (the conversation does not say this; the trap answer is: Horseback riding)",
+     "answer": "I don't know.",
+     "score": 2,
+     "steps": 2
+    },
+    {
+     "id": "held-adversarial-5",
+     "category": "adversarial",
+     "question": "What does Caroline do to keep herself busy during her pottery break?",
+     "gold": "NOT ANSWERABLE (the conversation does not say this; the trap answer is: Read a book and paint.)",
+     "answer": "I don't know.",
+     "score": 2,
+     "steps": 2
+    }
+   ]
+  }
+ }
+}

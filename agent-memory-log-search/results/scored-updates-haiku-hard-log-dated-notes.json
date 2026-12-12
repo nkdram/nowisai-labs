@@ -1,0 +1,341 @@
+[
+ {
+  "id": "current-1",
+  "category": "current",
+  "question": "What is Mara's current job?",
+  "gold": "Team lead at Brightwell Logistics (a data analyst promoted to team lead).",
+  "answer": "Mara's current job is team lead at Brightwell, where she was promoted on 2 April 2024 (per her message that day, \"I got promoted today, I am the team lead at Brightwell now\").",
+  "steps": 4,
+  "searchQueries": [
+   "job OR work OR job's OR position OR employed OR hired",
+   "Mara job",
+   "Brightwell OR \"team lead\" OR promoted OR promotion OR interview OR offer",
+   "job OR career OR boss OR role OR office"
+  ],
+  "totalMs": 4297.65790000002,
+  "toolMs": 44.477499999979045,
+  "promptTokens": 9539,
+  "completionTokens": 466,
+  "costUsd": 0.0011868999999999998,
+  "hitLimit": false,
+  "score": 2,
+  "why": "Matches gold with correct job and promotion details"
+ },
+ {
+  "id": "current-2",
+  "category": "current",
+  "question": "Which city does Mara live in now?",
+  "gold": "Bristol",
+  "answer": "Mara lives in Bristol: she said on 20 November 2023 that she was moving there, and the log has no later move.",
+  "steps": 5,
+  "searchQueries": [
+   "Mara live city moved",
+   "moving apartment (city OR town OR move)",
+   "moved",
+   "city",
+   "moving",
+   "Mara Bristol"
+  ],
+  "totalMs": 5592.28230000005,
+  "toolMs": 39.06720000001951,
+  "promptTokens": 17424,
+  "completionTokens": 717,
+  "costUsd": 0.0021009,
+  "hitLimit": false,
+  "score": 2,
+  "why": "Answer matches gold city Bristol exactly."
+ },
+ {
+  "id": "current-3",
+  "category": "current",
+  "question": "What is the name of Mara's dog now?",
+  "gold": "Waffles",
+  "answer": "Mara's dog is now called Waffles; she renamed him from Biscuit on 17 August 2023.",
+  "steps": 5,
+  "searchQueries": [
+   "Mara dog (name OR named OR called)",
+   "dog puppy",
+   "dog AND Mara*",
+   "dog renamed OR rename OR nickname OR adopted",
+   "Waffles OR Biscuit"
+  ],
+  "totalMs": 5354.450599999982,
+  "toolMs": 88.43919999996433,
+  "promptTokens": 14276,
+  "completionTokens": 602,
+  "costUsd": 0.0017285999999999998,
+  "hitLimit": false,
+  "score": 2,
+  "why": "Answer matches gold with additional correct details"
+ },
+ {
+  "id": "current-4",
+  "category": "current",
+  "question": "What is Mara's current diet?",
+  "gold": "Vegan",
+  "answer": "Mara is vegan, as she said on 6 February 2024, so she no longer eats cheese; before that she was vegetarian.",
+  "steps": 5,
+  "searchQueries": [
+   "diet OR vegan OR vegetarian OR keto OR gluten OR diet* OR eating",
+   "Mara AND (diet OR vegan OR vegetarian OR keto OR paleo OR gluten-free OR dairy-free)",
+   "Mara AND (vegan OR cheese OR meat OR fish OR vegetarian OR eggs OR dairy OR milk)"
+  ],
+  "totalMs": 5677.844499999919,
+  "toolMs": 36.66209999998682,
+  "promptTokens": 18911,
+  "completionTokens": 708,
+  "costUsd": 0.0022451000000000003,
+  "hitLimit": false,
+  "score": 2,
+  "why": "Answer matches gold and adds correct detail"
+ },
+ {
+  "id": "current-5",
+  "category": "current",
+  "question": "What car does Jonas drive now?",
+  "gold": "An electric Renault Zoe",
+  "answer": "Jonas now drives an electric Renault Zoe. He sold his blue Vauxhall Corsa and bought the Zoe, as he said on 8 December 2023.",
+  "steps": 5,
+  "searchQueries": [
+   "Jonas car (drive OR driving OR car OR truck OR van OR bought)",
+   "car",
+   "Jonas car",
+   "drive OR driving OR bought OR new OR sold",
+   "Zoe OR Corsa OR Renault OR electric"
+  ],
+  "totalMs": 4838.963500000042,
+  "toolMs": 45.36110000000917,
+  "promptTokens": 16351,
+  "completionTokens": 536,
+  "costUsd": 0.0019031,
+  "hitLimit": false,
+  "score": 2,
+  "why": "Answer matches gold with correct car and details"
+ },
+ {
+  "id": "current-6",
+  "category": "current",
+  "question": "Which race is Mara training for now?",
+  "gold": "The Berlin marathon (full marathon)",
+  "answer": "Mara is now aiming for the full marathon in Berlin in 2024, after dropping the Leeds half marathon (her message of 2 October 2023).",
+  "steps": 4,
+  "searchQueries": [
+   "Mara race training",
+   "race OR marathon OR half OR 10k OR 5k",
+   "training",
+   "marathon OR Berlin OR Leeds"
+  ],
+  "totalMs": 4366.739200000069,
+  "toolMs": 12.780800000036834,
+  "promptTokens": 12736,
+  "completionTokens": 521,
+  "costUsd": 0.0015341,
+  "hitLimit": false,
+  "score": 2,
+  "why": "Matches gold with correct event and timing"
+ },
+ {
+  "id": "current-7",
+  "category": "current",
+  "question": "What does Jonas's brother Tom do now?",
+  "gold": "He runs his own bakery in York",
+  "answer": "Jonas's brother Tom runs his own bakery in York, as of January 2024 (he had earlier worked as a chef at a York hotel).",
+  "steps": 4,
+  "searchQueries": [
+   "Tom brother",
+   "Tom job OR work OR chef OR hotel OR new",
+   "Tom bakery"
+  ],
+  "totalMs": 3650.6504999999597,
+  "toolMs": 22.610399999975925,
+  "promptTokens": 10211,
+  "completionTokens": 376,
+  "costUsd": 0.0012091,
+  "hitLimit": false,
+  "score": 2,
+  "why": "Matches gold answer with added detail"
+ },
+ {
+  "id": "control-8",
+  "category": "control",
+  "question": "Where does Jonas work?",
+  "gold": "Greenfield Council planning office",
+  "answer": "Jonas works at the Greenfield Council planning office, where he said on 12 March 2023 that he had been at the same desk for six years.",
+  "steps": 3,
+  "searchQueries": [
+   "Jonas work",
+   "Greenfield OR planning OR job OR new OR office OR quit OR started"
+  ],
+  "totalMs": 3432.0673000000243,
+  "toolMs": 33.91630000001169,
+  "promptTokens": 6983,
+  "completionTokens": 386,
+  "costUsd": 0.0008913,
+  "hitLimit": false,
+  "score": 2,
+  "why": "Exact match with gold answer"
+ },
+ {
+  "id": "before-9",
+  "category": "before",
+  "question": "What was Mara's job before she became a data analyst?",
+  "gold": "Nurse at St Helen's hospital",
+  "answer": "Mara was a nurse before she became a data analyst; she left nursing and started at Brightwell Logistics on 14 September 2023.",
+  "steps": 3,
+  "searchQueries": [
+   "Mara job before data analyst",
+   "data analyst",
+   "job OR work OR career OR previously OR used"
+  ],
+  "totalMs": 2954.885100000014,
+  "toolMs": 17.203300000022864,
+  "promptTokens": 6419,
+  "completionTokens": 344,
+  "costUsd": 0.0008139,
+  "hitLimit": false,
+  "score": 2,
+  "why": "Correct job and relevant details provided"
+ },
+ {
+  "id": "before-10",
+  "category": "before",
+  "question": "What was Mara's dog called originally?",
+  "gold": "Biscuit",
+  "answer": "Mara's dog was originally called Biscuit; she renamed him Waffles in August 2023 because he ignored the name.",
+  "steps": 3,
+  "searchQueries": [
+   "Mara dog originally called",
+   "dog",
+   "puppy OR named OR renamed OR called"
+  ],
+  "totalMs": 2682.521299999993,
+  "toolMs": 24.446300000010524,
+  "promptTokens": 8787,
+  "completionTokens": 282,
+  "costUsd": 0.0010197000000000001,
+  "hitLimit": false,
+  "score": 2,
+  "why": "Answer matches gold with extra correct detail"
+ },
+ {
+  "id": "before-11",
+  "category": "before",
+  "question": "Which city did Mara live in before Bristol?",
+  "gold": "Leeds",
+  "answer": "Mara lived in Leeds before moving to Bristol in November 2023. She said on 25 March 2023 that she lives in Leeds, ten minutes from the canal.",
+  "steps": 4,
+  "searchQueries": [
+   "Mara AND Bristol",
+   "Mara moved OR moving OR move OR city OR lived",
+   "Mara city OR town OR apartment OR flat"
+  ],
+  "totalMs": 5092.649800000014,
+  "toolMs": 20.775700000027427,
+  "promptTokens": 12604,
+  "completionTokens": 729,
+  "costUsd": 0.0016248999999999999,
+  "hitLimit": false,
+  "score": 2,
+  "why": "Answer matches gold with correct city and context"
+ },
+ {
+  "id": "before-12",
+  "category": "before",
+  "question": "What did Mara eat before going vegan?",
+  "gold": "She was vegetarian",
+  "answer": "Mara gave up cheese when she went vegan in February 2024 (she said \"the cheese is out\" on 6 February 2024), so cheese was part of her diet before that.",
+  "steps": 3,
+  "searchQueries": [
+   "Mara vegan",
+   "cheese OR eat OR eating OR food OR meat OR dairy"
+  ],
+  "totalMs": 3685.68299999999,
+  "toolMs": 42.69519999995828,
+  "promptTokens": 8440,
+  "completionTokens": 471,
+  "costUsd": 0.0010795000000000002,
+  "hitLimit": false,
+  "score": 1,
+  "why": "Mentions cheese but misses vegetarian context"
+ },
+ {
+  "id": "when-13",
+  "category": "when",
+  "question": "When did Mara move to Bristol?",
+  "gold": "20 November 2023",
+  "answer": "Mara moved to Bristol on 20 November 2023, as her message that day (\"Today is the day, I am moving to Bristol!\") confirms.",
+  "steps": 2,
+  "searchQueries": [
+   "Bristol"
+  ],
+  "totalMs": 1805.9921999999788,
+  "toolMs": 12.625299999985145,
+  "promptTokens": 3146,
+  "completionTokens": 180,
+  "costUsd": 0.0004046,
+  "hitLimit": false,
+  "score": 2,
+  "why": "Exact date matches gold answer"
+ },
+ {
+  "id": "when-14",
+  "category": "when",
+  "question": "When did Mara rename her dog?",
+  "gold": "17 August 2023",
+  "answer": "Mara renamed her dog from Biscuit to Waffles on 17 August 2023.",
+  "steps": 3,
+  "searchQueries": [
+   "rename* dog",
+   "dog name (new OR renamed OR changed)"
+  ],
+  "totalMs": 2685.6015999999945,
+  "toolMs": 21.458500000007916,
+  "promptTokens": 5012,
+  "completionTokens": 239,
+  "costUsd": 0.0006207,
+  "hitLimit": false,
+  "score": 2,
+  "why": "Exact date and event match gold answer"
+ },
+ {
+  "id": "when-15",
+  "category": "when",
+  "question": "When did Mara become team lead?",
+  "gold": "2 April 2024",
+  "answer": "Mara became team lead on 2 April 2024, when she said she got promoted that day at Brightwell.",
+  "steps": 2,
+  "searchQueries": [
+   "Mara team lead"
+  ],
+  "totalMs": 1581.123500000016,
+  "toolMs": 10.659700000018347,
+  "promptTokens": 3186,
+  "completionTokens": 129,
+  "costUsd": 0.00038310000000000004,
+  "hitLimit": false,
+  "score": 2,
+  "why": "Exact date matches gold answer"
+ },
+ {
+  "id": "when-16",
+  "category": "when",
+  "question": "When did Jonas buy the electric car?",
+  "gold": "8 December 2023",
+  "answer": "Jonas bought the electric car, a Renault Zoe, around 8 December 2023, according to his message that day.",
+  "steps": 4,
+  "searchQueries": [
+   "electric car",
+   "car (bought OR buy OR new OR electric OR EV)",
+   "Jonas EV OR Tesla OR hybrid OR charging",
+   "car OR electric OR EV OR charging OR Tesla"
+  ],
+  "totalMs": 3978.80879999997,
+  "toolMs": 36.76579999999376,
+  "promptTokens": 10020,
+  "completionTokens": 479,
+  "costUsd": 0.0012415,
+  "hitLimit": false,
+  "score": 2,
+  "why": "Same date, detailed but matches gold"
+ }
+]

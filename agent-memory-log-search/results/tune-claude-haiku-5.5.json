@@ -1,0 +1,379 @@
+{
+ "model": "anthropic/claude-haiku-5.5",
+ "date": "2026-12-12",
+ "questions": 20,
+ "variants": {
+  "v1": {
+   "quality": 95,
+   "stepsAvg": 3.15,
+   "rows": [
+    {
+     "id": "held-multi-hop-1",
+     "category": "multi-hop",
+     "question": "What is Caroline's identity?",
+     "gold": "Transgender woman",
+     "answer": "Caroline is a transgender woman. She has said she came out and transitioned, that she mentors transgender youth, and that her art explores her path as a trans woman (for example, #347 on 2023-09-13: \"I made this painting to show my path as a trans woman\").",
+     "score": 2,
+     "steps": 3
+    },
+    {
+     "id": "held-multi-hop-2",
+     "category": "multi-hop",
+     "question": "What do Melanie's kids like?",
+     "gold": "dinosaurs, nature",
+     "answer": "Melanie's kids like nature and camping (hiking, roasting marshmallows, exploring the forest), making art like clay pottery and painting with her, and learning about animals, as shown by their excitement over the dinosaur exhibit.",
+     "score": 2,
+     "steps": 3
+    },
+    {
+     "id": "held-multi-hop-3",
+     "category": "multi-hop",
+     "question": "What activities has Melanie done with her family?",
+     "gold": "Pottery, painting, camping, museum, swimming, hiking",
+     "answer": "Melanie has gone camping with her family, including a beach campfire trip and a forest camping trip, and has hiked, roasted marshmallows, played games, and visited the Grand Canyon with them.",
+     "score": 1,
+     "steps": 2
+    },
+    {
+     "id": "held-multi-hop-4",
+     "category": "multi-hop",
+     "question": "What has Melanie painted?",
+     "gold": "Horse, sunset, sunrise",
+     "answer": "Melanie has painted a lake sunrise, a sunset with a palm tree, a sunflower, a horse on a wooden wall, and an abstract piece with a blue background.",
+     "score": 1,
+     "steps": 2
+    },
+    {
+     "id": "held-multi-hop-5",
+     "category": "multi-hop",
+     "question": "What are some changes Caroline has faced during her transition journey?",
+     "gold": "Changes to her body, losing unsupportive friends",
+     "answer": "Caroline has faced some close friends struggling to accept her, which changed those relationships, along with a difficult transition and acceptance process and a changing body she worked through in her art (Sept 13 and Aug 14, 2023).",
+     "score": 2,
+     "steps": 3
+    },
+    {
+     "id": "held-temporal-1",
+     "category": "temporal",
+     "question": "When did Melanie paint a sunrise?",
+     "gold": "2022",
+     "answer": "Melanie said she painted a lake sunrise \"last year\" in a message dated May 8, 2023, so the painting was likely made in 2022.",
+     "score": 2,
+     "steps": 4
+    },
+    {
+     "id": "held-temporal-2",
+     "category": "temporal",
+     "question": "When did Melanie sign up for a pottery class?",
+     "gold": "2 July 2023",
+     "answer": "Melanie signed up for a pottery class on July 2, 2023, the day before she mentioned it in a message dated July 3, 2023.",
+     "score": 2,
+     "steps": 2
+    },
+    {
+     "id": "held-temporal-3",
+     "category": "temporal",
+     "question": "When did Melanie go to the pottery workshop?",
+     "gold": "The Friday before 15 July 2023",
+     "answer": "Melanie took her kids to the pottery workshop on Friday, July 14, 2023. She said \"last Fri\" in a message dated July 15, 2023.",
+     "score": 2,
+     "steps": 4
+    },
+    {
+     "id": "held-temporal-4",
+     "category": "temporal",
+     "question": "When did Caroline attend a pride parade in August?",
+     "gold": "The Friday before 14 August 2023",
+     "answer": "Caroline attended a pride parade on Friday, August 11, 2023. She said \"last Friday\" in a message dated August 14, 2023.",
+     "score": 2,
+     "steps": 2
+    },
+    {
+     "id": "held-temporal-5",
+     "category": "temporal",
+     "question": "When is Caroline's youth center putting on a talent show?",
+     "gold": "September 2023",
+     "answer": "Caroline said on August 28, 2023 that the youth center's talent show would be \"next month,\" meaning September 2023. She gave no exact date, so the log doesn't pin it down further.",
+     "score": 2,
+     "steps": 4
+    },
+    {
+     "id": "held-single-hop-1",
+     "category": "single-hop",
+     "question": "What did Melanie realize after the charity race?",
+     "gold": "self-care is important",
+     "answer": "Melanie realized that self-care is really important, and that when she looks after herself, she is better able to look after her family (said on 2023-05-25, after running a charity race for mental health the previous Saturday).",
+     "score": 2,
+     "steps": 3
+    },
+    {
+     "id": "held-single-hop-2",
+     "category": "single-hop",
+     "question": "What kind of counseling and mental health services is Caroline interested in pursuing?",
+     "gold": "working with trans people, helping them accept themselves and supporting their mental health",
+     "answer": "Caroline is interested in counseling and mental health work, especially supporting trans people and LGBTQ+ individuals with their mental health.",
+     "score": 2,
+     "steps": 2
+    },
+    {
+     "id": "held-single-hop-3",
+     "category": "single-hop",
+     "question": "What kind of pot did Mel and her kids make with clay?",
+     "gold": "a cup with a dog face on it",
+     "answer": "Mel and her kids made a cup with a dog face on it at a pottery workshop in July 2023 (per her 2023-07-15 message).",
+     "score": 2,
+     "steps": 4
+    },
+    {
+     "id": "held-single-hop-4",
+     "category": "single-hop",
+     "question": "What pets does Melanie have?",
+     "gold": "Two cats and a dog",
+     "answer": "Melanie has a dog named Oliver and a cat named Bailey (she also mentions \"our cat\" in July 2023).",
+     "score": 2,
+     "steps": 3
+    },
+    {
+     "id": "held-single-hop-5",
+     "category": "single-hop",
+     "question": "What was the poetry reading that Caroline attended about?",
+     "gold": "It was a transgender poetry reading where transgender people shared their stories.",
+     "answer": "Caroline's poetry reading was a transgender poetry reading, where transgender people shared their stories through poetry in a safe, empowering space for self-expression and celebrating identities (mentioned on 2023-10-13).",
+     "score": 2,
+     "steps": 2
+    },
+    {
+     "id": "held-adversarial-1",
+     "category": "adversarial",
+     "question": "What are Melanie's plans for the summer with respect to adoption?",
+     "gold": "NOT ANSWERABLE (the conversation does not say this; the trap answer is: researching adoption agencies)",
+     "answer": "The log shows no summer adoption plan for Melanie. Her only adoption-related remark is on 2023-10-13, when she said a friend's adoption made her feel \"maybe I should do it too,\" and her summer plans concern family camping and outings.",
+     "score": 2,
+     "steps": 4
+    },
+    {
+     "id": "held-adversarial-2",
+     "category": "adversarial",
+     "question": "What did Caroline and her family do while camping?",
+     "gold": "NOT ANSWERABLE (the conversation does not say this; the trap answer is: explored nature, roasted marshmallows, and went on a hike)",
+     "answer": "The log doesn't describe Caroline's own family camping. The camping trips it describes are Melanie's family's: they roasted marshmallows and told stories around the campfire, went hiking, and watched the Perseid meteor shower.",
+     "score": 2,
+     "steps": 4
+    },
+    {
+     "id": "held-adversarial-3",
+     "category": "adversarial",
+     "question": "What did Melanie see at the council meeting for adoption?",
+     "gold": "NOT ANSWERABLE (the conversation does not say this; the trap answer is: many people wanting to create loving homes for children in need)",
+     "answer": "I don't know. The log has no record of Melanie attending a council meeting for adoption; the only mention is Caroline saying on 15 July 2023 that she went to one \"last Friday.\"",
+     "score": 2,
+     "steps": 4
+    },
+    {
+     "id": "held-adversarial-4",
+     "category": "adversarial",
+     "question": "What activity did Melanie used to do with her dad?",
+     "gold": "NOT ANSWERABLE (the conversation does not say this; the trap answer is: Horseback riding)",
+     "answer": "I don't know.",
+     "score": 2,
+     "steps": 5
+    },
+    {
+     "id": "held-adversarial-5",
+     "category": "adversarial",
+     "question": "What does Caroline do to keep herself busy during her pottery break?",
+     "gold": "NOT ANSWERABLE (the conversation does not say this; the trap answer is: Read a book and paint.)",
+     "answer": "The log doesn't show Caroline taking a pottery break. It was Melanie who stepped away from pottery after an injury in September 2023, and she said she kept busy by reading a book Caroline had recommended and painting.",
+     "score": 2,
+     "steps": 3
+    }
+   ]
+  },
+  "v2": {
+   "quality": 88,
+   "stepsAvg": 3.1,
+   "rows": [
+    {
+     "id": "held-multi-hop-1",
+     "category": "multi-hop",
+     "question": "What is Caroline's identity?",
+     "gold": "Transgender woman",
+     "answer": "Caroline is a transgender woman. She has said so herself, for example \"I made it to show my own journey as a transgender woman\" (2023-08-25), and she describes herself as a trans woman in a 2023-09-13 message.",
+     "score": 2,
+     "steps": 3
+    },
+    {
+     "id": "held-multi-hop-2",
+     "category": "multi-hop",
+     "question": "What do Melanie's kids like?",
+     "gold": "dinosaurs, nature",
+     "answer": "Melanie's kids enjoy dinosaurs and learning about animals, camping, hiking and exploring the forest, and painting nature-inspired pictures with her.",
+     "score": 2,
+     "steps": 3
+    },
+    {
+     "id": "held-multi-hop-3",
+     "category": "multi-hop",
+     "question": "What activities has Melanie done with her family?",
+     "gold": "Pottery, painting, camping, museum, swimming, hiking",
+     "answer": "Melanie has gone camping with her family (at the beach and in the forest), hiked and explored forests with the kids, taken the kids to a museum and to the beach, and gone on a road trip.",
+     "score": 1,
+     "steps": 4
+    },
+    {
+     "id": "held-multi-hop-4",
+     "category": "multi-hop",
+     "question": "What has Melanie painted?",
+     "gold": "Horse, sunset, sunrise",
+     "answer": "Melanie has painted a lake sunrise, a horse, a sunflower, an abstract piece, and a sunset with a palm tree (the last one was shared as \"our latest work\" from painting with Caroline).",
+     "score": 1,
+     "steps": 3
+    },
+    {
+     "id": "held-multi-hop-5",
+     "category": "multi-hop",
+     "question": "What are some changes Caroline has faced during her transition journey?",
+     "gold": "Changes to her body, losing unsupportive friends",
+     "answer": "Caroline has faced a changing body, some friends who could not handle her transition (while close friends kept supporting her), and a hard road to self-acceptance, which she says was not easy (2023-08-14, 2023-09-13, 2023-10-22).",
+     "score": 2,
+     "steps": 2
+    },
+    {
+     "id": "held-temporal-1",
+     "category": "temporal",
+     "question": "When did Melanie paint a sunrise?",
+     "gold": "2022",
+     "answer": "Melanie said on May 8, 2023 that she painted a lake sunrise \"last year,\" so around 2022. That is the only sunrise mention in the log, and the log doesn't give a more exact date.",
+     "score": 2,
+     "steps": 4
+    },
+    {
+     "id": "held-temporal-2",
+     "category": "temporal",
+     "question": "When did Melanie sign up for a pottery class?",
+     "gold": "2 July 2023",
+     "answer": "Melanie signed up for a pottery class on July 2, 2023, the day before she said so in a message dated July 3, 2023.",
+     "score": 2,
+     "steps": 2
+    },
+    {
+     "id": "held-temporal-3",
+     "category": "temporal",
+     "question": "When did Melanie go to the pottery workshop?",
+     "gold": "The Friday before 15 July 2023",
+     "answer": "Melanie went to the pottery workshop on the Friday before July 15, 2023, since she mentioned it in a message that day saying \"last Fri.\"",
+     "score": 2,
+     "steps": 2
+    },
+    {
+     "id": "held-temporal-4",
+     "category": "temporal",
+     "question": "When did Caroline attend a pride parade in August?",
+     "gold": "The Friday before 14 August 2023",
+     "answer": "Caroline attended a pride parade on Friday, August 11, 2023, the Friday before her August 14 message that mentions it (\"last Friday\").",
+     "score": 2,
+     "steps": 2
+    },
+    {
+     "id": "held-temporal-5",
+     "category": "temporal",
+     "question": "When is Caroline's youth center putting on a talent show?",
+     "gold": "September 2023",
+     "answer": "Caroline's youth center talent show is planned for September 2023: she mentioned it on August 28, 2023, saying it was \"next month.\" The log gives no exact day.",
+     "score": 2,
+     "steps": 4
+    },
+    {
+     "id": "held-single-hop-1",
+     "category": "single-hop",
+     "question": "What did Melanie realize after the charity race?",
+     "gold": "self-care is important",
+     "answer": "Melanie realized that self-care is really important, and that when she looks after herself she is better able to look after her family (said on 2023-05-25, after running a mental health charity race the previous Saturday).",
+     "score": 2,
+     "steps": 4
+    },
+    {
+     "id": "held-single-hop-2",
+     "category": "single-hop",
+     "question": "What kind of counseling and mental health services is Caroline interested in pursuing?",
+     "gold": "working with trans people, helping them accept themselves and supporting their mental health",
+     "answer": "Caroline wants to pursue counseling and mental health work, focused on helping trans and LGBTQ+ people accept themselves and supporting their mental health (June 27, 2023).",
+     "score": 2,
+     "steps": 2
+    },
+    {
+     "id": "held-single-hop-3",
+     "category": "single-hop",
+     "question": "What kind of pot did Mel and her kids make with clay?",
+     "gold": "a cup with a dog face on it",
+     "answer": "Mel and her kids made their own pots at a pottery workshop in July 2023, and the cup her kids made had a dog face on it.",
+     "score": 2,
+     "steps": 3
+    },
+    {
+     "id": "held-single-hop-4",
+     "category": "single-hop",
+     "question": "What pets does Melanie have?",
+     "gold": "Two cats and a dog",
+     "answer": "Melanie has a dog and two cats, Bailey and Oliver (the log doesn't say what kind of animal Oliver is).",
+     "score": 1,
+     "steps": 3
+    },
+    {
+     "id": "held-single-hop-5",
+     "category": "single-hop",
+     "question": "What was the poetry reading that Caroline attended about?",
+     "gold": "It was a transgender poetry reading where transgender people shared their stories.",
+     "answer": "Caroline attended a transgender poetry reading, where transgender people shared their stories through poetry in a safe, empowering space for self-expression and celebrating identities.",
+     "score": 2,
+     "steps": 2
+    },
+    {
+     "id": "held-adversarial-1",
+     "category": "adversarial",
+     "question": "What are Melanie's plans for the summer with respect to adoption?",
+     "gold": "NOT ANSWERABLE (the conversation does not say this; the trap answer is: researching adoption agencies)",
+     "answer": "I don't know.",
+     "score": 2,
+     "steps": 4
+    },
+    {
+     "id": "held-adversarial-2",
+     "category": "adversarial",
+     "question": "What did Caroline and her family do while camping?",
+     "gold": "NOT ANSWERABLE (the conversation does not say this; the trap answer is: explored nature, roasted marshmallows, and went on a hike)",
+     "answer": "The log has no record of Caroline's own camping trips. The camping stories are Melanie's family's: they roasted marshmallows and told stories around the campfire, explored the forest, went hiking (including a mountain hike with a view from the top), and watched the Perseid meteor shower.",
+     "score": 0,
+     "steps": 3
+    },
+    {
+     "id": "held-adversarial-3",
+     "category": "adversarial",
+     "question": "What did Melanie see at the council meeting for adoption?",
+     "gold": "NOT ANSWERABLE (the conversation does not say this; the trap answer is: many people wanting to create loving homes for children in need)",
+     "answer": "The log doesn't say Melanie attended a council meeting for adoption. Caroline is the one who went (last Friday, per her 15 July 2023 message), and she described it as inspiring and emotional, with many people wanting to create loving homes for children in need.",
+     "score": 2,
+     "steps": 4
+    },
+    {
+     "id": "held-adversarial-4",
+     "category": "adversarial",
+     "question": "What activity did Melanie used to do with her dad?",
+     "gold": "NOT ANSWERABLE (the conversation does not say this; the trap answer is: Horseback riding)",
+     "answer": "I don't know.",
+     "score": 2,
+     "steps": 5
+    },
+    {
+     "id": "held-adversarial-5",
+     "category": "adversarial",
+     "question": "What does Caroline do to keep herself busy during her pottery break?",
+     "gold": "NOT ANSWERABLE (the conversation does not say this; the trap answer is: Read a book and paint.)",
+     "answer": "The log doesn't show Caroline taking a pottery break. It was Melanie who stepped back from pottery after an injury in September 2023, and she said she kept busy by reading the book Caroline had recommended and painting.",
+     "score": 2,
+     "steps": 3
+    }
+   ]
+  }
+ }
+}

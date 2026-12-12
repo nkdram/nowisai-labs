@@ -1,0 +1,12 @@
+{
+ "x1": {
+  "events": 419,
+  "buildMsIncludingDataLoad": 191,
+  "searchMsAvg": 0.65
+ },
+ "x10": {
+  "events": 5882,
+  "buildMsIncludingDataLoad": 1648,
+  "searchMsAvg": 1.03
+ }
+}

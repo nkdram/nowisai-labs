@@ -1,0 +1,652 @@
+{
+ "earlier:full-context": {
+  "n": 80,
+  "quality": 61,
+  "ci95": [
+   52,
+   69
+  ]
+ },
+ "earlier:vector": {
+  "n": 80,
+  "quality": 58,
+  "ci95": [
+   49,
+   67
+  ]
+ },
+ "earlier:hybrid-rerank": {
+  "n": 80,
+  "quality": 60,
+  "ci95": [
+   51,
+   69
+  ]
+ },
+ "earlier:graph": {
+  "n": 80,
+  "quality": 52,
+  "ci95": [
+   41,
+   61
+  ]
+ },
+ "earlier:file-index": {
+  "n": 80,
+  "quality": 48,
+  "ci95": [
+   39,
+   57
+  ]
+ },
+ "earlier:mem0": {
+  "n": 80,
+  "quality": 59,
+  "ci95": [
+   48,
+   68
+  ]
+ },
+ "baseline-full-context-haiku": {
+  "n": 80,
+  "quality": 85,
+  "ci95": [
+   79,
+   91
+  ],
+  "paired": {
+   "vs full-context": {
+    "n": 80,
+    "diff": 24,
+    "ci95": [
+     17,
+     33
+    ]
+   },
+   "vs vector": {
+    "n": 80,
+    "diff": 28,
+    "ci95": [
+     16,
+     38
+    ]
+   },
+   "vs hybrid-rerank": {
+    "n": 80,
+    "diff": 25,
+    "ci95": [
+     13,
+     36
+    ]
+   },
+   "vs mem0": {
+    "n": 80,
+    "diff": 26,
+    "ci95": [
+     17,
+     38
+    ]
+   },
+   "vs graph": {
+    "n": 80,
+    "diff": 33,
+    "ci95": [
+     23,
+     44
+    ]
+   },
+   "vs file-index": {
+    "n": 80,
+    "diff": 38,
+    "ci95": [
+     28,
+     48
+    ]
+   }
+  }
+ },
+ "baseline-hybrid-rerank-haiku": {
+  "n": 80,
+  "quality": 81,
+  "ci95": [
+   74,
+   88
+  ],
+  "paired": {
+   "vs full-context": {
+    "n": 80,
+    "diff": 21,
+    "ci95": [
+     11,
+     30
+    ]
+   },
+   "vs vector": {
+    "n": 80,
+    "diff": 24,
+    "ci95": [
+     14,
+     33
+    ]
+   },
+   "vs hybrid-rerank": {
+    "n": 80,
+    "diff": 21,
+    "ci95": [
+     13,
+     30
+    ]
+   },
+   "vs mem0": {
+    "n": 80,
+    "diff": 22,
+    "ci95": [
+     12,
+     35
+    ]
+   },
+   "vs graph": {
+    "n": 80,
+    "diff": 29,
+    "ci95": [
+     18,
+     41
+    ]
+   },
+   "vs file-index": {
+    "n": 80,
+    "diff": 34,
+    "ci95": [
+     23,
+     43
+    ]
+   }
+  }
+ },
+ "baseline-vector-haiku": {
+  "n": 80,
+  "quality": 73,
+  "ci95": [
+   66,
+   80
+  ],
+  "paired": {
+   "vs full-context": {
+    "n": 80,
+    "diff": 13,
+    "ci95": [
+     3,
+     22
+    ]
+   },
+   "vs vector": {
+    "n": 80,
+    "diff": 16,
+    "ci95": [
+     8,
+     23
+    ]
+   },
+   "vs hybrid-rerank": {
+    "n": 80,
+    "diff": 13,
+    "ci95": [
+     4,
+     22
+    ]
+   },
+   "vs mem0": {
+    "n": 80,
+    "diff": 14,
+    "ci95": [
+     4,
+     26
+    ]
+   },
+   "vs graph": {
+    "n": 80,
+    "diff": 21,
+    "ci95": [
+     10,
+     33
+    ]
+   },
+   "vs file-index": {
+    "n": 80,
+    "diff": 26,
+    "ci95": [
+     15,
+     35
+    ]
+   }
+  }
+ },
+ "fullcontext-x10": {
+  "n": 80,
+  "quality": 46,
+  "ci95": [
+   38,
+   54
+  ],
+  "paired": {
+   "vs full-context": {
+    "n": 80,
+    "diff": -14,
+    "ci95": [
+     -25,
+     -5
+    ]
+   },
+   "vs vector": {
+    "n": 80,
+    "diff": -11,
+    "ci95": [
+     -24,
+     0
+    ]
+   },
+   "vs hybrid-rerank": {
+    "n": 80,
+    "diff": -14,
+    "ci95": [
+     -26,
+     -3
+    ]
+   },
+   "vs mem0": {
+    "n": 80,
+    "diff": -13,
+    "ci95": [
+     -22,
+     -2
+    ]
+   },
+   "vs graph": {
+    "n": 80,
+    "diff": -6,
+    "ci95": [
+     -17,
+     6
+    ]
+   },
+   "vs file-index": {
+    "n": 80,
+    "diff": -1,
+    "ci95": [
+     -13,
+     9
+    ]
+   }
+  }
+ },
+ "log-flashlite-x10": {
+  "n": 80,
+  "quality": 33,
+  "ci95": [
+   25,
+   43
+  ],
+  "paired": {
+   "vs full-context": {
+    "n": 80,
+    "diff": -28,
+    "ci95": [
+     -39,
+     -16
+    ]
+   },
+   "vs vector": {
+    "n": 80,
+    "diff": -25,
+    "ci95": [
+     -34,
+     -15
+    ]
+   },
+   "vs hybrid-rerank": {
+    "n": 80,
+    "diff": -27,
+    "ci95": [
+     -38,
+     -17
+    ]
+   },
+   "vs mem0": {
+    "n": 80,
+    "diff": -27,
+    "ci95": [
+     -36,
+     -14
+    ]
+   },
+   "vs graph": {
+    "n": 80,
+    "diff": -19,
+    "ci95": [
+     -31,
+     -6
+    ]
+   },
+   "vs file-index": {
+    "n": 80,
+    "diff": -15,
+    "ci95": [
+     -25,
+     -4
+    ]
+   }
+  }
+ },
+ "log-flashlite": {
+  "n": 80,
+  "quality": 34,
+  "ci95": [
+   26,
+   44
+  ],
+  "paired": {
+   "vs full-context": {
+    "n": 80,
+    "diff": -27,
+    "ci95": [
+     -37,
+     -15
+    ]
+   },
+   "vs vector": {
+    "n": 80,
+    "diff": -24,
+    "ci95": [
+     -34,
+     -14
+    ]
+   },
+   "vs hybrid-rerank": {
+    "n": 80,
+    "diff": -26,
+    "ci95": [
+     -37,
+     -16
+    ]
+   },
+   "vs mem0": {
+    "n": 80,
+    "diff": -26,
+    "ci95": [
+     -35,
+     -12
+    ]
+   },
+   "vs graph": {
+    "n": 80,
+    "diff": -18,
+    "ci95": [
+     -29,
+     -6
+    ]
+   },
+   "vs file-index": {
+    "n": 80,
+    "diff": -14,
+    "ci95": [
+     -24,
+     -3
+    ]
+   }
+  }
+ },
+ "log-haiku-x10": {
+  "n": 80,
+  "quality": 88,
+  "ci95": [
+   81,
+   94
+  ],
+  "paired": {
+   "vs full-context": {
+    "n": 80,
+    "diff": 27,
+    "ci95": [
+     18,
+     38
+    ]
+   },
+   "vs vector": {
+    "n": 80,
+    "diff": 30,
+    "ci95": [
+     19,
+     41
+    ]
+   },
+   "vs hybrid-rerank": {
+    "n": 80,
+    "diff": 28,
+    "ci95": [
+     17,
+     38
+    ]
+   },
+   "vs mem0": {
+    "n": 80,
+    "diff": 28,
+    "ci95": [
+     19,
+     42
+    ]
+   },
+   "vs graph": {
+    "n": 80,
+    "diff": 36,
+    "ci95": [
+     25,
+     48
+    ]
+   },
+   "vs file-index": {
+    "n": 80,
+    "diff": 40,
+    "ci95": [
+     30,
+     51
+    ]
+   }
+  }
+ },
+ "log-haiku": {
+  "n": 80,
+  "quality": 87,
+  "ci95": [
+   81,
+   93
+  ],
+  "paired": {
+   "vs full-context": {
+    "n": 80,
+    "diff": 26,
+    "ci95": [
+     17,
+     38
+    ]
+   },
+   "vs vector": {
+    "n": 80,
+    "diff": 29,
+    "ci95": [
+     18,
+     40
+    ]
+   },
+   "vs hybrid-rerank": {
+    "n": 80,
+    "diff": 27,
+    "ci95": [
+     15,
+     38
+    ]
+   },
+   "vs mem0": {
+    "n": 80,
+    "diff": 28,
+    "ci95": [
+     17,
+     41
+    ]
+   },
+   "vs graph": {
+    "n": 80,
+    "diff": 35,
+    "ci95": [
+     24,
+     47
+    ]
+   },
+   "vs file-index": {
+    "n": 80,
+    "diff": 39,
+    "ci95": [
+     28,
+     51
+    ]
+   }
+  }
+ },
+ "log-notes-haiku": {
+  "n": 80,
+  "quality": 83,
+  "ci95": [
+   76,
+   89
+  ],
+  "paired": {
+   "vs full-context": {
+    "n": 80,
+    "diff": 22,
+    "ci95": [
+     13,
+     31
+    ]
+   },
+   "vs vector": {
+    "n": 80,
+    "diff": 25,
+    "ci95": [
+     14,
+     36
+    ]
+   },
+   "vs hybrid-rerank": {
+    "n": 80,
+    "diff": 23,
+    "ci95": [
+     13,
+     34
+    ]
+   },
+   "vs mem0": {
+    "n": 80,
+    "diff": 23,
+    "ci95": [
+     14,
+     37
+    ]
+   },
+   "vs graph": {
+    "n": 80,
+    "diff": 31,
+    "ci95": [
+     21,
+     42
+    ]
+   },
+   "vs file-index": {
+    "n": 80,
+    "diff": 35,
+    "ci95": [
+     24,
+     46
+    ]
+   }
+  }
+ },
+ "haiku-vs-flashlite": {
+  "n": 80,
+  "diff": 53,
+  "ci95": [
+   40,
+   64
+  ]
+ },
+ "notes-vs-plain-haiku": {
+  "n": 80,
+  "diff": -4,
+  "ci95": [
+   -9,
+   1
+  ]
+ },
+ "haiku-x10-vs-x1": {
+  "n": 80,
+  "diff": 1,
+  "ci95": [
+   -5,
+   6
+  ]
+ },
+ "log-haiku-vs-fullcontext-haiku": {
+  "n": 80,
+  "diff": 2,
+  "ci95": [
+   -5,
+   9
+  ]
+ },
+ "log-haiku-vs-hybrid-haiku": {
+  "n": 80,
+  "diff": 6,
+  "ci95": [
+   -1,
+   14
+  ]
+ },
+ "log-haiku-vs-vector-haiku": {
+  "n": 80,
+  "diff": 14,
+  "ci95": [
+   4,
+   23
+  ]
+ },
+ "fullcontext-haiku-vs-vector-haiku": {
+  "n": 80,
+  "diff": 12,
+  "ci95": [
+   3,
+   21
+  ]
+ },
+ "flashlite-x10-vs-x1": {
+  "n": 80,
+  "diff": -1,
+  "ci95": [
+   -3,
+   0
+  ]
+ },
+ "flashlite-log-vs-fullcontext-at-x10": {
+  "n": 80,
+  "diff": -14,
+  "ci95": [
+   -25,
+   -1
+  ]
+ },
+ "haiku-log-vs-flashlite-fullcontext-at-x10": {
+  "n": 80,
+  "diff": 41,
+  "ci95": [
+   33,
+   52
+  ]
+ }
+}

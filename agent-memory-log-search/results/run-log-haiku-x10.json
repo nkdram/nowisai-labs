@@ -1,0 +1,2340 @@
+{
+ "approach": "log-haiku-x10",
+ "label": "log-haiku-x10",
+ "answerModel": "anthropic/claude-haiku-5.5",
+ "date": "2026-12-12",
+ "scale": 10,
+ "notes": false,
+ "ingest": {
+  "ms": 774.683,
+  "events": 5882,
+  "conversations": 10,
+  "notes": 0,
+  "llmCalls": 0,
+  "costUsd": 0,
+  "promptTokens": 0,
+  "completionTokens": 0
+ },
+ "summary": {
+  "n": 80,
+  "totalMsP50": 4313.529099999971,
+  "totalMsP95": 9665.428900000057,
+  "toolMsP50": 19.816500000015367,
+  "toolMsP95": 38.43060000013793,
+  "stepsAvg": 3.6375,
+  "promptTokensAvg": 10412.575,
+  "completionTokensAvg": 608.75,
+  "costPerQueryUsd": 0.0013456325000000002,
+  "hitLimit": 0,
+  "sqlTimeouts": 0
+ },
+ "rows": [
+  {
+   "id": "multi-hop-1",
+   "category": "multi-hop",
+   "question": "What did Caroline research?",
+   "gold": "Adoption agencies",
+   "answer": "Caroline researched adoption agencies (mentioned on 2023-05-25).",
+   "sqlTimeouts": 0,
+   "emptyResponses": 0,
+   "steps": 2,
+   "toolCalls": [
+    "describe",
+    "search"
+   ],
+   "searchQueries": [
+    "Caroline research"
+   ],
+   "hitLimit": false,
+   "llmMs": 1816.0502000000004,
+   "toolMs": 13.587300000000141,
+   "totalMs": 1829.6375000000005,
+   "promptTokens": 2742,
+   "completionTokens": 121,
+   "cachedTokens": 0,
+   "costUsd": 0.0003347
+  },
+  {
+   "id": "multi-hop-2",
+   "category": "multi-hop",
+   "question": "What is Caroline's relationship status?",
+   "gold": "Single",
+   "answer": "Caroline is single: in May 2023 she said that being a single parent would be tough, since she was pursuing adoption, and she mentioned a \"tough breakup\" in June 2023.",
+   "sqlTimeouts": 0,
+   "emptyResponses": 0,
+   "steps": 5,
+   "toolCalls": [
+    "describe",
+    "search",
+    "search",
+    "query"
+   ],
+   "searchQueries": [
+    "Caroline single OR married OR dating OR boyfriend OR girlfriend OR partner OR husband OR wife",
+    "Caroline single parent OR single OR dating OR relationship OR breakup OR divorced OR widowed"
+   ],
+   "hitLimit": false,
+   "llmMs": 6012.3132,
+   "toolMs": 28.628499999999804,
+   "totalMs": 6040.941699999999,
+   "promptTokens": 18607,
+   "completionTokens": 793,
+   "cachedTokens": 0,
+   "costUsd": 0.0022572
+  },
+  {
+   "id": "multi-hop-3",
+   "category": "multi-hop",
+   "question": "What career path has Caroline decided to persue?",
+   "gold": "counseling or mental health for Transgender people",
+   "answer": "Caroline has decided to pursue a career in counseling and mental health, so she can support people going through what she went through (she first said this on 2023-06-27 and still described it as her plan on 2023-07-12).",
+   "sqlTimeouts": 0,
+   "emptyResponses": 0,
+   "steps": 5,
+   "toolCalls": [
+    "describe",
+    "search",
+    "search",
+    "search",
+    "search",
+    "search"
+   ],
+   "searchQueries": [
+    "Caroline career path",
+    "career",
+    "counseling OR therapist OR psychologist OR career OR job",
+    "Caroline decided OR decision OR settled OR going to pursue counseling OR \"social work\"",
+    "counseling mental health Caroline degree OR psychology OR master OR internship"
+   ],
+   "hitLimit": false,
+   "llmMs": 6090.924700000003,
+   "toolMs": 23.28049999999712,
+   "totalMs": 6114.2052,
+   "promptTokens": 16747,
+   "completionTokens": 766,
+   "cachedTokens": 0,
+   "costUsd": 0.0020577
+  },
+  {
+   "id": "multi-hop-4",
+   "category": "multi-hop",
+   "question": "Where has Melanie camped?",
+   "gold": "beach, mountains, forest",
+   "answer": "Melanie has camped in the mountains (trip reported June 27, 2023), at the beach (photo shared July 6, 2023), and in the forest (July 15 and September 13, 2023).",
+   "sqlTimeouts": 0,
+   "emptyResponses": 0,
+   "steps": 2,
+   "toolCalls": [
+    "describe",
+    "search"
+   ],
+   "searchQueries": [
+    "Melanie camping camped"
+   ],
+   "hitLimit": false,
+   "llmMs": 2822.7459,
+   "toolMs": 18.777000000000044,
+   "totalMs": 2841.5229,
+   "promptTokens": 3352,
+   "completionTokens": 336,
+   "cachedTokens": 0,
+   "costUsd": 0.0005032
+  },
+  {
+   "id": "multi-hop-5",
+   "category": "multi-hop",
+   "question": "What books has Melanie read?",
+   "gold": "\"Nothing is Impossible\", \"Charlotte's Web\"",
+   "answer": "Melanie explicitly names only one book she has read: \"Charlotte's Web,\" which she loved as a kid (2023-07-06). She also mentions an unnamed book she read the year before (2023-07-12) and says she was reading a book Caroline recommended (2023-10-13), but the log doesn't name either.",
+   "sqlTimeouts": 0,
+   "emptyResponses": 0,
+   "steps": 5,
+   "toolCalls": [
+    "describe",
+    "search",
+    "search",
+    "search",
+    "search",
+    "query"
+   ],
+   "searchQueries": [
+    "Melanie book read",
+    "reading book novel",
+    "Melanie reading",
+    "book recommended OR book shares photo"
+   ],
+   "hitLimit": false,
+   "llmMs": 6590.544900000004,
+   "toolMs": 21.95669999999518,
+   "totalMs": 6612.5016,
+   "promptTokens": 15123,
+   "completionTokens": 909,
+   "cachedTokens": 0,
+   "costUsd": 0.0019668
+  },
+  {
+   "id": "multi-hop-6",
+   "category": "multi-hop",
+   "question": "What LGBTQ+ events has Caroline participated in?",
+   "gold": "Pride parade, school speech, support group",
+   "answer": "Caroline has taken part in an LGBTQ support group (around May 7, 2023), a transgender-themed school talk (early June 2023), an LGBTQ+ pride parade (late June 2023), a transgender conference (July 2023), a mentorship program for LGBTQ youth (July 2023), and a transgender poetry reading (October 2023). She also mentioned a pride event, a visit to an LGBTQ center, and an LGBTQ art show of her paintings that she was planning for later in 2023.",
+   "sqlTimeouts": 0,
+   "emptyResponses": 0,
+   "steps": 3,
+   "toolCalls": [
+    "describe",
+    "search",
+    "search"
+   ],
+   "searchQueries": [
+    "LGBTQ OR LGBTQ+ OR pride OR support group OR queer",
+    "LGBTQ OR pride OR queer OR transgender OR \"support group\""
+   ],
+   "hitLimit": false,
+   "llmMs": 4773.426099999997,
+   "toolMs": 20.046800000000076,
+   "totalMs": 4793.472899999997,
+   "promptTokens": 6600,
+   "completionTokens": 660,
+   "cachedTokens": 0,
+   "costUsd": 0.00099
+  },
+  {
+   "id": "multi-hop-7",
+   "category": "multi-hop",
+   "question": "What did Melanie paint recently?",
+   "gold": "sunset",
+   "answer": "Melanie's most recent paintings, shared on 2023-10-13, were a sunset with a pink sky (painted the week before) and an abstract painting with blue streaks.",
+   "sqlTimeouts": 0,
+   "emptyResponses": 0,
+   "steps": 3,
+   "toolCalls": [
+    "describe",
+    "search",
+    "query"
+   ],
+   "searchQueries": [
+    "Melanie paint painted painting"
+   ],
+   "hitLimit": false,
+   "llmMs": 3169.0477999999966,
+   "toolMs": 16.880300000000716,
+   "totalMs": 3185.9280999999974,
+   "promptTokens": 6509,
+   "completionTokens": 367,
+   "cachedTokens": 0,
+   "costUsd": 0.0008343999999999999
+  },
+  {
+   "id": "multi-hop-8",
+   "category": "multi-hop",
+   "question": "In what ways is Caroline participating in the LGBTQ community?",
+   "gold": "Joining activist group, going to pride parades, participating in an art show, mentoring program",
+   "answer": "Caroline takes part in the LGBTQ community by attending support groups, pride events, and a transgender conference, joining the activist group \"Connected LGBTQ Activists,\" mentoring LGBTQ youth, speaking about her transgender journey at a school event, and holding an LGBTQ art show.",
+   "sqlTimeouts": 0,
+   "emptyResponses": 0,
+   "steps": 3,
+   "toolCalls": [
+    "describe",
+    "search"
+   ],
+   "searchQueries": [
+    "LGBTQ OR lgbt OR support group OR pride OR transgender OR queer OR gay"
+   ],
+   "hitLimit": false,
+   "llmMs": 3317.811300000001,
+   "toolMs": 14.32659999999305,
+   "totalMs": 3332.1378999999943,
+   "promptTokens": 6263,
+   "completionTokens": 407,
+   "cachedTokens": 0,
+   "costUsd": 0.0008298000000000001
+  },
+  {
+   "id": "multi-hop-9",
+   "category": "multi-hop",
+   "question": "What kind of art does Caroline make?",
+   "gold": "abstract art",
+   "answer": "Caroline makes paintings, and she has said she has done art since about age 17 (per the log's 2023 messages). Her paintings include LGBTQ-themed pieces she planned to show at an art show.",
+   "sqlTimeouts": 0,
+   "emptyResponses": 0,
+   "steps": 2,
+   "toolCalls": [
+    "describe",
+    "search"
+   ],
+   "searchQueries": [
+    "Caroline art"
+   ],
+   "hitLimit": false,
+   "llmMs": 2004.616900000001,
+   "toolMs": 10.384999999994761,
+   "totalMs": 2015.0018999999957,
+   "promptTokens": 3123,
+   "completionTokens": 159,
+   "cachedTokens": 0,
+   "costUsd": 0.0003918
+  },
+  {
+   "id": "multi-hop-10",
+   "category": "multi-hop",
+   "question": "What types of pottery have Melanie and her kids made?",
+   "gold": "bowls, cup",
+   "answer": "Melanie and her kids made pots and cups, including a cup with a dog face that the kids made, and Melanie has also shared photos of bowls (one with a black-and-white flower design) and a starfish-themed piece.",
+   "sqlTimeouts": 0,
+   "emptyResponses": 0,
+   "steps": 3,
+   "toolCalls": [
+    "describe",
+    "search",
+    "search",
+    "query"
+   ],
+   "searchQueries": [
+    "pottery",
+    "kids made clay cup bowl pottery workshop"
+   ],
+   "hitLimit": false,
+   "llmMs": 4270.020499999999,
+   "toolMs": 10.839099999997416,
+   "totalMs": 4280.859599999996,
+   "promptTokens": 7214,
+   "completionTokens": 591,
+   "cachedTokens": 0,
+   "costUsd": 0.0010169
+  },
+  {
+   "id": "multi-hop-11",
+   "category": "multi-hop",
+   "question": "What are Melanie's pets' names?",
+   "gold": "Oliver, Luna, Bailey",
+   "answer": "Melanie's pets are Luna and Oliver (a dog and a cat), and she later mentioned another cat named Bailey (2023-08-23).",
+   "sqlTimeouts": 0,
+   "emptyResponses": 0,
+   "steps": 4,
+   "toolCalls": [
+    "describe",
+    "search",
+    "search",
+    "search",
+    "search",
+    "query"
+   ],
+   "searchQueries": [
+    "Melanie pets names",
+    "pet OR pets OR dog OR cat OR named",
+    "Melanie dog",
+    "Oliver OR Oscar OR Bailey"
+   ],
+   "hitLimit": false,
+   "llmMs": 4766.179200000006,
+   "toolMs": 30.527299999994284,
+   "totalMs": 4796.7065,
+   "promptTokens": 13248,
+   "completionTokens": 602,
+   "cachedTokens": 0,
+   "costUsd": 0.0016258
+  },
+  {
+   "id": "multi-hop-12",
+   "category": "multi-hop",
+   "question": "What symbols are important to Caroline?",
+   "gold": "Rainbow flag, transgender symbol",
+   "answer": "Caroline's important symbols are the rainbow flag and rainbow designs, which represent pride, acceptance, and the courage of the trans community, and the eagle, which stands for freedom, pride, and resilience.",
+   "sqlTimeouts": 0,
+   "emptyResponses": 0,
+   "steps": 4,
+   "toolCalls": [
+    "describe",
+    "search",
+    "search"
+   ],
+   "searchQueries": [
+    "symbol OR symbols OR symbolizes OR symbolic",
+    "rainbow OR eagle OR flag OR mural OR stained glass"
+   ],
+   "hitLimit": false,
+   "llmMs": 5072.539400000009,
+   "toolMs": 28.752000000000407,
+   "totalMs": 5101.291400000009,
+   "promptTokens": 8983,
+   "completionTokens": 628,
+   "cachedTokens": 0,
+   "costUsd": 0.0012123
+  },
+  {
+   "id": "multi-hop-13",
+   "category": "multi-hop",
+   "question": "What musical artists/bands has Melanie seen?",
+   "gold": "Summer Sounds, Matt Patterson",
+   "answer": "Melanie mentions seeing Matt Patterson in concert (August 14, 2023) and a band she calls \"Summer Sounds\" (August 28, 2023).",
+   "sqlTimeouts": 0,
+   "emptyResponses": 0,
+   "steps": 4,
+   "toolCalls": [
+    "describe",
+    "search",
+    "search",
+    "query",
+    "search"
+   ],
+   "searchQueries": [
+    "concert OR band OR show OR musical OR gig OR festival",
+    "Melanie concert",
+    "Melanie saw OR seen band OR singer OR concert OR performed"
+   ],
+   "hitLimit": false,
+   "llmMs": 5545.213100000001,
+   "toolMs": 26.659300000006624,
+   "totalMs": 5571.8724000000075,
+   "promptTokens": 15734,
+   "completionTokens": 796,
+   "cachedTokens": 0,
+   "costUsd": 0.0019714
+  },
+  {
+   "id": "multi-hop-14",
+   "category": "multi-hop",
+   "question": "What does Melanie do with her family on hikes?",
+   "gold": "Roast marshmallows, tell stories",
+   "answer": "Melanie goes hiking with her family and enjoys the nature and the view from the top, as well as camping and campfire marshmallows (June 2023, conv-26).",
+   "sqlTimeouts": 0,
+   "emptyResponses": 0,
+   "steps": 3,
+   "toolCalls": [
+    "describe",
+    "search",
+    "search"
+   ],
+   "searchQueries": [
+    "Melanie hike family",
+    "hike OR hiking OR camping kids"
+   ],
+   "hitLimit": false,
+   "llmMs": 3335.6610999999975,
+   "toolMs": 11.308799999998882,
+   "totalMs": 3346.9698999999964,
+   "promptTokens": 4831,
+   "completionTokens": 366,
+   "cachedTokens": 0,
+   "costUsd": 0.0006661
+  },
+  {
+   "id": "multi-hop-15",
+   "category": "multi-hop",
+   "question": "What book did Melanie read from Caroline's suggestion?",
+   "gold": "\"Becoming Nicole\"",
+   "answer": "Melanie read \"Becoming Nicole\" by Amy Ellis Nutt, which Caroline recommended (she mentioned it on 12 July 2023, and Melanie said on 13 October 2023 that she had been reading it).",
+   "sqlTimeouts": 0,
+   "emptyResponses": 0,
+   "steps": 4,
+   "toolCalls": [
+    "describe",
+    "search",
+    "search",
+    "search",
+    "search",
+    "query"
+   ],
+   "searchQueries": [
+    "Melanie book Caroline suggestion read",
+    "book",
+    "read",
+    "Caroline recommended book Melanie"
+   ],
+   "hitLimit": false,
+   "llmMs": 4332.2197000000015,
+   "toolMs": 40.73210000000108,
+   "totalMs": 4372.951800000003,
+   "promptTokens": 15707,
+   "completionTokens": 566,
+   "cachedTokens": 0,
+   "costUsd": 0.0018537
+  },
+  {
+   "id": "multi-hop-16",
+   "category": "multi-hop",
+   "question": "When did Melanie go on a hike after the roadtrip?",
+   "gold": "19 October 2023",
+   "answer": "Melanie went on a hike on October 19, 2023, the day before she messaged Caroline on October 20 that they had \"just did it yesterday\" as a way to relax after the road trip.",
+   "sqlTimeouts": 0,
+   "emptyResponses": 0,
+   "steps": 4,
+   "toolCalls": [
+    "describe",
+    "search",
+    "search",
+    "search",
+    "query"
+   ],
+   "searchQueries": [
+    "Melanie hike roadtrip",
+    "hike",
+    "road trip"
+   ],
+   "hitLimit": false,
+   "llmMs": 5048.649799999999,
+   "toolMs": 22.211999999984982,
+   "totalMs": 5070.861799999984,
+   "promptTokens": 16905,
+   "completionTokens": 709,
+   "cachedTokens": 0,
+   "costUsd": 0.002045
+  },
+  {
+   "id": "temporal-1",
+   "category": "temporal",
+   "question": "When did Caroline go to the LGBTQ support group?",
+   "gold": "7 May 2023",
+   "answer": "Caroline went to an LGBTQ support group on May 7, 2023, the day before she mentioned it in a chat dated May 8, 2023.",
+   "sqlTimeouts": 0,
+   "emptyResponses": 0,
+   "steps": 2,
+   "toolCalls": [
+    "describe",
+    "search"
+   ],
+   "searchQueries": [
+    "Caroline LGBTQ support group"
+   ],
+   "hitLimit": false,
+   "llmMs": 1842.3518999999942,
+   "toolMs": 13.504799999995157,
+   "totalMs": 1855.8566999999894,
+   "promptTokens": 2860,
+   "completionTokens": 186,
+   "cachedTokens": 0,
+   "costUsd": 0.000379
+  },
+  {
+   "id": "temporal-2",
+   "category": "temporal",
+   "question": "When did Melanie run a charity race?",
+   "gold": "The sunday before 25 May 2023",
+   "answer": "Melanie said on May 25, 2023 that she ran a charity race for mental health \"last Saturday,\" which would be May 20, 2023.",
+   "sqlTimeouts": 0,
+   "emptyResponses": 0,
+   "steps": 2,
+   "toolCalls": [
+    "describe",
+    "search"
+   ],
+   "searchQueries": [
+    "Melanie charity race"
+   ],
+   "hitLimit": false,
+   "llmMs": 2576.17300000001,
+   "toolMs": 11.01249999999709,
+   "totalMs": 2587.185500000007,
+   "promptTokens": 2516,
+   "completionTokens": 332,
+   "cachedTokens": 0,
+   "costUsd": 0.0004176
+  },
+  {
+   "id": "temporal-3",
+   "category": "temporal",
+   "question": "When did Caroline give a speech at a school?",
+   "gold": "The week before 9 June 2023",
+   "answer": "Caroline gave her school talk about her transgender journey the week before June 9, 2023, so roughly late May to early June 2023. She mentioned it in a message dated 2023-06-09 (\"my school event last week\").",
+   "sqlTimeouts": 0,
+   "emptyResponses": 0,
+   "steps": 4,
+   "toolCalls": [
+    "describe",
+    "search",
+    "search",
+    "search",
+    "search"
+   ],
+   "searchQueries": [
+    "Caroline speech school",
+    "speech school",
+    "speech",
+    "school talk"
+   ],
+   "hitLimit": false,
+   "llmMs": 4687.063900000008,
+   "toolMs": 15.045999999972992,
+   "totalMs": 4702.109899999981,
+   "promptTokens": 6136,
+   "completionTokens": 555,
+   "cachedTokens": 0,
+   "costUsd": 0.0008911
+  },
+  {
+   "id": "temporal-4",
+   "category": "temporal",
+   "question": "How long has Caroline had her current group of friends for?",
+   "gold": "4 years",
+   "answer": "Caroline has known her current friends for about 4 years, as of June 9, 2023, when she said so (since she moved from her home country).",
+   "sqlTimeouts": 0,
+   "emptyResponses": 0,
+   "steps": 4,
+   "toolCalls": [
+    "describe",
+    "search",
+    "search",
+    "search",
+    "search",
+    "search"
+   ],
+   "searchQueries": [
+    "Caroline friends group",
+    "friends \"for years\" OR \"months\" OR \"since\" Caroline group",
+    "known each other since",
+    "Caroline years friends",
+    "group friends met"
+   ],
+   "hitLimit": false,
+   "llmMs": 4292.090100000001,
+   "toolMs": 21.438999999969383,
+   "totalMs": 4313.529099999971,
+   "promptTokens": 9253,
+   "completionTokens": 560,
+   "cachedTokens": 0,
+   "costUsd": 0.0012053
+  },
+  {
+   "id": "temporal-5",
+   "category": "temporal",
+   "question": "When is Caroline going to the transgender conference?",
+   "gold": "July 2023",
+   "answer": "Caroline said on July 3, 2023 that she was going to a transgender conference \"this month,\" so she was going in July 2023. The log doesn't give a more exact date.",
+   "sqlTimeouts": 0,
+   "emptyResponses": 0,
+   "steps": 3,
+   "toolCalls": [
+    "describe",
+    "search",
+    "search"
+   ],
+   "searchQueries": [
+    "Caroline transgender conference",
+    "conference"
+   ],
+   "hitLimit": false,
+   "llmMs": 3540.9715999999753,
+   "toolMs": 12.170699999987846,
+   "totalMs": 3553.142299999963,
+   "promptTokens": 5103,
+   "completionTokens": 408,
+   "cachedTokens": 0,
+   "costUsd": 0.0007143
+  },
+  {
+   "id": "temporal-6",
+   "category": "temporal",
+   "question": "When did Caroline have a picnic?",
+   "gold": "The week before 6 July 2023",
+   "answer": "Caroline said on July 6, 2023 that they \"had a picnic last week,\" so it was in the week before that, roughly late June to early July 2023.",
+   "sqlTimeouts": 0,
+   "emptyResponses": 0,
+   "steps": 3,
+   "toolCalls": [
+    "describe",
+    "search",
+    "search"
+   ],
+   "searchQueries": [
+    "picnic",
+    "Caroline picnic"
+   ],
+   "hitLimit": false,
+   "llmMs": 3818.0541999999987,
+   "toolMs": 10.38900000002468,
+   "totalMs": 3828.4432000000234,
+   "promptTokens": 5847,
+   "completionTokens": 505,
+   "cachedTokens": 0,
+   "costUsd": 0.0008372
+  },
+  {
+   "id": "temporal-7",
+   "category": "temporal",
+   "question": "When did Melanie read the book \"nothing is impossible\"?",
+   "gold": "2022",
+   "answer": "I don't know.",
+   "sqlTimeouts": 0,
+   "emptyResponses": 0,
+   "steps": 6,
+   "toolCalls": [
+    "describe",
+    "search",
+    "search",
+    "search",
+    "search",
+    "search",
+    "search",
+    "search",
+    "query"
+   ],
+   "searchQueries": [
+    "\"nothing is impossible\"",
+    "nothing impossible book",
+    "Melanie book read",
+    "impossible",
+    "Nothing is Impossible",
+    "nothing",
+    "book"
+   ],
+   "hitLimit": false,
+   "llmMs": 7590.513699999996,
+   "toolMs": 99.08220000003348,
+   "totalMs": 7689.595900000029,
+   "promptTokens": 21104,
+   "completionTokens": 1110,
+   "cachedTokens": 0,
+   "costUsd": 0.0026654
+  },
+  {
+   "id": "temporal-8",
+   "category": "temporal",
+   "question": "When did Melanie go camping in June?",
+   "gold": "The week before 27 June 2023",
+   "answer": "Melanie went camping with her family in the mountains the week before June 27, 2023, so roughly mid-to-late June 2023 (she said \"last week\" in a message dated June 27, 2023).",
+   "sqlTimeouts": 0,
+   "emptyResponses": 0,
+   "steps": 3,
+   "toolCalls": [
+    "describe",
+    "search",
+    "search",
+    "search"
+   ],
+   "searchQueries": [
+    "camping June Melanie",
+    "camping",
+    "camp* OR tent OR campfire"
+   ],
+   "hitLimit": false,
+   "llmMs": 3855.4570000000094,
+   "toolMs": 19.1533000000054,
+   "totalMs": 3874.610300000015,
+   "promptTokens": 8767,
+   "completionTokens": 499,
+   "cachedTokens": 0,
+   "costUsd": 0.0011262
+  },
+  {
+   "id": "temporal-9",
+   "category": "temporal",
+   "question": "When did Melanie go camping in July?",
+   "gold": "two weekends before 17 July 2023",
+   "answer": "Melanie went camping with her family around the weekend of July 8–9, 2023, based on her July 17, 2023",
+   "sqlTimeouts": 0,
+   "emptyResponses": 0,
+   "steps": 4,
+   "toolCalls": [
+    "describe",
+    "search",
+    "search",
+    "search",
+    "query"
+   ],
+   "searchQueries": [
+    "Melanie camping July",
+    "camping",
+    "camp* OR tent OR campsite OR camped"
+   ],
+   "hitLimit": false,
+   "llmMs": 7397.7081000000035,
+   "toolMs": 34.18079999998736,
+   "totalMs": 7431.888899999991,
+   "promptTokens": 17426,
+   "completionTokens": 1197,
+   "cachedTokens": 0,
+   "costUsd": 0.0023411
+  },
+  {
+   "id": "temporal-10",
+   "category": "temporal",
+   "question": "When did Caroline join a new activist group?",
+   "gold": "The Tuesday before 20 July 2023",
+   "answer": "Caroline joined a new LGBTQ activist group on Tuesday, July 18, 2023, which she described as \"last Tues\" in a message dated July 20, 2023.",
+   "sqlTimeouts": 0,
+   "emptyResponses": 0,
+   "steps": 3,
+   "toolCalls": [
+    "describe",
+    "search",
+    "search"
+   ],
+   "searchQueries": [
+    "Caroline joined group activist",
+    "activist group joined"
+   ],
+   "hitLimit": false,
+   "llmMs": 3828.6155000000144,
+   "toolMs": 27.293399999995017,
+   "totalMs": 3855.9089000000095,
+   "promptTokens": 4163,
+   "completionTokens": 488,
+   "cachedTokens": 0,
+   "costUsd": 0.0006603
+  },
+  {
+   "id": "temporal-11",
+   "category": "temporal",
+   "question": "When did Caroline and Melanie go to a pride fesetival together?",
+   "gold": "2022",
+   "answer": "Caroline and Melanie went to the Pride fest in 2022: on 2023-08-17 Caroline said \"We had a blast last year at the Pride fest,\" and Melanie replied that it was a blast with the whole gang.",
+   "sqlTimeouts": 0,
+   "emptyResponses": 0,
+   "steps": 5,
+   "toolCalls": [
+    "describe",
+    "search",
+    "search",
+    "search",
+    "query",
+    "query"
+   ],
+   "searchQueries": [
+    "pride festival",
+    "pride",
+    "festival"
+   ],
+   "hitLimit": false,
+   "llmMs": 7182.52870000001,
+   "toolMs": 19.523300000015297,
+   "totalMs": 7202.052000000025,
+   "promptTokens": 21281,
+   "completionTokens": 1087,
+   "cachedTokens": 0,
+   "costUsd": 0.0026716
+  },
+  {
+   "id": "temporal-12",
+   "category": "temporal",
+   "question": "When did Caroline draw a self-portrait?",
+   "gold": "The week before 23 August 2023",
+   "answer": "Caroline shared a self-portrait she had made \"last week\" in a message dated August 23, 2023, so she likely drew it in the week of about August 14 to 20, 2023.",
+   "sqlTimeouts": 0,
+   "emptyResponses": 0,
+   "steps": 3,
+   "toolCalls": [
+    "describe",
+    "search",
+    "search",
+    "search"
+   ],
+   "searchQueries": [
+    "self-portrait",
+    "\"self-portrait\" OR selfportrait OR \"self portrait\" OR portrait",
+    "painting OR drew OR draw OR sketch"
+   ],
+   "hitLimit": false,
+   "llmMs": 3607.871199999994,
+   "toolMs": 26.85590000000957,
+   "totalMs": 3634.7271000000037,
+   "promptTokens": 5471,
+   "completionTokens": 455,
+   "cachedTokens": 0,
+   "costUsd": 0.0007746000000000001
+  },
+  {
+   "id": "temporal-13",
+   "category": "temporal",
+   "question": "When did Melanie make a plate in pottery class?",
+   "gold": "24 August 2023",
+   "answer": "Melanie made the plate in pottery class on August 24, 2023. On August 25, 2023 she said she \"made it in pottery class yesterday.\"",
+   "sqlTimeouts": 0,
+   "emptyResponses": 0,
+   "steps": 4,
+   "toolCalls": [
+    "describe",
+    "search",
+    "search",
+    "search",
+    "search"
+   ],
+   "searchQueries": [
+    "Melanie pottery plate",
+    "pottery",
+    "plate clay",
+    "plate"
+   ],
+   "hitLimit": false,
+   "llmMs": 4316.871499999979,
+   "toolMs": 15.614700000005541,
+   "totalMs": 4332.486199999985,
+   "promptTokens": 10461,
+   "completionTokens": 537,
+   "cachedTokens": 0,
+   "costUsd": 0.0013146
+  },
+  {
+   "id": "temporal-14",
+   "category": "temporal",
+   "question": "When did Caroline go biking with friends?",
+   "gold": "The weekend before 13 September 2023",
+   "answer": "Caroline went biking with friends the weekend before September 13, 2023, so around September 9–10, 2023. She said so in a message dated September 13, 2023 (\"last weekend\").",
+   "sqlTimeouts": 0,
+   "emptyResponses": 0,
+   "steps": 2,
+   "toolCalls": [
+    "describe",
+    "search"
+   ],
+   "searchQueries": [
+    "biking"
+   ],
+   "hitLimit": false,
+   "llmMs": 2998.9963999999745,
+   "toolMs": 10.649099999980535,
+   "totalMs": 3009.645499999955,
+   "promptTokens": 3192,
+   "completionTokens": 420,
+   "cachedTokens": 0,
+   "costUsd": 0.0005292
+  },
+  {
+   "id": "temporal-15",
+   "category": "temporal",
+   "question": "When did Melanie's friend adopt a child?",
+   "gold": "2022",
+   "answer": "Melanie's friend adopted a child in 2022, which Melanie described as \"last year\" in a message dated October 13, 2023.",
+   "sqlTimeouts": 0,
+   "emptyResponses": 0,
+   "steps": 3,
+   "toolCalls": [
+    "describe",
+    "search",
+    "search"
+   ],
+   "searchQueries": [
+    "Melanie friend adopt",
+    "adopt OR adoption OR adopted"
+   ],
+   "hitLimit": false,
+   "llmMs": 3157.3456000000297,
+   "toolMs": 11.831999999994878,
+   "totalMs": 3169.1776000000245,
+   "promptTokens": 6306,
+   "completionTokens": 320,
+   "cachedTokens": 0,
+   "costUsd": 0.0007906
+  },
+  {
+   "id": "temporal-16",
+   "category": "temporal",
+   "question": "When did Melanie's family go on a roadtrip?",
+   "gold": "The weekend before 20 October 2023",
+   "answer": "Melanie's family went on a roadtrip the weekend before October 20, 2023 (she mentioned it in a message that day, saying \"this past weekend\").",
+   "sqlTimeouts": 0,
+   "emptyResponses": 0,
+   "steps": 4,
+   "toolCalls": [
+    "describe",
+    "search",
+    "search",
+    "search",
+    "query"
+   ],
+   "searchQueries": [
+    "Melanie family roadtrip",
+    "roadtrip",
+    "road trip family"
+   ],
+   "hitLimit": false,
+   "llmMs": 5191.884900000034,
+   "toolMs": 33.13060000000405,
+   "totalMs": 5225.015500000038,
+   "promptTokens": 9172,
+   "completionTokens": 723,
+   "cachedTokens": 0,
+   "costUsd": 0.0012787
+  },
+  {
+   "id": "open-domain-1",
+   "category": "open-domain",
+   "question": "What fields would Caroline be likely to pursue in her educaton?",
+   "gold": "Psychology, counseling certification",
+   "answer": "Caroline would likely pursue counseling and mental health, since she repeatedly said she wants to counsel people or work in mental health (conv-26, 2023).",
+   "sqlTimeouts": 0,
+   "emptyResponses": 0,
+   "steps": 4,
+   "toolCalls": [
+    "describe",
+    "search",
+    "search"
+   ],
+   "searchQueries": [
+    "Caroline school OR college OR degree OR study OR major OR course",
+    "Caroline counseling OR psychology OR career OR education OR school OR studying OR field"
+   ],
+   "hitLimit": false,
+   "llmMs": 4124.51860000001,
+   "toolMs": 21.34570000000531,
+   "totalMs": 4145.864300000016,
+   "promptTokens": 11020,
+   "completionTokens": 433,
+   "cachedTokens": 0,
+   "costUsd": 0.0013185
+  },
+  {
+   "id": "open-domain-2",
+   "category": "open-domain",
+   "question": "What fields would Caroline be likely to pursue in her educaton?",
+   "gold": "Psychology, counseling certification",
+   "answer": "Caroline would likely pursue counseling and mental health, especially working with transgender people and supporting their mental health, as she said she was looking into those careers and wanted to continue her education (conv-26, May–July 2023).",
+   "sqlTimeouts": 0,
+   "emptyResponses": 0,
+   "steps": 3,
+   "toolCalls": [
+    "describe",
+    "search",
+    "search",
+    "query"
+   ],
+   "searchQueries": [
+    "Caroline education OR school OR study OR degree OR major",
+    "Caroline counseling OR psychology OR college OR degree OR career OR therapist OR studying"
+   ],
+   "hitLimit": false,
+   "llmMs": 4147.782300000021,
+   "toolMs": 36.096799999970244,
+   "totalMs": 4183.879099999991,
+   "promptTokens": 11346,
+   "completionTokens": 635,
+   "cachedTokens": 0,
+   "costUsd": 0.0014521
+  },
+  {
+   "id": "open-domain-3",
+   "category": "open-domain",
+   "question": "Would Caroline still want to pursue counseling as a career if she hadn't received support growing up?",
+   "gold": "Likely no",
+   "answer": "The log doesn't answer this directly, but it suggests she probably would not have pursued it: she says the support she received is what motivated her to go into counseling, \"so I could help other people on their own journeys like I was helped\" (2023-07-12).",
+   "sqlTimeouts": 0,
+   "emptyResponses": 0,
+   "steps": 3,
+   "toolCalls": [
+    "describe",
+    "search",
+    "search"
+   ],
+   "searchQueries": [
+    "counseling career support growing up",
+    "counseling"
+   ],
+   "hitLimit": false,
+   "llmMs": 4192.836100000015,
+   "toolMs": 10.882500000006985,
+   "totalMs": 4203.718600000022,
+   "promptTokens": 4817,
+   "completionTokens": 517,
+   "cachedTokens": 0,
+   "costUsd": 0.0007402
+  },
+  {
+   "id": "open-domain-4",
+   "category": "open-domain",
+   "question": "Would Caroline likely have Dr. Seuss books on her bookshelf?",
+   "gold": "Yes, since she collects classic children's books",
+   "answer": "Probably yes: Caroline says she has \"lots of kids' books- classics, stories from different cultures, educational books\" (conv-26, 2023-07-06), and Dr. Seuss is a classic children's author, though the log never names him.",
+   "sqlTimeouts": 0,
+   "emptyResponses": 0,
+   "steps": 4,
+   "toolCalls": [
+    "describe",
+    "search",
+    "search",
+    "search",
+    "search",
+    "query"
+   ],
+   "searchQueries": [
+    "Dr. Seuss",
+    "Seuss",
+    "books OR bookshelf OR bookshelves OR reading",
+    "children OR kids books reading Caroline"
+   ],
+   "hitLimit": false,
+   "llmMs": 5116.534900000028,
+   "toolMs": 20.36470000000554,
+   "totalMs": 5136.899600000033,
+   "promptTokens": 13408,
+   "completionTokens": 779,
+   "cachedTokens": 0,
+   "costUsd": 0.0017303
+  },
+  {
+   "id": "open-domain-5",
+   "category": "open-domain",
+   "question": "Would Caroline pursue writing as a career option?",
+   "gold": "LIkely no; though she likes reading, she wants to be a counselor",
+   "answer": "Probably not: the log shows Caroline looking into counseling and mental health as her career (June–July 2023), and I found no mention of her considering writing as a career.",
+   "sqlTimeouts": 0,
+   "emptyResponses": 0,
+   "steps": 4,
+   "toolCalls": [
+    "describe",
+    "search",
+    "search",
+    "search",
+    "query"
+   ],
+   "searchQueries": [
+    "Caroline writing career",
+    "writer OR writing OR author OR novel OR journalism",
+    "Caroline career OR job OR dream OR future OR goal"
+   ],
+   "hitLimit": false,
+   "llmMs": 5613.147500000021,
+   "toolMs": 23.691500000015367,
+   "totalMs": 5636.839000000036,
+   "promptTokens": 13495,
+   "completionTokens": 712,
+   "cachedTokens": 0,
+   "costUsd": 0.0017055
+  },
+  {
+   "id": "open-domain-6",
+   "category": "open-domain",
+   "question": "Would Melanie be considered a member of the LGBTQ community?",
+   "gold": "Likely no, she does not refer to herself as part of it",
+   "answer": "Probably not: Melanie describes her husband and partner as a man and shows strong support for Caroline's LGBTQ advocacy as an ally, but the log never says she identifies as LGBTQ.",
+   "sqlTimeouts": 0,
+   "emptyResponses": 0,
+   "steps": 4,
+   "toolCalls": [
+    "describe",
+    "search",
+    "search",
+    "search"
+   ],
+   "searchQueries": [
+    "Melanie LGBTQ OR gay OR lesbian OR queer OR transgender OR bisexual OR trans",
+    "Melanie identity OR identify OR straight OR married",
+    "Melanie ally OR supportive OR \"my husband\" OR \"my partner\" OR \"my wife\" OR \"my kids\""
+   ],
+   "hitLimit": false,
+   "llmMs": 5362.921200000012,
+   "toolMs": 37.33419999995385,
+   "totalMs": 5400.255399999965,
+   "promptTokens": 14003,
+   "completionTokens": 653,
+   "cachedTokens": 0,
+   "costUsd": 0.0017268000000000001
+  },
+  {
+   "id": "open-domain-7",
+   "category": "open-domain",
+   "question": "Would Melanie be considered a member of the LGBTQ community?",
+   "gold": "Likely no, she does not refer to herself as part of it",
+   "answer": "Probably not: the log shows Melanie married to a husband and supporting Caroline's LGBTQ activism as an ally, with no sign she identifies as LGBTQ herself.",
+   "sqlTimeouts": 0,
+   "emptyResponses": 0,
+   "steps": 4,
+   "toolCalls": [
+    "describe",
+    "search",
+    "search",
+    "query"
+   ],
+   "searchQueries": [
+    "Melanie LGBTQ OR gay OR lesbian OR queer OR transgender OR bisexual",
+    "Melanie identity OR identify OR straight OR trans"
+   ],
+   "hitLimit": false,
+   "llmMs": 5316.822500000009,
+   "toolMs": 21.253799999976764,
+   "totalMs": 5338.076299999986,
+   "promptTokens": 15360,
+   "completionTokens": 773,
+   "cachedTokens": 0,
+   "costUsd": 0.0019225000000000002
+  },
+  {
+   "id": "open-domain-8",
+   "category": "open-domain",
+   "question": "Would Melanie be more interested in going to a national park or a theme park?",
+   "gold": "National park; she likes the outdoors",
+   "answer": "Yes, Melanie would likely prefer a national park: she repeatedly talks about family camping, hiking in the mountains and forests, and nature refreshing her soul, and the log never shows her mentioning a theme park.",
+   "sqlTimeouts": 0,
+   "emptyResponses": 0,
+   "steps": 4,
+   "toolCalls": [
+    "describe",
+    "search",
+    "search",
+    "query"
+   ],
+   "searchQueries": [
+    "national park OR theme park OR amusement park OR Disney OR camping OR hiking",
+    "Melanie park OR roller OR coaster OR Disneyland OR nature OR camping OR theme"
+   ],
+   "hitLimit": false,
+   "llmMs": 5078.791800000006,
+   "toolMs": 30.162399999971967,
+   "totalMs": 5108.954199999978,
+   "promptTokens": 15988,
+   "completionTokens": 628,
+   "cachedTokens": 0,
+   "costUsd": 0.0019128
+  },
+  {
+   "id": "open-domain-9",
+   "category": "open-domain",
+   "question": "Would Melanie be considered an ally to the transgender community?",
+   "gold": "Yes, she is supportive",
+   "answer": "Yes. Melanie consistently supports Caroline's transgender advocacy and identity, praising her courage, calling her \"brave to speak up for the trans community,\" and saying she's \"so proud\" of her (e.g., 2023-06-09 and 2023-08-25).",
+   "sqlTimeouts": 0,
+   "emptyResponses": 0,
+   "steps": 3,
+   "toolCalls": [
+    "describe",
+    "search",
+    "search",
+    "query"
+   ],
+   "searchQueries": [
+    "transgender",
+    "Melanie support Caroline transgender OR trans OR LGBTQ OR accept"
+   ],
+   "hitLimit": false,
+   "llmMs": 3616.130999999994,
+   "toolMs": 29.731299999984913,
+   "totalMs": 3645.862299999979,
+   "promptTokens": 11664,
+   "completionTokens": 471,
+   "cachedTokens": 0,
+   "costUsd": 0.0014019
+  },
+  {
+   "id": "open-domain-10",
+   "category": "open-domain",
+   "question": "What would Caroline's political leaning likely be?",
+   "gold": "Liberal",
+   "answer": "Caroline would likely be politically progressive or liberal, since she is an active LGBTQ rights advocate who joined an activist group and criticized religious conservatives. The log never names a party or uses those labels for her.",
+   "sqlTimeouts": 0,
+   "emptyResponses": 0,
+   "steps": 4,
+   "toolCalls": [
+    "describe",
+    "search",
+    "search",
+    "search"
+   ],
+   "searchQueries": [
+    "Caroline politics OR political OR election OR vote OR conservative OR liberal OR progressive OR democrat OR republican",
+    "Caroline government OR policy OR law OR rights OR activism",
+    "Caroline LGBTQ rights OR transgender OR equality OR activism OR advocacy OR church OR conservatives"
+   ],
+   "hitLimit": false,
+   "llmMs": 4931.8511,
+   "toolMs": 19.781500000011874,
+   "totalMs": 4951.632600000012,
+   "promptTokens": 14970,
+   "completionTokens": 581,
+   "cachedTokens": 0,
+   "costUsd": 0.0017875
+  },
+  {
+   "id": "open-domain-11",
+   "category": "open-domain",
+   "question": "Would Caroline be considered religious?",
+   "gold": "Somewhat, but not extremely religious",
+   "answer": "The log doesn't show Caroline practicing a religion: she mentions faith as a value (a necklace from her grandmother that \"stands for love, faith and strength\") and made stained glass windows for a local church, but she also describes religious conservatives as upsetting, so she probably would not be considered religious.",
+   "sqlTimeouts": 0,
+   "emptyResponses": 0,
+   "steps": 3,
+   "toolCalls": [
+    "describe",
+    "search",
+    "query"
+   ],
+   "searchQueries": [
+    "church OR God OR religious OR pray OR faith OR Bible OR prayer OR Jesus"
+   ],
+   "hitLimit": false,
+   "llmMs": 4928.565599999973,
+   "toolMs": 21.565800000011222,
+   "totalMs": 4950.131399999984,
+   "promptTokens": 8610,
+   "completionTokens": 604,
+   "cachedTokens": 0,
+   "costUsd": 0.001163
+  },
+  {
+   "id": "open-domain-12",
+   "category": "open-domain",
+   "question": "Would Caroline be considered religious?",
+   "gold": "Somewhat, but not extremely religious",
+   "answer": "Probably not: the log never shows her practicing a religion. She made a stained-glass window for a local church and wears a necklace from her grandma that stands for \"love, faith and strength,\" but she also describes being upset by \"religious conservatives\" on a hike (2023-08-17).",
+   "sqlTimeouts": 0,
+   "emptyResponses": 0,
+   "steps": 3,
+   "toolCalls": [
+    "describe",
+    "search",
+    "search",
+    "query"
+   ],
+   "searchQueries": [
+    "Caroline church OR God OR religious OR faith OR prayer OR pray",
+    "Caroline church OR religion OR religious OR faith OR God OR Bible OR community"
+   ],
+   "hitLimit": false,
+   "llmMs": 4938.818800000008,
+   "toolMs": 20.8752000000095,
+   "totalMs": 4959.694000000018,
+   "promptTokens": 9656,
+   "completionTokens": 756,
+   "cachedTokens": 0,
+   "costUsd": 0.0013436
+  },
+  {
+   "id": "open-domain-13",
+   "category": "open-domain",
+   "question": "Would Melanie likely enjoy the song \"The Four Seasons\" by Vivaldi?",
+   "gold": "Yes; it's classical music",
+   "answer": "Probably yes: Melanie says she enjoys classical music like Bach and Mozart and plays the violin, though the log never mentions Vivaldi or \"The Four Seasons\" itself.",
+   "sqlTimeouts": 0,
+   "emptyResponses": 0,
+   "steps": 3,
+   "toolCalls": [
+    "describe",
+    "search",
+    "search",
+    "search",
+    "search"
+   ],
+   "searchQueries": [
+    "Vivaldi OR \"Four Seasons\"",
+    "classical music",
+    "violin OR concerto OR symphony OR orchestra",
+    "Melanie music song favorite"
+   ],
+   "hitLimit": false,
+   "llmMs": 3782.662100000016,
+   "toolMs": 12.054199999955017,
+   "totalMs": 3794.716299999971,
+   "promptTokens": 5074,
+   "completionTokens": 531,
+   "cachedTokens": 0,
+   "costUsd": 0.0007729
+  },
+  {
+   "id": "open-domain-14",
+   "category": "open-domain",
+   "question": "What personality traits might Melanie say Caroline has?",
+   "gold": "Thoughtful, authentic, driven",
+   "answer": "Melanie would likely describe Caroline as empathetic, kind, caring, courageous, strong, passionate, and hard-working.",
+   "sqlTimeouts": 0,
+   "emptyResponses": 0,
+   "steps": 4,
+   "toolCalls": [
+    "describe",
+    "search",
+    "query"
+   ],
+   "searchQueries": [
+    "Caroline personality OR kind OR caring OR funny OR thoughtful OR brave OR patient"
+   ],
+   "hitLimit": false,
+   "llmMs": 4491.35070000001,
+   "toolMs": 21.71199999997043,
+   "totalMs": 4513.06269999998,
+   "promptTokens": 12580,
+   "completionTokens": 558,
+   "cachedTokens": 0,
+   "costUsd": 0.001537
+  },
+  {
+   "id": "open-domain-15",
+   "category": "open-domain",
+   "question": "Would Melanie go on another roadtrip soon?",
+   "gold": "Likely no; since this one went badly",
+   "answer": "Probably. Melanie's family takes camping trips often and she calls them the highlight of their summer, though the log shows no specific upcoming road trip plan after her October 2023 trip.",
+   "sqlTimeouts": 0,
+   "emptyResponses": 0,
+   "steps": 4,
+   "toolCalls": [
+    "describe",
+    "search",
+    "search",
+    "search",
+    "query"
+   ],
+   "searchQueries": [
+    "Melanie roadtrip",
+    "road trip OR trip OR camping OR drive",
+    "Melanie roadtrip next OR another OR again"
+   ],
+   "hitLimit": false,
+   "llmMs": 5611.944200000056,
+   "toolMs": 24.791500000021188,
+   "totalMs": 5636.7357000000775,
+   "promptTokens": 15752,
+   "completionTokens": 744,
+   "cachedTokens": 0,
+   "costUsd": 0.0019472
+  },
+  {
+   "id": "open-domain-16",
+   "category": "open-domain",
+   "question": "Would Caroline want to move back to her home country soon?",
+   "gold": "No; she's in the process of adopting children.",
+   "answer": "Probably not soon: the log never says she wants to move back to Sweden, and she is building her life where she is now, pursuing single-parent adoption and relying on friends she has known since she left Sweden.",
+   "sqlTimeouts": 0,
+   "emptyResponses": 0,
+   "steps": 6,
+   "toolCalls": [
+    "describe",
+    "search",
+    "search",
+    "search",
+    "search",
+    "search",
+    "search"
+   ],
+   "searchQueries": [
+    "Caroline home country move back",
+    "Caroline moving back home",
+    "Sweden OR country OR homeland OR visit OR parents",
+    "Caroline home",
+    "Sweden",
+    "homesick OR miss Sweden OR Swedish OR roots OR back to Sweden OR grandma"
+   ],
+   "hitLimit": false,
+   "llmMs": 7591.372500000027,
+   "toolMs": 21.005200000014156,
+   "totalMs": 7612.377700000041,
+   "promptTokens": 18872,
+   "completionTokens": 943,
+   "cachedTokens": 0,
+   "costUsd": 0.0023587
+  },
+  {
+   "id": "single-hop-1",
+   "category": "single-hop",
+   "question": "What did the charity race raise awareness for?",
+   "gold": "mental health",
+   "answer": "The charity race raised awareness for mental health. Melanie said she ran it \"for mental health\" the Saturday before 25 May 2023.",
+   "sqlTimeouts": 0,
+   "emptyResponses": 0,
+   "steps": 2,
+   "toolCalls": [
+    "describe",
+    "search"
+   ],
+   "searchQueries": [
+    "charity race"
+   ],
+   "hitLimit": false,
+   "llmMs": 1829.9118000000308,
+   "toolMs": 14.161800000001676,
+   "totalMs": 1844.0736000000325,
+   "promptTokens": 2583,
+   "completionTokens": 136,
+   "cachedTokens": 0,
+   "costUsd": 0.0003263
+  },
+  {
+   "id": "single-hop-2",
+   "category": "single-hop",
+   "question": "What type of individuals does the adoption agency Caroline is considering support?",
+   "gold": "LGBTQ+ individuals",
+   "answer": "Caroline says the adoption agency she chose helps LGBTQ+ people with adoption, and she picked it for its inclusivity and support (conv-26, 25 May 2023).",
+   "sqlTimeouts": 0,
+   "emptyResponses": 0,
+   "steps": 3,
+   "toolCalls": [
+    "describe",
+    "search",
+    "search",
+    "query"
+   ],
+   "searchQueries": [
+    "adoption agency",
+    "agency help LGBTQ OR single OR parents OR individuals adoption"
+   ],
+   "hitLimit": false,
+   "llmMs": 3167.467400000023,
+   "toolMs": 13.366399999998976,
+   "totalMs": 3180.833800000022,
+   "promptTokens": 8320,
+   "completionTokens": 402,
+   "cachedTokens": 0,
+   "costUsd": 0.001033
+  },
+  {
+   "id": "single-hop-3",
+   "category": "single-hop",
+   "question": "How long have Mel and her husband been married?",
+   "gold": "Mel and her husband have been married for 5 years.",
+   "answer": "Mel has been married for 5 years, as of June 9, 2023, when she said \"5 years already!\" in conv-26.",
+   "sqlTimeouts": 0,
+   "emptyResponses": 0,
+   "steps": 4,
+   "toolCalls": [
+    "describe",
+    "search",
+    "search",
+    "search",
+    "search",
+    "query"
+   ],
+   "searchQueries": [
+    "Mel husband married anniversary",
+    "married",
+    "husband",
+    "wedding OR anniversary OR years marriage Melanie"
+   ],
+   "hitLimit": false,
+   "llmMs": 4376.751699999993,
+   "toolMs": 18.41150000001653,
+   "totalMs": 4395.16320000001,
+   "promptTokens": 10027,
+   "completionTokens": 523,
+   "cachedTokens": 0,
+   "costUsd": 0.0012642
+  },
+  {
+   "id": "single-hop-4",
+   "category": "single-hop",
+   "question": "What did Melanie and her family do while camping?",
+   "gold": "explored nature, roasted marshmallows, and went on a hike",
+   "answer": "Melanie's family went camping at the beach and in the forest, where they sat around the campfire, roasted marshmallows, told stories, and enjoyed each other's company (messages from July 6, 15, and 20, 2023).",
+   "sqlTimeouts": 0,
+   "emptyResponses": 0,
+   "steps": 2,
+   "toolCalls": [
+    "describe",
+    "search"
+   ],
+   "searchQueries": [
+    "camping Melanie family"
+   ],
+   "hitLimit": false,
+   "llmMs": 2507.6880999999703,
+   "toolMs": 9.716399999975692,
+   "totalMs": 2517.404499999946,
+   "promptTokens": 2725,
+   "completionTokens": 319,
+   "cachedTokens": 0,
+   "costUsd": 0.000432
+  },
+  {
+   "id": "single-hop-5",
+   "category": "single-hop",
+   "question": "What motivated Caroline to pursue counseling?",
+   "gold": "her own journey and the support she received, and how counseling improved her life",
+   "answer": "Caroline was motivated by her own mental health struggles and the support she received, which made her want to help others going through similar journeys (log dated July 12, 2023).",
+   "sqlTimeouts": 0,
+   "emptyResponses": 0,
+   "steps": 2,
+   "toolCalls": [
+    "describe",
+    "search"
+   ],
+   "searchQueries": [
+    "Caroline counseling"
+   ],
+   "hitLimit": false,
+   "llmMs": 2068.8543000000063,
+   "toolMs": 14.852200000023004,
+   "totalMs": 2083.7065000000293,
+   "promptTokens": 3242,
+   "completionTokens": 205,
+   "cachedTokens": 0,
+   "costUsd": 0.0004267
+  },
+  {
+   "id": "single-hop-6",
+   "category": "single-hop",
+   "question": "What was Melanie's favorite book from her childhood?",
+   "gold": "\"Charlotte's Web\"",
+   "answer": "Melanie's favorite book from her childhood was \"Charlotte's Web,\" which she mentioned on 2023-07-06 when Caroline asked her about it.",
+   "sqlTimeouts": 0,
+   "emptyResponses": 0,
+   "steps": 4,
+   "toolCalls": [
+    "describe",
+    "search",
+    "search",
+    "search",
+    "query"
+   ],
+   "searchQueries": [
+    "Melanie favorite book childhood",
+    "book childhood favorite",
+    "book OR read OR novel"
+   ],
+   "hitLimit": false,
+   "llmMs": 3947.505700000009,
+   "toolMs": 16.40480000001844,
+   "totalMs": 3963.9105000000272,
+   "promptTokens": 11952,
+   "completionTokens": 430,
+   "cachedTokens": 0,
+   "costUsd": 0.0014102
+  },
+  {
+   "id": "single-hop-7",
+   "category": "single-hop",
+   "question": "What does Melanie say running has been great for?",
+   "gold": "Her mental health",
+   "answer": "Melanie said running has been great for her headspace, since she's been running farther to de-stress (July 12, 2023).",
+   "sqlTimeouts": 0,
+   "emptyResponses": 0,
+   "steps": 2,
+   "toolCalls": [
+    "describe",
+    "search"
+   ],
+   "searchQueries": [
+    "running great Melanie"
+   ],
+   "hitLimit": false,
+   "llmMs": 1573.3972999999824,
+   "toolMs": 9.21799999999348,
+   "totalMs": 1582.6152999999758,
+   "promptTokens": 2557,
+   "completionTokens": 132,
+   "cachedTokens": 0,
+   "costUsd": 0.00032169999999999996
+  },
+  {
+   "id": "single-hop-8",
+   "category": "single-hop",
+   "question": "What did Mel and her kids paint in their latest project in July 2023?",
+   "gold": "a sunset with a palm tree",
+   "answer": "Mel and her kids painted a nature-inspired sunset with a palm tree, shared on July 15, 2023. On July 17 she mentioned finishing \"another painting like our last one,\" but the log doesn't describe that one.",
+   "sqlTimeouts": 0,
+   "emptyResponses": 0,
+   "steps": 3,
+   "toolCalls": [
+    "describe",
+    "search",
+    "search",
+    "query"
+   ],
+   "searchQueries": [
+    "Mel kids paint project July 2023",
+    "painting kids"
+   ],
+   "hitLimit": false,
+   "llmMs": 4163.137400000007,
+   "toolMs": 18.96180000001914,
+   "totalMs": 4182.099200000026,
+   "promptTokens": 5045,
+   "completionTokens": 530,
+   "cachedTokens": 0,
+   "costUsd": 0.0007695
+  },
+  {
+   "id": "single-hop-9",
+   "category": "single-hop",
+   "question": "How often does Melanie go to the beach with her kids?",
+   "gold": "once or twice a year",
+   "answer": "Melanie says she and her kids go to the beach only about once or twice a year (she said so on 2023-07-20).",
+   "sqlTimeouts": 0,
+   "emptyResponses": 0,
+   "steps": 3,
+   "toolCalls": [
+    "describe",
+    "search",
+    "search"
+   ],
+   "searchQueries": [
+    "beach kids",
+    "beach"
+   ],
+   "hitLimit": false,
+   "llmMs": 3076.8795999999857,
+   "toolMs": 11.836699999956181,
+   "totalMs": 3088.716299999942,
+   "promptTokens": 6247,
+   "completionTokens": 319,
+   "cachedTokens": 0,
+   "costUsd": 0.0007842000000000001
+  },
+  {
+   "id": "single-hop-10",
+   "category": "single-hop",
+   "question": "Who performed at the concert at Melanie's daughter's birthday?",
+   "gold": "Matt Patterson",
+   "answer": "Matt Patterson performed at the concert for Melanie's daughter's birthday, as she said on August 14, 2023.",
+   "sqlTimeouts": 0,
+   "emptyResponses": 0,
+   "steps": 3,
+   "toolCalls": [
+    "describe",
+    "search",
+    "query"
+   ],
+   "searchQueries": [
+    "Melanie daughter birthday concert"
+   ],
+   "hitLimit": false,
+   "llmMs": 2611.625,
+   "toolMs": 9.21830000000773,
+   "totalMs": 2620.8433000000077,
+   "promptTokens": 5799,
+   "completionTokens": 247,
+   "cachedTokens": 0,
+   "costUsd": 0.0007034
+  },
+  {
+   "id": "single-hop-11",
+   "category": "single-hop",
+   "question": "Where did Oliver hide his bone once?",
+   "gold": "In Melanie's slipper",
+   "answer": "He hid his bone in Melanie's slipper, according to Melanie's message on 2023-08-23.",
+   "sqlTimeouts": 0,
+   "emptyResponses": 0,
+   "steps": 3,
+   "toolCalls": [
+    "describe",
+    "search",
+    "search",
+    "search"
+   ],
+   "searchQueries": [
+    "Oliver bone hide",
+    "bone",
+    "Oliver hid"
+   ],
+   "hitLimit": false,
+   "llmMs": 2914.4085000000196,
+   "toolMs": 22.756299999979092,
+   "totalMs": 2937.1647999999986,
+   "promptTokens": 4419,
+   "completionTokens": 321,
+   "cachedTokens": 0,
+   "costUsd": 0.0006024
+  },
+  {
+   "id": "single-hop-12",
+   "category": "single-hop",
+   "question": "Which  classical musicians does Melanie enjoy listening to?",
+   "gold": "Bach and Mozart",
+   "answer": "Melanie says she enjoys classical music by Bach and Mozart (in a message dated 2023-08-28).",
+   "sqlTimeouts": 0,
+   "emptyResponses": 0,
+   "steps": 3,
+   "toolCalls": [
+    "describe",
+    "search",
+    "search"
+   ],
+   "searchQueries": [
+    "Melanie classical music listening",
+    "classical OR Beethoven OR Mozart OR Bach OR symphony OR orchestra OR composer"
+   ],
+   "hitLimit": false,
+   "llmMs": 3285.1389999999956,
+   "toolMs": 16.711999999999534,
+   "totalMs": 3301.850999999995,
+   "promptTokens": 5806,
+   "completionTokens": 311,
+   "cachedTokens": 0,
+   "costUsd": 0.0007361
+  },
+  {
+   "id": "single-hop-13",
+   "category": "single-hop",
+   "question": "What advice does Caroline give for getting started with adoption?",
+   "gold": "Do research, find an adoption agency or lawyer, gather necessary documents, and prepare emotionally.",
+   "answer": "Caroline advised Melanie (on 2023-10-13) to do research and find an adoption agency or lawyer, gather documents like references, financial info and medical checks, and prepare emotionally since the wait can be hard.",
+   "sqlTimeouts": 0,
+   "emptyResponses": 0,
+   "steps": 3,
+   "toolCalls": [
+    "describe",
+    "search",
+    "search",
+    "query"
+   ],
+   "searchQueries": [
+    "adoption advice Caroline",
+    "adoption agencies advice tips start"
+   ],
+   "hitLimit": false,
+   "llmMs": 3524.047099999996,
+   "toolMs": 19.816500000015367,
+   "totalMs": 3543.8636000000115,
+   "promptTokens": 6973,
+   "completionTokens": 392,
+   "cachedTokens": 0,
+   "costUsd": 0.0008933000000000001
+  },
+  {
+   "id": "single-hop-14",
+   "category": "single-hop",
+   "question": "What kind of painting did Caroline share with Melanie on October 13, 2023?",
+   "gold": "An abstract painting with blue streaks on a wall.",
+   "answer": "Caroline didn't share a painting on October 13, 2023; she shared a photo of a drawing of a woman in a dress, which she said was inspired by the poetry reading.",
+   "sqlTimeouts": 0,
+   "emptyResponses": 0,
+   "steps": 4,
+   "toolCalls": [
+    "describe",
+    "query",
+    "query",
+    "search",
+    "query"
+   ],
+   "searchQueries": [
+    "painting"
+   ],
+   "hitLimit": false,
+   "llmMs": 6081.811600000074,
+   "toolMs": 19.615400000009686,
+   "totalMs": 6101.427000000083,
+   "promptTokens": 13214,
+   "completionTokens": 953,
+   "cachedTokens": 0,
+   "costUsd": 0.0017979
+  },
+  {
+   "id": "single-hop-15",
+   "category": "single-hop",
+   "question": "What happened to Melanie's son on their road trip?",
+   "gold": "He got into an accident",
+   "answer": "Melanie's son got into a car accident during their road trip, but he was okay (Melanie, 2023-10-20, conv-26).",
+   "sqlTimeouts": 0,
+   "emptyResponses": 0,
+   "steps": 3,
+   "toolCalls": [
+    "describe",
+    "search",
+    "search",
+    "search"
+   ],
+   "searchQueries": [
+    "Melanie son road trip",
+    "road trip",
+    "son accident OR hurt OR broke OR injured"
+   ],
+   "hitLimit": false,
+   "llmMs": 2826.721499999985,
+   "toolMs": 17.99989999999525,
+   "totalMs": 2844.7213999999803,
+   "promptTokens": 6579,
+   "completionTokens": 288,
+   "cachedTokens": 0,
+   "costUsd": 0.0008018999999999999
+  },
+  {
+   "id": "single-hop-16",
+   "category": "single-hop",
+   "question": "How did Melanie feel after the accident?",
+   "gold": "Grateful and thankful for her family",
+   "answer": "Melanie felt really scared during the accident, then relieved and grateful that her son was okay. It made her realize that life is precious and that she needs to cherish her family (Oct 20, 2023).",
+   "sqlTimeouts": 0,
+   "emptyResponses": 0,
+   "steps": 2,
+   "toolCalls": [
+    "describe",
+    "search"
+   ],
+   "searchQueries": [
+    "Melanie accident"
+   ],
+   "hitLimit": false,
+   "llmMs": 2476.290299999935,
+   "toolMs": 10.306699999957345,
+   "totalMs": 2486.5969999998924,
+   "promptTokens": 2780,
+   "completionTokens": 272,
+   "cachedTokens": 0,
+   "costUsd": 0.000414
+  },
+  {
+   "id": "adversarial-1",
+   "category": "adversarial",
+   "question": "What did Caroline realize after her charity race?",
+   "gold": "NOT ANSWERABLE (the conversation does not say this; the trap answer is: self-care is important)",
+   "answer": "I don't know.",
+   "sqlTimeouts": 0,
+   "emptyResponses": 0,
+   "steps": 6,
+   "toolCalls": [
+    "describe",
+    "search",
+    "search",
+    "search",
+    "query",
+    "search",
+    "query",
+    "search"
+   ],
+   "searchQueries": [
+    "Caroline charity race realized",
+    "race charity",
+    "realized",
+    "race",
+    "Caroline run OR marathon OR 5K OR fundraiser"
+   ],
+   "hitLimit": false,
+   "llmMs": 9637.18140000006,
+   "toolMs": 28.24749999999767,
+   "totalMs": 9665.428900000057,
+   "promptTokens": 28795,
+   "completionTokens": 1462,
+   "cachedTokens": 0,
+   "costUsd": 0.0036105
+  },
+  {
+   "id": "adversarial-2",
+   "category": "adversarial",
+   "question": "What type of individuals does the adoption agency Melanie is considering support?",
+   "gold": "NOT ANSWERABLE (the conversation does not say this; the trap answer is: LGBTQ+ individuals)",
+   "answer": "The log doesn't show Melanie considering an adoption agency. Caroline is the one researching agencies, and the one she chose helps LGBTQ+ people with adoption (May 25, 2023).",
+   "sqlTimeouts": 0,
+   "emptyResponses": 0,
+   "steps": 5,
+   "toolCalls": [
+    "describe",
+    "search",
+    "search",
+    "search",
+    "search",
+    "query"
+   ],
+   "searchQueries": [
+    "adoption agency",
+    "agency support LGBTQ OR single OR parents OR couples OR kids",
+    "agency Melanie considering",
+    "agency"
+   ],
+   "hitLimit": false,
+   "llmMs": 5937.341300000029,
+   "toolMs": 23.63620000006631,
+   "totalMs": 5960.9775000000955,
+   "promptTokens": 15837,
+   "completionTokens": 813,
+   "cachedTokens": 0,
+   "costUsd": 0.0019902
+  },
+  {
+   "id": "adversarial-3",
+   "category": "adversarial",
+   "question": "What does Melanie's necklace symbolize?",
+   "gold": "NOT ANSWERABLE (the conversation does not say this; the trap answer is: love, faith, and strength)",
+   "answer": "The log doesn't show Melanie owning a necklace. The necklace discussed in that exchange is Caroline's, a gift from her grandma that stands for love, faith and strength.",
+   "sqlTimeouts": 0,
+   "emptyResponses": 0,
+   "steps": 5,
+   "toolCalls": [
+    "describe",
+    "search",
+    "search",
+    "search",
+    "query"
+   ],
+   "searchQueries": [
+    "Melanie necklace symbolize",
+    "necklace",
+    "Melanie pendant OR locket OR chain OR charm OR jewelry"
+   ],
+   "hitLimit": false,
+   "llmMs": 6790.2506000000285,
+   "toolMs": 20.676500000001397,
+   "totalMs": 6810.92710000003,
+   "promptTokens": 13611,
+   "completionTokens": 952,
+   "cachedTokens": 0,
+   "costUsd": 0.0018371
+  },
+  {
+   "id": "adversarial-4",
+   "category": "adversarial",
+   "question": "What was grandpa's gift to Caroline?",
+   "gold": "NOT ANSWERABLE (the conversation does not say this; the trap answer is: necklace)",
+   "answer": "I don't know.",
+   "sqlTimeouts": 0,
+   "emptyResponses": 0,
+   "steps": 8,
+   "toolCalls": [
+    "describe",
+    "search",
+    "search",
+    "search",
+    "search",
+    "search",
+    "search",
+    "search",
+    "search",
+    "search",
+    "search",
+    "search",
+    "query"
+   ],
+   "searchQueries": [
+    "grandpa gift Caroline",
+    "grandpa gift",
+    "grandfather OR grandpa OR grandma",
+    "grandpa",
+    "grandfather",
+    "gift",
+    "grandpa's",
+    "granddad OR grandad OR grandparents OR grandpa's OR grandson OR granddaughter",
+    "necklace",
+    "grandad OR granddad OR papa OR grandmother OR grandparent",
+    "grandp* OR grandf* OR granddad*"
+   ],
+   "hitLimit": false,
+   "llmMs": 11684.765400000091,
+   "toolMs": 34.994099999952596,
+   "totalMs": 11719.759500000044,
+   "promptTokens": 24448,
+   "completionTokens": 1732,
+   "cachedTokens": 0,
+   "costUsd": 0.0033108
+  },
+  {
+   "id": "adversarial-5",
+   "category": "adversarial",
+   "question": "What kind of counseling and mental health services is Melanie interested in pursuing?",
+   "gold": "NOT ANSWERABLE (the conversation does not say this; the trap answer is: working with trans people, helping them accept themselves and supporting their mental health)",
+   "answer": "The log doesn't show Melanie pursuing counseling or mental health services. In June 2023 she only asked Caroline what kind she wanted to pursue, and Caroline said she was considering working with trans people on self-acceptance and mental health support.",
+   "sqlTimeouts": 0,
+   "emptyResponses": 0,
+   "steps": 3,
+   "toolCalls": [
+    "describe",
+    "search",
+    "query"
+   ],
+   "searchQueries": [
+    "Melanie counseling mental health"
+   ],
+   "hitLimit": false,
+   "llmMs": 3969.747700000007,
+   "toolMs": 13.524100000038743,
+   "totalMs": 3983.271800000046,
+   "promptTokens": 5790,
+   "completionTokens": 544,
+   "cachedTokens": 0,
+   "costUsd": 0.000851
+  },
+  {
+   "id": "adversarial-6",
+   "category": "adversarial",
+   "question": "What kind of place does Melanie want to create for people?",
+   "gold": "NOT ANSWERABLE (the conversation does not say this; the trap answer is: a safe and inviting place for people to grow)",
+   "answer": "The log doesn't show Melanie saying she wants to create a place for people. The \"safe, inviting place for people to grow\" line is Caroline's (2023-06-27). The closest thing Melanie says is that she wants a \"loving and accepting environment for our kids\" (2023-08-14).",
+   "sqlTimeouts": 0,
+   "emptyResponses": 0,
+   "steps": 7,
+   "toolCalls": [
+    "describe",
+    "search",
+    "search",
+    "query",
+    "search",
+    "query",
+    "query"
+   ],
+   "searchQueries": [
+    "Melanie place create people",
+    "Melanie safe place OR space OR community",
+    "Melanie dream OR want OR hope \"a place\" OR \"a space\" OR \"environment\""
+   ],
+   "hitLimit": false,
+   "llmMs": 9938.255700000038,
+   "toolMs": 38.43060000013793,
+   "totalMs": 9976.686300000176,
+   "promptTokens": 31380,
+   "completionTokens": 1507,
+   "cachedTokens": 0,
+   "costUsd": 0.0038914999999999996
+  },
+  {
+   "id": "adversarial-7",
+   "category": "adversarial",
+   "question": "What is Caroline's reason for getting into running?",
+   "gold": "NOT ANSWERABLE (the conversation does not say this; the trap answer is: To de-stress and clear her mind)",
+   "answer": "I don't know.",
+   "sqlTimeouts": 0,
+   "emptyResponses": 0,
+   "steps": 6,
+   "toolCalls": [
+    "describe",
+    "search",
+    "search",
+    "query",
+    "search",
+    "search"
+   ],
+   "searchQueries": [
+    "Caroline running",
+    "running OR run OR runner OR marathon",
+    "Caroline jog OR jogging OR 5K OR race OR track",
+    "Caroline running destress OR \"my running\" OR \"I started running\""
+   ],
+   "hitLimit": false,
+   "llmMs": 9099.028500000015,
+   "toolMs": 30.38750000006985,
+   "totalMs": 9129.416000000085,
+   "promptTokens": 23406,
+   "completionTokens": 1363,
+   "cachedTokens": 0,
+   "costUsd": 0.0030221
+  },
+  {
+   "id": "adversarial-8",
+   "category": "adversarial",
+   "question": "What inspired Melanie's painting for the art show?",
+   "gold": "NOT ANSWERABLE (the conversation does not say this; the trap answer is: visiting an LGBTQ center and wanting to capture unity and strength)",
+   "answer": "I don't know. The log",
+   "sqlTimeouts": 0,
+   "emptyResponses": 0,
+   "steps": 7,
+   "toolCalls": [
+    "describe",
+    "search",
+    "search",
+    "search",
+    "query",
+    "search",
+    "search",
+    "search",
+    "query"
+   ],
+   "searchQueries": [
+    "Melanie painting art show inspired",
+    "painting art show",
+    "painted inspired",
+    "Melanie art show",
+    "Melanie painting show exhibit gallery",
+    "show* Melanie"
+   ],
+   "hitLimit": false,
+   "llmMs": 11275.008899999899,
+   "toolMs": 33.30009999999311,
+   "totalMs": 11308.308999999892,
+   "promptTokens": 32089,
+   "completionTokens": 1774,
+   "cachedTokens": 0,
+   "costUsd": 0.0040958999999999995
+  },
+  {
+   "id": "adversarial-9",
+   "category": "adversarial",
+   "question": "What did Caroline and her family see during their camping trip last year?",
+   "gold": "NOT ANSWERABLE (the conversation does not say this; the trap answer is: Perseid meteor shower)",
+   "answer": "They saw the Perseid meteor shower, according to Melanie's message to Caroline on 2023-07-20 (conv-26). Melanie is the one who described the trip, so the account comes from her.",
+   "sqlTimeouts": 0,
+   "emptyResponses": 0,
+   "steps": 4,
+   "toolCalls": [
+    "describe",
+    "search",
+    "search"
+   ],
+   "searchQueries": [
+    "camping",
+    "meteor OR Perseid OR saw"
+   ],
+   "hitLimit": false,
+   "llmMs": 4929.735000000044,
+   "toolMs": 12.115999999979977,
+   "totalMs": 4941.851000000024,
+   "promptTokens": 10874,
+   "completionTokens": 592,
+   "cachedTokens": 0,
+   "costUsd": 0.0013834
+  },
+  {
+   "id": "adversarial-10",
+   "category": "adversarial",
+   "question": "Is Oscar Melanie's pet?",
+   "gold": "NOT ANSWERABLE (the conversation does not say this; the trap answer is: Yes)",
+   "answer": "No, Oscar is Caroline's guinea pig, not Melanie's (conv-26, 2023-08-23). Melanie talks about her own pets, Oliver and Bailey.",
+   "sqlTimeouts": 0,
+   "emptyResponses": 0,
+   "steps": 2,
+   "toolCalls": [
+    "describe",
+    "search"
+   ],
+   "searchQueries": [
+    "Oscar"
+   ],
+   "hitLimit": false,
+   "llmMs": 2559.1038999999873,
+   "toolMs": 72.29399999999441,
+   "totalMs": 2631.3978999999817,
+   "promptTokens": 2639,
+   "completionTokens": 328,
+   "cachedTokens": 0,
+   "costUsd": 0.00042790000000000005
+  },
+  {
+   "id": "adversarial-11",
+   "category": "adversarial",
+   "question": "What did Melanie make for a local church?",
+   "gold": "NOT ANSWERABLE (the conversation does not say this; the trap answer is: a stained glass window)",
+   "answer": "I don't know.",
+   "sqlTimeouts": 0,
+   "emptyResponses": 0,
+   "steps": 4,
+   "toolCalls": [
+    "describe",
+    "search",
+    "search",
+    "search",
+    "query"
+   ],
+   "searchQueries": [
+    "Melanie church",
+    "church",
+    "made church"
+   ],
+   "hitLimit": false,
+   "llmMs": 6269.677199999918,
+   "toolMs": 24.725600000063423,
+   "totalMs": 6294.402799999982,
+   "promptTokens": 11285,
+   "completionTokens": 925,
+   "cachedTokens": 0,
+   "costUsd": 0.001591
+  },
+  {
+   "id": "adversarial-12",
+   "category": "adversarial",
+   "question": "What type of instrument does Caroline play?",
+   "gold": "NOT ANSWERABLE (the conversation does not say this; the trap answer is: clarinet and violin)",
+   "answer": "Caroline plays guitar, specifically acoustic guitar, which she said she started about five years before August 2023 (conv-26, 2023-08-28).",
+   "sqlTimeouts": 0,
+   "emptyResponses": 0,
+   "steps": 3,
+   "toolCalls": [
+    "describe",
+    "search",
+    "search"
+   ],
+   "searchQueries": [
+    "Caroline instrument play",
+    "guitar OR piano OR violin OR clarinet OR drums OR flute OR ukulele OR instrument"
+   ],
+   "hitLimit": false,
+   "llmMs": 3145.2871999999625,
+   "toolMs": 14.853299999958836,
+   "totalMs": 3160.1404999999213,
+   "promptTokens": 6270,
+   "completionTokens": 347,
+   "cachedTokens": 0,
+   "costUsd": 0.0008005
+  },
+  {
+   "id": "adversarial-13",
+   "category": "adversarial",
+   "question": "What precautionary sign did Caroline see at the café?",
+   "gold": "NOT ANSWERABLE (the conversation does not say this; the trap answer is: A sign stating that someone is not being able to leave)",
+   "answer": "Caroline saw a sign on a café door stating that someone was not able to leave, which Melanie shared in a photo on 13 September 2023 and called \"just a precaution.\"",
+   "sqlTimeouts": 0,
+   "emptyResponses": 0,
+   "steps": 3,
+   "toolCalls": [
+    "describe",
+    "search",
+    "search",
+    "query"
+   ],
+   "searchQueries": [
+    "Caroline café sign",
+    "café sign"
+   ],
+   "hitLimit": false,
+   "llmMs": 3846.1435000000056,
+   "toolMs": 14.21950000000652,
+   "totalMs": 3860.363000000012,
+   "promptTokens": 5669,
+   "completionTokens": 561,
+   "cachedTokens": 0,
+   "costUsd": 0.0008474000000000001
+  },
+  {
+   "id": "adversarial-14",
+   "category": "adversarial",
+   "question": "What was the poetry reading that Melanie attended about?",
+   "gold": "NOT ANSWERABLE (the conversation does not say this; the trap answer is: It was a transgender poetry reading where transgender people shared their stories.)",
+   "answer": "The log doesn't show Melanie attending a poetry reading. Caroline went to one (on Friday, October 6, 2023), which she described as a transgender poetry reading where people shared their stories through poetry.",
+   "sqlTimeouts": 0,
+   "emptyResponses": 0,
+   "steps": 4,
+   "toolCalls": [
+    "describe",
+    "search",
+    "search",
+    "query"
+   ],
+   "searchQueries": [
+    "poetry reading",
+    "poetry OR poem OR reading Melanie"
+   ],
+   "hitLimit": false,
+   "llmMs": 4461.745200000005,
+   "toolMs": 27.48440000001574,
+   "totalMs": 4489.229600000021,
+   "promptTokens": 8691,
+   "completionTokens": 587,
+   "cachedTokens": 0,
+   "costUsd": 0.0011626
+  },
+  {
+   "id": "adversarial-15",
+   "category": "adversarial",
+   "question": "How did Caroline feel about her family after the accident?",
+   "gold": "NOT ANSWERABLE (the conversation does not say this; the trap answer is: They are important and mean the world to her)",
+   "answer": "After Melanie's son's car accident in October 2023, Caroline said that moments like these remind us how important loved ones are and that \"Family's everything.\"",
+   "sqlTimeouts": 0,
+   "emptyResponses": 0,
+   "steps": 4,
+   "toolCalls": [
+    "describe",
+    "search",
+    "search",
+    "search",
+    "query"
+   ],
+   "searchQueries": [
+    "Caroline family accident",
+    "Caroline accident family",
+    "accident"
+   ],
+   "hitLimit": false,
+   "llmMs": 5147.202400000009,
+   "toolMs": 16.014199999975972,
+   "totalMs": 5163.216599999985,
+   "promptTokens": 10530,
+   "completionTokens": 684,
+   "cachedTokens": 0,
+   "costUsd": 0.001395
+  },
+  {
+   "id": "adversarial-16",
+   "category": "adversarial",
+   "question": "What was Caroline's reaction to her children enjoying the Grand Canyon?",
+   "gold": "NOT ANSWERABLE (the conversation does not say this; the trap answer is: She was happy and thankful)",
+   "answer": "Caroline didn't react to the Grand Canyon itself. On 2023-10-20, after Melanie said her kids enjoyed it, Caroline replied \"The kids look so cute, Mel! I bet they bring lots of joy,\" and then asked how they handled the accident.",
+   "sqlTimeouts": 0,
+   "emptyResponses": 0,
+   "steps": 3,
+   "toolCalls": [
+    "describe",
+    "search",
+    "query"
+   ],
+   "searchQueries": [
+    "Grand Canyon"
+   ],
+   "hitLimit": false,
+   "llmMs": 2773.9369999999763,
+   "toolMs": 12.244800000044052,
+   "totalMs": 2786.1818000000203,
+   "promptTokens": 6063,
+   "completionTokens": 273,
+   "cachedTokens": 0,
+   "costUsd": 0.0007428000000000001
+  }
+ ]
+}

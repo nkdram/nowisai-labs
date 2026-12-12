@@ -1,0 +1,162 @@
+{
+ "log-flashlite": {
+  "n": 80,
+  "stepsHistogram": {
+   "1": 8,
+   "2": 66,
+   "3": 5,
+   "5": 1
+  },
+  "toolCalls": {
+   "search": 77,
+   "query": 2,
+   "describe": 1
+  },
+  "searchesPerQuestion": 0.9625,
+  "toolMsP50": 1.5923000000038883,
+  "toolMsP95": 7.233200000002398,
+  "toolMsMax": 9.097799999995914,
+  "llmShareOfTime": 0.9968665820388578,
+  "promptTokensAvg": 976.3,
+  "completionTokensAvg": 25.6625,
+  "costPerQuestion": 0.00010474274999999997,
+  "sqlTimeouts": 0,
+  "emptyResponses": 24,
+  "hitStepLimit": 1,
+  "idkWhenAnswerable": 45,
+  "confidentWhenNotAnswerable": 3,
+  "adversarialN": 16,
+  "wrongOrPartial": 57
+ },
+ "log-haiku": {
+  "n": 80,
+  "stepsHistogram": {
+   "2": 14,
+   "3": 35,
+   "4": 25,
+   "5": 4,
+   "6": 1,
+   "7": 1
+  },
+  "toolCalls": {
+   "describe": 80,
+   "search": 190,
+   "query": 35
+  },
+  "searchesPerQuestion": 2.375,
+  "toolMsP50": 7.002600000007078,
+  "toolMsP95": 27.150400000005902,
+  "toolMsMax": 108.61369999999988,
+  "llmShareOfTime": 0.9972559899896121,
+  "promptTokensAvg": 6727.1625,
+  "completionTokensAvg": 517.825,
+  "costPerQuestion": 0.0009316287499999996,
+  "sqlTimeouts": 0,
+  "emptyResponses": 0,
+  "hitStepLimit": 0,
+  "idkWhenAnswerable": 2,
+  "confidentWhenNotAnswerable": 5,
+  "adversarialN": 16,
+  "wrongOrPartial": 15
+ },
+ "log-notes-haiku": {
+  "n": 80,
+  "stepsHistogram": {
+   "2": 11,
+   "3": 39,
+   "4": 26,
+   "5": 3,
+   "6": 1
+  },
+  "toolCalls": {
+   "describe": 80,
+   "search": 183,
+   "query": 39
+  },
+  "searchesPerQuestion": 2.2875,
+  "toolMsP50": 10.768299999996088,
+  "toolMsP95": 47.310099999944214,
+  "toolMsMax": 254.56180000002496,
+  "llmShareOfTime": 0.9955312848153497,
+  "promptTokensAvg": 7013.15,
+  "completionTokensAvg": 514.325,
+  "costPerQuestion": 0.0009584774999999999,
+  "sqlTimeouts": 0,
+  "emptyResponses": 0,
+  "hitStepLimit": 0,
+  "idkWhenAnswerable": 2,
+  "confidentWhenNotAnswerable": 5,
+  "adversarialN": 16,
+  "wrongOrPartial": 21
+ },
+ "log-flashlite-x10": {
+  "n": 80,
+  "stepsHistogram": {
+   "1": 8,
+   "2": 66,
+   "3": 5,
+   "5": 1
+  },
+  "toolCalls": {
+   "search": 77,
+   "query": 2,
+   "describe": 1
+  },
+  "searchesPerQuestion": 0.9625,
+  "toolMsP50": 1.7222000000037951,
+  "toolMsP95": 16.64670000001206,
+  "toolMsMax": 21.49550000000454,
+  "llmShareOfTime": 0.9963726538494679,
+  "promptTokensAvg": 979.5625,
+  "completionTokensAvg": 25.625,
+  "costPerQuestion": 0.00010748624999999993,
+  "sqlTimeouts": 0,
+  "emptyResponses": 25,
+  "hitStepLimit": 1,
+  "idkWhenAnswerable": 46,
+  "confidentWhenNotAnswerable": 3,
+  "adversarialN": 16,
+  "wrongOrPartial": 57
+ },
+ "log-haiku-x10": {
+  "n": 80,
+  "stepsHistogram": {
+   "2": 12,
+   "3": 29,
+   "4": 26,
+   "5": 6,
+   "6": 4,
+   "7": 2,
+   "8": 1
+  },
+  "toolCalls": {
+   "describe": 80,
+   "search": 209,
+   "query": 49
+  },
+  "searchesPerQuestion": 2.6125,
+  "toolMsP50": 19.816500000015367,
+  "toolMsP95": 38.43060000013793,
+  "toolMsMax": 99.08220000003348,
+  "llmShareOfTime": 0.9949454852647219,
+  "promptTokensAvg": 10412.575,
+  "completionTokensAvg": 608.75,
+  "costPerQuestion": 0.0013456325000000002,
+  "sqlTimeouts": 0,
+  "emptyResponses": 0,
+  "hitStepLimit": 0,
+  "idkWhenAnswerable": 1,
+  "confidentWhenNotAnswerable": 4,
+  "adversarialN": 16,
+  "wrongOrPartial": 13
+ },
+ "fullcontext-x10-haiku-subset16": {
+  "n": 16,
+  "promptTokensAvg": 443326.625,
+  "costPerQuestion": 0.2219520625,
+  "totalMsP50": 3174.2631999999976,
+  "totalMsP95": 3374.1581,
+  "judged": false,
+  "note": "not judged: the API key hit its spend limit before judging"
+ }
+}

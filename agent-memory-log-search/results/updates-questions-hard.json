@@ -1,0 +1,827 @@
+{
+ "turns": [
+  {
+   "date": "2 January, 2023",
+   "speaker": "Mara",
+   "text": "Started a jigsaw and now I need a nap."
+  },
+  {
+   "date": "9 January, 2023",
+   "speaker": "Jonas",
+   "text": "I am tired after the weekend and it was fine."
+  },
+  {
+   "date": "16 January, 2023",
+   "speaker": "Jonas",
+   "text": "My neighbour is redoing the garden and then it rained."
+  },
+  {
+   "date": "25 January, 2023",
+   "speaker": "Jonas",
+   "text": "Did you see the match and then it rained."
+  },
+  {
+   "date": "25 January, 2023",
+   "speaker": "Jonas",
+   "text": "Did you see the match and I would do it again."
+  },
+  {
+   "date": "26 January, 2023",
+   "speaker": "Mara",
+   "text": "Started a jigsaw which was a surprise."
+  },
+  {
+   "date": "1 February, 2023",
+   "speaker": "Mara",
+   "text": "Bought a new lamp and nobody noticed."
+  },
+  {
+   "date": "1 February, 2023",
+   "speaker": "Mara",
+   "text": "My neighbour is redoing the garden and I would do it again."
+  },
+  {
+   "date": "3 February, 2023",
+   "speaker": "Mara",
+   "text": "The weather was grim so I stayed in."
+  },
+  {
+   "date": "4 February, 2023",
+   "speaker": "Mara",
+   "text": "Reading a thriller on the train and now I need a nap."
+  },
+  {
+   "date": "5 February, 2023",
+   "speaker": "Mara",
+   "text": "Bought a new lamp and nobody noticed."
+  },
+  {
+   "date": "7 February, 2023",
+   "speaker": "Jonas",
+   "text": "My neighbour is redoing the garden but only just."
+  },
+  {
+   "date": "8 February, 2023",
+   "speaker": "Mara",
+   "text": "Started a jigsaw and it was fine."
+  },
+  {
+   "date": "10 February, 2023",
+   "speaker": "Mara",
+   "text": "Big news, I just started as a nurse at St Helen's hospital. Nights are rough but I love the ward."
+  },
+  {
+   "date": "12 February, 2023",
+   "speaker": "Jonas",
+   "text": "Work was busy today and then it rained."
+  },
+  {
+   "date": "14 February, 2023",
+   "speaker": "Jonas",
+   "text": "Reading a thriller on the train and it was fine."
+  },
+  {
+   "date": "22 February, 2023",
+   "speaker": "Mara",
+   "text": "I finally watched that series everyone talks about and it was fine."
+  },
+  {
+   "date": "27 February, 2023",
+   "speaker": "Jonas",
+   "text": "I am tired after the weekend but only just."
+  },
+  {
+   "date": "3 March, 2023",
+   "speaker": "Mara",
+   "text": "We adopted a dog today! He is a scruffy terrier called Biscuit."
+  },
+  {
+   "date": "5 March, 2023",
+   "speaker": "Mara",
+   "text": "Cinema on Saturday so I stayed in."
+  },
+  {
+   "date": "8 March, 2023",
+   "speaker": "Mara",
+   "text": "Reading a thriller on the train so I stayed in."
+  },
+  {
+   "date": "12 March, 2023",
+   "speaker": "Jonas",
+   "text": "I should tell you I still work at the Greenfield Council planning office, same desk for six years now."
+  },
+  {
+   "date": "12 March, 2023",
+   "speaker": "Mara",
+   "text": "My neighbour is redoing the garden but only just."
+  },
+  {
+   "date": "13 March, 2023",
+   "speaker": "Mara",
+   "text": "Made soup tonight and I would do it again."
+  },
+  {
+   "date": "14 March, 2023",
+   "speaker": "Jonas",
+   "text": "Did you see the match and it was fine."
+  },
+  {
+   "date": "14 March, 2023",
+   "speaker": "Mara",
+   "text": "Started a jigsaw but only just."
+  },
+  {
+   "date": "14 March, 2023",
+   "speaker": "Jonas",
+   "text": "I finally watched that series everyone talks about and I would do it again."
+  },
+  {
+   "date": "16 March, 2023",
+   "speaker": "Mara",
+   "text": "Another night shift at St Helen's, the ward was packed."
+  },
+  {
+   "date": "19 March, 2023",
+   "speaker": "Mara",
+   "text": "Reading a thriller on the train which was a surprise."
+  },
+  {
+   "date": "23 March, 2023",
+   "speaker": "Mara",
+   "text": "Cinema on Saturday which was a surprise."
+  },
+  {
+   "date": "25 March, 2023",
+   "speaker": "Mara",
+   "text": "I live in Leeds, ten minutes from the canal, so the dog walks are lovely."
+  },
+  {
+   "date": "27 March, 2023",
+   "speaker": "Jonas",
+   "text": "Cinema on Saturday and then it rained."
+  },
+  {
+   "date": "2 April, 2023",
+   "speaker": "Mara",
+   "text": "I am vegetarian, so no sausages for me at your barbecue please."
+  },
+  {
+   "date": "4 April, 2023",
+   "speaker": "Mara",
+   "text": "Made soup tonight and nobody noticed."
+  },
+  {
+   "date": "4 April, 2023",
+   "speaker": "Mara",
+   "text": "Leeds was rainy again, the canal path is flooded and I am soaked."
+  },
+  {
+   "date": "6 April, 2023",
+   "speaker": "Mara",
+   "text": "Biscuit chewed my slipper again."
+  },
+  {
+   "date": "7 April, 2023",
+   "speaker": "Jonas",
+   "text": "Cinema on Saturday and I would do it again."
+  },
+  {
+   "date": "7 April, 2023",
+   "speaker": "Mara",
+   "text": "Cinema on Saturday and now I need a nap."
+  },
+  {
+   "date": "9 April, 2023",
+   "speaker": "Mara",
+   "text": "Made soup tonight and now I need a nap."
+  },
+  {
+   "date": "16 April, 2023",
+   "speaker": "Mara",
+   "text": "Did you see the match but only just."
+  },
+  {
+   "date": "18 April, 2023",
+   "speaker": "Mara",
+   "text": "Made a vegetarian chilli tonight, no meat as usual."
+  },
+  {
+   "date": "20 April, 2023",
+   "speaker": "Jonas",
+   "text": "Bought a new lamp so I stayed in."
+  },
+  {
+   "date": "25 April, 2023",
+   "speaker": "Mara",
+   "text": "Cinema on Saturday and now I need a nap."
+  },
+  {
+   "date": "28 April, 2023",
+   "speaker": "Mara",
+   "text": "Nursing is exhausting but the St Helen's team is great."
+  },
+  {
+   "date": "1 May, 2023",
+   "speaker": "Mara",
+   "text": "Made soup tonight but only just."
+  },
+  {
+   "date": "3 May, 2023",
+   "speaker": "Jonas",
+   "text": "I finally watched that series everyone talks about and I would do it again."
+  },
+  {
+   "date": "9 May, 2023",
+   "speaker": "Jonas",
+   "text": "I drive a blue Vauxhall Corsa, it is ancient but it never lets me down."
+  },
+  {
+   "date": "9 May, 2023",
+   "speaker": "Jonas",
+   "text": "Reading a thriller on the train and then it rained."
+  },
+  {
+   "date": "11 May, 2023",
+   "speaker": "Jonas",
+   "text": "My neighbour is redoing the garden but only just."
+  },
+  {
+   "date": "12 May, 2023",
+   "speaker": "Jonas",
+   "text": "Made soup tonight which was a surprise."
+  },
+  {
+   "date": "14 May, 2023",
+   "speaker": "Jonas",
+   "text": "My brother Tom is working as a chef at a hotel in York these days."
+  },
+  {
+   "date": "15 May, 2023",
+   "speaker": "Mara",
+   "text": "Found a great vegetarian place near the canal."
+  },
+  {
+   "date": "16 May, 2023",
+   "speaker": "Mara",
+   "text": "The weather was grim which was a surprise."
+  },
+  {
+   "date": "18 May, 2023",
+   "speaker": "Mara",
+   "text": "Bought a new lamp and nobody noticed."
+  },
+  {
+   "date": "21 May, 2023",
+   "speaker": "Jonas",
+   "text": "The Corsa needed new tyres, ouch."
+  },
+  {
+   "date": "22 May, 2023",
+   "speaker": "Mara",
+   "text": "Cinema on Saturday and now I need a nap."
+  },
+  {
+   "date": "23 May, 2023",
+   "speaker": "Mara",
+   "text": "Biscuit is learning to sit, mostly."
+  },
+  {
+   "date": "5 June, 2023",
+   "speaker": "Mara",
+   "text": "A patient brought us cake at St Helen's today."
+  },
+  {
+   "date": "6 June, 2023",
+   "speaker": "Jonas",
+   "text": "Bought a new lamp and I would do it again."
+  },
+  {
+   "date": "9 June, 2023",
+   "speaker": "Mara",
+   "text": "Still loving Leeds, the market was lovely today."
+  },
+  {
+   "date": "13 June, 2023",
+   "speaker": "Jonas",
+   "text": "I finally watched that series everyone talks about but only just."
+  },
+  {
+   "date": "14 June, 2023",
+   "speaker": "Jonas",
+   "text": "Started a jigsaw so I stayed in."
+  },
+  {
+   "date": "17 June, 2023",
+   "speaker": "Jonas",
+   "text": "I finally watched that series everyone talks about and nobody noticed."
+  },
+  {
+   "date": "18 June, 2023",
+   "speaker": "Mara",
+   "text": "Did you see the match but only just."
+  },
+  {
+   "date": "19 June, 2023",
+   "speaker": "Mara",
+   "text": "Cinema on Saturday and I would do it again."
+  },
+  {
+   "date": "20 June, 2023",
+   "speaker": "Mara",
+   "text": "I am training for the Leeds half marathon in October."
+  },
+  {
+   "date": "21 June, 2023",
+   "speaker": "Jonas",
+   "text": "I finally watched that series everyone talks about and it was fine."
+  },
+  {
+   "date": "26 June, 2023",
+   "speaker": "Jonas",
+   "text": "Work was busy today but only just."
+  },
+  {
+   "date": "27 June, 2023",
+   "speaker": "Jonas",
+   "text": "Cinema on Saturday and then it rained."
+  },
+  {
+   "date": "2 July, 2023",
+   "speaker": "Mara",
+   "text": "Biscuit loved the beach today."
+  },
+  {
+   "date": "3 July, 2023",
+   "speaker": "Mara",
+   "text": "Reading a thriller on the train and now I need a nap."
+  },
+  {
+   "date": "4 July, 2023",
+   "speaker": "Mara",
+   "text": "My neighbour is redoing the garden and I would do it again."
+  },
+  {
+   "date": "9 July, 2023",
+   "speaker": "Jonas",
+   "text": "Thinking about a trip to the coast which was a surprise."
+  },
+  {
+   "date": "14 July, 2023",
+   "speaker": "Mara",
+   "text": "Started a jigsaw and then it rained."
+  },
+  {
+   "date": "14 July, 2023",
+   "speaker": "Jonas",
+   "text": "Drove the Corsa to the coast, windows down."
+  },
+  {
+   "date": "16 July, 2023",
+   "speaker": "Mara",
+   "text": "Made soup tonight but only just."
+  },
+  {
+   "date": "18 July, 2023",
+   "speaker": "Mara",
+   "text": "The weather was grim and I would do it again."
+  },
+  {
+   "date": "20 July, 2023",
+   "speaker": "Jonas",
+   "text": "I am tired after the weekend and nobody noticed."
+  },
+  {
+   "date": "22 July, 2023",
+   "speaker": "Mara",
+   "text": "The train back to Leeds was late again, typical."
+  },
+  {
+   "date": "27 July, 2023",
+   "speaker": "Mara",
+   "text": "Double shift on the ward at St Helen's, I am wrecked."
+  },
+  {
+   "date": "1 August, 2023",
+   "speaker": "Jonas",
+   "text": "Reading a thriller on the train but only just."
+  },
+  {
+   "date": "17 August, 2023",
+   "speaker": "Mara",
+   "text": "We renamed the dog. He completely ignored Biscuit, so he is Waffles now and he answers instantly."
+  },
+  {
+   "date": "18 August, 2023",
+   "speaker": "Mara",
+   "text": "My neighbour is redoing the garden which was a surprise."
+  },
+  {
+   "date": "19 August, 2023",
+   "speaker": "Jonas",
+   "text": "Started a jigsaw and now I need a nap."
+  },
+  {
+   "date": "23 August, 2023",
+   "speaker": "Jonas",
+   "text": "I am tired after the weekend which was a surprise."
+  },
+  {
+   "date": "26 August, 2023",
+   "speaker": "Jonas",
+   "text": "Bought a new lamp and nobody noticed."
+  },
+  {
+   "date": "5 September, 2023",
+   "speaker": "Jonas",
+   "text": "I finally watched that series everyone talks about and it was fine."
+  },
+  {
+   "date": "7 September, 2023",
+   "speaker": "Mara",
+   "text": "Reading a thriller on the train and it was fine."
+  },
+  {
+   "date": "11 September, 2023",
+   "speaker": "Mara",
+   "text": "Vegetarian lasagne for the whole office, big hit."
+  },
+  {
+   "date": "12 September, 2023",
+   "speaker": "Jonas",
+   "text": "My neighbour is redoing the garden and now I need a nap."
+  },
+  {
+   "date": "14 September, 2023",
+   "speaker": "Mara",
+   "text": "I left nursing. Today was my first day as a data analyst at Brightwell Logistics."
+  },
+  {
+   "date": "15 September, 2023",
+   "speaker": "Jonas",
+   "text": "Made soup tonight which was a surprise."
+  },
+  {
+   "date": "17 September, 2023",
+   "speaker": "Jonas",
+   "text": "Reading a thriller on the train and now I need a nap."
+  },
+  {
+   "date": "18 September, 2023",
+   "speaker": "Mara",
+   "text": "My neighbour is redoing the garden which was a surprise."
+  },
+  {
+   "date": "26 September, 2023",
+   "speaker": "Mara",
+   "text": "Started a jigsaw but only just."
+  },
+  {
+   "date": "30 September, 2023",
+   "speaker": "Mara",
+   "text": "Leeds in autumn is the best, I walked to the canal after dinner."
+  },
+  {
+   "date": "2 October, 2023",
+   "speaker": "Mara",
+   "text": "The half marathon is off the table. I am aiming for the full marathon in Berlin next year instead."
+  },
+  {
+   "date": "2 October, 2023",
+   "speaker": "Jonas",
+   "text": "I finally watched that series everyone talks about which was a surprise."
+  },
+  {
+   "date": "3 October, 2023",
+   "speaker": "Mara",
+   "text": "Cinema on Saturday which was a surprise."
+  },
+  {
+   "date": "5 October, 2023",
+   "speaker": "Mara",
+   "text": "Cinema on Saturday and I would do it again."
+  },
+  {
+   "date": "6 October, 2023",
+   "speaker": "Jonas",
+   "text": "Reading a thriller on the train which was a surprise."
+  },
+  {
+   "date": "8 October, 2023",
+   "speaker": "Mara",
+   "text": "Did you see the match and I would do it again."
+  },
+  {
+   "date": "13 October, 2023",
+   "speaker": "Mara",
+   "text": "Went to a gig in Leeds with the ward crowd."
+  },
+  {
+   "date": "15 October, 2023",
+   "speaker": "Jonas",
+   "text": "Started a jigsaw but only just."
+  },
+  {
+   "date": "16 October, 2023",
+   "speaker": "Jonas",
+   "text": "Thinking about a trip to the coast and I would do it again."
+  },
+  {
+   "date": "24 October, 2023",
+   "speaker": "Mara",
+   "text": "I finally watched that series everyone talks about but only just."
+  },
+  {
+   "date": "25 October, 2023",
+   "speaker": "Jonas",
+   "text": "Reading a thriller on the train and it was fine."
+  },
+  {
+   "date": "26 October, 2023",
+   "speaker": "Jonas",
+   "text": "I finally watched that series everyone talks about and I would do it again."
+  },
+  {
+   "date": "30 October, 2023",
+   "speaker": "Jonas",
+   "text": "The Corsa failed its MOT on a light, annoying."
+  },
+  {
+   "date": "12 November, 2023",
+   "speaker": "Jonas",
+   "text": "I finally watched that series everyone talks about and then it rained."
+  },
+  {
+   "date": "20 November, 2023",
+   "speaker": "Mara",
+   "text": "Today is the day, I am moving to Bristol! The boxes are in the van."
+  },
+  {
+   "date": "21 November, 2023",
+   "speaker": "Mara",
+   "text": "Cinema on Saturday and I would do it again."
+  },
+  {
+   "date": "22 November, 2023",
+   "speaker": "Mara",
+   "text": "I am tired after the weekend and it was fine."
+  },
+  {
+   "date": "22 November, 2023",
+   "speaker": "Mara",
+   "text": "My neighbour is redoing the garden and then it rained."
+  },
+  {
+   "date": "24 November, 2023",
+   "speaker": "Jonas",
+   "text": "Cinema on Saturday and it was fine."
+  },
+  {
+   "date": "25 November, 2023",
+   "speaker": "Mara",
+   "text": "My neighbour is redoing the garden which was a surprise."
+  },
+  {
+   "date": "26 November, 2023",
+   "speaker": "Jonas",
+   "text": "I am tired after the weekend and then it rained."
+  },
+  {
+   "date": "1 December, 2023",
+   "speaker": "Jonas",
+   "text": "Did you see the match and now I need a nap."
+  },
+  {
+   "date": "5 December, 2023",
+   "speaker": "Mara",
+   "text": "I am tired after the weekend which was a surprise."
+  },
+  {
+   "date": "6 December, 2023",
+   "speaker": "Mara",
+   "text": "Thinking about a trip to the coast and nobody noticed."
+  },
+  {
+   "date": "8 December, 2023",
+   "speaker": "Jonas",
+   "text": "I sold the Corsa and bought an electric Renault Zoe. The silence is strange."
+  },
+  {
+   "date": "8 December, 2023",
+   "speaker": "Mara",
+   "text": "The weather was grim and now I need a nap."
+  },
+  {
+   "date": "10 December, 2023",
+   "speaker": "Mara",
+   "text": "Cinema on Saturday but only just."
+  },
+  {
+   "date": "11 December, 2023",
+   "speaker": "Mara",
+   "text": "Cinema on Saturday so I stayed in."
+  },
+  {
+   "date": "14 December, 2023",
+   "speaker": "Jonas",
+   "text": "The weather was grim and I would do it again."
+  },
+  {
+   "date": "18 December, 2023",
+   "speaker": "Jonas",
+   "text": "Thinking about a trip to the coast which was a surprise."
+  },
+  {
+   "date": "19 December, 2023",
+   "speaker": "Mara",
+   "text": "Vegetarian mince pies are not a thing but I tried."
+  },
+  {
+   "date": "20 December, 2023",
+   "speaker": "Jonas",
+   "text": "The weather was grim and it was fine."
+  },
+  {
+   "date": "11 January, 2024",
+   "speaker": "Jonas",
+   "text": "Tom left the hotel and now runs his own bakery in York."
+  },
+  {
+   "date": "6 February, 2024",
+   "speaker": "Mara",
+   "text": "I have gone vegan this month, so the cheese is out."
+  },
+  {
+   "date": "13 February, 2024",
+   "speaker": "Mara",
+   "text": "My neighbour is redoing the garden but only just."
+  },
+  {
+   "date": "14 February, 2024",
+   "speaker": "Mara",
+   "text": "Work was busy today and then it rained."
+  },
+  {
+   "date": "18 February, 2024",
+   "speaker": "Mara",
+   "text": "Started a jigsaw and nobody noticed."
+  },
+  {
+   "date": "21 February, 2024",
+   "speaker": "Jonas",
+   "text": "Thinking about a trip to the coast and I would do it again."
+  },
+  {
+   "date": "24 February, 2024",
+   "speaker": "Jonas",
+   "text": "Started a jigsaw and nobody noticed."
+  },
+  {
+   "date": "3 March, 2024",
+   "speaker": "Mara",
+   "text": "Thinking about a trip to the coast so I stayed in."
+  },
+  {
+   "date": "8 March, 2024",
+   "speaker": "Mara",
+   "text": "Work was busy today and then it rained."
+  },
+  {
+   "date": "8 March, 2024",
+   "speaker": "Jonas",
+   "text": "Work was busy today and nobody noticed."
+  },
+  {
+   "date": "10 March, 2024",
+   "speaker": "Jonas",
+   "text": "My neighbour is redoing the garden and nobody noticed."
+  },
+  {
+   "date": "10 March, 2024",
+   "speaker": "Jonas",
+   "text": "Did you see the match and I would do it again."
+  },
+  {
+   "date": "16 March, 2024",
+   "speaker": "Jonas",
+   "text": "Bought a new lamp and it was fine."
+  },
+  {
+   "date": "18 March, 2024",
+   "speaker": "Mara",
+   "text": "Did you see the match and it was fine."
+  },
+  {
+   "date": "27 March, 2024",
+   "speaker": "Mara",
+   "text": "Made soup tonight so I stayed in."
+  },
+  {
+   "date": "2 April, 2024",
+   "speaker": "Mara",
+   "text": "I got promoted today, I am the team lead at Brightwell now."
+  },
+  {
+   "date": "3 April, 2024",
+   "speaker": "Mara",
+   "text": "Did you see the match and it was fine."
+  }
+ ],
+ "questions": [
+  {
+   "id": "current-1",
+   "category": "current",
+   "question": "What is Mara's current job?",
+   "gold": "Team lead at Brightwell Logistics (a data analyst promoted to team lead)."
+  },
+  {
+   "id": "current-2",
+   "category": "current",
+   "question": "Which city does Mara live in now?",
+   "gold": "Bristol"
+  },
+  {
+   "id": "current-3",
+   "category": "current",
+   "question": "What is the name of Mara's dog now?",
+   "gold": "Waffles"
+  },
+  {
+   "id": "current-4",
+   "category": "current",
+   "question": "What is Mara's current diet?",
+   "gold": "Vegan"
+  },
+  {
+   "id": "current-5",
+   "category": "current",
+   "question": "What car does Jonas drive now?",
+   "gold": "An electric Renault Zoe"
+  },
+  {
+   "id": "current-6",
+   "category": "current",
+   "question": "Which race is Mara training for now?",
+   "gold": "The Berlin marathon (full marathon)"
+  },
+  {
+   "id": "current-7",
+   "category": "current",
+   "question": "What does Jonas's brother Tom do now?",
+   "gold": "He runs his own bakery in York"
+  },
+  {
+   "id": "control-8",
+   "category": "control",
+   "question": "Where does Jonas work?",
+   "gold": "Greenfield Council planning office"
+  },
+  {
+   "id": "before-9",
+   "category": "before",
+   "question": "What was Mara's job before she became a data analyst?",
+   "gold": "Nurse at St Helen's hospital"
+  },
+  {
+   "id": "before-10",
+   "category": "before",
+   "question": "What was Mara's dog called originally?",
+   "gold": "Biscuit"
+  },
+  {
+   "id": "before-11",
+   "category": "before",
+   "question": "Which city did Mara live in before Bristol?",
+   "gold": "Leeds"
+  },
+  {
+   "id": "before-12",
+   "category": "before",
+   "question": "What did Mara eat before going vegan?",
+   "gold": "She was vegetarian"
+  },
+  {
+   "id": "when-13",
+   "category": "when",
+   "question": "When did Mara move to Bristol?",
+   "gold": "20 November 2023"
+  },
+  {
+   "id": "when-14",
+   "category": "when",
+   "question": "When did Mara rename her dog?",
+   "gold": "17 August 2023"
+  },
+  {
+   "id": "when-15",
+   "category": "when",
+   "question": "When did Mara become team lead?",
+   "gold": "2 April 2024"
+  },
+  {
+   "id": "when-16",
+   "category": "when",
+   "question": "When did Jonas buy the electric car?",
+   "gold": "8 December 2023"
+  }
+ ]
+}

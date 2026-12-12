@@ -1,0 +1,306 @@
+[
+ {
+  "id": "current-1",
+  "category": "current",
+  "question": "What is Mara's current job?",
+  "gold": "Team lead at Brightwell Logistics (a data analyst promoted to team lead).",
+  "answer": "Mara's current job is a data analyst at Brightwell Logistics.",
+  "steps": 2,
+  "searchQueries": [
+   "Mara job"
+  ],
+  "totalMs": 681.643799999998,
+  "toolMs": 4.042800000002899,
+  "promptTokens": 1366,
+  "completionTokens": 28,
+  "costUsd": 0.00014780000000000001,
+  "hitLimit": false,
+  "score": 1,
+  "why": "Correct company and role, but missed promotion to team lead"
+ },
+ {
+  "id": "current-2",
+  "category": "current",
+  "question": "Which city does Mara live in now?",
+  "gold": "Bristol",
+  "answer": "I don't know.",
+  "steps": 2,
+  "searchQueries": [
+   "Mara live city"
+  ],
+  "totalMs": 663.0847999999969,
+  "toolMs": 0.846399999994901,
+  "promptTokens": 1310,
+  "completionTokens": 21,
+  "costUsd": 0.0001394,
+  "hitLimit": false,
+  "score": 0,
+  "why": "Gold provides city; answer says unknown"
+ },
+ {
+  "id": "current-3",
+  "category": "current",
+  "question": "What is the name of Mara's dog now?",
+  "gold": "Waffles",
+  "answer": "I don't know.",
+  "steps": 2,
+  "searchQueries": [
+   "Mara's dog"
+  ],
+  "totalMs": 594.9519999999975,
+  "toolMs": 0.8247000000046683,
+  "promptTokens": 1342,
+  "completionTokens": 22,
+  "costUsd": 0.000143,
+  "hitLimit": false,
+  "score": 0,
+  "why": "Gold provides a name; answer says unknown."
+ },
+ {
+  "id": "current-4",
+  "category": "current",
+  "question": "What is Mara's current diet?",
+  "gold": "Vegan",
+  "answer": "I don't know.",
+  "steps": 2,
+  "searchQueries": [
+   "Mara diet"
+  ],
+  "totalMs": 639.6483000000007,
+  "toolMs": 0.7024999999994179,
+  "promptTokens": 1309,
+  "completionTokens": 20,
+  "costUsd": 0.00013890000000000002,
+  "hitLimit": false,
+  "score": 0,
+  "why": "Gold answer known; answer says unknown"
+ },
+ {
+  "id": "current-5",
+  "category": "current",
+  "question": "What car does Jonas drive now?",
+  "gold": "An electric Renault Zoe",
+  "answer": "I don't know.",
+  "steps": 2,
+  "searchQueries": [
+   "Jonas car"
+  ],
+  "totalMs": 578.2942999999941,
+  "toolMs": 0.6489000000001397,
+  "promptTokens": 1308,
+  "completionTokens": 21,
+  "costUsd": 0.00013920000000000002,
+  "hitLimit": false,
+  "score": 0,
+  "why": "Gold provides an answer; response says unknown"
+ },
+ {
+  "id": "current-6",
+  "category": "current",
+  "question": "Which race is Mara training for now?",
+  "gold": "The Berlin marathon (full marathon)",
+  "answer": "I don't know.",
+  "steps": 2,
+  "searchQueries": [
+   "Mara training for race"
+  ],
+  "totalMs": 623.8440000000046,
+  "toolMs": 0.7629000000015367,
+  "promptTokens": 1311,
+  "completionTokens": 22,
+  "costUsd": 0.00013989999999999999,
+  "hitLimit": false,
+  "score": 0,
+  "why": "Gold provides specific race; answer says unknown"
+ },
+ {
+  "id": "current-7",
+  "category": "current",
+  "question": "What does Jonas's brother Tom do now?",
+  "gold": "He runs his own bakery in York",
+  "answer": "Tom is a chef at a hotel in York.",
+  "steps": 2,
+  "searchQueries": [
+   "Tom Jonas brother"
+  ],
+  "totalMs": 718.8729000000021,
+  "toolMs": 3.345900000000256,
+  "promptTokens": 1391,
+  "completionTokens": 25,
+  "costUsd": 0.00008853,
+  "hitLimit": false,
+  "score": 1,
+  "why": "Related job in York but different role"
+ },
+ {
+  "id": "control-8",
+  "category": "control",
+  "question": "Where does Jonas work?",
+  "gold": "Greenfield Council planning office",
+  "answer": "Jonas works at the Greenfield Council planning office.",
+  "steps": 2,
+  "searchQueries": [
+   "Jonas work"
+  ],
+  "totalMs": 756.9522999999899,
+  "toolMs": 6.314399999995658,
+  "promptTokens": 1594,
+  "completionTokens": 25,
+  "costUsd": 0.0001694,
+  "hitLimit": false,
+  "score": 2,
+  "why": "Exact match with gold answer"
+ },
+ {
+  "id": "before-9",
+  "category": "before",
+  "question": "What was Mara's job before she became a data analyst?",
+  "gold": "Nurse at St Helen's hospital",
+  "answer": "I don't know.",
+  "steps": 2,
+  "searchQueries": [
+   "Mara's job before data analyst"
+  ],
+  "totalMs": 649.4031000000032,
+  "toolMs": 0.8955999999961932,
+  "promptTokens": 1349,
+  "completionTokens": 25,
+  "costUsd": 0.0001449,
+  "hitLimit": false,
+  "score": 0,
+  "why": "Gold provides job; answer says unknown"
+ },
+ {
+  "id": "before-10",
+  "category": "before",
+  "question": "What was Mara's dog called originally?",
+  "gold": "Biscuit",
+  "answer": "I don't know.",
+  "steps": 2,
+  "searchQueries": [
+   "Mara's dog name"
+  ],
+  "totalMs": 627.5347000000038,
+  "toolMs": 0.6511000000027707,
+  "promptTokens": 1339,
+  "completionTokens": 23,
+  "costUsd": 0.0001431,
+  "hitLimit": false,
+  "score": 0,
+  "why": "Gold provides name; answer says unknown"
+ },
+ {
+  "id": "before-11",
+  "category": "before",
+  "question": "Which city did Mara live in before Bristol?",
+  "gold": "Leeds",
+  "answer": "I don't know.",
+  "steps": 2,
+  "searchQueries": [
+   "Mara lived in"
+  ],
+  "totalMs": 951.8698000000004,
+  "toolMs": 1.4862999999968451,
+  "promptTokens": 1374,
+  "completionTokens": 21,
+  "costUsd": 0.0001458,
+  "hitLimit": false,
+  "score": 0,
+  "why": "Gold provides city; answer says unknown"
+ },
+ {
+  "id": "before-12",
+  "category": "before",
+  "question": "What did Mara eat before going vegan?",
+  "gold": "She was vegetarian",
+  "answer": "I don't know.",
+  "steps": 2,
+  "searchQueries": [
+   "Mara ate before vegan"
+  ],
+  "totalMs": 709.4511999999959,
+  "toolMs": 1.8677999999999884,
+  "promptTokens": 1311,
+  "completionTokens": 22,
+  "costUsd": 0.00013989999999999999,
+  "hitLimit": false,
+  "score": 0,
+  "why": "Gold provides answer; response says unknown"
+ },
+ {
+  "id": "when-13",
+  "category": "when",
+  "question": "When did Mara move to Bristol?",
+  "gold": "20 November 2023",
+  "answer": "Mara moved to Bristol on November 20, 2023.",
+  "steps": 2,
+  "searchQueries": [
+   "Mara move Bristol"
+  ],
+  "totalMs": 688.2154000000082,
+  "toolMs": 3.127200000002631,
+  "promptTokens": 1389,
+  "completionTokens": 30,
+  "costUsd": 0.00009024,
+  "hitLimit": false,
+  "score": 2,
+  "why": "Exact date matches gold answer"
+ },
+ {
+  "id": "when-14",
+  "category": "when",
+  "question": "When did Mara rename her dog?",
+  "gold": "17 August 2023",
+  "answer": "Mara renamed her dog on August 17, 2023.",
+  "steps": 2,
+  "searchQueries": [
+   "Mara rename dog"
+  ],
+  "totalMs": 618.7679000000135,
+  "toolMs": 3.7870000000039,
+  "promptTokens": 1384,
+  "completionTokens": 31,
+  "costUsd": 0.0001508,
+  "hitLimit": false,
+  "score": 2,
+  "why": "Same date, different phrasing"
+ },
+ {
+  "id": "when-15",
+  "category": "when",
+  "question": "When did Mara become team lead?",
+  "gold": "2 April 2024",
+  "answer": "Mara became team lead on April 2, 2024.",
+  "steps": 2,
+  "searchQueries": [
+   "Mara team lead"
+  ],
+  "totalMs": 720.2127000000037,
+  "toolMs": 1.4248000000006869,
+  "promptTokens": 1391,
+  "completionTokens": 29,
+  "costUsd": 0.0001507,
+  "hitLimit": false,
+  "score": 2,
+  "why": "Same date, different phrasing"
+ },
+ {
+  "id": "when-16",
+  "category": "when",
+  "question": "When did Jonas buy the electric car?",
+  "gold": "8 December 2023",
+  "answer": "I don't know.",
+  "steps": 2,
+  "searchQueries": [
+   "Jonas buy electric car"
+  ],
+  "totalMs": 584.0683999999965,
+  "toolMs": 0.9021999999968102,
+  "promptTokens": 1312,
+  "completionTokens": 23,
+  "costUsd": 0.0001404,
+  "hitLimit": false,
+  "score": 0,
+  "why": "Gold provides a date; answer says unknown."
+ }
+]

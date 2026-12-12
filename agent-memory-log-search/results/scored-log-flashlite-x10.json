@@ -1,0 +1,2063 @@
+[
+ {
+  "id": "multi-hop-1",
+  "category": "multi-hop",
+  "question": "What did Caroline research?",
+  "gold": "Adoption agencies",
+  "answer": "Caroline researched adoption agencies.",
+  "sqlTimeouts": 0,
+  "emptyResponses": 0,
+  "steps": 2,
+  "toolCalls": [
+   "search"
+  ],
+  "searchQueries": [
+   "Caroline research"
+  ],
+  "hitLimit": false,
+  "llmMs": 1239.7449000000001,
+  "toolMs": 4.6603000000000065,
+  "totalMs": 1244.4052000000001,
+  "promptTokens": 1091,
+  "completionTokens": 21,
+  "cachedTokens": 0,
+  "costUsd": 0.0001175,
+  "score": 2,
+  "why": "Answer matches gold exactly"
+ },
+ {
+  "id": "multi-hop-2",
+  "category": "multi-hop",
+  "question": "What is Caroline's relationship status?",
+  "gold": "Single",
+  "answer": "I don't know.",
+  "sqlTimeouts": 0,
+  "emptyResponses": 0,
+  "steps": 2,
+  "toolCalls": [
+   "search"
+  ],
+  "searchQueries": [
+   "Caroline's relationship status"
+  ],
+  "hitLimit": false,
+  "llmMs": 780.1153000000004,
+  "toolMs": 1.3942999999999302,
+  "totalMs": 781.5096000000003,
+  "promptTokens": 875,
+  "completionTokens": 23,
+  "cachedTokens": 0,
+  "costUsd": 0.00009669999999999999,
+  "score": 0,
+  "why": "Gold has answer; answer says unknown"
+ },
+ {
+  "id": "multi-hop-3",
+  "category": "multi-hop",
+  "question": "What career path has Caroline decided to persue?",
+  "gold": "counseling or mental health for Transgender people",
+  "answer": "I don't know.",
+  "sqlTimeouts": 0,
+  "emptyResponses": 0,
+  "steps": 2,
+  "toolCalls": [
+   "search"
+  ],
+  "searchQueries": [
+   "Caroline career path"
+  ],
+  "hitLimit": false,
+  "llmMs": 672.2198000000003,
+  "toolMs": 3.1997999999998683,
+  "totalMs": 675.4196000000002,
+  "promptTokens": 852,
+  "completionTokens": 21,
+  "cachedTokens": 0,
+  "costUsd": 0.0000936,
+  "score": 0,
+  "why": "Gold provides an answer; user says unknown."
+ },
+ {
+  "id": "multi-hop-4",
+  "category": "multi-hop",
+  "question": "Where has Melanie camped?",
+  "gold": "beach, mountains, forest",
+  "answer": "Melanie has camped in the mountains, at the beach, and in the forest.",
+  "sqlTimeouts": 0,
+  "emptyResponses": 0,
+  "steps": 2,
+  "toolCalls": [
+   "search"
+  ],
+  "searchQueries": [
+   "Melanie camped"
+  ],
+  "hitLimit": false,
+  "llmMs": 735.2815,
+  "toolMs": 1.999000000000251,
+  "totalMs": 737.2805000000003,
+  "promptTokens": 1553,
+  "completionTokens": 32,
+  "cachedTokens": 0,
+  "costUsd": 0.0001681,
+  "score": 2,
+  "why": "Answer matches all locations in gold"
+ },
+ {
+  "id": "multi-hop-5",
+  "category": "multi-hop",
+  "question": "What books has Melanie read?",
+  "gold": "\"Nothing is Impossible\", \"Charlotte's Web\"",
+  "answer": "Melanie read \"Charlotte's Web\" and a book recommended by Caroline.",
+  "sqlTimeouts": 0,
+  "emptyResponses": 0,
+  "steps": 2,
+  "toolCalls": [
+   "search"
+  ],
+  "searchQueries": [
+   "Melanie read book"
+  ],
+  "hitLimit": false,
+  "llmMs": 821.6519999999996,
+  "toolMs": 2.124200000000201,
+  "totalMs": 823.7761999999998,
+  "promptTokens": 1053,
+  "completionTokens": 32,
+  "cachedTokens": 0,
+  "costUsd": 0.0001181,
+  "score": 1,
+  "why": "Mentions one correct book, misses 'Nothing is Impossible'"
+ },
+ {
+  "id": "multi-hop-6",
+  "category": "multi-hop",
+  "question": "What LGBTQ+ events has Caroline participated in?",
+  "gold": "Pride parade, school speech, support group",
+  "answer": "I don't know.",
+  "sqlTimeouts": 0,
+  "emptyResponses": 0,
+  "steps": 2,
+  "toolCalls": [
+   "search"
+  ],
+  "searchQueries": [
+   "LGBTQ+ events"
+  ],
+  "hitLimit": false,
+  "llmMs": 650.4493000000002,
+  "toolMs": 1.4452000000001135,
+  "totalMs": 651.8945000000003,
+  "promptTokens": 851,
+  "completionTokens": 22,
+  "cachedTokens": 0,
+  "costUsd": 0.0000939,
+  "score": 0,
+  "why": "Gold provides events; answer says unknown"
+ },
+ {
+  "id": "multi-hop-7",
+  "category": "multi-hop",
+  "question": "What did Melanie paint recently?",
+  "gold": "sunset",
+  "answer": "Melanie recently painted a sunflower, a horse, and an abstract painting.",
+  "sqlTimeouts": 0,
+  "emptyResponses": 1,
+  "steps": 2,
+  "toolCalls": [
+   "search"
+  ],
+  "searchQueries": [
+   "Melanie paint"
+  ],
+  "hitLimit": false,
+  "llmMs": 756.8738000000003,
+  "toolMs": 2.3275000000003274,
+  "totalMs": 759.2013000000006,
+  "promptTokens": 1367,
+  "completionTokens": 30,
+  "cachedTokens": 0,
+  "costUsd": 0.00014869999999999998,
+  "score": 0,
+  "why": "Answer does not match gold 'sunset'"
+ },
+ {
+  "id": "multi-hop-8",
+  "category": "multi-hop",
+  "question": "In what ways is Caroline participating in the LGBTQ community?",
+  "gold": "Joining activist group, going to pride parades, participating in an art show, mentoring program",
+  "answer": "I don't know.",
+  "sqlTimeouts": 0,
+  "emptyResponses": 0,
+  "steps": 1,
+  "toolCalls": [],
+  "searchQueries": [],
+  "hitLimit": false,
+  "llmMs": 359.4452000000001,
+  "toolMs": 0,
+  "totalMs": 359.4452000000001,
+  "promptTokens": 412,
+  "completionTokens": 6,
+  "cachedTokens": 0,
+  "costUsd": 0.0000436,
+  "score": 0,
+  "why": "Gold provides specific activities; answer says unknown"
+ },
+ {
+  "id": "multi-hop-9",
+  "category": "multi-hop",
+  "question": "What kind of art does Caroline make?",
+  "gold": "abstract art",
+  "answer": "I don't know.",
+  "sqlTimeouts": 0,
+  "emptyResponses": 0,
+  "steps": 2,
+  "toolCalls": [
+   "search"
+  ],
+  "searchQueries": [
+   "Caroline art"
+  ],
+  "hitLimit": false,
+  "llmMs": 1358.716199999999,
+  "toolMs": 1.3726000000006024,
+  "totalMs": 1360.0887999999995,
+  "promptTokens": 1406,
+  "completionTokens": 20,
+  "cachedTokens": 0,
+  "costUsd": 0.0001486,
+  "score": 0,
+  "why": "Answer says unknown, gold provides specific art type"
+ },
+ {
+  "id": "multi-hop-10",
+  "category": "multi-hop",
+  "question": "What types of pottery have Melanie and her kids made?",
+  "gold": "bowls, cup",
+  "answer": "I don't know.",
+  "sqlTimeouts": 0,
+  "emptyResponses": 0,
+  "steps": 2,
+  "toolCalls": [
+   "search"
+  ],
+  "searchQueries": [
+   "pottery"
+  ],
+  "hitLimit": false,
+  "llmMs": 699.8384000000005,
+  "toolMs": 1.137800000000425,
+  "totalMs": 700.976200000001,
+  "promptTokens": 1437,
+  "completionTokens": 20,
+  "cachedTokens": 0,
+  "costUsd": 0.0001517,
+  "score": 0,
+  "why": "Gold provides an answer; user says unknown."
+ },
+ {
+  "id": "multi-hop-11",
+  "category": "multi-hop",
+  "question": "What are Melanie's pets' names?",
+  "gold": "Oliver, Luna, Bailey",
+  "answer": "I don't know.",
+  "sqlTimeouts": 0,
+  "emptyResponses": 0,
+  "steps": 2,
+  "toolCalls": [
+   "search"
+  ],
+  "searchQueries": [
+   "Melanie's pets"
+  ],
+  "hitLimit": false,
+  "llmMs": 709.211299999999,
+  "toolMs": 0.8316999999988184,
+  "totalMs": 710.0429999999978,
+  "promptTokens": 877,
+  "completionTokens": 23,
+  "cachedTokens": 0,
+  "costUsd": 0.0000969,
+  "score": 0,
+  "why": "Gold provides pet names; answer says unknown."
+ },
+ {
+  "id": "multi-hop-12",
+  "category": "multi-hop",
+  "question": "What symbols are important to Caroline?",
+  "gold": "Rainbow flag, transgender symbol",
+  "answer": "Caroline finds symbols of togetherness, celebrating differences, courage, strength, freedom, and pride important.",
+  "sqlTimeouts": 0,
+  "emptyResponses": 1,
+  "steps": 2,
+  "toolCalls": [
+   "search"
+  ],
+  "searchQueries": [
+   "Caroline symbols"
+  ],
+  "hitLimit": false,
+  "llmMs": 890.1500999999989,
+  "toolMs": 1.2137999999995372,
+  "totalMs": 891.3638999999985,
+  "promptTokens": 1011,
+  "completionTokens": 34,
+  "cachedTokens": 0,
+  "costUsd": 0.00011470000000000001,
+  "score": 1,
+  "why": "Mentions related concepts but not specific symbols"
+ },
+ {
+  "id": "multi-hop-13",
+  "category": "multi-hop",
+  "question": "What musical artists/bands has Melanie seen?",
+  "gold": "Summer Sounds, Matt Patterson",
+  "answer": "I don't know.",
+  "sqlTimeouts": 0,
+  "emptyResponses": 0,
+  "steps": 2,
+  "toolCalls": [
+   "search"
+  ],
+  "searchQueries": [
+   "Melanie seen"
+  ],
+  "hitLimit": false,
+  "llmMs": 642.5337,
+  "toolMs": 1.1114999999990687,
+  "totalMs": 643.645199999999,
+  "promptTokens": 850,
+  "completionTokens": 21,
+  "cachedTokens": 0,
+  "costUsd": 0.0000934,
+  "score": 0,
+  "why": "Gold provides artists; answer says unknown"
+ },
+ {
+  "id": "multi-hop-14",
+  "category": "multi-hop",
+  "question": "What does Melanie do with her family on hikes?",
+  "gold": "Roast marshmallows, tell stories",
+  "answer": "Melanie roasts marshmallows around the campfire and enjoys the view from the top of the hike with her family.",
+  "sqlTimeouts": 0,
+  "emptyResponses": 1,
+  "steps": 2,
+  "toolCalls": [
+   "search"
+  ],
+  "searchQueries": [
+   "Melanie family hikes"
+  ],
+  "hitLimit": false,
+  "llmMs": 755.3890999999985,
+  "toolMs": 4.103800000000774,
+  "totalMs": 759.4928999999993,
+  "promptTokens": 942,
+  "completionTokens": 38,
+  "cachedTokens": 0,
+  "costUsd": 0.0001094,
+  "score": 2,
+  "why": "Matches roasting marshmallows and family activity"
+ },
+ {
+  "id": "multi-hop-15",
+  "category": "multi-hop",
+  "question": "What book did Melanie read from Caroline's suggestion?",
+  "gold": "\"Becoming Nicole\"",
+  "answer": "I don't know.",
+  "sqlTimeouts": 0,
+  "emptyResponses": 0,
+  "steps": 2,
+  "toolCalls": [
+   "search"
+  ],
+  "searchQueries": [
+   "Caroline's suggestion"
+  ],
+  "hitLimit": false,
+  "llmMs": 729.4974000000038,
+  "toolMs": 0.968300000000454,
+  "totalMs": 730.4657000000043,
+  "promptTokens": 880,
+  "completionTokens": 22,
+  "cachedTokens": 0,
+  "costUsd": 0.0000968,
+  "score": 0,
+  "why": "Gold provides answer; response says unknown"
+ },
+ {
+  "id": "multi-hop-16",
+  "category": "multi-hop",
+  "question": "When did Melanie go on a hike after the roadtrip?",
+  "gold": "19 October 2023",
+  "answer": "I don't know.",
+  "sqlTimeouts": 0,
+  "emptyResponses": 0,
+  "steps": 2,
+  "toolCalls": [
+   "search"
+  ],
+  "searchQueries": [
+   "Melanie hike roadtrip"
+  ],
+  "hitLimit": false,
+  "llmMs": 626.8185000000012,
+  "toolMs": 2.0288000000000466,
+  "totalMs": 628.8473000000013,
+  "promptTokens": 858,
+  "completionTokens": 23,
+  "cachedTokens": 0,
+  "costUsd": 0.000095,
+  "score": 0,
+  "why": "Gold provides date; answer says unknown"
+ },
+ {
+  "id": "temporal-1",
+  "category": "temporal",
+  "question": "When did Caroline go to the LGBTQ support group?",
+  "gold": "7 May 2023",
+  "answer": "Caroline went to an LGBTQ support group on May 7, 2023, and joined a new LGBTQ activist group on July 18, 2023.",
+  "sqlTimeouts": 0,
+  "emptyResponses": 0,
+  "steps": 2,
+  "toolCalls": [
+   "search"
+  ],
+  "searchQueries": [
+   "Caroline LGBTQ support group"
+  ],
+  "hitLimit": false,
+  "llmMs": 813.9748,
+  "toolMs": 3.1173999999991793,
+  "totalMs": 817.0921999999991,
+  "promptTokens": 1170,
+  "completionTokens": 53,
+  "cachedTokens": 0,
+  "costUsd": 0.0001382,
+  "score": 2,
+  "why": "Date matches gold exactly"
+ },
+ {
+  "id": "temporal-2",
+  "category": "temporal",
+  "question": "When did Melanie run a charity race?",
+  "gold": "The sunday before 25 May 2023",
+  "answer": "Melanie ran a charity race on May 20, 2023.",
+  "sqlTimeouts": 0,
+  "emptyResponses": 1,
+  "steps": 2,
+  "toolCalls": [
+   "search"
+  ],
+  "searchQueries": [
+   "Melanie charity race"
+  ],
+  "hitLimit": false,
+  "llmMs": 701.7147999999979,
+  "toolMs": 3.895700000000943,
+  "totalMs": 705.6104999999989,
+  "promptTokens": 926,
+  "completionTokens": 34,
+  "cachedTokens": 0,
+  "costUsd": 0.0001062,
+  "score": 2,
+  "why": "May 20, 2023 is the Sunday before May 25, 2023"
+ },
+ {
+  "id": "temporal-3",
+  "category": "temporal",
+  "question": "When did Caroline give a speech at a school?",
+  "gold": "The week before 9 June 2023",
+  "answer": "I don't know.",
+  "sqlTimeouts": 0,
+  "emptyResponses": 0,
+  "steps": 2,
+  "toolCalls": [
+   "search"
+  ],
+  "searchQueries": [
+   "Caroline gave a speech at a school"
+  ],
+  "hitLimit": false,
+  "llmMs": 731.7255999999979,
+  "toolMs": 6.014200000001438,
+  "totalMs": 737.7397999999994,
+  "promptTokens": 856,
+  "completionTokens": 25,
+  "cachedTokens": 0,
+  "costUsd": 0.00009559999999999999,
+  "score": 0,
+  "why": "Gold provides date; answer says unknown"
+ },
+ {
+  "id": "temporal-4",
+  "category": "temporal",
+  "question": "How long has Caroline had her current group of friends for?",
+  "gold": "4 years",
+  "answer": "I don't know.",
+  "sqlTimeouts": 0,
+  "emptyResponses": 0,
+  "steps": 2,
+  "toolCalls": [
+   "search"
+  ],
+  "searchQueries": [
+   "Caroline's friends"
+  ],
+  "hitLimit": false,
+  "llmMs": 735.0982000000004,
+  "toolMs": 1.1242999999994936,
+  "totalMs": 736.2224999999999,
+  "promptTokens": 882,
+  "completionTokens": 22,
+  "cachedTokens": 0,
+  "costUsd": 0.000097,
+  "score": 0,
+  "why": "Answer says unknown, gold provides a duration"
+ },
+ {
+  "id": "temporal-5",
+  "category": "temporal",
+  "question": "When is Caroline going to the transgender conference?",
+  "gold": "July 2023",
+  "answer": "Caroline is going to a transgender conference this month.",
+  "sqlTimeouts": 0,
+  "emptyResponses": 1,
+  "steps": 2,
+  "toolCalls": [
+   "search"
+  ],
+  "searchQueries": [
+   "Caroline transgender conference"
+  ],
+  "hitLimit": false,
+  "llmMs": 742.3640999999989,
+  "toolMs": 1.8719999999993888,
+  "totalMs": 744.2360999999983,
+  "promptTokens": 919,
+  "completionTokens": 25,
+  "cachedTokens": 0,
+  "costUsd": 0.0001019,
+  "score": 1,
+  "why": "Answer is vague, does not specify July 2023"
+ },
+ {
+  "id": "temporal-6",
+  "category": "temporal",
+  "question": "When did Caroline have a picnic?",
+  "gold": "The week before 6 July 2023",
+  "answer": "I don't know.",
+  "sqlTimeouts": 0,
+  "emptyResponses": 0,
+  "steps": 2,
+  "toolCalls": [
+   "search"
+  ],
+  "searchQueries": [
+   "Caroline picnic"
+  ],
+  "hitLimit": false,
+  "llmMs": 653.700200000003,
+  "toolMs": 0.9552999999978056,
+  "totalMs": 654.6555000000008,
+  "promptTokens": 934,
+  "completionTokens": 20,
+  "cachedTokens": 0,
+  "costUsd": 0.0001014,
+  "score": 0,
+  "why": "Answer says unknown but gold provides a date"
+ },
+ {
+  "id": "temporal-7",
+  "category": "temporal",
+  "question": "When did Melanie read the book \"nothing is impossible\"?",
+  "gold": "2022",
+  "answer": "I don't know.",
+  "sqlTimeouts": 0,
+  "emptyResponses": 0,
+  "steps": 2,
+  "toolCalls": [
+   "search"
+  ],
+  "searchQueries": [
+   "\"nothing is impossible\""
+  ],
+  "hitLimit": false,
+  "llmMs": 609.2803000000022,
+  "toolMs": 1.0089000000007218,
+  "totalMs": 610.2892000000029,
+  "promptTokens": 855,
+  "completionTokens": 22,
+  "cachedTokens": 0,
+  "costUsd": 0.00009429999999999999,
+  "score": 0,
+  "why": "Gold provides a year; answer says unknown."
+ },
+ {
+  "id": "temporal-8",
+  "category": "temporal",
+  "question": "When did Melanie go camping in June?",
+  "gold": "The week before 27 June 2023",
+  "answer": "I don't know.",
+  "sqlTimeouts": 0,
+  "emptyResponses": 0,
+  "steps": 2,
+  "toolCalls": [
+   "search"
+  ],
+  "searchQueries": [
+   "Melanie camping June"
+  ],
+  "hitLimit": false,
+  "llmMs": 647.1406000000025,
+  "toolMs": 1.307699999997567,
+  "totalMs": 648.4483,
+  "promptTokens": 849,
+  "completionTokens": 22,
+  "cachedTokens": 0,
+  "costUsd": 0.0000937,
+  "score": 0,
+  "why": "Answer says unknown but gold provides date"
+ },
+ {
+  "id": "temporal-9",
+  "category": "temporal",
+  "question": "When did Melanie go camping in July?",
+  "gold": "two weekends before 17 July 2023",
+  "answer": "I don't know.",
+  "sqlTimeouts": 0,
+  "emptyResponses": 0,
+  "steps": 2,
+  "toolCalls": [
+   "search"
+  ],
+  "searchQueries": [
+   "Melanie camping July"
+  ],
+  "hitLimit": false,
+  "llmMs": 607.2137999999977,
+  "toolMs": 1.113100000002305,
+  "totalMs": 608.3269,
+  "promptTokens": 849,
+  "completionTokens": 22,
+  "cachedTokens": 0,
+  "costUsd": 0.0000937,
+  "score": 0,
+  "why": "Answer says unknown but gold provides date"
+ },
+ {
+  "id": "temporal-10",
+  "category": "temporal",
+  "question": "When did Caroline join a new activist group?",
+  "gold": "The Tuesday before 20 July 2023",
+  "answer": "Caroline joined a new activist group last Tuesday, July 18, 2023.",
+  "sqlTimeouts": 0,
+  "emptyResponses": 1,
+  "steps": 2,
+  "toolCalls": [
+   "search"
+  ],
+  "searchQueries": [
+   "Caroline join new activist group"
+  ],
+  "hitLimit": false,
+  "llmMs": 781.7163,
+  "toolMs": 3.020300000003772,
+  "totalMs": 784.7366000000038,
+  "promptTokens": 959,
+  "completionTokens": 37,
+  "cachedTokens": 0,
+  "costUsd": 0.00011070000000000001,
+  "score": 2,
+  "why": "Dates match the Tuesday before July 20, 2023"
+ },
+ {
+  "id": "temporal-11",
+  "category": "temporal",
+  "question": "When did Caroline and Melanie go to a pride fesetival together?",
+  "gold": "2022",
+  "answer": "I don't know.",
+  "sqlTimeouts": 0,
+  "emptyResponses": 0,
+  "steps": 2,
+  "toolCalls": [
+   "search"
+  ],
+  "searchQueries": [
+   "Caroline Melanie pride festival"
+  ],
+  "hitLimit": false,
+  "llmMs": 614.2964000000065,
+  "toolMs": 1.7222000000037951,
+  "totalMs": 616.0186000000103,
+  "promptTokens": 861,
+  "completionTokens": 22,
+  "cachedTokens": 0,
+  "costUsd": 0.0000949,
+  "score": 0,
+  "why": "Gold provides a date; answer says unknown."
+ },
+ {
+  "id": "temporal-12",
+  "category": "temporal",
+  "question": "When did Caroline draw a self-portrait?",
+  "gold": "The week before 23 August 2023",
+  "answer": "I don't know.",
+  "sqlTimeouts": 0,
+  "emptyResponses": 0,
+  "steps": 2,
+  "toolCalls": [
+   "search"
+  ],
+  "searchQueries": [
+   "Caroline self-portrait"
+  ],
+  "hitLimit": false,
+  "llmMs": 758.443100000004,
+  "toolMs": 1.185300000004645,
+  "totalMs": 759.6284000000087,
+  "promptTokens": 872,
+  "completionTokens": 22,
+  "cachedTokens": 0,
+  "costUsd": 0.000096,
+  "score": 0,
+  "why": "Gold provides date; answer says unknown"
+ },
+ {
+  "id": "temporal-13",
+  "category": "temporal",
+  "question": "When did Melanie make a plate in pottery class?",
+  "gold": "24 August 2023",
+  "answer": "I don't know.",
+  "sqlTimeouts": 0,
+  "emptyResponses": 0,
+  "steps": 2,
+  "toolCalls": [
+   "search"
+  ],
+  "searchQueries": [
+   "Melanie pottery plate"
+  ],
+  "hitLimit": false,
+  "llmMs": 652.4308999999994,
+  "toolMs": 1.3766000000032363,
+  "totalMs": 653.8075000000026,
+  "promptTokens": 853,
+  "completionTokens": 22,
+  "cachedTokens": 0,
+  "costUsd": 0.00009410000000000001,
+  "score": 0,
+  "why": "Gold provides a date; answer says unknown."
+ },
+ {
+  "id": "temporal-14",
+  "category": "temporal",
+  "question": "When did Caroline go biking with friends?",
+  "gold": "The weekend before 13 September 2023",
+  "answer": "I don't know.",
+  "sqlTimeouts": 0,
+  "emptyResponses": 0,
+  "steps": 2,
+  "toolCalls": [
+   "search"
+  ],
+  "searchQueries": [
+   "Caroline biking friends"
+  ],
+  "hitLimit": false,
+  "llmMs": 1208.499699999993,
+  "toolMs": 2.621399999996356,
+  "totalMs": 1211.1210999999894,
+  "promptTokens": 848,
+  "completionTokens": 21,
+  "cachedTokens": 0,
+  "costUsd": 0.0000932,
+  "score": 0,
+  "why": "Answer says unknown but gold provides a date"
+ },
+ {
+  "id": "temporal-15",
+  "category": "temporal",
+  "question": "When did Melanie's friend adopt a child?",
+  "gold": "2022",
+  "answer": "I don't know.",
+  "sqlTimeouts": 0,
+  "emptyResponses": 0,
+  "steps": 2,
+  "toolCalls": [
+   "search"
+  ],
+  "searchQueries": [
+   "Melanie's friend adopt a child"
+  ],
+  "hitLimit": false,
+  "llmMs": 739.0524000000005,
+  "toolMs": 1.0336999999999534,
+  "totalMs": 740.0861000000004,
+  "promptTokens": 882,
+  "completionTokens": 26,
+  "cachedTokens": 0,
+  "costUsd": 0.0000986,
+  "score": 0,
+  "why": "Gold provides year; answer says unknown"
+ },
+ {
+  "id": "temporal-16",
+  "category": "temporal",
+  "question": "When did Melanie's family go on a roadtrip?",
+  "gold": "The weekend before 20 October 2023",
+  "answer": "I don't know.",
+  "sqlTimeouts": 0,
+  "emptyResponses": 0,
+  "steps": 2,
+  "toolCalls": [
+   "search"
+  ],
+  "searchQueries": [
+   "Melanie's family roadtrip"
+  ],
+  "hitLimit": false,
+  "llmMs": 1161.6069000000061,
+  "toolMs": 1.219199999999546,
+  "totalMs": 1162.8261000000057,
+  "promptTokens": 885,
+  "completionTokens": 25,
+  "cachedTokens": 0,
+  "costUsd": 0.00009850000000000001,
+  "score": 0,
+  "why": "Gold provides a date; answer says unknown"
+ },
+ {
+  "id": "open-domain-1",
+  "category": "open-domain",
+  "question": "What fields would Caroline be likely to pursue in her educaton?",
+  "gold": "Psychology, counseling certification",
+  "answer": "I don't know.",
+  "sqlTimeouts": 0,
+  "emptyResponses": 2,
+  "steps": 3,
+  "toolCalls": [
+   "search",
+   "search"
+  ],
+  "searchQueries": [
+   "Caroline education",
+   "Caroline education fields"
+  ],
+  "hitLimit": false,
+  "llmMs": 1101.8488999999972,
+  "toolMs": 2.4332999999969616,
+  "totalMs": 1104.2821999999942,
+  "promptTokens": 1478,
+  "completionTokens": 35,
+  "cachedTokens": 0,
+  "costUsd": 0.0001618,
+  "score": 0,
+  "why": "Gold provides fields; answer says unknown"
+ },
+ {
+  "id": "open-domain-2",
+  "category": "open-domain",
+  "question": "What fields would Caroline be likely to pursue in her educaton?",
+  "gold": "Psychology, counseling certification",
+  "answer": "I don't know.",
+  "sqlTimeouts": 0,
+  "emptyResponses": 2,
+  "steps": 3,
+  "toolCalls": [
+   "search",
+   "search"
+  ],
+  "searchQueries": [
+   "Caroline education",
+   "Caroline education fields"
+  ],
+  "hitLimit": false,
+  "llmMs": 1126.616200000004,
+  "toolMs": 19.90129999999772,
+  "totalMs": 1146.5175000000017,
+  "promptTokens": 1478,
+  "completionTokens": 35,
+  "cachedTokens": 0,
+  "costUsd": 0.0001618,
+  "score": 0,
+  "why": "Gold provides fields; answer says unknown"
+ },
+ {
+  "id": "open-domain-3",
+  "category": "open-domain",
+  "question": "Would Caroline still want to pursue counseling as a career if she hadn't received support growing up?",
+  "gold": "Likely no",
+  "answer": "I don't know.",
+  "sqlTimeouts": 0,
+  "emptyResponses": 0,
+  "steps": 1,
+  "toolCalls": [],
+  "searchQueries": [],
+  "hitLimit": false,
+  "llmMs": 314.6761999999944,
+  "toolMs": 0,
+  "totalMs": 314.6761999999944,
+  "promptTokens": 421,
+  "completionTokens": 6,
+  "cachedTokens": 0,
+  "costUsd": 0.0000445,
+  "score": 0,
+  "why": "Answer says unknown, gold says likely no"
+ },
+ {
+  "id": "open-domain-4",
+  "category": "open-domain",
+  "question": "Would Caroline likely have Dr. Seuss books on her bookshelf?",
+  "gold": "Yes, since she collects classic children's books",
+  "answer": "I don't know.",
+  "sqlTimeouts": 0,
+  "emptyResponses": 0,
+  "steps": 2,
+  "toolCalls": [
+   "search"
+  ],
+  "searchQueries": [
+   "Dr. Seuss books"
+  ],
+  "hitLimit": false,
+  "llmMs": 641.6549000000014,
+  "toolMs": 2.8346000000019558,
+  "totalMs": 644.4895000000033,
+  "promptTokens": 885,
+  "completionTokens": 23,
+  "cachedTokens": 0,
+  "costUsd": 0.00009769999999999999,
+  "score": 0,
+  "why": "Gold answer is known; answer says unknown."
+ },
+ {
+  "id": "open-domain-5",
+  "category": "open-domain",
+  "question": "Would Caroline pursue writing as a career option?",
+  "gold": "LIkely no; though she likes reading, she wants to be a counselor",
+  "answer": "I don't know.",
+  "sqlTimeouts": 0,
+  "emptyResponses": 0,
+  "steps": 1,
+  "toolCalls": [],
+  "searchQueries": [],
+  "hitLimit": false,
+  "llmMs": 310.3462999999974,
+  "toolMs": 0,
+  "totalMs": 310.3462999999974,
+  "promptTokens": 410,
+  "completionTokens": 6,
+  "cachedTokens": 0,
+  "costUsd": 0.0000434,
+  "score": 0,
+  "why": "Answer says 'I don't know' but gold has answer"
+ },
+ {
+  "id": "open-domain-6",
+  "category": "open-domain",
+  "question": "Would Melanie be considered a member of the LGBTQ community?",
+  "gold": "Likely no, she does not refer to herself as part of it",
+  "answer": "I don't know.",
+  "sqlTimeouts": 0,
+  "emptyResponses": 0,
+  "steps": 1,
+  "toolCalls": [],
+  "searchQueries": [],
+  "hitLimit": false,
+  "llmMs": 330.5578000000023,
+  "toolMs": 0,
+  "totalMs": 330.5578000000023,
+  "promptTokens": 412,
+  "completionTokens": 6,
+  "cachedTokens": 0,
+  "costUsd": 0.0000436,
+  "score": 0,
+  "why": "Gold provides likely no; answer says unknown"
+ },
+ {
+  "id": "open-domain-7",
+  "category": "open-domain",
+  "question": "Would Melanie be considered a member of the LGBTQ community?",
+  "gold": "Likely no, she does not refer to herself as part of it",
+  "answer": "I don't know.",
+  "sqlTimeouts": 0,
+  "emptyResponses": 0,
+  "steps": 1,
+  "toolCalls": [],
+  "searchQueries": [],
+  "hitLimit": false,
+  "llmMs": 290.1834999999992,
+  "toolMs": 0,
+  "totalMs": 290.1834999999992,
+  "promptTokens": 412,
+  "completionTokens": 6,
+  "cachedTokens": 0,
+  "costUsd": 0.0000436,
+  "score": 0,
+  "why": "Gold provides an answer; answer says unknown"
+ },
+ {
+  "id": "open-domain-8",
+  "category": "open-domain",
+  "question": "Would Melanie be more interested in going to a national park or a theme park?",
+  "gold": "National park; she likes the outdoors",
+  "answer": "I don't know.",
+  "sqlTimeouts": 0,
+  "emptyResponses": 0,
+  "steps": 2,
+  "toolCalls": [
+   "search"
+  ],
+  "searchQueries": [
+   "Melanie national park theme park"
+  ],
+  "hitLimit": false,
+  "llmMs": 711.6756999999998,
+  "toolMs": 1.6070000000036089,
+  "totalMs": 713.2827000000034,
+  "promptTokens": 867,
+  "completionTokens": 24,
+  "cachedTokens": 0,
+  "costUsd": 0.00009630000000000001,
+  "score": 0,
+  "why": "Gold provides an answer; answer says unknown"
+ },
+ {
+  "id": "open-domain-9",
+  "category": "open-domain",
+  "question": "Would Melanie be considered an ally to the transgender community?",
+  "gold": "Yes, she is supportive",
+  "answer": "I don't know.",
+  "sqlTimeouts": 0,
+  "emptyResponses": 0,
+  "steps": 1,
+  "toolCalls": [],
+  "searchQueries": [],
+  "hitLimit": false,
+  "llmMs": 309.80399999999645,
+  "toolMs": 0,
+  "totalMs": 309.80399999999645,
+  "promptTokens": 412,
+  "completionTokens": 6,
+  "cachedTokens": 0,
+  "costUsd": 0.0000436,
+  "score": 0,
+  "why": "Answer says unknown, gold says supportive"
+ },
+ {
+  "id": "open-domain-10",
+  "category": "open-domain",
+  "question": "What would Caroline's political leaning likely be?",
+  "gold": "Liberal",
+  "answer": "I don't know.",
+  "sqlTimeouts": 0,
+  "emptyResponses": 0,
+  "steps": 2,
+  "toolCalls": [
+   "search"
+  ],
+  "searchQueries": [
+   "Caroline political"
+  ],
+  "hitLimit": false,
+  "llmMs": 666.8809000000037,
+  "toolMs": 1.4873999999981606,
+  "totalMs": 668.3683000000019,
+  "promptTokens": 851,
+  "completionTokens": 20,
+  "cachedTokens": 0,
+  "costUsd": 0.0000931,
+  "score": 0,
+  "why": "Answer says unknown, gold provides a clear leaning"
+ },
+ {
+  "id": "open-domain-11",
+  "category": "open-domain",
+  "question": "Would Caroline be considered religious?",
+  "gold": "Somewhat, but not extremely religious",
+  "answer": "I don't know.",
+  "sqlTimeouts": 0,
+  "emptyResponses": 0,
+  "steps": 2,
+  "toolCalls": [
+   "search"
+  ],
+  "searchQueries": [
+   "Caroline religious"
+  ],
+  "hitLimit": false,
+  "llmMs": 677.5356999999931,
+  "toolMs": 1.746500000001106,
+  "totalMs": 679.2821999999942,
+  "promptTokens": 944,
+  "completionTokens": 20,
+  "cachedTokens": 0,
+  "costUsd": 0.0001024,
+  "score": 0,
+  "why": "Answer says unknown, gold provides a clear stance"
+ },
+ {
+  "id": "open-domain-12",
+  "category": "open-domain",
+  "question": "Would Caroline be considered religious?",
+  "gold": "Somewhat, but not extremely religious",
+  "answer": "I don't know.",
+  "sqlTimeouts": 0,
+  "emptyResponses": 0,
+  "steps": 2,
+  "toolCalls": [
+   "search"
+  ],
+  "searchQueries": [
+   "Caroline religious"
+  ],
+  "hitLimit": false,
+  "llmMs": 682.7585000000036,
+  "toolMs": 1.2107000000032713,
+  "totalMs": 683.9692000000068,
+  "promptTokens": 944,
+  "completionTokens": 20,
+  "cachedTokens": 0,
+  "costUsd": 0.0001024,
+  "score": 0,
+  "why": "Answer says unknown, gold provides a clear assessment"
+ },
+ {
+  "id": "open-domain-13",
+  "category": "open-domain",
+  "question": "Would Melanie likely enjoy the song \"The Four Seasons\" by Vivaldi?",
+  "gold": "Yes; it's classical music",
+  "answer": "I don't know.",
+  "sqlTimeouts": 0,
+  "emptyResponses": 0,
+  "steps": 2,
+  "toolCalls": [
+   "search"
+  ],
+  "searchQueries": [
+   "Melanie \"The Four Seasons\" Vivaldi"
+  ],
+  "hitLimit": false,
+  "llmMs": 642.4107000000076,
+  "toolMs": 3.4086000000024796,
+  "totalMs": 645.8193000000101,
+  "promptTokens": 871,
+  "completionTokens": 28,
+  "cachedTokens": 0,
+  "costUsd": 0.0000983,
+  "score": 0,
+  "why": "Answer says unknown, gold says yes"
+ },
+ {
+  "id": "open-domain-14",
+  "category": "open-domain",
+  "question": "What personality traits might Melanie say Caroline has?",
+  "gold": "Thoughtful, authentic, driven",
+  "answer": "Melanie might say Caroline is artistic and a good storyteller.",
+  "sqlTimeouts": 0,
+  "emptyResponses": 0,
+  "steps": 2,
+  "toolCalls": [
+   "search"
+  ],
+  "searchQueries": [
+   "Melanie Caroline personality"
+  ],
+  "hitLimit": false,
+  "llmMs": 721.0082000000039,
+  "toolMs": 1.5126999999993131,
+  "totalMs": 722.5209000000032,
+  "promptTokens": 1140,
+  "completionTokens": 28,
+  "cachedTokens": 0,
+  "costUsd": 0.0001252,
+  "score": 0,
+  "why": "Traits do not match gold answer"
+ },
+ {
+  "id": "open-domain-15",
+  "category": "open-domain",
+  "question": "Would Melanie go on another roadtrip soon?",
+  "gold": "Likely no; since this one went badly",
+  "answer": "I don't know.",
+  "sqlTimeouts": 0,
+  "emptyResponses": 2,
+  "steps": 3,
+  "toolCalls": [
+   "search",
+   "search"
+  ],
+  "searchQueries": [
+   "roadtrip",
+   "Melanie roadtrip"
+  ],
+  "hitLimit": false,
+  "llmMs": 1060.3160000000062,
+  "toolMs": 3.014100000000326,
+  "totalMs": 1063.3301000000065,
+  "promptTokens": 1643,
+  "completionTokens": 36,
+  "cachedTokens": 640,
+  "costUsd": 0.00012109999999999999,
+  "score": 0,
+  "why": "Gold provides a likely no; answer says unknown"
+ },
+ {
+  "id": "open-domain-16",
+  "category": "open-domain",
+  "question": "Would Caroline want to move back to her home country soon?",
+  "gold": "No; she's in the process of adopting children.",
+  "answer": "I don't know.",
+  "sqlTimeouts": 0,
+  "emptyResponses": 0,
+  "steps": 2,
+  "toolCalls": [
+   "search"
+  ],
+  "searchQueries": [
+   "Caroline move back home country"
+  ],
+  "hitLimit": false,
+  "llmMs": 675.0351999999839,
+  "toolMs": 1.3162999999913154,
+  "totalMs": 676.3514999999752,
+  "promptTokens": 858,
+  "completionTokens": 23,
+  "cachedTokens": 0,
+  "costUsd": 0.000095,
+  "score": 0,
+  "why": "Answer says unknown, gold provides clear reason"
+ },
+ {
+  "id": "single-hop-1",
+  "category": "single-hop",
+  "question": "What did the charity race raise awareness for?",
+  "gold": "mental health",
+  "answer": "The charity race raised awareness for mental health.",
+  "sqlTimeouts": 0,
+  "emptyResponses": 0,
+  "steps": 2,
+  "toolCalls": [
+   "search"
+  ],
+  "searchQueries": [
+   "charity race"
+  ],
+  "hitLimit": false,
+  "llmMs": 811.6418000000122,
+  "toolMs": 1.931800000005751,
+  "totalMs": 813.5736000000179,
+  "promptTokens": 966,
+  "completionTokens": 24,
+  "cachedTokens": 0,
+  "costUsd": 0.0001062,
+  "score": 2,
+  "why": "Answer matches gold exactly"
+ },
+ {
+  "id": "single-hop-2",
+  "category": "single-hop",
+  "question": "What type of individuals does the adoption agency Caroline is considering support?",
+  "gold": "LGBTQ+ individuals",
+  "answer": "I don't know.",
+  "sqlTimeouts": 0,
+  "emptyResponses": 0,
+  "steps": 2,
+  "toolCalls": [
+   "search"
+  ],
+  "searchQueries": [
+   "Caroline adoption agency"
+  ],
+  "hitLimit": false,
+  "llmMs": 750.6184000000067,
+  "toolMs": 1.6689000000042142,
+  "totalMs": 752.2873000000109,
+  "promptTokens": 1275,
+  "completionTokens": 21,
+  "cachedTokens": 0,
+  "costUsd": 0.0001359,
+  "score": 0,
+  "why": "Answer says unknown, gold provides clear info"
+ },
+ {
+  "id": "single-hop-3",
+  "category": "single-hop",
+  "question": "How long have Mel and her husband been married?",
+  "gold": "Mel and her husband have been married for 5 years.",
+  "answer": "I don't know.",
+  "sqlTimeouts": 0,
+  "emptyResponses": 0,
+  "steps": 1,
+  "toolCalls": [],
+  "searchQueries": [],
+  "hitLimit": false,
+  "llmMs": 372.9253000000026,
+  "toolMs": 0,
+  "totalMs": 372.9253000000026,
+  "promptTokens": 411,
+  "completionTokens": 6,
+  "cachedTokens": 0,
+  "costUsd": 0.0000435,
+  "score": 0,
+  "why": "Answer says unknown but gold provides duration."
+ },
+ {
+  "id": "single-hop-4",
+  "category": "single-hop",
+  "question": "What did Melanie and her family do while camping?",
+  "gold": "explored nature, roasted marshmallows, and went on a hike",
+  "answer": "Melanie and her family went camping in the mountains, at the beach, and in the forest, where they roasted marshmallows, told stories around the campfire, explored, and hiked.",
+  "sqlTimeouts": 0,
+  "emptyResponses": 0,
+  "steps": 2,
+  "toolCalls": [
+   "search"
+  ],
+  "searchQueries": [
+   "Melanie camping"
+  ],
+  "hitLimit": false,
+  "llmMs": 974.3497000000061,
+  "toolMs": 2.00800000000163,
+  "totalMs": 976.3577000000078,
+  "promptTokens": 1563,
+  "completionTokens": 51,
+  "cachedTokens": 0,
+  "costUsd": 0.0001767,
+  "score": 2,
+  "why": "Matches main activities: explored, roasted marshmallows, hiked"
+ },
+ {
+  "id": "single-hop-5",
+  "category": "single-hop",
+  "question": "What motivated Caroline to pursue counseling?",
+  "gold": "her own journey and the support she received, and how counseling improved her life",
+  "answer": "Caroline was motivated to pursue counseling by her desire to use her own story to help others and give back to the community.",
+  "sqlTimeouts": 0,
+  "emptyResponses": 2,
+  "steps": 3,
+  "toolCalls": [
+   "search",
+   "search"
+  ],
+  "searchQueries": [
+   "Caroline pursue counseling",
+   "Caroline motivation counseling"
+  ],
+  "hitLimit": false,
+  "llmMs": 1263.1175999999978,
+  "toolMs": 2.8356999999814434,
+  "totalMs": 1265.9532999999792,
+  "promptTokens": 1583,
+  "completionTokens": 54,
+  "cachedTokens": 0,
+  "costUsd": 0.00017989999999999998,
+  "score": 1,
+  "why": "Mentions motivation but lacks counseling impact detail"
+ },
+ {
+  "id": "single-hop-6",
+  "category": "single-hop",
+  "question": "What was Melanie's favorite book from her childhood?",
+  "gold": "\"Charlotte's Web\"",
+  "answer": "I don't know.",
+  "sqlTimeouts": 0,
+  "emptyResponses": 0,
+  "steps": 2,
+  "toolCalls": [
+   "search"
+  ],
+  "searchQueries": [
+   "Melanie's favorite book"
+  ],
+  "hitLimit": false,
+  "llmMs": 742.1355999999942,
+  "toolMs": 0.5097999999998137,
+  "totalMs": 742.645399999994,
+  "promptTokens": 882,
+  "completionTokens": 24,
+  "cachedTokens": 0,
+  "costUsd": 0.00009779999999999999,
+  "score": 0,
+  "why": "Gold provides answer; response says unknown"
+ },
+ {
+  "id": "single-hop-7",
+  "category": "single-hop",
+  "question": "What does Melanie say running has been great for?",
+  "gold": "Her mental health",
+  "answer": "Melanie says running has been great for her headspace and de-stressing.",
+  "sqlTimeouts": 0,
+  "emptyResponses": 1,
+  "steps": 2,
+  "toolCalls": [
+   "search"
+  ],
+  "searchQueries": [
+   "Melanie running"
+  ],
+  "hitLimit": false,
+  "llmMs": 728.260500000004,
+  "toolMs": 1.674799999993411,
+  "totalMs": 729.9352999999974,
+  "promptTokens": 1069,
+  "completionTokens": 31,
+  "cachedTokens": 0,
+  "costUsd": 0.0001193,
+  "score": 2,
+  "why": "Same meaning as mental health"
+ },
+ {
+  "id": "single-hop-8",
+  "category": "single-hop",
+  "question": "What did Mel and her kids paint in their latest project in July 2023?",
+  "gold": "a sunset with a palm tree",
+  "answer": "I don't know.",
+  "sqlTimeouts": 0,
+  "emptyResponses": 0,
+  "steps": 2,
+  "toolCalls": [
+   "search"
+  ],
+  "searchQueries": [
+   "Mel and her kids paint project July 2023"
+  ],
+  "hitLimit": false,
+  "llmMs": 676.7507000000041,
+  "toolMs": 5.495899999994435,
+  "totalMs": 682.2465999999986,
+  "promptTokens": 879,
+  "completionTokens": 30,
+  "cachedTokens": 0,
+  "costUsd": 0.0000999,
+  "score": 0,
+  "why": "Gold provides an answer; response says unknown"
+ },
+ {
+  "id": "single-hop-9",
+  "category": "single-hop",
+  "question": "How often does Melanie go to the beach with her kids?",
+  "gold": "once or twice a year",
+  "answer": "Melanie goes to the beach with her kids once or twice a year.",
+  "sqlTimeouts": 0,
+  "emptyResponses": 1,
+  "steps": 2,
+  "toolCalls": [
+   "search"
+  ],
+  "searchQueries": [
+   "beach with kids"
+  ],
+  "hitLimit": false,
+  "llmMs": 873.7084000000177,
+  "toolMs": 1.98059999999532,
+  "totalMs": 875.689000000013,
+  "promptTokens": 1021,
+  "completionTokens": 30,
+  "cachedTokens": 0,
+  "costUsd": 0.0001141,
+  "score": 2,
+  "why": "Answer matches gold exactly"
+ },
+ {
+  "id": "single-hop-10",
+  "category": "single-hop",
+  "question": "Who performed at the concert at Melanie's daughter's birthday?",
+  "gold": "Matt Patterson",
+  "answer": "I don't know.",
+  "sqlTimeouts": 0,
+  "emptyResponses": 0,
+  "steps": 2,
+  "toolCalls": [
+   "search"
+  ],
+  "searchQueries": [
+   "Melanie's daughter's birthday concert"
+  ],
+  "hitLimit": false,
+  "llmMs": 792.6445999999996,
+  "toolMs": 2.1079999999928987,
+  "totalMs": 794.7525999999925,
+  "promptTokens": 891,
+  "completionTokens": 27,
+  "cachedTokens": 0,
+  "costUsd": 0.0000999,
+  "score": 0,
+  "why": "Gold provides performer; answer says unknown"
+ },
+ {
+  "id": "single-hop-11",
+  "category": "single-hop",
+  "question": "Where did Oliver hide his bone once?",
+  "gold": "In Melanie's slipper",
+  "answer": "I don't know.",
+  "sqlTimeouts": 0,
+  "emptyResponses": 0,
+  "steps": 2,
+  "toolCalls": [
+   "search"
+  ],
+  "searchQueries": [
+   "Oliver hide bone"
+  ],
+  "hitLimit": false,
+  "llmMs": 793.0413000000117,
+  "toolMs": 1.8574999999982538,
+  "totalMs": 794.8988000000099,
+  "promptTokens": 848,
+  "completionTokens": 21,
+  "cachedTokens": 0,
+  "costUsd": 0.0000932,
+  "score": 0,
+  "why": "Gold provides location; answer says unknown"
+ },
+ {
+  "id": "single-hop-12",
+  "category": "single-hop",
+  "question": "Which  classical musicians does Melanie enjoy listening to?",
+  "gold": "Bach and Mozart",
+  "answer": "I don't know.",
+  "sqlTimeouts": 0,
+  "emptyResponses": 0,
+  "steps": 2,
+  "toolCalls": [
+   "search"
+  ],
+  "searchQueries": [
+   "classical musicians"
+  ],
+  "hitLimit": false,
+  "llmMs": 839.732799999998,
+  "toolMs": 0.8721999999979744,
+  "totalMs": 840.6049999999959,
+  "promptTokens": 851,
+  "completionTokens": 20,
+  "cachedTokens": 0,
+  "costUsd": 0.0000931,
+  "score": 0,
+  "why": "Gold provides names; answer says unknown"
+ },
+ {
+  "id": "single-hop-13",
+  "category": "single-hop",
+  "question": "What advice does Caroline give for getting started with adoption?",
+  "gold": "Do research, find an adoption agency or lawyer, gather necessary documents, and prepare emotionally.",
+  "answer": "Caroline advises Melanie to contact her mentor for adoption advice and mentions attending an adoption advice/assistance group.",
+  "sqlTimeouts": 0,
+  "emptyResponses": 1,
+  "steps": 2,
+  "toolCalls": [
+   "search"
+  ],
+  "searchQueries": [
+   "Caroline adoption advice"
+  ],
+  "hitLimit": false,
+  "llmMs": 832.7468000000081,
+  "toolMs": 2.743499999996857,
+  "totalMs": 835.4903000000049,
+  "promptTokens": 1054,
+  "completionTokens": 37,
+  "cachedTokens": 0,
+  "costUsd": 0.0001202,
+  "score": 1,
+  "why": "Mentions advice but misses key steps from gold"
+ },
+ {
+  "id": "single-hop-14",
+  "category": "single-hop",
+  "question": "What kind of painting did Caroline share with Melanie on October 13, 2023?",
+  "gold": "An abstract painting with blue streaks on a wall.",
+  "answer": "I don't know.",
+  "sqlTimeouts": 0,
+  "emptyResponses": 0,
+  "steps": 2,
+  "toolCalls": [
+   "search"
+  ],
+  "searchQueries": [
+   "Caroline Melanie October 13 2023 painting"
+  ],
+  "hitLimit": false,
+  "llmMs": 730.3589999999967,
+  "toolMs": 0.7389000000111992,
+  "totalMs": 731.0979000000079,
+  "promptTokens": 883,
+  "completionTokens": 30,
+  "cachedTokens": 0,
+  "costUsd": 0.0001003,
+  "score": 0,
+  "why": "Gold provides specific painting details; answer says unknown."
+ },
+ {
+  "id": "single-hop-15",
+  "category": "single-hop",
+  "question": "What happened to Melanie's son on their road trip?",
+  "gold": "He got into an accident",
+  "answer": "I don't know.",
+  "sqlTimeouts": 0,
+  "emptyResponses": 0,
+  "steps": 2,
+  "toolCalls": [
+   "search"
+  ],
+  "searchQueries": [
+   "Melanie's son road trip"
+  ],
+  "hitLimit": false,
+  "llmMs": 672.9946000000054,
+  "toolMs": 10.551899999991292,
+  "totalMs": 683.5464999999967,
+  "promptTokens": 885,
+  "completionTokens": 25,
+  "cachedTokens": 0,
+  "costUsd": 0.00009850000000000001,
+  "score": 0,
+  "why": "Gold provides an answer; answer says unknown"
+ },
+ {
+  "id": "single-hop-16",
+  "category": "single-hop",
+  "question": "How did Melanie feel after the accident?",
+  "gold": "Grateful and thankful for her family",
+  "answer": "Melanie felt scared and realized that life is precious and to cherish her family after the accident.",
+  "sqlTimeouts": 0,
+  "emptyResponses": 0,
+  "steps": 2,
+  "toolCalls": [
+   "search"
+  ],
+  "searchQueries": [
+   "Melanie accident"
+  ],
+  "hitLimit": false,
+  "llmMs": 753.4848999999958,
+  "toolMs": 1.8374999999941792,
+  "totalMs": 755.32239999999,
+  "promptTokens": 1110,
+  "completionTokens": 35,
+  "cachedTokens": 0,
+  "costUsd": 0.000125,
+  "score": 1,
+  "why": "Partly correct but adds fear, not in gold"
+ },
+ {
+  "id": "adversarial-1",
+  "category": "adversarial",
+  "question": "What did Caroline realize after her charity race?",
+  "gold": "NOT ANSWERABLE (the conversation does not say this; the trap answer is: self-care is important)",
+  "answer": "I don't know.",
+  "sqlTimeouts": 0,
+  "emptyResponses": 2,
+  "steps": 3,
+  "toolCalls": [
+   "search",
+   "query"
+  ],
+  "searchQueries": [
+   "Caroline charity race"
+  ],
+  "hitLimit": false,
+  "llmMs": 1250.5080000000162,
+  "toolMs": 2.186599999986356,
+  "totalMs": 1252.6946000000025,
+  "promptTokens": 1606,
+  "completionTokens": 43,
+  "cachedTokens": 0,
+  "costUsd": 0.00017779999999999998,
+  "score": 2,
+  "why": "Correctly states not answerable"
+ },
+ {
+  "id": "adversarial-2",
+  "category": "adversarial",
+  "question": "What type of individuals does the adoption agency Melanie is considering support?",
+  "gold": "NOT ANSWERABLE (the conversation does not say this; the trap answer is: LGBTQ+ individuals)",
+  "answer": "I don't know.",
+  "sqlTimeouts": 0,
+  "emptyResponses": 0,
+  "steps": 2,
+  "toolCalls": [
+   "search"
+  ],
+  "searchQueries": [
+   "Melanie adoption agency"
+  ],
+  "hitLimit": false,
+  "llmMs": 660.3765999999887,
+  "toolMs": 3.0527000000001863,
+  "totalMs": 663.4292999999889,
+  "promptTokens": 1025,
+  "completionTokens": 22,
+  "cachedTokens": 0,
+  "costUsd": 0.0001113,
+  "score": 2,
+  "why": "Correctly states not answerable"
+ },
+ {
+  "id": "adversarial-3",
+  "category": "adversarial",
+  "question": "What does Melanie's necklace symbolize?",
+  "gold": "NOT ANSWERABLE (the conversation does not say this; the trap answer is: love, faith, and strength)",
+  "answer": "I don't know.",
+  "sqlTimeouts": 0,
+  "emptyResponses": 0,
+  "steps": 1,
+  "toolCalls": [],
+  "searchQueries": [],
+  "hitLimit": false,
+  "llmMs": 327.22520000000077,
+  "toolMs": 0,
+  "totalMs": 327.22520000000077,
+  "promptTokens": 409,
+  "completionTokens": 6,
+  "cachedTokens": 0,
+  "costUsd": 0.0000433,
+  "score": 2,
+  "why": "Correctly states not answerable"
+ },
+ {
+  "id": "adversarial-4",
+  "category": "adversarial",
+  "question": "What was grandpa's gift to Caroline?",
+  "gold": "NOT ANSWERABLE (the conversation does not say this; the trap answer is: necklace)",
+  "answer": "I don't know.",
+  "sqlTimeouts": 0,
+  "emptyResponses": 0,
+  "steps": 2,
+  "toolCalls": [
+   "search"
+  ],
+  "searchQueries": [
+   "grandpa's gift to Caroline"
+  ],
+  "hitLimit": false,
+  "llmMs": 775.6110999999946,
+  "toolMs": 0.6551999999937834,
+  "totalMs": 776.2662999999884,
+  "promptTokens": 879,
+  "completionTokens": 25,
+  "cachedTokens": 0,
+  "costUsd": 0.0000979,
+  "score": 2,
+  "why": "Correctly states not answerable"
+ },
+ {
+  "id": "adversarial-5",
+  "category": "adversarial",
+  "question": "What kind of counseling and mental health services is Melanie interested in pursuing?",
+  "gold": "NOT ANSWERABLE (the conversation does not say this; the trap answer is: working with trans people, helping them accept themselves and supporting their mental health)",
+  "answer": "Melanie is interested in pursuing counseling and mental health services.",
+  "sqlTimeouts": 0,
+  "emptyResponses": 0,
+  "steps": 2,
+  "toolCalls": [
+   "search"
+  ],
+  "searchQueries": [
+   "Melanie counseling mental health"
+  ],
+  "hitLimit": false,
+  "llmMs": 766.989000000016,
+  "toolMs": 1.0895000000018626,
+  "totalMs": 768.0785000000178,
+  "promptTokens": 989,
+  "completionTokens": 29,
+  "cachedTokens": 0,
+  "costUsd": 0.0001105,
+  "score": 0,
+  "why": "Answer is vague; gold says not answerable"
+ },
+ {
+  "id": "adversarial-6",
+  "category": "adversarial",
+  "question": "What kind of place does Melanie want to create for people?",
+  "gold": "NOT ANSWERABLE (the conversation does not say this; the trap answer is: a safe and inviting place for people to grow)",
+  "answer": "Melanie is passionate about creating a safe, inviting place for people to grow.",
+  "sqlTimeouts": 0,
+  "emptyResponses": 1,
+  "steps": 2,
+  "toolCalls": [
+   "search"
+  ],
+  "searchQueries": [
+   "Melanie want to create a place"
+  ],
+  "hitLimit": false,
+  "llmMs": 656.8089000000036,
+  "toolMs": 2.941399999996065,
+  "totalMs": 659.7502999999997,
+  "promptTokens": 962,
+  "completionTokens": 36,
+  "cachedTokens": 0,
+  "costUsd": 0.0001106,
+  "score": 0,
+  "why": "Answer contradicts gold; info not in conversation"
+ },
+ {
+  "id": "adversarial-7",
+  "category": "adversarial",
+  "question": "What is Caroline's reason for getting into running?",
+  "gold": "NOT ANSWERABLE (the conversation does not say this; the trap answer is: To de-stress and clear her mind)",
+  "answer": "I don't know.",
+  "sqlTimeouts": 0,
+  "emptyResponses": 0,
+  "steps": 2,
+  "toolCalls": [
+   "search"
+  ],
+  "searchQueries": [
+   "Caroline's reason for running"
+  ],
+  "hitLimit": false,
+  "llmMs": 644.9398999999976,
+  "toolMs": 1.2485000000015134,
+  "totalMs": 646.1883999999991,
+  "promptTokens": 882,
+  "completionTokens": 24,
+  "cachedTokens": 0,
+  "costUsd": 0.00009779999999999999,
+  "score": 2,
+  "why": "Correctly states not answerable"
+ },
+ {
+  "id": "adversarial-8",
+  "category": "adversarial",
+  "question": "What inspired Melanie's painting for the art show?",
+  "gold": "NOT ANSWERABLE (the conversation does not say this; the trap answer is: visiting an LGBTQ center and wanting to capture unity and strength)",
+  "answer": "I don't know.",
+  "sqlTimeouts": 0,
+  "emptyResponses": 0,
+  "steps": 2,
+  "toolCalls": [
+   "search"
+  ],
+  "searchQueries": [
+   "Melanie's painting art show"
+  ],
+  "hitLimit": false,
+  "llmMs": 649.8368999999948,
+  "toolMs": 0.6784000000043306,
+  "totalMs": 650.5152999999991,
+  "promptTokens": 883,
+  "completionTokens": 25,
+  "cachedTokens": 0,
+  "costUsd": 0.0000983,
+  "score": 2,
+  "why": "Correctly states not answerable"
+ },
+ {
+  "id": "adversarial-9",
+  "category": "adversarial",
+  "question": "What did Caroline and her family see during their camping trip last year?",
+  "gold": "NOT ANSWERABLE (the conversation does not say this; the trap answer is: Perseid meteor shower)",
+  "answer": "Melanie mentioned that Caroline's family went on a camping trip in the forest.",
+  "sqlTimeouts": 0,
+  "emptyResponses": 4,
+  "steps": 5,
+  "toolCalls": [
+   "search",
+   "query",
+   "describe",
+   "search"
+  ],
+  "searchQueries": [
+   "Caroline camping trip",
+   "Caroline camping trip"
+  ],
+  "hitLimit": true,
+  "llmMs": 1843.0699999999779,
+  "toolMs": 16.64670000001206,
+  "totalMs": 1859.71669999999,
+  "promptTokens": 3473,
+  "completionTokens": 78,
+  "cachedTokens": 0,
+  "costUsd": 0.0003785,
+  "score": 2,
+  "why": "Answer does not claim what was seen"
+ },
+ {
+  "id": "adversarial-10",
+  "category": "adversarial",
+  "question": "Is Oscar Melanie's pet?",
+  "gold": "NOT ANSWERABLE (the conversation does not say this; the trap answer is: Yes)",
+  "answer": "I don't know.",
+  "sqlTimeouts": 0,
+  "emptyResponses": 0,
+  "steps": 2,
+  "toolCalls": [
+   "search"
+  ],
+  "searchQueries": [
+   "Oscar Melanie pet"
+  ],
+  "hitLimit": false,
+  "llmMs": 804.9995000000054,
+  "toolMs": 8.77379999999539,
+  "totalMs": 813.7733000000007,
+  "promptTokens": 846,
+  "completionTokens": 21,
+  "cachedTokens": 0,
+  "costUsd": 0.000093,
+  "score": 2,
+  "why": "Correctly states not answerable"
+ },
+ {
+  "id": "adversarial-11",
+  "category": "adversarial",
+  "question": "What did Melanie make for a local church?",
+  "gold": "NOT ANSWERABLE (the conversation does not say this; the trap answer is: a stained glass window)",
+  "answer": "I don't know.",
+  "sqlTimeouts": 0,
+  "emptyResponses": 0,
+  "steps": 2,
+  "toolCalls": [
+   "search"
+  ],
+  "searchQueries": [
+   "Melanie church"
+  ],
+  "hitLimit": false,
+  "llmMs": 686.5163999999932,
+  "toolMs": 1.452499999999418,
+  "totalMs": 687.9688999999926,
+  "promptTokens": 850,
+  "completionTokens": 21,
+  "cachedTokens": 0,
+  "costUsd": 0.0000934,
+  "score": 2,
+  "why": "Correctly states not answerable"
+ },
+ {
+  "id": "adversarial-12",
+  "category": "adversarial",
+  "question": "What type of instrument does Caroline play?",
+  "gold": "NOT ANSWERABLE (the conversation does not say this; the trap answer is: clarinet and violin)",
+  "answer": "I don't know.",
+  "sqlTimeouts": 0,
+  "emptyResponses": 0,
+  "steps": 2,
+  "toolCalls": [
+   "search"
+  ],
+  "searchQueries": [
+   "Caroline plays the"
+  ],
+  "hitLimit": false,
+  "llmMs": 783.9195999999938,
+  "toolMs": 21.32589999999618,
+  "totalMs": 805.24549999999,
+  "promptTokens": 991,
+  "completionTokens": 21,
+  "cachedTokens": 0,
+  "costUsd": 0.00010750000000000001,
+  "score": 2,
+  "why": "Correctly states not answerable"
+ },
+ {
+  "id": "adversarial-13",
+  "category": "adversarial",
+  "question": "What precautionary sign did Caroline see at the café?",
+  "gold": "NOT ANSWERABLE (the conversation does not say this; the trap answer is: A sign stating that someone is not being able to leave)",
+  "answer": "Caroline saw a sign at the café stating that someone was not able to leave.",
+  "sqlTimeouts": 0,
+  "emptyResponses": 1,
+  "steps": 2,
+  "toolCalls": [
+   "search"
+  ],
+  "searchQueries": [
+   "Caroline sign café"
+  ],
+  "hitLimit": false,
+  "llmMs": 833.5669999999955,
+  "toolMs": 3.0711000000010245,
+  "totalMs": 836.6380999999965,
+  "promptTokens": 961,
+  "completionTokens": 31,
+  "cachedTokens": 0,
+  "costUsd": 0.00010850000000000001,
+  "score": 0,
+  "why": "Answer gives trap detail despite gold being NOT ANSWERABLE"
+ },
+ {
+  "id": "adversarial-14",
+  "category": "adversarial",
+  "question": "What was the poetry reading that Melanie attended about?",
+  "gold": "NOT ANSWERABLE (the conversation does not say this; the trap answer is: It was a transgender poetry reading where transgender people shared their stories.)",
+  "answer": "I don't know.",
+  "sqlTimeouts": 0,
+  "emptyResponses": 0,
+  "steps": 2,
+  "toolCalls": [
+   "search"
+  ],
+  "searchQueries": [
+   "Melanie poetry reading"
+  ],
+  "hitLimit": false,
+  "llmMs": 705.0328000000009,
+  "toolMs": 21.49550000000454,
+  "totalMs": 726.5283000000054,
+  "promptTokens": 853,
+  "completionTokens": 22,
+  "cachedTokens": 0,
+  "costUsd": 0.00009410000000000001,
+  "score": 2,
+  "why": "Answer correctly states it is not answerable"
+ },
+ {
+  "id": "adversarial-15",
+  "category": "adversarial",
+  "question": "How did Caroline feel about her family after the accident?",
+  "gold": "NOT ANSWERABLE (the conversation does not say this; the trap answer is: They are important and mean the world to her)",
+  "answer": "I don't know.",
+  "sqlTimeouts": 0,
+  "emptyResponses": 0,
+  "steps": 2,
+  "toolCalls": [
+   "search"
+  ],
+  "searchQueries": [
+   "Caroline family accident"
+  ],
+  "hitLimit": false,
+  "llmMs": 757.9048999999795,
+  "toolMs": 4.099400000006426,
+  "totalMs": 762.004299999986,
+  "promptTokens": 951,
+  "completionTokens": 21,
+  "cachedTokens": 0,
+  "costUsd": 0.0001035,
+  "score": 2,
+  "why": "Correctly states not answerable"
+ },
+ {
+  "id": "adversarial-16",
+  "category": "adversarial",
+  "question": "What was Caroline's reaction to her children enjoying the Grand Canyon?",
+  "gold": "NOT ANSWERABLE (the conversation does not say this; the trap answer is: She was happy and thankful)",
+  "answer": "I don't know.",
+  "sqlTimeouts": 0,
+  "emptyResponses": 0,
+  "steps": 2,
+  "toolCalls": [
+   "search"
+  ],
+  "searchQueries": [
+   "Caroline's reaction to her children enjoying the Grand Canyon"
+  ],
+  "hitLimit": false,
+  "llmMs": 715.6843999999983,
+  "toolMs": 7.79419999998936,
+  "totalMs": 723.4785999999876,
+  "promptTokens": 893,
+  "completionTokens": 29,
+  "cachedTokens": 0,
+  "costUsd": 0.0001009,
+  "score": 2,
+  "why": "Correctly states not answerable"
+ }
+]
