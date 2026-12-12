@@ -1,0 +1,22 @@
+{
+  "name": "nowisai-cost-per-finished-task",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "description": "Price per passing task: one cheap model, three harnesses, three effort levels, ten small tasks with automatic checks.",
+  "engines": {
+    "node": ">=24"
+  },
+  "dependencies": {
+    "@opencode/cli": "2.4.5",
+    "@openrouter/ai-sdk-provider": "^3.1.0",
+    "ai": "^7.1.1",
+    "zod": "^4.6.7"
+  },
+  "scripts": {
+    "validate": "node src/validate.ts",
+    "bench": "node src/bench.ts",
+    "report": "node src/report.ts"
+  }
+}
