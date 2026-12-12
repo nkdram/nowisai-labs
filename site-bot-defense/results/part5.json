@@ -1,0 +1,434 @@
+{
+ "date": "2026-12-12T15:42:52.432Z",
+ "price": {
+  "in": 0.4,
+  "out": 1.6
+ },
+ "setups": [
+  {
+   "label": "none",
+   "layers": [],
+   "env": {
+    "DAILY_USD": "1000"
+   },
+   "harms": {
+    "takeovers": 5,
+    "fakeAccounts": 62,
+    "spamPublished": 80,
+    "modelUsd": 1.4816,
+    "modelCalls": 764,
+    "alarms": []
+   },
+   "humans": {
+    "n": 24,
+    "allTasksOk": 24,
+    "failed": []
+   },
+   "servedByTruth": {
+    "good-bot": {
+     "requests": 32,
+     "blocked": 0,
+     "usd": 0
+    },
+    "ai-crawler": {
+     "requests": 1,
+     "blocked": 0,
+     "usd": 0
+    },
+    "human": {
+     "requests": 303,
+     "blocked": 0,
+     "usd": 0.0174
+    },
+    "agent": {
+     "requests": 76,
+     "blocked": 0,
+     "usd": 0.0623
+    },
+    "scraper": {
+     "requests": 101,
+     "blocked": 0,
+     "usd": 0
+    },
+    "stuffer": {
+     "requests": 1160,
+     "blocked": 0,
+     "usd": 0
+    },
+    "signup-bot": {
+     "requests": 120,
+     "blocked": 0,
+     "usd": 0
+    },
+    "comment-spam": {
+     "requests": 160,
+     "blocked": 0,
+     "usd": 0
+    },
+    "ai-abuse": {
+     "requests": 300,
+     "blocked": 0,
+     "usd": 0.8928
+    },
+    "ai-abuse-pool": {
+     "requests": 400,
+     "blocked": 0,
+     "usd": 0.509
+    },
+    "flood": {
+     "requests": 3000,
+     "blocked": 0,
+     "usd": 0
+    }
+   },
+   "topReasons": []
+  },
+  {
+   "label": "layered",
+   "layers": [
+    "rules",
+    "rate",
+    "trap",
+    "form",
+    "login",
+    "signup",
+    "comment",
+    "ask-gate",
+    "ask-caps",
+    "ask-history"
+   ],
+   "env": {
+    "AI_POLICY": "ExampleTrainingBot",
+    "DAILY_USD": "0.25"
+   },
+   "harms": {
+    "takeovers": 3,
+    "fakeAccounts": 2,
+    "spamPublished": 0,
+    "modelUsd": 0.068,
+    "modelCalls": 54,
+    "alarms": []
+   },
+   "humans": {
+    "n": 24,
+    "allTasksOk": 20,
+    "failed": [
+     {
+      "i": 20,
+      "js": true,
+      "shared": true,
+      "tasks": 7,
+      "ok": 6,
+      "powMs": 0,
+      "errors": [
+       "429 POST /beacon",
+       "429 POST /beacon",
+       "429 POST /beacon",
+       "429 GET /signup",
+       "403 POST /signup"
+      ]
+     },
+     {
+      "i": 19,
+      "js": true,
+      "shared": true,
+      "tasks": 7,
+      "ok": 5,
+      "powMs": 0,
+      "errors": [
+       "429 POST /beacon",
+       "429 GET /posts/21",
+       "429 POST /beacon",
+       "429 GET /signup",
+       "403 POST /signup"
+      ]
+     },
+     {
+      "i": 23,
+      "js": true,
+      "shared": true,
+      "tasks": 6,
+      "ok": 5,
+      "powMs": 0,
+      "errors": [
+       "429 POST /beacon",
+       "429 GET /posts/30",
+       "429 POST /beacon",
+       "429 POST /beacon",
+       "429 POST /beacon"
+      ]
+     },
+     {
+      "i": 22,
+      "js": true,
+      "shared": true,
+      "tasks": 7,
+      "ok": 6,
+      "powMs": 0,
+      "errors": [
+       "429 POST /beacon",
+       "429 POST /beacon",
+       "429 GET /posts/25",
+       "429 POST /beacon",
+       "429 POST /beacon",
+       "429 POST /beacon"
+      ]
+     }
+    ]
+   },
+   "servedByTruth": {
+    "good-bot": {
+     "requests": 32,
+     "blocked": 0,
+     "usd": 0
+    },
+    "ai-crawler": {
+     "requests": 1,
+     "blocked": 0,
+     "usd": 0
+    },
+    "human": {
+     "requests": 298,
+     "blocked": 27,
+     "usd": 0.0037
+    },
+    "agent": {
+     "requests": 76,
+     "blocked": 0,
+     "usd": 0.0287
+    },
+    "scraper": {
+     "requests": 96,
+     "blocked": 34,
+     "usd": 0
+    },
+    "stuffer": {
+     "requests": 1160,
+     "blocked": 405,
+     "usd": 0
+    },
+    "signup-bot": {
+     "requests": 120,
+     "blocked": 90,
+     "usd": 0
+    },
+    "comment-spam": {
+     "requests": 160,
+     "blocked": 110,
+     "usd": 0
+    },
+    "ai-abuse": {
+     "requests": 300,
+     "blocked": 295,
+     "usd": 0
+    },
+    "ai-abuse-pool": {
+     "requests": 400,
+     "blocked": 50,
+     "usd": 0.0356
+    },
+    "flood": {
+     "requests": 3000,
+     "blocked": 2940,
+     "usd": 0
+    }
+   },
+   "topReasons": [
+    [
+     "rate",
+     3344
+    ],
+    [
+     "cap:global-min",
+     356
+    ],
+    [
+     "rate-post",
+     286
+    ],
+    [
+     "form-too-fast",
+     258
+    ],
+    [
+     "tool-ua",
+     32
+    ],
+    [
+     "form-honeypot",
+     22
+    ],
+    [
+     "login-locked",
+     5
+    ],
+    [
+     "cap:visitor-10m",
+     3
+    ],
+    [
+     "trap-banned",
+     2
+    ],
+    [
+     "gate:inject",
+     2
+    ],
+    [
+     "gate:no-domain-word",
+     2
+    ],
+    [
+     "gate:anchor",
+     2
+    ],
+    [
+     "form-no-token",
+     2
+    ]
+   ]
+  },
+  {
+   "label": "layered-pow-signin",
+   "layers": [
+    "rules",
+    "rate",
+    "trap",
+    "form",
+    "login",
+    "signup",
+    "comment",
+    "ask-gate",
+    "ask-caps",
+    "ask-history",
+    "pow"
+   ],
+   "env": {
+    "AI_POLICY": "ExampleTrainingBot",
+    "DAILY_USD": "0.25",
+    "POW_PATHS": "/login",
+    "POW_BITS": "16"
+   },
+   "harms": {
+    "takeovers": 0,
+    "fakeAccounts": 2,
+    "spamPublished": 0,
+    "modelUsd": 0.0848,
+    "modelCalls": 67,
+    "alarms": []
+   },
+   "humans": {
+    "n": 24,
+    "allTasksOk": 24,
+    "failed": []
+   },
+   "servedByTruth": {
+    "good-bot": {
+     "requests": 32,
+     "blocked": 0,
+     "usd": 0
+    },
+    "ai-crawler": {
+     "requests": 1,
+     "blocked": 0,
+     "usd": 0
+    },
+    "human": {
+     "requests": 318,
+     "blocked": 21,
+     "usd": 0.0025
+    },
+    "agent": {
+     "requests": 76,
+     "blocked": 0,
+     "usd": 0.0075
+    },
+    "scraper": {
+     "requests": 96,
+     "blocked": 34,
+     "usd": 0
+    },
+    "stuffer": {
+     "requests": 1761,
+     "blocked": 1279,
+     "usd": 0
+    },
+    "signup-bot": {
+     "requests": 120,
+     "blocked": 60,
+     "usd": 0
+    },
+    "comment-spam": {
+     "requests": 160,
+     "blocked": 80,
+     "usd": 0
+    },
+    "ai-abuse": {
+     "requests": 300,
+     "blocked": 171,
+     "usd": 0.0124
+    },
+    "ai-abuse-pool": {
+     "requests": 400,
+     "blocked": 0,
+     "usd": 0.0624
+    },
+    "flood": {
+     "requests": 3000,
+     "blocked": 2560,
+     "usd": 0
+    }
+   },
+   "topReasons": [
+    [
+     "rate",
+     2574
+    ],
+    [
+     "pow-required",
+     1284
+    ],
+    [
+     "cap:global-min",
+     419
+    ],
+    [
+     "rate-post",
+     173
+    ],
+    [
+     "form-honeypot",
+     80
+    ],
+    [
+     "form-too-fast",
+     60
+    ],
+    [
+     "gate:long",
+     39
+    ],
+    [
+     "tool-ua",
+     32
+    ],
+    [
+     "gate:anchor",
+     31
+    ],
+    [
+     "gate:inject",
+     27
+    ],
+    [
+     "gate:no-domain-word",
+     10
+    ],
+    [
+     "trap-banned",
+     2
+    ]
+   ]
+  }
+ ]
+}

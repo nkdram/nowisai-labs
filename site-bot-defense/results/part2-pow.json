@@ -1,0 +1,102 @@
+{
+ "date": "2026-12-12T15:19:19.163Z",
+ "n": 15,
+ "node": {
+  "12": {
+   "medianMs": 50.6,
+   "maxMs": 238.8,
+   "medianHashes": 5011
+  },
+  "14": {
+   "medianMs": 119.4,
+   "maxMs": 329,
+   "medianHashes": 11433
+  },
+  "16": {
+   "medianMs": 442.3,
+   "maxMs": 1395.6,
+   "medianHashes": 40402
+  },
+  "18": {
+   "medianMs": 4508.9,
+   "maxMs": 13560.6,
+   "medianHashes": 436275
+  },
+  "20": {
+   "medianMs": 6912.2,
+   "maxMs": 31413.2,
+   "medianHashes": 679939
+  }
+ },
+ "chrome": {
+  "x1": {
+   "12": {
+    "webCryptoMedianMs": 50,
+    "webCryptoMaxMs": 274,
+    "webCryptoRuns": 15,
+    "syncJsMedianMs": 19,
+    "syncJsMaxMs": 105,
+    "syncJsRuns": 15
+   },
+   "14": {
+    "webCryptoMedianMs": 183,
+    "webCryptoMaxMs": 998,
+    "webCryptoRuns": 15,
+    "syncJsMedianMs": 59,
+    "syncJsMaxMs": 168,
+    "syncJsRuns": 15
+   },
+   "16": {
+    "webCryptoMedianMs": 1121,
+    "webCryptoMaxMs": 6062,
+    "webCryptoRuns": 15,
+    "syncJsMedianMs": 293,
+    "syncJsMaxMs": 2012,
+    "syncJsRuns": 15
+   },
+   "18": {
+    "webCryptoMedianMs": 3087,
+    "webCryptoMaxMs": 12452,
+    "webCryptoRuns": 5,
+    "syncJsMedianMs": 967,
+    "syncJsMaxMs": 3888,
+    "syncJsRuns": 15
+   },
+   "20": {
+    "webCryptoMedianMs": 11637,
+    "webCryptoMaxMs": 83000,
+    "webCryptoRuns": 5,
+    "syncJsMedianMs": 7138,
+    "syncJsMaxMs": 31384,
+    "syncJsRuns": 15
+   }
+  },
+  "x4": {
+   "12": {
+    "webCryptoMedianMs": 588,
+    "webCryptoMaxMs": 6001,
+    "webCryptoRuns": 15,
+    "syncJsMedianMs": 86,
+    "syncJsMaxMs": 296,
+    "syncJsRuns": 15
+   },
+   "14": {
+    "webCryptoMedianMs": 3308,
+    "webCryptoMaxMs": 17691,
+    "webCryptoRuns": 15,
+    "syncJsMedianMs": 427,
+    "syncJsMaxMs": 2722,
+    "syncJsRuns": 15
+   },
+   "16": {
+    "webCryptoMedianMs": 13296,
+    "webCryptoMaxMs": 29729,
+    "webCryptoRuns": 7,
+    "syncJsMedianMs": 1083,
+    "syncJsMaxMs": 9056,
+    "syncJsRuns": 15
+   }
+  }
+ },
+ "chromeVersion": "158.0.8127.108"
+}

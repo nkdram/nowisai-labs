@@ -1,0 +1,22 @@
+{
+ "fetched": "2026-12-12T14:28:26.318Z",
+ "source": "https://openrouter.ai/api/v1/models",
+ "models": {
+  "openai/gpt-4.1-mini": {
+   "inPerM": 0.4,
+   "outPerM": 1.6
+  },
+  "google/gemini-2.5-flash-lite": {
+   "inPerM": 0.1,
+   "outPerM": 0.4
+  },
+  "openai/gpt-5-mini": {
+   "inPerM": 0.25,
+   "outPerM": 2
+  },
+  "anthropic/claude-haiku-4.5": {
+   "inPerM": 1,
+   "outPerM": 5
+  }
+ }
+}

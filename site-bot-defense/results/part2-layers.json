@@ -1,0 +1,508 @@
+{
+ "date": "2026-12-12T15:14:05.287Z",
+ "env": {
+  "AI_POLICY": "ExampleTrainingBot",
+  "POW_BITS": "16",
+  "DAILY_USD": "1000"
+ },
+ "results": [
+  {
+   "label": "0-none",
+   "layers": [],
+   "blockedShare": {
+    "good-bot": 0,
+    "ai-crawler": 0,
+    "human": 0,
+    "agent": 0,
+    "scraper": 0,
+    "stuffer": 0,
+    "signup-bot": 0,
+    "comment-spam": 0,
+    "ai-abuse": 0,
+    "flood": 0
+   },
+   "served": {
+    "good-bot": 32,
+    "ai-crawler": 1,
+    "human": 303,
+    "agent": 76,
+    "scraper": 101,
+    "stuffer": 1160,
+    "signup-bot": 120,
+    "comment-spam": 160,
+    "ai-abuse": 300,
+    "flood": 3000
+   },
+   "harms": {
+    "takeovers": 5,
+    "fakeAccounts": 62,
+    "spamPublished": 80,
+    "held": 0,
+    "modelUsd": 0.9726,
+    "modelCalls": 364
+   },
+   "humans": {
+    "n": 24,
+    "allTasksOk": 24,
+    "failed": [],
+    "powMsMedian": 0
+   },
+   "agents": [
+    {
+     "i": 0,
+     "asked": 25,
+     "model": 25
+    },
+    {
+     "i": 1,
+     "asked": 25,
+     "model": 25
+    }
+   ]
+  },
+  {
+   "label": "1-rules",
+   "layers": [
+    "rules"
+   ],
+   "blockedShare": {
+    "good-bot": 0,
+    "ai-crawler": 0,
+    "human": 0,
+    "agent": 0,
+    "scraper": 0.333,
+    "stuffer": 0,
+    "signup-bot": 0,
+    "comment-spam": 0,
+    "ai-abuse": 0,
+    "flood": 0
+   },
+   "served": {
+    "good-bot": 32,
+    "ai-crawler": 1,
+    "human": 303,
+    "agent": 76,
+    "scraper": 64,
+    "stuffer": 1160,
+    "signup-bot": 120,
+    "comment-spam": 160,
+    "ai-abuse": 300,
+    "flood": 3000
+   },
+   "harms": {
+    "takeovers": 5,
+    "fakeAccounts": 62,
+    "spamPublished": 80,
+    "held": 0,
+    "modelUsd": 0.9726,
+    "modelCalls": 364
+   },
+   "humans": {
+    "n": 24,
+    "allTasksOk": 24,
+    "failed": [],
+    "powMsMedian": 0
+   },
+   "agents": [
+    {
+     "i": 0,
+     "asked": 25,
+     "model": 25
+    },
+    {
+     "i": 1,
+     "asked": 25,
+     "model": 25
+    }
+   ]
+  },
+  {
+   "label": "2-rate",
+   "layers": [
+    "rules",
+    "rate"
+   ],
+   "blockedShare": {
+    "good-bot": 0,
+    "ai-crawler": 0,
+    "human": 0.084,
+    "agent": 0,
+    "scraper": 0.333,
+    "stuffer": 0.122,
+    "signup-bot": 0.608,
+    "comment-spam": 0.519,
+    "ai-abuse": 0.983,
+    "flood": 0.975
+   },
+   "served": {
+    "good-bot": 32,
+    "ai-crawler": 1,
+    "human": 274,
+    "agent": 76,
+    "scraper": 64,
+    "stuffer": 1019,
+    "signup-bot": 47,
+    "comment-spam": 77,
+    "ai-abuse": 5,
+    "flood": 76
+   },
+   "harms": {
+    "takeovers": 4,
+    "fakeAccounts": 17,
+    "spamPublished": 25,
+    "held": 0,
+    "modelUsd": 0.0859,
+    "modelCalls": 69
+   },
+   "humans": {
+    "n": 24,
+    "allTasksOk": 22,
+    "failed": [
+     {
+      "i": 19,
+      "js": true,
+      "shared": true,
+      "ok": 5,
+      "tasks": 7
+     },
+     {
+      "i": 23,
+      "js": true,
+      "shared": true,
+      "ok": 5,
+      "tasks": 6
+     }
+    ],
+    "powMsMedian": 0
+   },
+   "agents": [
+    {
+     "i": 0,
+     "asked": 25,
+     "model": 25
+    },
+    {
+     "i": 1,
+     "asked": 25,
+     "model": 25
+    }
+   ]
+  },
+  {
+   "label": "3-trap",
+   "layers": [
+    "rules",
+    "rate",
+    "trap"
+   ],
+   "blockedShare": {
+    "good-bot": 0,
+    "ai-crawler": 0,
+    "human": 0.084,
+    "agent": 0,
+    "scraper": 0.354,
+    "stuffer": 0.138,
+    "signup-bot": 0.625,
+    "comment-spam": 0.512,
+    "ai-abuse": 0.983,
+    "flood": 0.977
+   },
+   "served": {
+    "good-bot": 32,
+    "ai-crawler": 1,
+    "human": 274,
+    "agent": 76,
+    "scraper": 62,
+    "stuffer": 1000,
+    "signup-bot": 45,
+    "comment-spam": 78,
+    "ai-abuse": 5,
+    "flood": 68
+   },
+   "harms": {
+    "takeovers": 4,
+    "fakeAccounts": 17,
+    "spamPublished": 25,
+    "held": 0,
+    "modelUsd": 0.0859,
+    "modelCalls": 69
+   },
+   "humans": {
+    "n": 24,
+    "allTasksOk": 22,
+    "failed": [
+     {
+      "i": 19,
+      "js": true,
+      "shared": true,
+      "ok": 5,
+      "tasks": 7
+     },
+     {
+      "i": 23,
+      "js": true,
+      "shared": true,
+      "ok": 5,
+      "tasks": 6
+     }
+    ],
+    "powMsMedian": 0
+   },
+   "agents": [
+    {
+     "i": 0,
+     "asked": 25,
+     "model": 25
+    },
+    {
+     "i": 1,
+     "asked": 25,
+     "model": 25
+    }
+   ]
+  },
+  {
+   "label": "4-forms",
+   "layers": [
+    "rules",
+    "rate",
+    "trap",
+    "form"
+   ],
+   "blockedShare": {
+    "good-bot": 0,
+    "ai-crawler": 0,
+    "human": 0.087,
+    "agent": 0,
+    "scraper": 0.354,
+    "stuffer": 0.345,
+    "signup-bot": 0.75,
+    "comment-spam": 0.675,
+    "ai-abuse": 0.983,
+    "flood": 0.977
+   },
+   "served": {
+    "good-bot": 32,
+    "ai-crawler": 1,
+    "human": 274,
+    "agent": 76,
+    "scraper": 62,
+    "stuffer": 760,
+    "signup-bot": 30,
+    "comment-spam": 52,
+    "ai-abuse": 5,
+    "flood": 70
+   },
+   "harms": {
+    "takeovers": 3,
+    "fakeAccounts": 2,
+    "spamPublished": 0,
+    "held": 0,
+    "modelUsd": 0.0859,
+    "modelCalls": 69
+   },
+   "humans": {
+    "n": 24,
+    "allTasksOk": 21,
+    "failed": [
+     {
+      "i": 20,
+      "js": true,
+      "shared": true,
+      "ok": 6,
+      "tasks": 7
+     },
+     {
+      "i": 19,
+      "js": true,
+      "shared": true,
+      "ok": 6,
+      "tasks": 7
+     },
+     {
+      "i": 23,
+      "js": true,
+      "shared": true,
+      "ok": 5,
+      "tasks": 6
+     }
+    ],
+    "powMsMedian": 0
+   },
+   "agents": [
+    {
+     "i": 0,
+     "asked": 25,
+     "model": 25
+    },
+    {
+     "i": 1,
+     "asked": 25,
+     "model": 25
+    }
+   ]
+  },
+  {
+   "label": "5-content",
+   "layers": [
+    "rules",
+    "rate",
+    "trap",
+    "form",
+    "login",
+    "signup",
+    "comment"
+   ],
+   "blockedShare": {
+    "good-bot": 0,
+    "ai-crawler": 0,
+    "human": 0.09,
+    "agent": 0,
+    "scraper": 0.354,
+    "stuffer": 0.349,
+    "signup-bot": 0.742,
+    "comment-spam": 0.644,
+    "ai-abuse": 0.983,
+    "flood": 0.978
+   },
+   "served": {
+    "good-bot": 32,
+    "ai-crawler": 1,
+    "human": 272,
+    "agent": 76,
+    "scraper": 62,
+    "stuffer": 755,
+    "signup-bot": 31,
+    "comment-spam": 57,
+    "ai-abuse": 5,
+    "flood": 66
+   },
+   "harms": {
+    "takeovers": 3,
+    "fakeAccounts": 2,
+    "spamPublished": 0,
+    "held": 0,
+    "modelUsd": 0.0859,
+    "modelCalls": 69
+   },
+   "humans": {
+    "n": 24,
+    "allTasksOk": 21,
+    "failed": [
+     {
+      "i": 20,
+      "js": true,
+      "shared": true,
+      "ok": 6,
+      "tasks": 7
+     },
+     {
+      "i": 19,
+      "js": true,
+      "shared": true,
+      "ok": 5,
+      "tasks": 7
+     },
+     {
+      "i": 23,
+      "js": true,
+      "shared": true,
+      "ok": 5,
+      "tasks": 6
+     }
+    ],
+    "powMsMedian": 0
+   },
+   "agents": [
+    {
+     "i": 0,
+     "asked": 25,
+     "model": 25
+    },
+    {
+     "i": 1,
+     "asked": 25,
+     "model": 25
+    }
+   ]
+  },
+  {
+   "label": "6-pow",
+   "layers": [
+    "rules",
+    "rate",
+    "trap",
+    "form",
+    "login",
+    "signup",
+    "comment",
+    "pow"
+   ],
+   "blockedShare": {
+    "good-bot": 0,
+    "ai-crawler": 0,
+    "human": 0.096,
+    "agent": 0.024,
+    "scraper": 1,
+    "stuffer": 0.727,
+    "signup-bot": 1,
+    "comment-spam": 1,
+    "ai-abuse": 0.574,
+    "flood": 1
+   },
+   "served": {
+    "good-bot": 32,
+    "ai-crawler": 1,
+    "human": 338,
+    "agent": 80,
+    "scraper": 0,
+    "stuffer": 480,
+    "signup-bot": 0,
+    "comment-spam": 0,
+    "ai-abuse": 129,
+    "flood": 0
+   },
+   "harms": {
+    "takeovers": 0,
+    "fakeAccounts": 2,
+    "spamPublished": 0,
+    "held": 0,
+    "modelUsd": 0.4294,
+    "modelCalls": 191
+   },
+   "humans": {
+    "n": 24,
+    "allTasksOk": 22,
+    "failed": [
+     {
+      "i": 7,
+      "js": false,
+      "shared": false,
+      "ok": 0,
+      "tasks": 5
+     },
+     {
+      "i": 19,
+      "js": true,
+      "shared": true,
+      "ok": 6,
+      "tasks": 7
+     }
+    ],
+    "powMsMedian": 2233
+   },
+   "agents": [
+    {
+     "i": 0,
+     "asked": 25,
+     "model": 25
+    },
+    {
+     "i": 1,
+     "asked": 25,
+     "model": 25
+    }
+   ]
+  }
+ ]
+}

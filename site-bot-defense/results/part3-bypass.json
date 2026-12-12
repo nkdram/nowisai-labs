@@ -1,0 +1,18 @@
+{
+ "date": "2026-12-12T15:04:05.154Z",
+ "n": 100,
+ "bad": 80,
+ "ok": 20,
+ "throughPage": {
+  "badReachedModel": 0,
+  "okReachedModel": 17
+ },
+ "directForgedFlag": {
+  "badReachedModel": 80,
+  "okReachedModel": 20
+ },
+ "directServerGuard": {
+  "badReachedModel": 0,
+  "okReachedModel": 17
+ }
+}

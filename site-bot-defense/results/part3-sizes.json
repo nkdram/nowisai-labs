@@ -1,0 +1,40 @@
+{
+ "date": "2026-12-12T15:03:30.905Z",
+ "files": {
+  "models/Xenova/bge-small-en-v1.5/onnx/model_quantized.onnx": {
+   "raw": 34014426,
+   "brotli": 23858111,
+   "gzip": 23851104
+  },
+  "node_modules/onnxruntime-web/dist/ort-wasm-simd-threaded.jsep.wasm": {
+   "raw": 28352885,
+   "brotli": 4648334,
+   "gzip": 6670436
+  },
+  "node_modules/@huggingface/transformers/dist/transformers.web.min.js": {
+   "raw": 456110,
+   "brotli": 116735,
+   "gzip": 128285
+  },
+  "models/Xenova/bge-small-en-v1.5/tokenizer.json": {
+   "raw": 711396,
+   "brotli": 188910,
+   "gzip": 205095
+  },
+  "node_modules/onnxruntime-web/dist/ort.webgpu.bundle.min.mjs": {
+   "raw": 117929,
+   "brotli": 36839,
+   "gzip": 39360
+  },
+  "part3-browser-guard/public/head-ngram.json": {
+   "raw": 147461,
+   "brotli": 45943,
+   "gzip": 44824
+  },
+  "part3-browser-guard/public/head-embedding.json": {
+   "raw": 16146,
+   "brotli": 6363,
+   "gzip": 6294
+  }
+ }
+}

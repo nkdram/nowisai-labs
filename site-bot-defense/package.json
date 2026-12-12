@@ -1,0 +1,26 @@
+{
+  "name": "nowisai-site-bot-defense",
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "description": "A tiny local site, a localhost-only bot simulator, layered guards and the measurements behind the NowIsAI series on defending a small site from bots.",
+  "scripts": {
+    "site": "node site/server.mjs",
+    "part1": "node part1-who/run.mjs",
+    "part2": "node part2-cheap-layers/run.mjs",
+    "pow": "node part2-cheap-layers/pow-bench.mjs",
+    "part3:train": "node part3-browser-guard/train.mjs",
+    "part3:browser": "node part3-browser-guard/browser-bench.mjs",
+    "part3:behaviour": "node part3-browser-guard/behaviour.mjs",
+    "part4": "node part4-ai-endpoint/drain.mjs",
+    "part4:model": "node part4-ai-endpoint/model-tests.mjs",
+    "part5": "node part5-together/run.mjs",
+    "test": "node --test test/guards.test.mjs"
+  },
+  "dependencies": {
+    "@huggingface/transformers": "^4.3.2"
+  },
+  "devDependencies": {
+    "playwright-core": "1.65.0"
+  }
+}

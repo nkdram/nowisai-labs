@@ -1,0 +1,138 @@
+{
+ "date": "2026-12-12T15:00:39.738Z",
+ "chrome": "158.0.8127.108",
+ "runs": [
+  {
+   "head": "ngram",
+   "throttle": 1,
+   "rep": 0,
+   "pageToReadyMs": 401,
+   "loadMs": 53,
+   "downloadBytes": 148625,
+   "firstCheckMs": 4.6,
+   "p50": 0.4,
+   "p95": 1
+  },
+  {
+   "head": "ngram",
+   "throttle": 1,
+   "rep": 1,
+   "pageToReadyMs": 368,
+   "loadMs": 60,
+   "downloadBytes": 148616,
+   "firstCheckMs": 4.2,
+   "p50": 0.4,
+   "p95": 0.9
+  },
+  {
+   "head": "ngram",
+   "throttle": 1,
+   "rep": 2,
+   "pageToReadyMs": 422,
+   "loadMs": 25,
+   "downloadBytes": 148616,
+   "firstCheckMs": 7.3,
+   "p50": 0.4,
+   "p95": 0.8
+  },
+  {
+   "head": "ngram",
+   "throttle": 4,
+   "rep": 0,
+   "pageToReadyMs": 1329,
+   "loadMs": 162,
+   "downloadBytes": 148616,
+   "firstCheckMs": 35.4,
+   "p50": 2.3,
+   "p95": 5.7
+  },
+  {
+   "head": "ngram",
+   "throttle": 4,
+   "rep": 1,
+   "pageToReadyMs": 1974,
+   "loadMs": 135,
+   "downloadBytes": 148616,
+   "firstCheckMs": 28.4,
+   "p50": 2.2,
+   "p95": 10.6
+  },
+  {
+   "head": "ngram",
+   "throttle": 4,
+   "rep": 2,
+   "pageToReadyMs": 1153,
+   "loadMs": 166,
+   "downloadBytes": 148616,
+   "firstCheckMs": 27.8,
+   "p50": 2.1,
+   "p95": 11.3
+  },
+  {
+   "head": "embedding",
+   "throttle": 1,
+   "rep": 0,
+   "pageToReadyMs": 7933,
+   "loadMs": 3320,
+   "downloadBytes": 62293050,
+   "firstCheckMs": 218.8,
+   "p50": 57.5,
+   "p95": 71.7
+  },
+  {
+   "head": "embedding",
+   "throttle": 1,
+   "rep": 1,
+   "pageToReadyMs": 7082,
+   "loadMs": 2874,
+   "downloadBytes": 62293050,
+   "firstCheckMs": 207.5,
+   "p50": 59.2,
+   "p95": 74
+  },
+  {
+   "head": "embedding",
+   "throttle": 1,
+   "rep": 2,
+   "pageToReadyMs": 9745,
+   "loadMs": 3166,
+   "downloadBytes": 62293050,
+   "firstCheckMs": 274.6,
+   "p50": 67.9,
+   "p95": 93.3
+  },
+  {
+   "head": "embedding",
+   "throttle": 4,
+   "rep": 0,
+   "pageToReadyMs": 62139,
+   "loadMs": 29244,
+   "downloadBytes": 62293050,
+   "firstCheckMs": 2659.5,
+   "p50": 430.5,
+   "p95": 871.9
+  },
+  {
+   "head": "embedding",
+   "throttle": 4,
+   "rep": 1,
+   "pageToReadyMs": 51561,
+   "loadMs": 24424,
+   "downloadBytes": 62293050,
+   "firstCheckMs": 1407,
+   "p50": 403.3,
+   "p95": 670.3
+  },
+  {
+   "head": "embedding",
+   "throttle": 4,
+   "rep": 2,
+   "pageToReadyMs": 53682,
+   "loadMs": 20049,
+   "downloadBytes": 62293050,
+   "firstCheckMs": 1586,
+   "p50": 421.1,
+   "p95": 1101.5
+  }
+ ]
+}

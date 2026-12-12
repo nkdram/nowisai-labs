@@ -1,0 +1,48 @@
+{
+ "date": "2026-12-12T15:04:51.459Z",
+ "rule": "keys >= 0.5*chars && ms >= 1500 && pointer >= 3",
+ "styles": {
+  "fill-and-click": {
+   "passed": 0,
+   "of": 10,
+   "medianWallMs": 213,
+   "sample": {
+    "keys": 0,
+    "pointer": 1,
+    "paste": 0,
+    "chars": 52,
+    "ms": 367,
+    "pass": false,
+    "wallMs": 513
+   }
+  },
+  "type-with-delay": {
+   "passed": 0,
+   "of": 10,
+   "medianWallMs": 2790,
+   "sample": {
+    "keys": 52,
+    "pointer": 1,
+    "paste": 0,
+    "chars": 52,
+    "ms": 2754,
+    "pass": false,
+    "wallMs": 2886
+   }
+  },
+  "human-like-script": {
+   "passed": 10,
+   "of": 10,
+   "medianWallMs": 9203,
+   "sample": {
+    "keys": 52,
+    "pointer": 58,
+    "paste": 0,
+    "chars": 52,
+    "ms": 8657,
+    "pass": true,
+    "wallMs": 9600
+   }
+  }
+ }
+}

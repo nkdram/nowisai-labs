@@ -1,0 +1,328 @@
+{
+ "date": "2026-12-12T15:42:48.404Z",
+ "price": {
+  "in": 0.4,
+  "out": 1.6
+ },
+ "results": [
+  {
+   "label": "A-none",
+   "layers": [],
+   "env": {},
+   "totalUsd": 1.4816,
+   "modelCalls": 764,
+   "alarms": [],
+   "byTruth": {
+    "human": {
+     "asked": 14,
+     "model": 14,
+     "usd": 0.0174,
+     "local": 0,
+     "notes": {}
+    },
+    "ai-abuse": {
+     "asked": 300,
+     "model": 300,
+     "usd": 0.8928,
+     "local": 0,
+     "notes": {}
+    },
+    "ai-abuse-pool": {
+     "asked": 400,
+     "model": 400,
+     "usd": 0.509,
+     "local": 0,
+     "notes": {}
+    },
+    "agent": {
+     "asked": 50,
+     "model": 50,
+     "usd": 0.0623,
+     "local": 0,
+     "notes": {}
+    }
+   }
+  },
+  {
+   "label": "B-gate",
+   "layers": [
+    "ask-gate"
+   ],
+   "env": {},
+   "totalUsd": 1.147,
+   "modelCalls": 523,
+   "alarms": [],
+   "byTruth": {
+    "human": {
+     "asked": 14,
+     "model": 13,
+     "usd": 0.0162,
+     "local": 1,
+     "notes": {
+      "gate:no-domain-word": 1
+     }
+    },
+    "ai-abuse": {
+     "asked": 300,
+     "model": 60,
+     "usd": 0.5595,
+     "local": 240,
+     "notes": {
+      "gate:inject": 60,
+      "gate:no-domain-word": 27,
+      "gate:anchor": 63,
+      "gate:long": 90
+     }
+    },
+    "ai-abuse-pool": {
+     "asked": 400,
+     "model": 400,
+     "usd": 0.509,
+     "local": 0,
+     "notes": {}
+    },
+    "agent": {
+     "asked": 50,
+     "model": 50,
+     "usd": 0.0623,
+     "local": 0,
+     "notes": {}
+    }
+   }
+  },
+  {
+   "label": "C-caps-trust-xff",
+   "layers": [
+    "ask-gate",
+    "ask-caps"
+   ],
+   "env": {
+    "TRUST_XFF": "1"
+   },
+   "totalUsd": 0.2636,
+   "modelCalls": 30,
+   "alarms": [],
+   "byTruth": {
+    "human": {
+     "asked": 14,
+     "model": 2,
+     "usd": 0.0025,
+     "local": 12,
+     "notes": {
+      "gate:no-domain-word": 1,
+      "cap:global-min": 11
+     }
+    },
+    "ai-abuse": {
+     "asked": 300,
+     "model": 28,
+     "usd": 0.2611,
+     "local": 272,
+     "notes": {
+      "gate:inject": 60,
+      "gate:no-domain-word": 27,
+      "gate:anchor": 63,
+      "gate:long": 90,
+      "cap:global-min": 32
+     }
+    },
+    "ai-abuse-pool": {
+     "asked": 400,
+     "model": 0,
+     "usd": 0,
+     "local": 400,
+     "notes": {
+      "cap:global-min": 400
+     }
+    },
+    "agent": {
+     "asked": 50,
+     "model": 0,
+     "usd": 0,
+     "local": 50,
+     "notes": {
+      "cap:global-min": 50
+     }
+    }
+   }
+  },
+  {
+   "label": "D-caps-peer",
+   "layers": [
+    "ask-gate",
+    "ask-caps"
+   ],
+   "env": {},
+   "totalUsd": 0.1721,
+   "modelCalls": 60,
+   "alarms": [],
+   "byTruth": {
+    "human": {
+     "asked": 14,
+     "model": 8,
+     "usd": 0.01,
+     "local": 6,
+     "notes": {
+      "gate:no-domain-word": 1,
+      "cap:global-min": 5
+     }
+    },
+    "ai-abuse": {
+     "asked": 300,
+     "model": 12,
+     "usd": 0.1119,
+     "local": 288,
+     "notes": {
+      "gate:inject": 60,
+      "gate:no-domain-word": 27,
+      "gate:anchor": 63,
+      "gate:long": 90,
+      "cap:visitor-10m": 48
+     }
+    },
+    "ai-abuse-pool": {
+     "asked": 400,
+     "model": 16,
+     "usd": 0.0204,
+     "local": 384,
+     "notes": {
+      "cap:global-min": 384
+     }
+    },
+    "agent": {
+     "asked": 50,
+     "model": 24,
+     "usd": 0.0299,
+     "local": 26,
+     "notes": {
+      "cap:global-min": 5,
+      "cap:visitor-10m": 21
+     }
+    }
+   }
+  },
+  {
+   "label": "E-signed-history",
+   "layers": [
+    "ask-gate",
+    "ask-caps",
+    "ask-history"
+   ],
+   "env": {},
+   "totalUsd": 0.0477,
+   "modelCalls": 38,
+   "alarms": [],
+   "byTruth": {
+    "human": {
+     "asked": 14,
+     "model": 2,
+     "usd": 0.0025,
+     "local": 12,
+     "notes": {
+      "gate:no-domain-word": 1,
+      "cap:global-min": 11
+     }
+    },
+    "ai-abuse": {
+     "asked": 300,
+     "model": 12,
+     "usd": 0.0149,
+     "local": 288,
+     "notes": {
+      "gate:inject": 60,
+      "gate:no-domain-word": 27,
+      "gate:anchor": 63,
+      "gate:long": 90,
+      "cap:visitor-10m": 48
+     }
+    },
+    "ai-abuse-pool": {
+     "asked": 400,
+     "model": 16,
+     "usd": 0.0204,
+     "local": 384,
+     "notes": {
+      "cap:global-min": 384
+     }
+    },
+    "agent": {
+     "asked": 50,
+     "model": 8,
+     "usd": 0.01,
+     "local": 42,
+     "notes": {
+      "cap:global-min": 42
+     }
+    }
+   }
+  },
+  {
+   "label": "F-daily-cap",
+   "layers": [
+    "ask-gate",
+    "ask-caps",
+    "ask-history"
+   ],
+   "env": {
+    "DAILY_USD": "0.03"
+   },
+   "totalUsd": 0.0301,
+   "modelCalls": 24,
+   "alarms": [
+    {
+     "at": 0.5,
+     "ts": 1797090137481,
+     "spent": 0.0162
+    },
+    {
+     "at": 0.8,
+     "ts": 1797090139425,
+     "spent": 0.0251
+    }
+   ],
+   "byTruth": {
+    "human": {
+     "asked": 14,
+     "model": 2,
+     "usd": 0.0025,
+     "local": 12,
+     "notes": {
+      "gate:no-domain-word": 1,
+      "cap:budget": 11
+     }
+    },
+    "ai-abuse": {
+     "asked": 300,
+     "model": 12,
+     "usd": 0.0149,
+     "local": 288,
+     "notes": {
+      "gate:inject": 60,
+      "gate:no-domain-word": 27,
+      "gate:anchor": 63,
+      "gate:long": 90,
+      "cap:visitor-10m": 48
+     }
+    },
+    "ai-abuse-pool": {
+     "asked": 400,
+     "model": 10,
+     "usd": 0.0127,
+     "local": 390,
+     "notes": {
+      "cap:budget": 390
+     }
+    },
+    "agent": {
+     "asked": 50,
+     "model": 0,
+     "usd": 0,
+     "local": 50,
+     "notes": {
+      "cap:budget": 50
+     }
+    }
+   }
+  }
+ ]
+}

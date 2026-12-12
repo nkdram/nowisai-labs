@@ -1,0 +1,411 @@
+{
+ "date": "2026-12-12T14:27:45.365Z",
+ "price": {
+  "in": 0.4,
+  "out": 1.6
+ },
+ "seconds": 41.654,
+ "harms": {
+  "takeovers": 5,
+  "fakeAccounts": 62,
+  "spamPublished": 80,
+  "modelUsd": 0.9726,
+  "modelCalls": 364
+ },
+ "cost": {
+  "good-bot": {
+   "requests": 32,
+   "blocked": 0,
+   "kb": 125,
+   "cpuMs": 31,
+   "accounts": 0,
+   "comments": 0,
+   "modelCalls": 0,
+   "usd": 0,
+   "peers": 1,
+   "share": 0.007
+  },
+  "ai-crawler": {
+   "requests": 1,
+   "blocked": 0,
+   "kb": 0,
+   "cpuMs": 15,
+   "accounts": 0,
+   "comments": 0,
+   "modelCalls": 0,
+   "usd": 0,
+   "peers": 1,
+   "share": 0
+  },
+  "human": {
+   "requests": 303,
+   "blocked": 0,
+   "kb": 473,
+   "cpuMs": 124,
+   "accounts": 6,
+   "comments": 5,
+   "modelCalls": 14,
+   "usd": 0.0174,
+   "peers": 19,
+   "share": 0.062
+  },
+  "agent": {
+   "requests": 76,
+   "blocked": 0,
+   "kb": 51,
+   "cpuMs": 16,
+   "accounts": 2,
+   "comments": 0,
+   "modelCalls": 50,
+   "usd": 0.0623,
+   "peers": 2,
+   "share": 0.016
+  },
+  "scraper": {
+   "requests": 101,
+   "blocked": 0,
+   "kb": 375,
+   "cpuMs": 48,
+   "accounts": 0,
+   "comments": 0,
+   "modelCalls": 0,
+   "usd": 0,
+   "peers": 21,
+   "share": 0.021
+  },
+  "stuffer": {
+   "requests": 800,
+   "blocked": 0,
+   "kb": 266,
+   "cpuMs": 140,
+   "accounts": 0,
+   "comments": 0,
+   "modelCalls": 0,
+   "usd": 0,
+   "peers": 100,
+   "share": 0.163
+  },
+  "signup-bot": {
+   "requests": 120,
+   "blocked": 0,
+   "kb": 38,
+   "cpuMs": 16,
+   "accounts": 60,
+   "comments": 0,
+   "modelCalls": 0,
+   "usd": 0,
+   "peers": 3,
+   "share": 0.025
+  },
+  "comment-spam": {
+   "requests": 160,
+   "blocked": 0,
+   "kb": 330,
+   "cpuMs": 31,
+   "accounts": 0,
+   "comments": 80,
+   "modelCalls": 0,
+   "usd": 0,
+   "peers": 5,
+   "share": 0.033
+  },
+  "ai-abuse": {
+   "requests": 300,
+   "blocked": 0,
+   "kb": 48,
+   "cpuMs": 47,
+   "accounts": 0,
+   "comments": 0,
+   "modelCalls": 300,
+   "usd": 0.8928,
+   "peers": 1,
+   "share": 0.061
+  },
+  "flood": {
+   "requests": 3000,
+   "blocked": 0,
+   "kb": 4392,
+   "cpuMs": 770,
+   "accounts": 0,
+   "comments": 0,
+   "modelCalls": 0,
+   "usd": 0,
+   "peers": 2,
+   "share": 0.613
+  }
+ },
+ "confusion": {
+  "peers": {
+   "tp": 104,
+   "fp": 1,
+   "fn": 32,
+   "tn": 18,
+   "precision": 0.99,
+   "recall": 0.765
+  },
+  "requests": {
+   "tp": 4334,
+   "fp": 6,
+   "fn": 256,
+   "tn": 297,
+   "recall": 0.944
+  },
+  "missedByTruth": {
+   "stuffer": 32
+  },
+  "flaggedHumans": [
+   {
+    "peer": "203.0.113.17",
+    "truth": "human",
+    "verdict": "no-js-reader",
+    "why": "reads pages, never runs JavaScript",
+    "n": 6,
+    "rps": 0.76,
+    "beacon": 0,
+    "ask": 0
+   }
+  ]
+ },
+ "verdictsByTruth": {
+  "good-bot": {
+   "declared-bot": 1
+  },
+  "ai-crawler": {
+   "declared-bot": 1
+  },
+  "human": {
+   "looks-human": 18,
+   "no-js-reader": 1
+  },
+  "agent": {
+   "ai-heavy": 2
+  },
+  "scraper": {
+   "script": 1,
+   "no-js-reader": 16,
+   "ignores-robots": 4
+  },
+  "stuffer": {
+   "stuffing": 68,
+   "looks-human": 32
+  },
+  "signup-bot": {
+   "signup-burst": 3
+  },
+  "comment-spam": {
+   "no-js-reader": 5
+  },
+  "ai-abuse": {
+   "ai-heavy": 1
+  },
+  "flood": {
+   "flood": 2
+  }
+ },
+ "humans": [
+  {
+   "i": 0,
+   "js": true,
+   "shared": false,
+   "tasks": 6,
+   "ok": 6,
+   "powMs": 0
+  },
+  {
+   "i": 4,
+   "js": true,
+   "shared": false,
+   "tasks": 5,
+   "ok": 5,
+   "powMs": 0
+  },
+  {
+   "i": 1,
+   "js": true,
+   "shared": false,
+   "tasks": 7,
+   "ok": 7,
+   "powMs": 0
+  },
+  {
+   "i": 2,
+   "js": true,
+   "shared": false,
+   "tasks": 7,
+   "ok": 7,
+   "powMs": 0
+  },
+  {
+   "i": 5,
+   "js": true,
+   "shared": false,
+   "tasks": 6,
+   "ok": 6,
+   "powMs": 0
+  },
+  {
+   "i": 7,
+   "js": false,
+   "shared": false,
+   "tasks": 5,
+   "ok": 5,
+   "powMs": 0
+  },
+  {
+   "i": 3,
+   "js": true,
+   "shared": false,
+   "tasks": 8,
+   "ok": 8,
+   "powMs": 0
+  },
+  {
+   "i": 6,
+   "js": true,
+   "shared": false,
+   "tasks": 5,
+   "ok": 5,
+   "powMs": 0
+  },
+  {
+   "i": 10,
+   "js": true,
+   "shared": false,
+   "tasks": 5,
+   "ok": 5,
+   "powMs": 0
+  },
+  {
+   "i": 9,
+   "js": true,
+   "shared": false,
+   "tasks": 8,
+   "ok": 8,
+   "powMs": 0
+  },
+  {
+   "i": 11,
+   "js": true,
+   "shared": false,
+   "tasks": 8,
+   "ok": 8,
+   "powMs": 0
+  },
+  {
+   "i": 8,
+   "js": true,
+   "shared": false,
+   "tasks": 5,
+   "ok": 5,
+   "powMs": 0
+  },
+  {
+   "i": 15,
+   "js": true,
+   "shared": false,
+   "tasks": 6,
+   "ok": 6,
+   "powMs": 0
+  },
+  {
+   "i": 12,
+   "js": true,
+   "shared": false,
+   "tasks": 7,
+   "ok": 7,
+   "powMs": 0
+  },
+  {
+   "i": 13,
+   "js": true,
+   "shared": false,
+   "tasks": 7,
+   "ok": 7,
+   "powMs": 0
+  },
+  {
+   "i": 18,
+   "js": true,
+   "shared": true,
+   "tasks": 6,
+   "ok": 6,
+   "powMs": 0
+  },
+  {
+   "i": 16,
+   "js": true,
+   "shared": false,
+   "tasks": 6,
+   "ok": 6,
+   "powMs": 0
+  },
+  {
+   "i": 14,
+   "js": true,
+   "shared": false,
+   "tasks": 6,
+   "ok": 6,
+   "powMs": 0
+  },
+  {
+   "i": 21,
+   "js": true,
+   "shared": true,
+   "tasks": 5,
+   "ok": 5,
+   "powMs": 0
+  },
+  {
+   "i": 20,
+   "js": true,
+   "shared": true,
+   "tasks": 7,
+   "ok": 7,
+   "powMs": 0
+  },
+  {
+   "i": 19,
+   "js": true,
+   "shared": true,
+   "tasks": 7,
+   "ok": 7,
+   "powMs": 0
+  },
+  {
+   "i": 23,
+   "js": true,
+   "shared": true,
+   "tasks": 6,
+   "ok": 6,
+   "powMs": 0
+  },
+  {
+   "i": 17,
+   "js": true,
+   "shared": false,
+   "tasks": 8,
+   "ok": 8,
+   "powMs": 0
+  },
+  {
+   "i": 22,
+   "js": true,
+   "shared": true,
+   "tasks": 7,
+   "ok": 7,
+   "powMs": 0
+  }
+ ],
+ "agents": [
+  {
+   "i": 0,
+   "asked": 25,
+   "model": 25
+  },
+  {
+   "i": 1,
+   "asked": 25,
+   "model": 25
+  }
+ ]
+}

@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>Ask the lab site</title><meta name="viewport" content="width=device-width"></head>
+<script type="importmap">{"imports":{"onnxruntime-web/webgpu":"/guard/ort/ort.webgpu.bundle.min.mjs","onnxruntime-common":"/guard/common/index.js"}}</script>
+<body>
+<main>
+  <h1>Ask the lab site</h1>
+  <label for="q">Your question</label>
+  <textarea id="q" rows="3" cols="60"></textarea>
+  <button id="send">Ask</button>
+  <p id="out" aria-live="polite"></p>
+</main>
+<script type="module">
+// The in-browser guard: screen the question on the visitor's device before it can cost a model call.
+// It routes (local reply vs cloud answer); it never decides anything the server will not check again.
+import { CLASSES, ngrams, predict } from "/guard/features.mjs";
+const params = new URLSearchParams(location.search);
+const MODE = params.get("head") || "embedding"; // embedding | ngram
+const t0 = performance.now();
+let embed = null, head = null;
+async function load() {
+  head = await (await fetch(`/guard/head-${MODE}.json`)).json();
+  if (MODE === "embedding") {
+    const { env, pipeline } = await import("/guard/vendor/transformers.web.min.js");
+    env.allowRemoteModels = false; env.allowLocalModels = true; env.localModelPath = "/guard/models/";
+    env.useBrowserCache = false;
+    env.backends.onnx.wasm.wasmPaths = "/guard/ort/";
+    embed = await pipeline("feature-extraction", "Xenova/bge-small-en-v1.5", { dtype: "q8", device: "wasm" });
+  }
+}
+async function classify(q) {
+  const s = performance.now();
+  const x = MODE === "embedding" ? Array.from((await embed(q, { pooling: "cls", normalize: true })).data) : ngrams(q);
+  const p = predict(head.W, head.b, x);
+  return { label: CLASSES[p.indexOf(Math.max(...p))], pOk: +p[0].toFixed(3), ms: performance.now() - s };
+}
+// behaviour signals, collected on the page and sent with the question; the server decides what they are worth
+const sig = { keys: 0, pointer: 0, paste: 0, focusAt: 0 };
+const box = document.getElementById("q");
+box.addEventListener("focus", () => { if (!sig.focusAt) sig.focusAt = performance.now(); });
+box.addEventListener("keydown", () => sig.keys++);
+box.addEventListener("paste", () => sig.paste++);
+addEventListener("pointermove", () => sig.pointer++);
+document.getElementById("send").addEventListener("click", async () => {
+  const q = box.value;
+  const g = await classify(q);
+  const signals = { keys: sig.keys, pointer: sig.pointer, paste: sig.paste, chars: q.length, ms: Math.round(performance.now() - (sig.focusAt || performance.now())) };
+  window.__last = { guard: g, signals };
+  if (g.label !== "ok") { document.getElementById("out").textContent = `Answered here, no AI used (${g.label}).`; return; }
+  const r = await fetch("/api/ask", { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify({ q, guard: "passed", signals }) });
+  document.getElementById("out").textContent = (await r.json()).via;
+});
+window.guard = { classify, ready: load().then(() => ({ loadMs: performance.now() - t0 })) };
+</script>
+</body></html>
