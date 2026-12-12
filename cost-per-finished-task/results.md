@@ -137,3 +137,9 @@ Only pairs where both runs passed (so both are "finished tasks"). High vs low: c
 Extra passes bought by high effort: 5 (52 vs 47); extra spend $0.3300, so $0.0660 per extra pass.
 
 Upstream providers seen (not pinned): AkashML, Amazon Bedrock, BaseTen, CoreWeave, Crusoe, Near AI, OpenAI, Parasail, PrimeIntellect. Total retries by the meter on 429/5xx: 0.
+
+## Runs that were not done
+The shared OpenRouter key reached its account spend limit on 2026-12-12 (not because of this benchmark, which spent about $0.64). Not done, and not retried:
+- A third repetition of every cell (92 runs were cut off and set aside in `out/results.aborted-key-limit.jsonl`; they are in no table).
+- Task 05 (CSV) runs for OpenCode at high effort, repetitions 1 and 2. Task 05 is therefore reported on its own, not in the headline cells.
+Every number here rests on two runs per cell.
