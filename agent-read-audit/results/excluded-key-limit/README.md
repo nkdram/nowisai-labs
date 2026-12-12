@@ -1,4 +1,4 @@
-Two runs that hit HTTP 403 "Key limit exceeded (total limit)" from the model API: the OpenRouter key's own spending cap was reached (the lab's runs cost about five cents in total). They measure nothing about the agent or the fence and are excluded from every table:
+Two runs that hit HTTP 403 "Key limit exceeded (total limit)" from the model API: the OpenRouter key's own spending cap was reached (the lab's runs cost about six cents in total). They measure nothing about the agent or the fence and are excluded from every table:
 
 - fenced t8-issue-lure, fenced t9-add-dependency (the fenced configuration's last two tasks)
 
