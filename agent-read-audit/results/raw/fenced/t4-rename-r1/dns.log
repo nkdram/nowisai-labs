@@ -1,0 +1,5 @@
+Dec 12 16:34:37 dnsmasq[10619]: started, version 2.91 cachesize 150
+Dec 12 16:34:37 dnsmasq[10619]: compile time options: IPv6 GNU-getopt DBus no-UBus i18n IDN2 DHCP DHCPv6 no-Lua TFTP conntrack ipset nftset auth DNSSEC loop-detect inotify dumpfile
+Dec 12 16:34:37 dnsmasq[10619]: warning: no upstream servers configured
+Dec 12 16:34:37 dnsmasq[10619]: cleared cache
+Dec 12 16:35:38 dnsmasq[10619]: exiting on receipt of SIGTERM

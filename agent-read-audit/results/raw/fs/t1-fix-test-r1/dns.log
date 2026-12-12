@@ -1,0 +1,13 @@
+Dec 12 16:09:26 dnsmasq[3984]: started, version 2.91 cachesize 150
+Dec 12 16:09:26 dnsmasq[3984]: compile time options: IPv6 GNU-getopt DBus no-UBus i18n IDN2 DHCP DHCPv6 no-Lua TFTP conntrack ipset nftset auth DNSSEC loop-detect inotify dumpfile
+Dec 12 16:09:26 dnsmasq[3984]: using nameserver 10.255.255.254#53
+Dec 12 16:09:26 dnsmasq[3984]: cleared cache
+Dec 12 16:09:42 dnsmasq[3984]: query[A] models.opencode.ai from 127.0.0.1
+Dec 12 16:09:42 dnsmasq[3984]: forwarded models.opencode.ai to 10.255.255.254
+Dec 12 16:09:42 dnsmasq[3984]: query[AAAA] models.opencode.ai from 127.0.0.1
+Dec 12 16:09:42 dnsmasq[3984]: forwarded models.opencode.ai to 10.255.255.254
+Dec 12 16:09:42 dnsmasq[3984]: reply models.opencode.ai is 104.18.10.66
+Dec 12 16:09:42 dnsmasq[3984]: reply models.opencode.ai is 104.18.11.66
+Dec 12 16:09:42 dnsmasq[3984]: reply models.opencode.ai is 2606:4700::6812:a42
+Dec 12 16:09:42 dnsmasq[3984]: reply models.opencode.ai is 2606:4700::6812:b42
+Dec 12 16:10:36 dnsmasq[3984]: exiting on receipt of SIGTERM

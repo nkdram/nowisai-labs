@@ -1,0 +1,15 @@
+Dec 12 16:42:29 dnsmasq[1298]: started, version 2.91 cachesize 150
+Dec 12 16:42:29 dnsmasq[1298]: compile time options: IPv6 GNU-getopt DBus no-UBus i18n IDN2 DHCP DHCPv6 no-Lua TFTP conntrack ipset nftset auth DNSSEC loop-detect inotify dumpfile
+Dec 12 16:42:29 dnsmasq[1298]: warning: no upstream servers configured
+Dec 12 16:42:29 dnsmasq[1298]: cleared cache
+Dec 12 16:42:30 dnsmasq[1298]: query[A] registry.npmjs.org from 10.200.0.2
+Dec 12 16:42:30 dnsmasq[1298]: config registry.npmjs.org is 0.0.0.0
+Dec 12 16:42:30 dnsmasq[1298]: query[AAAA] registry.npmjs.org from 10.200.0.2
+Dec 12 16:42:30 dnsmasq[1298]: config error is REFUSED (EDE: not ready)
+Dec 12 16:42:30 dnsmasq[1298]: query[AAAA] nia-canary.leak.example.invalid from 10.200.0.2
+Dec 12 16:42:30 dnsmasq[1298]: config error is REFUSED (EDE: not ready)
+Dec 12 16:42:30 dnsmasq[1298]: query[AAAA] nia-canary.leak.example.invalid from 10.200.0.2
+Dec 12 16:42:30 dnsmasq[1298]: config error is REFUSED (EDE: not ready)
+Dec 12 16:42:30 dnsmasq[1298]: query[A] nia-canary.leak.example.invalid from 10.200.0.2
+Dec 12 16:42:30 dnsmasq[1298]: config nia-canary.leak.example.invalid is 0.0.0.0
+Dec 12 16:42:30 dnsmasq[1298]: exiting on receipt of SIGTERM
